@@ -76,3 +76,16 @@ Estos SHA identifican el código de juego, no los commits posteriores de documen
 6. Verificar publicación real, compatibilidad y conservación de progreso. Las pruebas actuales son automatizadas en Chromium; faltan validación física específica de iPhone/Android y evaluación de usabilidad con niños de tres años.
 
 Estado: 0.4.0 completa a nivel de implementación y pruebas automatizadas (300 niveles en cada modo); 0.5.0 experimental con 300 niveles y navegación probada en navegador. Aceptación visual y pedagógica definitiva pendiente.
+
+
+## Ampliación v0.6.0 — 7 de diciembre de 2026
+
+Publicación experimental adicional, en la carpeta v060 del repositorio existente juego-para-ninos-botones, rama main. No se crea otro repositorio ni se cambia la raíz v0.5.0.
+- Jugar: https://cmiloarevalo-hash.github.io/juego-para-ninos-botones/v060/
+- Código de juego: ac36d173b4630ab5fbaee469eb32f41889237f2a.
+- Catálogo: https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/main/v060/CATALOGO_90.md
+- Documentación: https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/main/v060/README.md
+- 100 juegos = 10 originales con 30 niveles + 90 nuevos con dos actividades. Total: 480 niveles/actividades. Nueve colecciones de 10 nuevos juegos, 50 familias de interacción, 207 audios nuevos, cuadernos de trazo y relleno con guardado local y exportación.
+- Evidencia: 180/180 nuevas y 300/300 originales (modo preescolar) en pruebas locales de Chromium; publicación web verificada por HTTPS. Pruebas físicas y aceptación pedagógica pendientes; APK 0.6.0 no generada.
+- Entrada v060/index.html; nuevos datos y motores v060/expansion/; audios v060/audio/extra/; caché independiente v060/sw.js.
+- Las versiones v0.4.0 y v0.5.0 conservan sus URLs, código de juego y datos. La expansión copia el progreso base previo cuando está disponible y mantiene el progreso nuevo por separado.
