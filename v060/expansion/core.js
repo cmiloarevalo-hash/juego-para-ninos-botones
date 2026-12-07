@@ -119,7 +119,7 @@ const exOriginalCatalog=catalog;
 catalog=function(page=0){
  exClean();exOriginalCatalog(0);let old=ui.querySelector('.p-catalog-scroll');if(!old)return;
  let oldGrid=old.querySelector('.p-catalog-all');let nodes=[...oldGrid.children];oldGrid.replaceChildren();oldGrid.classList.remove('p-catalog','p-catalog-all');oldGrid.className='ex-catalog-groups';
- exCatalog=old;let top=exEl('ex-catalog-banner',oldGrid);exEl('ex-catalog-big',top,'100 juegos');exEl('ex-catalog-sub',top,'480 niveles y actividades · v0.6.0');
+ exCatalog=old;let top=exEl('ex-catalog-banner',oldGrid);exEl('ex-catalog-big',top,'100 juegos');exEl('ex-catalog-sub',top,'480 niveles y actividades · v0.6.1');
  let quick=exEl('ex-quick',oldGrid);
  let section=exEl('ex-section',oldGrid);section.id='ex-base';exEl('ex-section-title',section,'🐑 Aventuras de Copito · 10');let grid=exEl('ex-catalog-grid',section);nodes.forEach(b=>{grid.append(b);b.addEventListener('click',()=>{exScroll=old.scrollTop},{capture:true})});
  const addJump=(text,id)=>{let b=exNode('button','ex-jump',quick,text);b.onclick=()=>{let dest=document.getElementById(id);old.scrollTop+=dest.getBoundingClientRect().top-old.getBoundingClientRect().top-4;exScroll=old.scrollTop}};

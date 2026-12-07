@@ -169,3 +169,6 @@ body[data-view^="ex-"] #game{background:#f3ecdf}
 .ex-root[data-theme="space"] .ex-playtitle,.ex-root[data-theme="cave"] .ex-playtitle,.ex-root[data-theme="night"] .ex-playtitle{color:#fff8e8;text-shadow:0 1px #38435b}
 @media(max-width:340px){.ex-keys[data-keys="7"],.ex-keys[data-keys="6"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.ex-keys[data-keys="7"] .ex-key,.ex-keys[data-keys="6"] .ex-key{min-height:85px;width:100%}}
 @media(max-height:620px){.ex-art-board .ex-paper{width:min(100%,calc((100vh - 335px)*.818));min-width:min(100%,180px)}.ex-art-board .ex-art-tools{gap:3px}.ex-art-board .ex-palette{gap:4px}.ex-art-board .ex-art-status{font-size:10px}}
+/* Fullscreen and installed web-app sizing, preserving portrait gameplay on wider displays. */
+body.copito-fullscreen #game{height:100vh;height:100dvh;width:min(100vw,75vh);width:min(100vw,75dvh)}
+body.copito-fullscreen{background:#283f40}
