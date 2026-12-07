@@ -1,0 +1,8 @@
+{
+ "name":"copito-commercial-test",
+ "main":"worker.mjs",
+ "compatibility_date":"2026-12-01",
+ "assets":{"directory":"./dist","binding":"ASSETS","run_worker_first":true},
+ "d1_databases":[{"binding":"DB","database_name":"copito-test","database_id":"REPLACE_WITH_D1_ID"}],
+ "vars":{"MODE":"disabled","PUBLIC_ORIGIN":"https://REPLACE_WITH_WORKERS_HOST"}
+}

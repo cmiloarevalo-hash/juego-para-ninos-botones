@@ -21,3 +21,6 @@ Baseline: v080, main 6f57f346e3ab674f0faae353e3e043343670003f. Rama comercial/ p
 
 ## Estado y límites
 Prototipo no es seguridad de licencias: recursos de v080 ya públicos. No abrir checkout real, recopilar correos ni habilitar claves. El prototipo comercial se construye en directorio de salida local, no se publica en Pages. Se mantienen versiones previas y no se modifican otros repositorios. No hay ruta Delfín verificada en este repo (sin Issues previos); preparación técnica directa según autorización de inicio y alcance previo, sin afirmar revisión independiente. La selección de gratuitos es una decisión técnica propuesta y reversible.
+
+## Avance v0.2 — backend y alojamiento
+Desarrollado backend de órdenes/licencias, interfaz de prueba y adaptador Flow sandbox; documentación y procedimiento en backend/README.md. 12 pruebas de HTTP/criptografía, prueba Chrome y Worker/D1 local superadas. Empaquetado Cloudflare válido en dry-run (1260 archivos). No existe modo producción; Flow auténtico aún no probado. Sesión de Cloudflare vencida; falta reautenticación del titular y credenciales sandbox propias. Se preserva v080. Prohibido activar cobros hasta revisión de requisitos, derechos y pruebas reales.

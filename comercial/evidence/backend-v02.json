@@ -1,0 +1,19 @@
+{
+  "tests": [
+    "free catalogue and adult page available",
+    "full page and premium JS/audio denied without license",
+    "untrusted origin rejected",
+    "server sets price, not browser",
+    "pending and forged callbacks cannot activate license",
+    "mock payment approval and duplicate processing",
+    "redeem and protected resources",
+    "license recovery after restart",
+    "rejected payment not licensed",
+    "revocation blocks old session and new activation",
+    "Flow signing matches independent Node HMAC",
+    "Flow confirmation requires matching order amount currency and paid status"
+  ],
+  "passed": 12,
+  "mode": "localhost mock, no real payments",
+  "errors": []
+}
