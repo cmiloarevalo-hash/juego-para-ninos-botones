@@ -57,3 +57,7 @@ body[data-view="map"] #game,body[data-view="map"] #ui{touch-action:pan-y}
 @keyframes toyNudge{0%,100%{transform:scale(1)}35%{transform:scale(1.025);box-shadow:0 4px 0 var(--toy-rim),0 0 0 6px #fff3c3}65%{transform:scale(1)}}
 @media(max-width:340px),(max-height:550px){.toy-control.p-small{width:60px;height:60px;min-height:60px}.p-game-nav{grid-template-columns:60px 60px minmax(0,1fr) 60px 60px;gap:4px;height:64px;min-height:64px}.toy-icon{width:41px;height:35px}.toy-label{font-size:10px}.toy-control.toy-main{height:72px;min-height:72px;grid-template-columns:70px minmax(0,1fr) 23px}.toy-control.toy-main .toy-icon{width:65px;height:55px}}
 @media(prefers-reduced-motion:reduce){.toy-nudge{animation:none}}
+
+.toy-control.toy-main{grid-template-columns:86px minmax(0,1fr)}
+.toy-control.toy-main .toy-label{text-align:center;padding-right:10px}
+@media(max-width:340px),(max-height:550px){.toy-control.toy-main{grid-template-columns:70px minmax(0,1fr)}}

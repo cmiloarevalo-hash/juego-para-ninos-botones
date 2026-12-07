@@ -54,7 +54,7 @@ ib=function(name,label,fn,p=ui,kind='p-small'){
  },p);
  b.setAttribute('aria-label',label);b.dataset.action=name;controlIcon(b,name,label);
  let t=div('toy-label',kidLabel(name,label),b);t.setAttribute('aria-hidden','true');
- if(large){let a=div('toy-main-sub',name==='next'&&label!=='Otro minijuego'?'★':name==='play'?'▶':'',b);a.setAttribute('aria-hidden','true')}
+ 
  return b;
 };
 const buttonHeader=pHeader;
@@ -75,3 +75,8 @@ reset=function(v,key='catch',variant=1){
  buttonReset(v,key,variant);
  if(['map','intro','complete'].includes(v)){choiceHintTimer=setTimeout(()=>{if(view!==v||prefs.reducedMotion)return;let b=ui.querySelector('.toy-main');if(b){b.classList.add('toy-nudge');setTimeout(()=>b.classList.remove('toy-nudge'),1600)}},3000)}
 };
+
+// On the level map, both navigation controls would return to the same catalogue.
+// Show just the house there; keep both distinct destinations while playing.
+const navWithBoth=navGame;
+navGame=function(back,say,canPause=false){let bar=navWithBoth(back,say,canPause);if(view==='map'){let duplicate=bar.querySelector('.toy-back');if(duplicate)duplicate.remove()}return bar};
