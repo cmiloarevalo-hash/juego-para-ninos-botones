@@ -1,0 +1,10 @@
+# Prototipo comercial v0.1
+Ejecutar en el ASUS desde la raíz del repositorio:
+- node comercial/build.cjs C:/ruta-nueva/free
+- node comercial/build.cjs C:/ruta-nueva/full full
+Abrir index.html de cada salida. Directorios nuevos fuera del repositorio. No se requiere cuenta ni conexión para la prueba local.
+Edición gratuita: G01–G10, G011, G012, G013, G019, G021, G031, G034, G054, G061 y G091. Se eligieron pintura, música, animales, cuidado, experimentación y tuberías además de la colección original. El catálogo solo muestra juegos disponibles, no candados.
+Edición completa: 100 juegos. Son dos compilaciones de evaluación independientes, sin sistema de compra ni licencias productivo. El filtro de catálogo no protege la propiedad intelectual ni impide acceder a recursos publicados anteriormente; la compilación todavía contiene recursos comunes de v080. No publicar el prototipo como producto comercial.
+Acceso Para padres: operación aritmética sencilla, oferta visible solo tras respuesta correcta, compra desactivada. No es comprobación de identidad, edad ni consentimiento legal. No se recopilan datos ni se realizan cobros. Almacenamiento separado por edición para no alterar el avance experimental; migración entre ediciones de producción pendiente.
+Pruebas Chrome ASUS: 20/100 juegos en sus respectivos catálogos, 600/3000 registros de nivel, barrera rechaza respuesta errónea y acepta correcta, compra deshabilitada, final y guardado de dos páginas de pintura por edición y recuperación tras recarga, cero excepciones. No se ejecutaron todos los niveles, no se probó el aislamiento en un dispositivo físico, no se verificó producción offline (servicio worker desactivado a propósito para prueba), ni se hizo prueba con niños. Ver evidence/ y test.cjs.
+Siguiente: resolver alojamiento comercial, titular de venta y proveedor en sandbox; validar licencias de assets, privacidad y experiencia familiar. El plan completo está en PLAN_COMERCIAL.md.

@@ -1,0 +1,20 @@
+const fs=require('fs'),path=require('path');
+const root=path.resolve(__dirname,'..'),source=path.join(root,'v080'),out=path.resolve(process.argv[2]||path.join(process.env.TEMP||'/tmp','copito-commercial-free')),full=process.argv[3]==='full';
+if(fs.existsSync(out))throw Error('Output exists; choose a new path');
+if(out===root||out.startsWith(root+path.sep))throw Error('Output must be outside repository');
+fs.mkdirSync(out,{recursive:true});
+for(const f of ['index.html','manifest.webmanifest','icon-192.png','icon-512.png','core','games','art','data','audio','expansion'])fs.cpSync(path.join(source,f),path.join(out,f),{recursive:true});
+const ids=["G011","G012","G013","G019","G021","G031","G034","G054","G061","G091"];
+const write=(f,s)=>fs.writeFileSync(path.join(out,f),s);
+const edit=(f,fn)=>write(f,fn(fs.readFileSync(path.join(out,f),'utf8')));
+write('expansion/commercial-edition.js','const COMMERCIAL_FULL='+full+';\nif(!COMMERCIAL_FULL){const keep=new Set('+JSON.stringify(ids)+');for(let i=EX_GAMES.length-1;i>=0;i--)if(!keep.has(EX_GAMES[i].id))EX_GAMES.splice(i,1)}\n');
+write('expansion/commercial-ui.js',fs.readFileSync(path.join(__dirname,'commercial-ui.js'),'utf8'));
+edit('index.html',s=>s.replace('<script src="expansion/core.js?v=080">','<script src="expansion/commercial-edition.js"></script><script src="expansion/core.js?v=080">').replace('<script src="expansion/start.js?v=080">','<script src="expansion/commercial-ui.js"></script><script src="expansion/start.js?v=080">'));
+edit('expansion/expansion.css',s=>s+'\n'+fs.readFileSync(path.join(__dirname,'commercial.css'),'utf8'));
+const tag=full?'full':'free';
+edit('core/app.js',s=>s.replace(/STORE='copitoBase070'/,"STORE='copitoCommercialBase-"+tag+"'").replace(/localStorage.getItem\(STORE\)\|\|localStorage.getItem\('copitoBase060'\)\|\|localStorage.getItem\('copitoButtonsV05'\)\|\|localStorage.getItem\('copitoV2'\)/,'localStorage.getItem(STORE)'));
+edit('expansion/core.js',s=>s.replace("EX_KEY='copitoExpansion070'","EX_KEY='copitoCommercialExtra-"+tag+"'").replace("localStorage.getItem(EX_KEY)||localStorage.getItem('copitoExpansion060')","localStorage.getItem(EX_KEY)"));
+edit('expansion/paint.js',s=>s.replace("copito-cuadernos-v060","copito-commercial-art-"+tag));
+// Preview intentionally does not register a service worker or enable payments.
+edit('core/web.js',s=>s.split("if('serviceWorker' in navigator")[0]);
+console.log(JSON.stringify({out,edition:tag,freeIds:ids,expectedGames:full?100:20}));
