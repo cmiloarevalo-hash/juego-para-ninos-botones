@@ -103,3 +103,10 @@ ASUS Windows, URL pública v060/ de la corrección 0.6.1. Ventanas visibles, per
 - Chrome 158.0.8127.90 y Brave 158.1.100.59: pantalla completa nativa concedida en G011 (nuevo) y G01 (original), pausa/continuar, salida al catálogo y fallback por permiso denegado o API ausente correctos; cero excepciones.
 - Firefox 161.0.1 (Gecko): instalado mediante WinGet con hash del instalador verificado. Navegación, inicio de ambos tipos de juego, pausa y retorno correctos; la solicitud nativa fue denegada mientras document.hasFocus() era false pese a intentos de activar la ventana. Fallback funcional, cero excepciones del juego; fullscreen nativo en Firefox queda pendiente. No se cambió el código de juego para forzar permisos.
 - Evidencia y scripts: v060/evidence/BROWSER_FULLSCREEN_061.md, v060/tests/fullscreen-headed.cjs y v060/tests/firefox061.cjs. Pruebas representativas, no 480 actividades en cada navegador. Safari/iPhone y Android físicos siguen pendientes.
+
+## Corrección v0.6.2 — Pantalla completa desde el catálogo (7 de diciembre de 2026)
+Misma publicación v060/ y almacenamiento de la expansión de 100 juegos y 480 actividades. Código 83757b618d3cbcc8795ef4df200773c45871d816, archivo v060/expansion/fullscreen.js.
+- Solicitud de fullscreen nativa al primer toque del catálogo o del juego. Se conserva durante navegación y retorno al catálogo. Control manual en el catálogo para entrar y salir; la salida voluntaria se respeta. Sin bienvenida obligatoria.
+- Una pestaña normal necesita interacción del usuario; una web app instalada puede abrir sin barra del navegador. Fallback si la API no está disponible o se deniega.
+- Pruebas locales representativas en ventanas reales de Chrome y Brave: fullscreen nativo al primer toque, navegación entre juegos originales y nuevos, pausa, retorno sin salir de fullscreen, salida manual y reentrada voluntaria, fallback; cero excepciones. Firefox y móvil físico pendientes para esta corrección. No se afirma que se hayan repetido los 480 niveles.
+- No cambia las versiones anteriores ni crea repositorios. Prueba: v060/tests/fullscreen062.cjs.
