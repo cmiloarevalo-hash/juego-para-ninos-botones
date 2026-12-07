@@ -6,7 +6,7 @@ webVoice.setAttribute('playsinline','');
 stopVoice=function(){voiceToken++;webVoice.pause();webVoice.onended=null;speech=null};
 speak=function(key,after){stopVoice();if(!prefs.voice||!speechPaths[key])return;const token=voiceToken;webVoice.src=speechPaths[key];speech=webVoice;webVoice.onended=()=>{if(token===voiceToken&&after)speak(after)};webVoice.play().catch(()=>{})};
 
-// Web 0.7.2: open directly on the full catalogue, not the welcome logo.
+// Web 0.7.3: open directly on the full catalogue, not the welcome logo.
 const webCatalogue = catalog;
 catalog=function(page=0){
   webCatalogue(page);
@@ -14,7 +14,7 @@ catalog=function(page=0){
   let d=E('defs',{},land),bg=grad(d,'webCatalogBg',['#e9f5df','#d3e9d3']);
   R(land,-2,-1000,364,2640,bg);
   let h=ui.querySelector('.p-head .p-title');
-  if(h){let version=document.createElement('small');version.className='web-version';version.textContent='v0.7.2';h.append(version)}
+  if(h){let version=document.createElement('small');version.className='web-version';version.textContent='v0.7.3';h.append(version)}
   // The back control opens the existing welcome/settings screen.
 };
 catalog(0);

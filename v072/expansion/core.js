@@ -102,7 +102,7 @@ function exStep(n=1){
 function exCompleteId(){let id=exId(exState.g,exState.n);if(!exProgress.completed.includes(id)){exProgress.completed.push(id);exSave()}}
 function exFinish(){
  if(!exActive())return;let s=exState;s.finished=true;exCompleteId();exTone(undefined,true);
- const layer=exEl('ex-overlay',s.root),card=exEl('ex-reward',layer);exIcon(card,'🌟','ex-win-star');exEl('ex-win-title',card,'¡Muy bien!');exEl('ex-win-msg',card,['Jesús me ama por siempre','Gracias por compartir','¡Qué alegría!'][s.g.stage%3]);
+ const layer=exEl('ex-overlay',s.root),card=exEl('ex-reward',layer);exIcon(card,'🌟','ex-win-star');exEl('ex-win-title',card,'¡Muy bien!');exEl('ex-win-msg',card,'¡Qué alegría!');
  exBtn(card,s.n<30?s.g.icon:'🏠',s.n<30?'Siguiente':'Otros juegos',()=>s.n<30?exStart(s.g,s.n+1):catalog(),'ex-large ex-next',{nav:true}).dataset.exAction='next';
  exBtn(card,'↻','Otra vez',()=>exStart(s.g,s.n),'ex-large ex-repeat',{nav:true});
  exBtn(card,'🗺️','Actividades',()=>exMap(s.g),'ex-large ex-back',{nav:true});
@@ -125,7 +125,7 @@ const exOriginalCatalog=catalog;
 catalog=function(page=0){
  exClean();exOriginalCatalog(0);let old=ui.querySelector('.p-catalog-scroll');if(!old)return;
  let oldGrid=old.querySelector('.p-catalog-all');let nodes=[...oldGrid.children];oldGrid.replaceChildren();oldGrid.classList.remove('p-catalog','p-catalog-all');oldGrid.className='ex-catalog-groups';
- exCatalog=old;let top=exEl('ex-catalog-banner',oldGrid);exEl('ex-catalog-big',top,'100 juegos');exEl('ex-catalog-sub',top,'3000 niveles y actividades · v0.7.2');
+ exCatalog=old;let top=exEl('ex-catalog-banner',oldGrid);exEl('ex-catalog-big',top,'100 juegos');exEl('ex-catalog-sub',top,'3000 niveles y actividades · v0.7.3');
  let quick=exEl('ex-quick',oldGrid);
  let section=exEl('ex-section',oldGrid);section.id='ex-base';exEl('ex-section-title',section,'🐑 Aventuras de Copito · 10');let grid=exEl('ex-catalog-grid',section);nodes.forEach(b=>{grid.append(b);b.addEventListener('click',()=>{exScroll=old.scrollTop},{capture:true})});
  const addJump=(text,id)=>{let b=exNode('button','ex-jump',quick,text);b.onclick=()=>{let dest=document.getElementById(id);old.scrollTop+=dest.getBoundingClientRect().top-old.getBoundingClientRect().top-4;exScroll=old.scrollTop}};

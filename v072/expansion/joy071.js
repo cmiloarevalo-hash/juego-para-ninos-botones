@@ -19,9 +19,9 @@ function kidGuide(text,file,force=false){
 }
 function kidReward(root,actions,base=false){
  const layer=exEl('ex-overlay kid-reward-layer',root),card=exEl('ex-reward kid-reward',layer);
- layer.setAttribute('role','dialog');layer.setAttribute('aria-modal','true');layer.setAttribute('aria-label','¡Muy bien! '+KID_MOTTO);
+ layer.setAttribute('role','dialog');layer.setAttribute('aria-modal','true');layer.setAttribute('aria-label','¡Muy bien!');
  const hero=exEl('kid-reward-art',card);kidParty(hero);kidCopito(hero,'celebrate');if(prefs.reducedMotion)hero.classList.add('kid-no-motion');
- exEl('ex-win-title',card,'¡Muy bien!');exEl('ex-win-msg',card,KID_MOTTO);if(actions.saveFailed)exEl('ex-art-status',card,'No se pudo guardar. Sigue pintando para descargar tu dibujo.');
+ exEl('ex-win-title',card,'¡Muy bien!');if(actions.saveFailed)exEl('ex-art-status',card,'No se pudo guardar. Sigue pintando para descargar tu dibujo.');
  const add=(p,icon,label,fn,cls,aria,action)=>{
  let b=exBtn(p,icon,label,fn,'ex-large kid-action '+cls,{nav:true});if(aria)b.setAttribute('aria-label',aria);if(action)b.dataset.exAction=action;return b
  };
@@ -31,8 +31,8 @@ function kidReward(root,actions,base=false){
  add(row,'🗺️','Niveles',actions.back,'ex-back','Niveles','back');
  const home=add(card,'🏠','Juegos',actions.home,'ex-home',base?'Menú principal: elegir otro juego':'Juegos','home');
  if(!actions.next){home.dataset.exAction='next';home.setAttribute('aria-label',base?'Otro minijuego':'Otros juegos')}
- let replay=exBtn(card,'🔊','Escucha',()=>kidGuide('¡Muy bien! '+KID_MOTTO,'joy071',true),'kid-reward-listen',{nav:true,sound:false});
- kidGuide('¡Muy bien! '+KID_MOTTO,'joy071');
+ let replay=exBtn(card,'🔊','Escucha',()=>kidGuide('¡Muy bien!','joy073',true),'kid-reward-listen',{nav:true,sound:false});
+ kidGuide('¡Muy bien!','joy073');
 }
 exFinish=function(){
  if(!exActive())return;let s=exState;s.finished=true;exCompleteId();exTone(undefined,true);
