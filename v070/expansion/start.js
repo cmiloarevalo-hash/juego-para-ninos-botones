@@ -1,0 +1,1 @@
+'use strict';if(EX_GAMES.some(g=>!EX_MODES[g.mode]))throw Error('Incomplete expansion');catalog(0);
