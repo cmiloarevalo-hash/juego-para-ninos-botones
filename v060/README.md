@@ -1,0 +1,16 @@
+# Juego para niños / Copito — v0.6.0: 100 juegos
+Versión experimental de ampliación, independiente de v0.5.0 y v0.4.0.
+- URL: https://cmiloarevalo-hash.github.io/juego-para-ninos-botones/v060/
+- Base: web v0.5.0 de este repositorio, código de juego de792483d4c0ab5b0ae19f1215dbd68f5e0db31d.
+- 10 juegos originales x 30 niveles = 300; 90 nuevos x 2 actividades = 180; total 100 juegos y 480 niveles/actividades.
+- Las nueve etapas de ampliación son colecciones temáticas sin bloqueo entre ellas. Se mantienen los niveles originales con su desbloqueo secuencial.
+- [Catálogo de los 90 juegos](CATALOGO_90.md): nombre, contexto, paleta de la etapa, familia sonora, mecánica y descripción de ambas actividades. Datos ejecutables: expansion/catalog90.js; copia estructurada de consulta: expansion/catalog90.json.
+- Navegación en una sola galería vertical, con saltos de colección mediante pictogramas. Dos actividades visibles por juego, botón de casa, niveles/páginas, pausa y escucha. Sin lectura obligatoria; indicaciones habladas, modelos visuales, corrección sin castigo.
+- 50 familias de interacción; escenas temáticas y pictogramas del sistema, no 90 motores completamente independientes ni un banco de arte dibujado a mano. No hay código de juegos externos incorporado.
+- 180 instrucciones WAV y 27 pistas de escucha adicionales, voz sintetizada Microsoft Helena en español de España; más 27 audios base y efectos suaves Web Audio. No todos son sonidos realistas de animales: las pistas auditivas incluyen onomatopeyas habladas.
+- Cuaderno de trazo: dos páginas, color, tres grosores, goma, deshacer y descarga PNG. Libro de relleno: dos ilustraciones SVG originales, zonas cerradas, 11 colores, deshacer y descarga PNG. Ambos guardan automáticamente por página mediante IndexedDB (fallback localStorage), miniaturas y recuperación. Guardar permite marcar la actividad sin forzar su cierre. Los datos viven en el dispositivo y no se sincronizan en nube.
+- Progreso independiente: copitoBase060 (copia inicial de la versión previa si existe), copitoExpansion060 (180 actividades), IndexedDB copito-cuadernos-v060. Caché PWA aislada de las versiones previas.
+- Código y paletas: expansion/catalog90.js, expansion/core.js, expansion/modes-a.js, expansion/modes-b.js, expansion/paint.js, expansion/expansion.css. Audio: audio/extra/. Entrada: index.html. Servicio offline: sw.js.
+- Verificación local: 180/180 actividades nuevas, persistencia 180/180 tras recarga, 300/300 niveles originales en modo preescolar, sin excepciones detectadas en pruebas finales; evidencias en evidence/. Pruebas adicionales por coordenadas y gestos táctiles emulados: dibujo, relleno, restauración exacta de píxeles, descarga PNG, arrastre, pausa y navegación a 360 y 320 px. Ver tests/.
+- No es una evaluación de niños ni una prueba física en Safari iPhone/Android. Aceptación visual y pedagógica pendiente. Esta publicación es web; APK v0.6.0 no generada. No modificar las URLs de las versiones previas.
+- Para la estructura de los tres repositorios, consultar ../REGISTRO_PROYECTO.md.

@@ -1,0 +1,3952 @@
+{
+  "version": "0.6.0",
+  "stages": [
+    [
+      "🎨",
+      "Arte y música",
+      "#f7d9e8",
+      "#d76591",
+      "studio"
+    ],
+    [
+      "🌿",
+      "Naturaleza y animales",
+      "#d9efce",
+      "#539868",
+      "garden"
+    ],
+    [
+      "🏡",
+      "Mi mundo y cuidados",
+      "#ffe5c5",
+      "#bf8555",
+      "home"
+    ],
+    [
+      "🚂",
+      "Viajes y movimiento",
+      "#d9eafa",
+      "#568fbd",
+      "road"
+    ],
+    [
+      "🔎",
+      "Pequeños descubridores",
+      "#e3e0fa",
+      "#8b75b9",
+      "lab"
+    ],
+    [
+      "🧸",
+      "Mirar, escuchar y pensar",
+      "#ffedbd",
+      "#b58b42",
+      "playroom"
+    ],
+    [
+      "🤝",
+      "Cariño y convivencia",
+      "#f9ded7",
+      "#cb807b",
+      "picnic"
+    ],
+    [
+      "🌙",
+      "Mundos de aventura",
+      "#dce4fa",
+      "#7187c8",
+      "adventure"
+    ],
+    [
+      "🧠",
+      "Pequeños inventores",
+      "#d5f1ec",
+      "#529f96",
+      "workshop"
+    ]
+  ],
+  "games": [
+    {
+      "id": "G011",
+      "stage": 0,
+      "name": "Pintar con el dedito",
+      "icon": "🖍️",
+      "mode": "draw",
+      "theme": "paper",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Hoja en blanco",
+          "prompt": "Elige un lápiz y dibuja con tu dedo.",
+          "items": [],
+          "page": "blank"
+        },
+        {
+          "title": "Mi pradera",
+          "prompt": "Pinta la pradera como más te guste.",
+          "items": [],
+          "page": "meadow"
+        }
+      ]
+    },
+    {
+      "id": "G012",
+      "stage": 0,
+      "name": "Colorear con un toque",
+      "icon": "🎨",
+      "mode": "fill",
+      "theme": "paper",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Mi mariposa",
+          "prompt": "Elige un color y toca una parte de la mariposa.",
+          "items": [],
+          "page": "butterfly"
+        },
+        {
+          "title": "Mi casita",
+          "prompt": "Toca las partes de la casa para llenarlas de color.",
+          "items": [],
+          "page": "house"
+        }
+      ]
+    },
+    {
+      "id": "G013",
+      "stage": 0,
+      "name": "Piano de colores",
+      "icon": "🎹",
+      "mode": "instrument",
+      "theme": "music",
+      "sound": "piano",
+      "levels": [
+        {
+          "title": "Cinco teclas",
+          "prompt": "Toca las teclas y escucha sus notas.",
+          "items": [
+            "🎹",
+            "🎹",
+            "🎹",
+            "🎹",
+            "🎹"
+          ],
+          "notes": [
+            261,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Melodías de colores",
+          "prompt": "Prueba las siete teclas y crea tu melodía.",
+          "items": [
+            "🎹",
+            "🎹",
+            "🎹",
+            "🎹",
+            "🎹",
+            "🎹",
+            "🎹"
+          ],
+          "notes": [
+            261,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7
+        }
+      ]
+    },
+    {
+      "id": "G014",
+      "stage": 0,
+      "name": "Tambor de lluvia",
+      "icon": "🥁",
+      "mode": "rhythm",
+      "theme": "music",
+      "sound": "drum",
+      "levels": [
+        {
+          "title": "Lluvia suave",
+          "prompt": "Cuando brille el tambor, dale un toque.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Fiesta de gotas",
+          "prompt": "Toca el tambor o la gota que brille.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            1,
+            0,
+            2,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G015",
+      "stage": 0,
+      "name": "Collar de cuentas",
+      "icon": "📿",
+      "mode": "pattern",
+      "theme": "studio",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Dos colores",
+          "prompt": "Copia las cuentas del collar de arriba.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "pattern": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Collar de fiesta",
+          "prompt": "Completa el collar siguiendo el dibujo.",
+          "items": [
+            "🟣",
+            "🟢",
+            "🟠"
+          ],
+          "pattern": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G016",
+      "stage": 0,
+      "name": "Sellos mágicos",
+      "icon": "🌟",
+      "mode": "compose",
+      "theme": "paper",
+      "sound": "pop",
+      "levels": [
+        {
+          "title": "Postal de estrellas",
+          "prompt": "Escoge sellos para decorar tu postal.",
+          "items": [
+            "⭐",
+            "💛",
+            "🌙",
+            "☁️"
+          ],
+          "slots": 4
+        },
+        {
+          "title": "Postal de amigos",
+          "prompt": "Decora una postal para alguien que quieres.",
+          "items": [
+            "🐇",
+            "🐑",
+            "🌸",
+            "🦋",
+            "❤️"
+          ],
+          "slots": 6
+        }
+      ]
+    },
+    {
+      "id": "G017",
+      "stage": 0,
+      "name": "Títeres del cuento",
+      "icon": "🎭",
+      "mode": "story",
+      "theme": "theatre",
+      "sound": "bell",
+      "levels": [
+        {
+          "title": "Hola, amigo",
+          "prompt": "Toca las viñetas de izquierda a derecha para contar el cuento.",
+          "items": [
+            "🐑",
+            "🐇",
+            "🤝",
+            "❤️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "El picnic",
+          "prompt": "Cuenta cómo los amigos preparan y comparten el picnic.",
+          "items": [
+            "🧺",
+            "🍎",
+            "🧃",
+            "😊"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G018",
+      "stage": 0,
+      "name": "Caritas de arcilla",
+      "icon": "🙂",
+      "mode": "compose",
+      "theme": "studio",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Una cara feliz",
+          "prompt": "Elige ojos, boca y accesorios para tu cara.",
+          "items": [
+            "👀",
+            "😊",
+            "👓",
+            "🎀"
+          ],
+          "slots": 3,
+          "base": "🙂"
+        },
+        {
+          "title": "Cara divertida",
+          "prompt": "Inventa una carita con tus adornos favoritos.",
+          "items": [
+            "👓",
+            "👃",
+            "😃",
+            "🎩",
+            "🌸"
+          ],
+          "slots": 4,
+          "base": "🙂"
+        }
+      ]
+    },
+    {
+      "id": "G019",
+      "stage": 0,
+      "name": "Orquesta de animales",
+      "icon": "🐦",
+      "mode": "listen",
+      "theme": "music",
+      "sound": "bird",
+      "levels": [
+        {
+          "title": "¿Quién canta?",
+          "prompt": "Escucha el sonido y toca el animal que lo hace.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ]
+        },
+        {
+          "title": "Concierto del campo",
+          "prompt": "Escucha y encuentra al amigo que está cantando.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G020",
+      "stage": 0,
+      "name": "Pincel de luz",
+      "icon": "✨",
+      "mode": "rub",
+      "theme": "night",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Cielo brillante",
+          "prompt": "Pasa el dedo por las nubes para descubrir las estrellas.",
+          "items": [
+            "⭐",
+            "🌟",
+            "🌙",
+            "✨"
+          ],
+          "patches": 4
+        },
+        {
+          "title": "Luces del jardín",
+          "prompt": "Descubre las luciérnagas escondidas bajo la niebla.",
+          "items": [
+            "💡",
+            "🦋",
+            "🌼",
+            "⭐",
+            "✨",
+            "🌙"
+          ],
+          "patches": 6
+        }
+      ]
+    },
+    {
+      "id": "G021",
+      "stage": 1,
+      "name": "Huevos sorpresa",
+      "icon": "🥚",
+      "mode": "reveal",
+      "theme": "nest",
+      "sound": "pop",
+      "levels": [
+        {
+          "title": "Nido pequeño",
+          "prompt": "Toca cada huevo para descubrir qué animal nace.",
+          "items": [
+            "🐣",
+            "🐢",
+            "🐥"
+          ],
+          "cover": "🥚"
+        },
+        {
+          "title": "Nido de colores",
+          "prompt": "Abre los huevos y descubre amigos diferentes.",
+          "items": [
+            "🦆",
+            "🦜",
+            "🐊",
+            "🐦"
+          ],
+          "cover": "🥚"
+        }
+      ]
+    },
+    {
+      "id": "G022",
+      "stage": 1,
+      "name": "Comedero de pajaritos",
+      "icon": "🐦",
+      "mode": "count",
+      "theme": "garden",
+      "sound": "bird",
+      "levels": [
+        {
+          "title": "Dos semillas",
+          "prompt": "Toca las semillas hasta llenar el comedero como el dibujo.",
+          "items": [
+            "🌻"
+          ],
+          "counts": [
+            2,
+            3
+          ],
+          "targetIcon": "🐦"
+        },
+        {
+          "title": "Visita de aves",
+          "prompt": "Pon cuatro o cinco semillas para los pajaritos.",
+          "items": [
+            "🌾"
+          ],
+          "counts": [
+            4,
+            5
+          ],
+          "targetIcon": "🐦"
+        }
+      ]
+    },
+    {
+      "id": "G023",
+      "stage": 1,
+      "name": "Mariposa y flores",
+      "icon": "🦋",
+      "mode": "steer",
+      "theme": "garden",
+      "sound": "bird",
+      "levels": [
+        {
+          "title": "De flor en flor",
+          "prompt": "Lleva la mariposa hacia las flores que brillan.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Pradera larga",
+          "prompt": "Guía la mariposa por más flores, sin prisa.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G024",
+      "stage": 1,
+      "name": "Pistas del bosque",
+      "icon": "🐾",
+      "mode": "match",
+      "theme": "forest",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "¿De quién son?",
+          "prompt": "Une la pista con el animal del dibujo.",
+          "items": [
+            "🐾",
+            "🐇",
+            "🐦"
+          ],
+          "pairs": [
+            [
+              "🐾",
+              "🐕"
+            ],
+            [
+              "🪶",
+              "🐦"
+            ],
+            [
+              "🥕",
+              "🐇"
+            ]
+          ]
+        },
+        {
+          "title": "Rastros de amigos",
+          "prompt": "Une las pistas con los animales del bosque.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🪶",
+              "🦉"
+            ],
+            [
+              "🐟",
+              "🐻"
+            ],
+            [
+              "🌰",
+              "🐿️"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G025",
+      "stage": 1,
+      "name": "El árbol de estaciones",
+      "icon": "🍂",
+      "mode": "dial",
+      "theme": "forest",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Primavera y otoño",
+          "prompt": "Gira la rueda para ver flores y hojas de otoño.",
+          "items": [
+            "🌸",
+            "🍂"
+          ],
+          "states": [
+            "🌸",
+            "🍂"
+          ],
+          "target": [
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Las cuatro estaciones",
+          "prompt": "Gira hasta encontrar cada estación del dibujo.",
+          "items": [
+            "🌸",
+            "☀️",
+            "🍂",
+            "❄️"
+          ],
+          "states": [
+            "🌸",
+            "☀️",
+            "🍂",
+            "❄️"
+          ],
+          "target": [
+            0,
+            3,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G026",
+      "stage": 1,
+      "name": "Rescata peces",
+      "icon": "🐟",
+      "mode": "drag",
+      "theme": "ocean",
+      "sound": "water",
+      "levels": [
+        {
+          "title": "Peces al agua",
+          "prompt": "Lleva cada pez al agua limpia.",
+          "items": [
+            "🐠",
+            "🐟",
+            "🐡"
+          ],
+          "dest": "🌊",
+          "goal": 3
+        },
+        {
+          "title": "Laguna limpia",
+          "prompt": "Devuelve los peces al agua sin tocar la basura.",
+          "items": [
+            "🐠",
+            "🐟",
+            "🐡",
+            "🐬"
+          ],
+          "dest": "🌊",
+          "goal": 4
+        }
+      ]
+    },
+    {
+      "id": "G027",
+      "stage": 1,
+      "name": "Detective de hojas",
+      "icon": "🍃",
+      "mode": "find",
+      "theme": "forest",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Hoja redonda",
+          "prompt": "Encuentra la hoja igual a la del dibujo.",
+          "items": [
+            "🍁",
+            "🍃",
+            "🍀",
+            "🌿"
+          ],
+          "targets": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Hojas diferentes",
+          "prompt": "Busca la hoja que aparece arriba entre otras hojas.",
+          "items": [
+            "🍁",
+            "🌿",
+            "🍀",
+            "🍃",
+            "🌱",
+            "🌾"
+          ],
+          "targets": [
+            0,
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G028",
+      "stage": 1,
+      "name": "Nubes y lluvia",
+      "icon": "☁️",
+      "mode": "hold",
+      "theme": "sky",
+      "sound": "water",
+      "levels": [
+        {
+          "title": "Una nube",
+          "prompt": "Mantén el dedo sobre la nube hasta que llueva.",
+          "items": [
+            "☁️",
+            "🌧️"
+          ],
+          "goal": 2,
+          "seconds": 1
+        },
+        {
+          "title": "Nubes del jardín",
+          "prompt": "Haz llover suavemente sobre tres flores.",
+          "items": [
+            "☁️",
+            "🌻"
+          ],
+          "goal": 3,
+          "seconds": 1.25
+        }
+      ]
+    },
+    {
+      "id": "G029",
+      "stage": 1,
+      "name": "La casa del caracol",
+      "icon": "🐌",
+      "mode": "maze",
+      "theme": "garden",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Camino corto",
+          "prompt": "Toca las baldosas vecinas para llevar al caracol a su hoja.",
+          "items": [
+            "🐌",
+            "🍃"
+          ],
+          "grid": 3,
+          "path": [
+            0,
+            1,
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "title": "Camino de hojas",
+          "prompt": "Guía al caracol hasta la hoja por las casillas verdes.",
+          "items": [
+            "🐌",
+            "🍃"
+          ],
+          "grid": 4,
+          "path": [
+            0,
+            1,
+            5,
+            9,
+            10,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G030",
+      "stage": 1,
+      "name": "Fotos de safari",
+      "icon": "📷",
+      "mode": "observe",
+      "theme": "savanna",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "Safari tranquilo",
+          "prompt": "Toca la cámara cuando veas el animal del retrato.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "title": "Safari de amigos",
+          "prompt": "Haz fotos de cuatro animales diferentes.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G031",
+      "stage": 2,
+      "name": "Cuida tu mascota",
+      "icon": "🐶",
+      "mode": "care",
+      "theme": "home",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Perrito contento",
+          "prompt": "Da agua, comida y cariño al perrito.",
+          "items": [
+            "💧",
+            "🍖",
+            "❤️"
+          ],
+          "pet": "🐶",
+          "steps": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Gatito cuidado",
+          "prompt": "Dale agua, comida, cepillo y cariño al gatito.",
+          "items": [
+            "💧",
+            "🐟",
+            "🪮",
+            "❤️"
+          ],
+          "pet": "🐱",
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G032",
+      "stage": 2,
+      "name": "Baño de burbujas",
+      "icon": "🧼",
+      "mode": "rub",
+      "theme": "bath",
+      "sound": "water",
+      "levels": [
+        {
+          "title": "Manitas limpias",
+          "prompt": "Frota las manchas de las manos con el dedito.",
+          "items": [
+            "✋",
+            "🤚",
+            "✨",
+            "🫧"
+          ],
+          "patches": 4
+        },
+        {
+          "title": "Osito limpio",
+          "prompt": "Frota suavemente las manchas del osito.",
+          "items": [
+            "🧸",
+            "🫧",
+            "✨",
+            "💧",
+            "🫧",
+            "✨"
+          ],
+          "patches": 6
+        }
+      ]
+    },
+    {
+      "id": "G033",
+      "stage": 2,
+      "name": "Viste a Copito",
+      "icon": "👕",
+      "mode": "dress",
+      "theme": "wardrobe",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Día soleado",
+          "prompt": "Elige la ropa de Copito para un día de sol.",
+          "items": [
+            "👕",
+            "🩳",
+            "🧢",
+            "👟"
+          ],
+          "base": "🐑",
+          "slots": 3
+        },
+        {
+          "title": "Día de lluvia",
+          "prompt": "Elige ropa para salir con lluvia.",
+          "items": [
+            "🧥",
+            "🧣",
+            "🥾",
+            "☂️"
+          ],
+          "base": "🐑",
+          "slots": 3
+        }
+      ]
+    },
+    {
+      "id": "G034",
+      "stage": 2,
+      "name": "Cepilla los dientes",
+      "icon": "🪥",
+      "mode": "rub",
+      "theme": "bath",
+      "sound": "water",
+      "levels": [
+        {
+          "title": "Dientes de arriba",
+          "prompt": "Pasa el cepillo por las manchas de los dientes de arriba.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4
+        },
+        {
+          "title": "Sonrisa limpia",
+          "prompt": "Limpia los dientes de arriba y de abajo.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6
+        }
+      ]
+    },
+    {
+      "id": "G035",
+      "stage": 2,
+      "name": "Mi heladería",
+      "icon": "🍦",
+      "mode": "compose",
+      "theme": "kitchen",
+      "sound": "pop",
+      "levels": [
+        {
+          "title": "Helado de dos bolas",
+          "prompt": "Escoge los sabores y prepara un helado.",
+          "items": [
+            "🍓",
+            "🍫",
+            "🍌"
+          ],
+          "slots": 2,
+          "base": "🍦"
+        },
+        {
+          "title": "Helado de fiesta",
+          "prompt": "Añade tres sabores y un adorno a tu helado.",
+          "items": [
+            "🍓",
+            "🍇",
+            "🍫",
+            "🍒",
+            "🍌"
+          ],
+          "slots": 4,
+          "base": "🍦"
+        }
+      ]
+    },
+    {
+      "id": "G036",
+      "stage": 2,
+      "name": "Pequeño cocinero",
+      "icon": "🍕",
+      "mode": "compose",
+      "theme": "kitchen",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Pizza de colores",
+          "prompt": "Añade ingredientes a tu pizza.",
+          "items": [
+            "🍅",
+            "🧀",
+            "🍄",
+            "🫑"
+          ],
+          "slots": 4,
+          "base": "🍕"
+        },
+        {
+          "title": "Ensalada alegre",
+          "prompt": "Prepara una ensalada con ingredientes que te gusten.",
+          "items": [
+            "🥕",
+            "🥬",
+            "🍅",
+            "🥒",
+            "🌽"
+          ],
+          "slots": 5,
+          "base": "🥗"
+        }
+      ]
+    },
+    {
+      "id": "G037",
+      "stage": 2,
+      "name": "Mesa para amigos",
+      "icon": "🍽️",
+      "mode": "place",
+      "theme": "kitchen",
+      "sound": "bell",
+      "levels": [
+        {
+          "title": "Una mesa",
+          "prompt": "Toca cada objeto y ponlo en su lugar de la mesa.",
+          "items": [
+            "🍽️",
+            "🥄",
+            "🥛"
+          ],
+          "pairs": [
+            [
+              "🍽️",
+              "🍽️"
+            ],
+            [
+              "🥄",
+              "🥄"
+            ],
+            [
+              "🥛",
+              "🥛"
+            ]
+          ]
+        },
+        {
+          "title": "Mesa de picnic",
+          "prompt": "Coloca vasos, platos y servilletas para dos amigos.",
+          "items": [
+            "🍽️"
+          ],
+          "pairs": [
+            [
+              "🍽️",
+              "🍽️"
+            ],
+            [
+              "🥛",
+              "🥛"
+            ],
+            [
+              "🥄",
+              "🥄"
+            ],
+            [
+              "🍎",
+              "🍎"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G038",
+      "stage": 2,
+      "name": "Luz de buenas noches",
+      "icon": "🌙",
+      "mode": "switch",
+      "theme": "bedroom",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Apaga la lámpara",
+          "prompt": "Toca los interruptores para preparar la habitación.",
+          "items": [
+            "💡",
+            "🌙"
+          ],
+          "states": [
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Noche tranquila",
+          "prompt": "Deja la lámpara apagada y las estrellas encendidas.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G039",
+      "stage": 2,
+      "name": "Mi pequeña huerta de frutas",
+      "icon": "🍎",
+      "mode": "slice",
+      "theme": "kitchen",
+      "sound": "pop",
+      "levels": [
+        {
+          "title": "Corta una manzana",
+          "prompt": "Desliza el dedo por la fruta para partirla.",
+          "items": [
+            "🍎",
+            "🍐"
+          ],
+          "goal": 2
+        },
+        {
+          "title": "Bandeja de frutas",
+          "prompt": "Desliza por cada fruta para preparar una bandeja.",
+          "items": [
+            "🍉",
+            "🍊",
+            "🍓",
+            "🍌"
+          ],
+          "goal": 4
+        }
+      ]
+    },
+    {
+      "id": "G040",
+      "stage": 2,
+      "name": "Ordena los juguetes",
+      "icon": "🧸",
+      "mode": "bins",
+      "theme": "playroom",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Juguetes y libros",
+          "prompt": "Lleva los juguetes a la caja y los libros al estante.",
+          "items": [
+            "🧸",
+            "📚",
+            "🚗",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "title": "El rincón de juego",
+          "prompt": "Guarda ropa, juguetes y libros en sus lugares.",
+          "items": [
+            "👕",
+            "🧸",
+            "📗",
+            "🧦",
+            "🚂",
+            "📘"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G041",
+      "stage": 3,
+      "name": "Tren de colores",
+      "icon": "🚂",
+      "mode": "train",
+      "theme": "road",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Tren corto",
+          "prompt": "Engancha los vagones siguiendo el modelo de arriba.",
+          "items": [
+            "🚃",
+            "🚋",
+            "🚄"
+          ],
+          "pattern": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Tren de fiesta",
+          "prompt": "Completa el tren siguiendo los vagones del modelo.",
+          "items": [
+            "🚃",
+            "🚋",
+            "🚄",
+            "🚞"
+          ],
+          "pattern": [
+            2,
+            0,
+            3,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G042",
+      "stage": 3,
+      "name": "Semáforo del peatón",
+      "icon": "🚦",
+      "mode": "signal",
+      "theme": "road",
+      "sound": "bell",
+      "levels": [
+        {
+          "title": "Cruzar con cuidado",
+          "prompt": "Espera la señal verde y toca para avanzar.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3
+        },
+        {
+          "title": "Paseo con mamá",
+          "prompt": "Camina cuando aparezca la señal verde; espera con la roja.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4
+        }
+      ]
+    },
+    {
+      "id": "G043",
+      "stage": 3,
+      "name": "Estacionamiento de juguetes",
+      "icon": "🚗",
+      "mode": "place",
+      "theme": "road",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "Autos en su lugar",
+          "prompt": "Lleva cada auto al estacionamiento del mismo dibujo.",
+          "items": [
+            "🚗"
+          ],
+          "pairs": [
+            [
+              "🚗",
+              "🚗"
+            ],
+            [
+              "🚕",
+              "🚕"
+            ],
+            [
+              "🚙",
+              "🚙"
+            ]
+          ]
+        },
+        {
+          "title": "Garaje de vehículos",
+          "prompt": "Pon cada vehículo en su plaza.",
+          "items": [
+            "🚙"
+          ],
+          "pairs": [
+            [
+              "🚓",
+              "🚓"
+            ],
+            [
+              "🚑",
+              "🚑"
+            ],
+            [
+              "🚚",
+              "🚚"
+            ],
+            [
+              "🚒",
+              "🚒"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G044",
+      "stage": 3,
+      "name": "Avión de papel",
+      "icon": "✈️",
+      "mode": "swipe",
+      "theme": "sky",
+      "sound": "wind",
+      "levels": [
+        {
+          "title": "Vuela alto",
+          "prompt": "Desliza hacia la nube para lanzar tu avión.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️"
+        },
+        {
+          "title": "Viaje por el cielo",
+          "prompt": "Desliza el avión hacia las nubes que aparecen.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️"
+        }
+      ]
+    },
+    {
+      "id": "G045",
+      "stage": 3,
+      "name": "Botes en el lago",
+      "icon": "⛵",
+      "mode": "steer",
+      "theme": "ocean",
+      "sound": "water",
+      "levels": [
+        {
+          "title": "Bote a la isla",
+          "prompt": "Guía el bote hacia las islas que brillan.",
+          "items": [
+            "🏝️",
+            "🏝️",
+            "🏝️"
+          ],
+          "avatar": "⛵",
+          "path": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "title": "Pequeño viaje",
+          "prompt": "Lleva el bote a los cuatro puertos.",
+          "items": [
+            "⚓",
+            "🏝️",
+            "⚓"
+          ],
+          "avatar": "⛵",
+          "path": [
+            2,
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G046",
+      "stage": 3,
+      "name": "Excavadora de arena",
+      "icon": "🚜",
+      "mode": "slider",
+      "theme": "sand",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Llena el balde",
+          "prompt": "Mueve la pala hasta la marca para cargar arena.",
+          "items": [
+            "🚜",
+            "🪣"
+          ],
+          "marks": [
+            25,
+            75,
+            50
+          ]
+        },
+        {
+          "title": "Construye un montículo",
+          "prompt": "Lleva la pala a las marcas de la arena.",
+          "items": [
+            "🚜",
+            "🏖️"
+          ],
+          "marks": [
+            20,
+            80,
+            40,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G047",
+      "stage": 3,
+      "name": "Ruedas de bicicleta",
+      "icon": "🚲",
+      "mode": "dial",
+      "theme": "road",
+      "sound": "wind",
+      "levels": [
+        {
+          "title": "Rueda despacio",
+          "prompt": "Gira la rueda hasta que coincida con la posición marcada.",
+          "items": [
+            "🚲"
+          ],
+          "states": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "target": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Paseo en bicicleta",
+          "prompt": "Haz girar la rueda hasta las cuatro señales.",
+          "items": [
+            "🚲"
+          ],
+          "states": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "target": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G048",
+      "stage": 3,
+      "name": "Ascensor del edificio",
+      "icon": "🛗",
+      "mode": "elevator",
+      "theme": "city",
+      "sound": "bell",
+      "levels": [
+        {
+          "title": "Piso de colores",
+          "prompt": "Toca el botón del piso que muestra el dibujo.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "title": "Visita a los amigos",
+          "prompt": "Sube o baja al piso donde está cada amigo.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G049",
+      "stage": 3,
+      "name": "Carretilla de flores",
+      "icon": "🛒",
+      "mode": "drag",
+      "theme": "garden",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Carga la carretilla",
+          "prompt": "Coloca las flores en la carretilla.",
+          "items": [
+            "🌷",
+            "🌻",
+            "🌸"
+          ],
+          "dest": "🛒",
+          "goal": 3
+        },
+        {
+          "title": "Lleva plantas al jardín",
+          "prompt": "Carga plantas y macetas para el jardín.",
+          "items": [
+            "🪴",
+            "🌱",
+            "🌷",
+            "🌻"
+          ],
+          "dest": "🛒",
+          "goal": 4
+        }
+      ]
+    },
+    {
+      "id": "G050",
+      "stage": 3,
+      "name": "Túneles del metro",
+      "icon": "🚇",
+      "mode": "maze",
+      "theme": "city",
+      "sound": "wind",
+      "levels": [
+        {
+          "title": "Estación cercana",
+          "prompt": "Lleva el tren hasta la estación por las casillas abiertas.",
+          "items": [
+            "🚇",
+            "🏠"
+          ],
+          "grid": 3,
+          "path": [
+            0,
+            3,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "title": "Túnel largo",
+          "prompt": "Guía el tren por el túnel hasta la estación.",
+          "items": [
+            "🚇",
+            "🏠"
+          ],
+          "grid": 4,
+          "path": [
+            0,
+            4,
+            5,
+            6,
+            10,
+            11,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G051",
+      "stage": 4,
+      "name": "Grande y pequeño",
+      "icon": "🐘",
+      "mode": "compare",
+      "theme": "lab",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "El más grande",
+          "prompt": "Toca el animal que se ve más grande.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.75
+            ],
+            [
+              0.8,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.7,
+              0.5
+            ]
+          ]
+        },
+        {
+          "title": "El más pequeño",
+          "prompt": "Toca el objeto que se ve más pequeño.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              1.1,
+              0.5,
+              0.8
+            ],
+            [
+              0.55,
+              0.9,
+              1.1
+            ],
+            [
+              0.9,
+              1.1,
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G052",
+      "stage": 4,
+      "name": "Balanza de frutas",
+      "icon": "⚖️",
+      "mode": "balance",
+      "theme": "lab",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Equilibra la balanza",
+          "prompt": "Pon frutas a un lado hasta que la balanza quede pareja.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Balanza de la huerta",
+          "prompt": "Equilibra la balanza con otras frutas.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G053",
+      "stage": 4,
+      "name": "Mezcla de colores",
+      "icon": "🧪",
+      "mode": "mix",
+      "theme": "lab",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Rojo y amarillo",
+          "prompt": "Toca los dos colores del dibujo para mezclarlos.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "recipes": [
+            [
+              0,
+              1,
+              "#f6a348",
+              "🟠"
+            ],
+            [
+              1,
+              2,
+              "#64b985",
+              "🟢"
+            ]
+          ]
+        },
+        {
+          "title": "Nuevos colores",
+          "prompt": "Mezcla colores para descubrir otros tonos.",
+          "items": [
+            "🔴",
+            "🔵",
+            "⚪",
+            "🟡"
+          ],
+          "recipes": [
+            [
+              0,
+              1,
+              "#a98ad9",
+              "🟣"
+            ],
+            [
+              0,
+              2,
+              "#ed97b3",
+              "🩷"
+            ],
+            [
+              1,
+              2,
+              "#8cc8ef",
+              "🔵"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G054",
+      "stage": 4,
+      "name": "Flota o se hunde",
+      "icon": "🫧",
+      "mode": "experiment",
+      "theme": "ocean",
+      "sound": "water",
+      "levels": [
+        {
+          "title": "Prueba en el agua",
+          "prompt": "Toca cada objeto y mira si flota o se hunde.",
+          "items": [
+            "🪵",
+            "🪨",
+            "🍎"
+          ],
+          "results": [
+            "up",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "title": "Más experimentos",
+          "prompt": "Descubre qué objetos flotan y cuáles se hunden.",
+          "items": [
+            "🛟",
+            "🔩",
+            "🧽",
+            "🪨"
+          ],
+          "results": [
+            "up",
+            "down",
+            "up",
+            "down"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G055",
+      "stage": 4,
+      "name": "Imanes curiosos",
+      "icon": "🧲",
+      "mode": "experiment",
+      "theme": "workshop",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "El imán atrae",
+          "prompt": "Toca los objetos y mira cuáles se acercan al imán.",
+          "items": [
+            "🔩",
+            "🪵",
+            "📎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "near"
+          ]
+        },
+        {
+          "title": "Mesa de imanes",
+          "prompt": "Prueba más objetos con el imán.",
+          "items": [
+            "🥄",
+            "🍎",
+            "🧲",
+            "🧸"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "near",
+            "stay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G056",
+      "stage": 4,
+      "name": "Sombras del sol",
+      "icon": "🌞",
+      "mode": "slider",
+      "theme": "sky",
+      "sound": "wind",
+      "levels": [
+        {
+          "title": "Sol de mañana",
+          "prompt": "Mueve el sol hasta la marca y mira cómo cambia la sombra.",
+          "items": [
+            "☀️",
+            "🌳"
+          ],
+          "marks": [
+            20,
+            50,
+            80
+          ]
+        },
+        {
+          "title": "Sol de tarde",
+          "prompt": "Coloca el sol en distintos lugares.",
+          "items": [
+            "☀️",
+            "🏠"
+          ],
+          "marks": [
+            15,
+            85,
+            35,
+            65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G057",
+      "stage": 4,
+      "name": "Lupa de tesoros",
+      "icon": "🔍",
+      "mode": "rub",
+      "theme": "lab",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "Mira muy cerca",
+          "prompt": "Mueve la lupa para descubrir los detalles de las cosas.",
+          "items": [
+            "🦋",
+            "🍃",
+            "🐚",
+            "🌼"
+          ],
+          "patches": 4
+        },
+        {
+          "title": "Detalles escondidos",
+          "prompt": "Descubre detalles de la naturaleza con la lupa.",
+          "items": [
+            "🍎",
+            "🌻",
+            "🪶",
+            "🐌",
+            "🍄",
+            "🪨"
+          ],
+          "patches": 6
+        }
+      ]
+    },
+    {
+      "id": "G058",
+      "stage": 4,
+      "name": "Llenar vasos",
+      "icon": "🥛",
+      "mode": "hold",
+      "theme": "kitchen",
+      "sound": "water",
+      "levels": [
+        {
+          "title": "Un vaso lleno",
+          "prompt": "Mantén pulsada la jarra hasta llenar el vaso.",
+          "items": [
+            "🫗",
+            "🥛"
+          ],
+          "goal": 2,
+          "seconds": 1.15
+        },
+        {
+          "title": "Vasos para amigos",
+          "prompt": "Llena tres vasos de agua, sin que se desborden.",
+          "items": [
+            "🫗",
+            "🥛"
+          ],
+          "goal": 3,
+          "seconds": 1.4
+        }
+      ]
+    },
+    {
+      "id": "G059",
+      "stage": 4,
+      "name": "Burbujas de jabón",
+      "icon": "🫧",
+      "mode": "inflate",
+      "theme": "bath",
+      "sound": "pop",
+      "levels": [
+        {
+          "title": "Haz una burbuja",
+          "prompt": "Toca varias veces el aro para que la burbuja crezca.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Burbujas grandes",
+          "prompt": "Haz crecer tres burbujas de diferentes tamaños.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G060",
+      "stage": 4,
+      "name": "Día y noche",
+      "icon": "🌗",
+      "mode": "dial",
+      "theme": "sky",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Sol y luna",
+          "prompt": "Gira la rueda hasta que aparezca el sol o la luna del dibujo.",
+          "items": [
+            "☀️",
+            "🌙"
+          ],
+          "states": [
+            "☀️",
+            "🌙"
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "El cielo cambia",
+          "prompt": "Descubre el amanecer, el día, la tarde y la noche.",
+          "items": [
+            "🌅",
+            "☀️",
+            "🌇",
+            "🌙"
+          ],
+          "states": [
+            "🌅",
+            "☀️",
+            "🌇",
+            "🌙"
+          ],
+          "target": [
+            0,
+            2,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G061",
+      "stage": 5,
+      "name": "Sonidos de la casa",
+      "icon": "🔔",
+      "mode": "listen",
+      "theme": "home",
+      "sound": "bell",
+      "levels": [
+        {
+          "title": "¿Qué suena?",
+          "prompt": "Escucha el sonido y encuentra el objeto.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ]
+        },
+        {
+          "title": "Sonidos cotidianos",
+          "prompt": "Escucha y elige qué objeto produce ese sonido.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G062",
+      "stage": 5,
+      "name": "¿Qué falta?",
+      "icon": "🧩",
+      "mode": "missing",
+      "theme": "playroom",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Dos juguetes",
+          "prompt": "Mira los juguetes del modelo y toca el que falta.",
+          "items": [
+            "🧸",
+            "🚗",
+            "⚽"
+          ],
+          "sets": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "missing": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Cuatro cosas",
+          "prompt": "Encuentra el objeto que falta en la fila.",
+          "items": [
+            "🧸",
+            "🚗",
+            "⚽",
+            "🎈",
+            "📚"
+          ],
+          "sets": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              4,
+              0,
+              3,
+              2
+            ]
+          ],
+          "missing": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G063",
+      "stage": 5,
+      "name": "Mitades divertidas",
+      "icon": "🍉",
+      "mode": "half",
+      "theme": "lab",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "Dos mitades",
+          "prompt": "Elige la otra mitad del dibujo.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "title": "Frutas y juguetes",
+          "prompt": "Encuentra la otra mitad de cada objeto.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            3,
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G064",
+      "stage": 5,
+      "name": "Caja de palabras",
+      "icon": "📦",
+      "mode": "listen",
+      "theme": "playroom",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Escucha y elige",
+          "prompt": "Escucha la palabra y toca el dibujo correspondiente.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ]
+        },
+        {
+          "title": "Más palabras",
+          "prompt": "Escucha y elige el objeto que nombramos.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G065",
+      "stage": 5,
+      "name": "Uno diferente",
+      "icon": "🔎",
+      "mode": "odd",
+      "theme": "lab",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "Encuentra al diferente",
+          "prompt": "Toca el objeto distinto de los demás.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              3,
+              2,
+              2
+            ]
+          ],
+          "targets": [
+            2,
+            1
+          ]
+        },
+        {
+          "title": "Busca el detalle",
+          "prompt": "Encuentra el dibujo distinto en cada grupo.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              4,
+              4,
+              5,
+              4,
+              4
+            ]
+          ],
+          "targets": [
+            1,
+            3,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G066",
+      "stage": 5,
+      "name": "Antes y después",
+      "icon": "🌱",
+      "mode": "story",
+      "theme": "garden",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Una planta crece",
+          "prompt": "Toca las imágenes siguiendo la historia de la semilla.",
+          "items": [
+            "🌰",
+            "🌱",
+            "🌿",
+            "🌻"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "La mariposa",
+          "prompt": "Sigue la historia de la oruga y la mariposa.",
+          "items": [
+            "🥚",
+            "🐛",
+            "🟤",
+            "🦋"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G067",
+      "stage": 5,
+      "name": "Cuenta con los dedos",
+      "icon": "✋",
+      "mode": "count",
+      "theme": "playroom",
+      "sound": "pop",
+      "levels": [
+        {
+          "title": "Uno, dos, tres",
+          "prompt": "Añade tantas manzanas como puntos hay arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            2,
+            3
+          ],
+          "targetIcon": "🧺"
+        },
+        {
+          "title": "Cuatro y cinco",
+          "prompt": "Pon cuatro o cinco pelotas en la caja.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            4,
+            5
+          ],
+          "targetIcon": "📦"
+        }
+      ]
+    },
+    {
+      "id": "G068",
+      "stage": 5,
+      "name": "Encuentra la silueta",
+      "icon": "🌒",
+      "mode": "shadow",
+      "theme": "theatre",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "Sombras de juguetes",
+          "prompt": "Toca el dibujo que coincide con la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "title": "Sombras de animales",
+          "prompt": "Mira la silueta y elige el animal.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G069",
+      "stage": 5,
+      "name": "La pareja que rima",
+      "icon": "🎵",
+      "mode": "listen",
+      "theme": "music",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Rimas sencillas",
+          "prompt": "Escucha la palabra y elige la que suena parecido.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Tres. Pez"
+          ]
+        },
+        {
+          "title": "Rimas de amigos",
+          "prompt": "Escucha y busca el dibujo que rima.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G070",
+      "stage": 5,
+      "name": "Busca en la habitación",
+      "icon": "🛏️",
+      "mode": "find",
+      "theme": "home",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "Mi habitación",
+          "prompt": "Encuentra el objeto del dibujo en la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "title": "La sala",
+          "prompt": "Busca los objetos que aparecen arriba.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            2,
+            4,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G071",
+      "stage": 6,
+      "name": "Las emociones",
+      "icon": "😊",
+      "mode": "emotion",
+      "theme": "picnic",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Caritas conocidas",
+          "prompt": "Toca la cara que se parece a cómo se siente el amigo.",
+          "items": [
+            "😊",
+            "😢",
+            "😮"
+          ],
+          "targets": [
+            0,
+            1,
+            2
+          ],
+          "situations": [
+            "🎁",
+            "💔",
+            "🎈"
+          ]
+        },
+        {
+          "title": "Cómo te sientes",
+          "prompt": "Reconoce alegría, calma, sorpresa y tristeza.",
+          "items": [
+            "😊",
+            "😌",
+            "😮",
+            "😢"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "situations": [
+            "🌙",
+            "🎉",
+            "🧸",
+            "❤️"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G072",
+      "stage": 6,
+      "name": "Ayuda a un amigo",
+      "icon": "🤝",
+      "mode": "care",
+      "theme": "picnic",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Amigo triste",
+          "prompt": "Elige agua, abrazo y compañía para ayudar al amigo.",
+          "items": [
+            "💧",
+            "🤗",
+            "❤️"
+          ],
+          "pet": "😢",
+          "steps": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Un amigo cansado",
+          "prompt": "Ofrece descanso, agua y cariño.",
+          "items": [
+            "🛏️",
+            "💧",
+            "❤️",
+            "📖"
+          ],
+          "pet": "🥱",
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G073",
+      "stage": 6,
+      "name": "Un abrazo para ti",
+      "icon": "🤗",
+      "mode": "compose",
+      "theme": "picnic",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Tarjeta de cariño",
+          "prompt": "Crea una tarjeta con dibujos para un amigo.",
+          "items": [
+            "💛",
+            "🌸",
+            "🤗",
+            "⭐"
+          ],
+          "slots": 3,
+          "base": "💌"
+        },
+        {
+          "title": "Tarjeta para la familia",
+          "prompt": "Decora una tarjeta con tus dibujos favoritos.",
+          "items": [
+            "🏠",
+            "❤️",
+            "🌷",
+            "☀️",
+            "🐑"
+          ],
+          "slots": 5,
+          "base": "💌"
+        }
+      ]
+    },
+    {
+      "id": "G074",
+      "stage": 6,
+      "name": "Turnos en el parque",
+      "icon": "🛝",
+      "mode": "turn",
+      "theme": "picnic",
+      "sound": "bell",
+      "levels": [
+        {
+          "title": "Turno de jugar",
+          "prompt": "Toca al amigo que tiene el turno para subir al juego.",
+          "items": [
+            "🐑",
+            "🐇"
+          ],
+          "order": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "equipment": "🛝"
+        },
+        {
+          "title": "Todos participan",
+          "prompt": "Da un turno a cada amigo en el parque.",
+          "items": [
+            "🐑",
+            "🐇",
+            "🐻"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "equipment": "🎠"
+        }
+      ]
+    },
+    {
+      "id": "G075",
+      "stage": 6,
+      "name": "Compartimos la merienda",
+      "icon": "🧺",
+      "mode": "share",
+      "theme": "picnic",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Dos amigos",
+          "prompt": "Toca a cada amigo para darle una fruta.",
+          "items": [
+            "🐑",
+            "🐇"
+          ],
+          "rounds": 2,
+          "food": "🍎"
+        },
+        {
+          "title": "Tres amigos",
+          "prompt": "Reparte una merienda a todos por turnos.",
+          "items": [
+            "🐑",
+            "🐇",
+            "🐻"
+          ],
+          "rounds": 2,
+          "food": "🍌"
+        }
+      ]
+    },
+    {
+      "id": "G076",
+      "stage": 6,
+      "name": "Gracias por el día",
+      "icon": "🙏",
+      "mode": "story",
+      "theme": "home",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Un día bonito",
+          "prompt": "Toca los dibujos de las cosas buenas del día.",
+          "items": [
+            "☀️",
+            "🍞",
+            "🤝",
+            "🌙"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Cuidamos lo que tenemos",
+          "prompt": "Cuenta una historia de cariño y gratitud.",
+          "items": [
+            "🌱",
+            "💧",
+            "🐑",
+            "❤️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G077",
+      "stage": 6,
+      "name": "La caja de donaciones",
+      "icon": "🎁",
+      "mode": "bins",
+      "theme": "home",
+      "sound": "bell",
+      "levels": [
+        {
+          "title": "Para compartir",
+          "prompt": "Guarda alimentos y ropa para ayudar a otros.",
+          "items": [
+            "🍎",
+            "👕",
+            "🍞",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Ayudamos juntos",
+          "prompt": "Separa alimentos, ropa y juguetes para donar.",
+          "items": [
+            "🍞",
+            "👕",
+            "🧸",
+            "🍎",
+            "🧦",
+            "⚽"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G078",
+      "stage": 6,
+      "name": "Familia de la granja",
+      "icon": "🐣",
+      "mode": "match",
+      "theme": "farm",
+      "sound": "bird",
+      "levels": [
+        {
+          "title": "Mamá y cría",
+          "prompt": "Une cada cría con el animal adulto.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ]
+        },
+        {
+          "title": "Más familias",
+          "prompt": "Encuentra las familias de los animales.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G079",
+      "stage": 6,
+      "name": "Respira con Copito",
+      "icon": "🌬️",
+      "mode": "breathe",
+      "theme": "garden",
+      "sound": "soft",
+      "levels": [
+        {
+          "title": "Respira tranquilo",
+          "prompt": "Mira cómo crece la flor y se hace pequeña. Toca para acompañarla.",
+          "items": [
+            "🌸"
+          ],
+          "cycles": 3
+        },
+        {
+          "title": "Un momento de calma",
+          "prompt": "Mira a Copito con calma y toca para acompañarlo.",
+          "items": [
+            "🐑"
+          ],
+          "cycles": 4
+        }
+      ]
+    },
+    {
+      "id": "G080",
+      "stage": 6,
+      "name": "El camino de la amistad",
+      "icon": "❤️",
+      "mode": "story",
+      "theme": "picnic",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Un saludo",
+          "prompt": "Cuenta cómo dos amigos se saludan y juegan juntos.",
+          "items": [
+            "👋",
+            "😊",
+            "⚽",
+            "🤝"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Hacemos las paces",
+          "prompt": "Mira la historia y toca los dibujos para reconciliar a los amigos.",
+          "items": [
+            "😢",
+            "💬",
+            "🤗",
+            "😊"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G081",
+      "stage": 7,
+      "name": "Planetas brillantes",
+      "icon": "🪐",
+      "mode": "orbit",
+      "theme": "space",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Viaje al espacio",
+          "prompt": "Toca el planeta que brilla para visitarlo.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "title": "Ruta de planetas",
+          "prompt": "Visita los planetas de la ruta, uno a uno.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G082",
+      "stage": 7,
+      "name": "Dinosaurios escondidos",
+      "icon": "🦕",
+      "mode": "reveal",
+      "theme": "prehistoric",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Rocas antiguas",
+          "prompt": "Toca las rocas para descubrir dinosaurios.",
+          "items": [
+            "🦕",
+            "🦖",
+            "🥚"
+          ],
+          "cover": "🪨"
+        },
+        {
+          "title": "Valle de dinosaurios",
+          "prompt": "Descubre los amigos del valle.",
+          "items": [
+            "🦖",
+            "🦕",
+            "🦎",
+            "🐊"
+          ],
+          "cover": "🌿"
+        }
+      ]
+    },
+    {
+      "id": "G083",
+      "stage": 7,
+      "name": "Buzo de tesoros",
+      "icon": "🤿",
+      "mode": "steer",
+      "theme": "ocean",
+      "sound": "water",
+      "levels": [
+        {
+          "title": "Busca conchas",
+          "prompt": "Guía al buzo hacia las conchas que brillan.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "title": "Tesoro del mar",
+          "prompt": "Llega a cuatro tesoros del fondo del mar.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G084",
+      "stage": 7,
+      "name": "Castillo de arena",
+      "icon": "🏰",
+      "mode": "compose",
+      "theme": "sand",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Castillo pequeño",
+          "prompt": "Decora el castillo con conchas, banderas y estrellas.",
+          "items": [
+            "🐚",
+            "🚩",
+            "⭐",
+            "🪣"
+          ],
+          "slots": 3,
+          "base": "🏰"
+        },
+        {
+          "title": "Castillo de playa",
+          "prompt": "Construye tu decoración de playa con cinco objetos.",
+          "items": [
+            "🐚",
+            "🪸",
+            "🚩",
+            "⭐",
+            "🌼"
+          ],
+          "slots": 5,
+          "base": "🏰"
+        }
+      ]
+    },
+    {
+      "id": "G085",
+      "stage": 7,
+      "name": "Mapa del tesoro",
+      "icon": "🗺️",
+      "mode": "maze",
+      "theme": "island",
+      "sound": "bell",
+      "levels": [
+        {
+          "title": "Tesoro cercano",
+          "prompt": "Sigue las casillas de arena hasta el cofre.",
+          "items": [
+            "🧭",
+            "🎁"
+          ],
+          "grid": 3,
+          "path": [
+            0,
+            1,
+            2,
+            5,
+            8
+          ]
+        },
+        {
+          "title": "Isla del tesoro",
+          "prompt": "Guía al explorador por el camino hasta el cofre.",
+          "items": [
+            "🧭",
+            "🎁"
+          ],
+          "grid": 4,
+          "path": [
+            0,
+            4,
+            8,
+            9,
+            5,
+            6,
+            10,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G086",
+      "stage": 7,
+      "name": "Linterna en la cueva",
+      "icon": "🔦",
+      "mode": "torch",
+      "theme": "cave",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "Busca cristales",
+          "prompt": "Mueve la linterna sobre la cueva y descubre cristales.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 3
+        },
+        {
+          "title": "Cueva de colores",
+          "prompt": "Ilumina más rincones y descubre los tesoros.",
+          "items": [
+            "💎",
+            "⭐",
+            "🪨",
+            "💎",
+            "⭐"
+          ],
+          "patches": 5
+        }
+      ]
+    },
+    {
+      "id": "G087",
+      "stage": 7,
+      "name": "Cohete de papel",
+      "icon": "🚀",
+      "mode": "hold",
+      "theme": "space",
+      "sound": "wind",
+      "levels": [
+        {
+          "title": "Despega el cohete",
+          "prompt": "Mantén pulsado el cohete hasta que despegue.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 2,
+          "seconds": 1.25
+        },
+        {
+          "title": "Viaje a la luna",
+          "prompt": "Ayuda al cohete a despegar tres veces.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 3,
+          "seconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "G088",
+      "stage": 7,
+      "name": "Río de piedras",
+      "icon": "🪨",
+      "mode": "step",
+      "theme": "forest",
+      "sound": "water",
+      "levels": [
+        {
+          "title": "Cruza el río",
+          "prompt": "Toca las piedras que brillan para cruzar sin prisa.",
+          "items": [
+            "🪨",
+            "🪨",
+            "🪨"
+          ],
+          "path": [
+            0,
+            1,
+            2,
+            1
+          ]
+        },
+        {
+          "title": "Puente de piedras",
+          "prompt": "Sigue las piedras iluminadas hasta la otra orilla.",
+          "items": [
+            "🪨",
+            "🪨",
+            "🪨"
+          ],
+          "path": [
+            1,
+            0,
+            2,
+            1,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G089",
+      "stage": 7,
+      "name": "Nieve y muñecos",
+      "icon": "⛄",
+      "mode": "dress",
+      "theme": "snow",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Muñeco de nieve",
+          "prompt": "Elige nariz, bufanda y sombrero para el muñeco.",
+          "items": [
+            "🥕",
+            "🧣",
+            "🎩"
+          ],
+          "base": "⛄",
+          "slots": 3
+        },
+        {
+          "title": "Fiesta de nieve",
+          "prompt": "Decora el muñeco con accesorios de invierno.",
+          "items": [
+            "🧣",
+            "🧤",
+            "🎩",
+            "⭐",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 4
+        }
+      ]
+    },
+    {
+      "id": "G090",
+      "stage": 7,
+      "name": "Paseo por las nubes",
+      "icon": "🌈",
+      "mode": "swipe",
+      "theme": "sky",
+      "sound": "wind",
+      "levels": [
+        {
+          "title": "Vuela con la cometa",
+          "prompt": "Desliza la cometa hacia las nubes.",
+          "items": [
+            "🪁",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "right"
+          ],
+          "avatar": "🪁"
+        },
+        {
+          "title": "Cometa de colores",
+          "prompt": "Mueve la cometa hacia cuatro nubes.",
+          "items": [
+            "🪁",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "up",
+            "left",
+            "up"
+          ],
+          "avatar": "🪁"
+        }
+      ]
+    },
+    {
+      "id": "G091",
+      "stage": 8,
+      "name": "Tubos de agua",
+      "icon": "🚰",
+      "mode": "connect",
+      "theme": "workshop",
+      "sound": "water",
+      "levels": [
+        {
+          "title": "Une las tuberías",
+          "prompt": "Toca la entrada y la salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ]
+        },
+        {
+          "title": "Tres tuberías",
+          "prompt": "Conecta tres entradas con sus salidas.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G092",
+      "stage": 8,
+      "name": "Robot de pasos",
+      "icon": "🤖",
+      "mode": "program",
+      "theme": "workshop",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "Dos pasos",
+          "prompt": "Toca los botones de flechas siguiendo el modelo del robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Robot explorador",
+          "prompt": "Copia las instrucciones para mover el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            0,
+            3,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G093",
+      "stage": 8,
+      "name": "Engranajes de colores",
+      "icon": "⚙️",
+      "mode": "dial",
+      "theme": "workshop",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Gira los engranajes",
+          "prompt": "Gira el engranaje hasta el color del modelo.",
+          "items": [
+            "⚙️"
+          ],
+          "states": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "target": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "title": "Máquina de engranajes",
+          "prompt": "Gira la rueda hacia cuatro colores.",
+          "items": [
+            "⚙️"
+          ],
+          "states": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "target": [
+            3,
+            1,
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G094",
+      "stage": 8,
+      "name": "Luces del robot",
+      "icon": "💡",
+      "mode": "switch",
+      "theme": "workshop",
+      "sound": "click",
+      "levels": [
+        {
+          "title": "Dos luces",
+          "prompt": "Enciende las luces que aparecen encendidas en el modelo.",
+          "items": [
+            "🔴",
+            "🔵"
+          ],
+          "states": [
+            0,
+            0
+          ],
+          "target": [
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Panel de luces",
+          "prompt": "Copia el modelo de cuatro luces del robot.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "states": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "target": [
+            1,
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G095",
+      "stage": 8,
+      "name": "Caja de herramientas",
+      "icon": "🧰",
+      "mode": "match",
+      "theme": "workshop",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Herramienta y tarea",
+          "prompt": "Une la herramienta con el objeto que puede arreglar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ]
+          ]
+        },
+        {
+          "title": "Taller de juguetes",
+          "prompt": "Encuentra la herramienta adecuada para cada trabajo.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G096",
+      "stage": 8,
+      "name": "Sello simétrico",
+      "icon": "🦋",
+      "mode": "mirror",
+      "theme": "studio",
+      "sound": "chime",
+      "levels": [
+        {
+          "title": "Dos alas",
+          "prompt": "Toca las casillas del ala derecha para copiar el dibujo del ala izquierda.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "pattern": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Alas de colores",
+          "prompt": "Completa el dibujo simétrico con más casillas.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "pattern": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G097",
+      "stage": 8,
+      "name": "El tubo de pelotas",
+      "icon": "⚽",
+      "mode": "route",
+      "theme": "workshop",
+      "sound": "pop",
+      "levels": [
+        {
+          "title": "Pelota al cesto",
+          "prompt": "Elige el tubo que llega al cesto.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "title": "Tubos con curvas",
+          "prompt": "Elige el camino que lleva la pelota a la salida.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G098",
+      "stage": 8,
+      "name": "Pequeño arquitecto",
+      "icon": "🏠",
+      "mode": "place",
+      "theme": "workshop",
+      "sound": "wood",
+      "levels": [
+        {
+          "title": "Ventanas y puerta",
+          "prompt": "Coloca la ventana y la puerta en el plano de la casa.",
+          "items": [
+            "🏠"
+          ],
+          "pairs": [
+            [
+              "🪟",
+              "🪟"
+            ],
+            [
+              "🚪",
+              "🚪"
+            ],
+            [
+              "🌳",
+              "🌳"
+            ]
+          ]
+        },
+        {
+          "title": "Diseña el jardín",
+          "prompt": "Ubica los objetos del jardín siguiendo el plano.",
+          "items": [
+            "🏡"
+          ],
+          "pairs": [
+            [
+              "🌳",
+              "🌳"
+            ],
+            [
+              "🌷",
+              "🌷"
+            ],
+            [
+              "🪑",
+              "🪑"
+            ],
+            [
+              "🚪",
+              "🚪"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G099",
+      "stage": 8,
+      "name": "Puertas y llaves",
+      "icon": "🔑",
+      "mode": "match",
+      "theme": "adventure",
+      "sound": "bell",
+      "levels": [
+        {
+          "title": "Llaves de colores",
+          "prompt": "Elige la llave que coincide con la cerradura de la puerta.",
+          "items": [
+            "🔑"
+          ],
+          "pairs": [
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ]
+        },
+        {
+          "title": "Puertas de formas",
+          "prompt": "Abre las puertas con la forma correspondiente.",
+          "items": [
+            "🔑"
+          ],
+          "pairs": [
+            [
+              "⭐",
+              "⭐"
+            ],
+            [
+              "💛",
+              "💛"
+            ],
+            [
+              "🔺",
+              "🔺"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G100",
+      "stage": 8,
+      "name": "Invento musical",
+      "icon": "🎶",
+      "mode": "instrument",
+      "theme": "workshop",
+      "sound": "bell",
+      "levels": [
+        {
+          "title": "Máquina de campanas",
+          "prompt": "Toca las campanas para inventar una melodía.",
+          "items": [
+            "🔔",
+            "🔔",
+            "🔔",
+            "🔔"
+          ],
+          "notes": [
+            330,
+            392,
+            494,
+            587
+          ],
+          "goal": 4
+        },
+        {
+          "title": "Caja de música",
+          "prompt": "Crea sonidos con seis tubos de música.",
+          "items": [
+            "🎵",
+            "🎵",
+            "🎵",
+            "🎵",
+            "🎵",
+            "🎵"
+          ],
+          "notes": [
+            262,
+            330,
+            392,
+            523,
+            659,
+            784
+          ],
+          "goal": 6
+        }
+      ]
+    }
+  ]
+}
