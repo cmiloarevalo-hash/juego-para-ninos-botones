@@ -1,0 +1,5 @@
+# Juego para niños — v0.7.1
+URL independiente: https://cmiloarevalo-hash.github.io/juego-para-ninos-botones/v071/
+Corrección aprobada por el usuario: mensaje «Jesús me ama por siempre» en texto y narración; celebración con corneta, confeti y Copito con corazón, estrella para continuar, botones directos a Juegos y Niveles, repetir y audio. Copito saluda en catálogo y lleva lupa en el selector adicional. Se mantiene el mensaje afectivo sin condicionar a ganar (también visible en catálogo).
+Se reutiliza el almacenamiento v070 para conservar avances entre estas dos revisiones y la base de dibujos existente. La v070 permanece publicada sin alterar sus archivos. Sin repositorios nuevos, sin cambios en mecánicas ni catálogo de 3000 niveles.
+Ver EVALUACION_PREESCOLAR.md para el enfoque centrado en la infancia y propuestas pendientes. Pruebas representativas de navegación y cierre en tamaños 360x800 y 320x568; apertura del cierre común de los 90 juegos adicionales y cierre del juego original G01. No equivale a repetir 3000 partidas ni validar comprensión infantil. Pendiente prueba en dispositivos físicos y observación de niños.
