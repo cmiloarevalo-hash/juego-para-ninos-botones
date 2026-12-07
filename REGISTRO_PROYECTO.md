@@ -110,3 +110,11 @@ Misma publicación v060/ y almacenamiento de la expansión de 100 juegos y 480 a
 - Una pestaña normal necesita interacción del usuario; una web app instalada puede abrir sin barra del navegador. Fallback si la API no está disponible o se deniega.
 - Pruebas locales representativas en ventanas reales de Chrome y Brave: fullscreen nativo al primer toque, navegación entre juegos originales y nuevos, pausa, retorno sin salir de fullscreen, salida manual y reentrada voluntaria, fallback; cero excepciones. Firefox y móvil físico pendientes para esta corrección. No se afirma que se hayan repetido los 480 niveles.
 - No cambia las versiones anteriores ni crea repositorios. Prueba: v060/tests/fullscreen062.cjs.
+
+## Ampliación v0.7.0 — 7 de diciembre de 2026
+- URL experimental independiente: https://cmiloarevalo-hash.github.io/juego-para-ninos-botones/v070/
+- Código de juego 30dde53cc2071706d38aa78b46cf79d0a74e15a6, rama main, carpeta v070. No se crea otro repositorio ni se altera v060/.
+- 100 juegos por 30 niveles/actividades = 3000. Conserva 480 previos; añade 2520 variantes reproducibles de los 90 juegos con temas, patrones, situaciones de cuidado, cuentos y 28 nuevas plantillas SVG compartidas por ambos cuadernos. Los niveles de práctica pueden repetir objetivos; no son 2520 mecánicas independientes.
+- Tres capítulos de diez, selector de 30 y acceso a primera actividad pendiente; 30 páginas por juego de pintura. Conserva fullscreen de v0.6.2. Progreso v070 independiente, importa v060 cuando disponible; conserva IDs de dibujos y base IndexedDB.
+- Voz local seleccionable en ajustes, con preferencia automática por español de Chile/Latinoamérica cuando esté instalada. Respaldo Helena WAV, 50 nuevos clips genéricos más muestra. Sin integración de Catalina Neural como servicio ni garantía de que esté instalada. Investigación recomienda probarla por acento; comparación auditiva real pendiente.
+- Catálogo v070/CATALOGO_2700.md; código v070/expansion/{contexts,levels30,art28,voice}.js; evidencias v070/evidence/. Pruebas locales: 2700/2700 ampliación y 300/300 originales (preescolar), guardado por grupos tras recarga, cero excepciones y advertencias hit-test. Temporizadores acelerados y voz silenciada en pruebas de niveles. Móviles físicos, validación pedagógica, evaluación de naturalidad y APK 0.7.0 pendientes.
