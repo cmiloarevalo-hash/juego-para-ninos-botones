@@ -172,3 +172,5 @@ body[data-view^="ex-"] #game{background:#f3ecdf}
 /* Fullscreen and installed web-app sizing, preserving portrait gameplay on wider displays. */
 body.copito-fullscreen #game{height:100vh;height:100dvh;width:min(100vw,75vh);width:min(100vw,75dvh)}
 body.copito-fullscreen{background:#283f40}
+.ex-fullscreen-toggle{display:block;margin:7px auto 2px;min-height:48px;max-width:100%;padding:7px 13px;font-size:13px;color:#334b64;background:#edf3ff;border:2px solid white;border-radius:15px;touch-action:manipulation}
+.ex-fullscreen-toggle[hidden]{display:none}
