@@ -1,0 +1,78 @@
+# Registro común del proyecto — Juego para niños / Copito
+
+**Actualizado: 7 de diciembre de 2026.** Los tres repositorios pertenecen al mismo proyecto. No son tres juegos independientes.
+
+## Mapa de repositorios y versiones vigentes
+
+| Repositorio | Función | Visibilidad | Rama | Versión de juego |
+|---|---|---|---|---|
+| [juego-de-jesus](https://github.com/cmiloarevalo-hash/juego-de-jesus) | Fuente de desarrollo Android, arquitectura, catálogo y evidencia | Privado | copito-v04-300-levels | 0.4.0, 300 niveles |
+| [juego-para-ninos-web](https://github.com/cmiloarevalo-hash/juego-para-ninos-web) | Publicación web estable | Público | main | 0.4.0, 300 niveles |
+| [juego-para-ninos-botones](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones) | Variante experimental de interfaz, colores y botones | Público | main | 0.5.0, 300 niveles |
+
+El repositorio privado requiere autorización de acceso. Su rama main conserva la base histórica; no confundirla con la rama de desarrollo Android más reciente. Las dos publicaciones web son independientes y no deben sustituirse entre sí sin aprobación del propietario.
+
+## Rutas para jugar y obtener la aplicación
+
+- **Web estable 0.4.0:** https://cmiloarevalo-hash.github.io/juego-para-ninos-web/
+- **Web experimental 0.5.0:** https://cmiloarevalo-hash.github.io/juego-para-ninos-botones/
+- **Android 0.4.0:** archivo Juego_para_ninos_v0.4.0.apk. Compilado en ASUS, firma de prueba Android verificada. Descarga privada gestionada por el propietario desde ChatGPT o Google Drive. No se publica el APK en GitHub Pages.
+- No existe APK 0.5.0 ni aplicación iOS nativa a la fecha. Para iPhone se utiliza Safari o añadir la web a pantalla de inicio.
+
+Ambas webs se publican mediante GitHub Pages, rama main, carpeta raíz /, HTTPS. La versión experimental tiene almacenamiento de progreso independiente, con posibilidad de tomar como base el progreso estable si el navegador permite acceder al mismo origen. No hay sincronización continua de avances.
+
+## Rutas de código y documentación
+
+| Componente | Android (juego-de-jesus, rama copito-v04-300-levels) | Ambas webs (main) |
+|---|---|---|
+| Entrada | prototype/android-visual/assets/index.html | index.html |
+| Catálogo de 300 niveles | prototype/android-visual/assets/data/catalog.js | data/catalog.js |
+| Arquitectura y catálogo canónico | docs/arquitectura/ARQUITECTURA_300_NIVELES.md y docs/arquitectura/CATALOGO_300_NIVELES.json | Referencia: repositorio privado |
+| Motor base | prototype/android-visual/assets/core/app.js | core/app.js |
+| Interfaz preescolar | prototype/android-visual/assets/core/preschool.js | core/preschool.js |
+| Progresión completa | prototype/android-visual/assets/core/progression300.js | core/progression300.js |
+| Mecánicas | prototype/android-visual/assets/games/engines.js y games/levels300.js dentro de assets | games/engines.js y games/levels300.js |
+| Arte | prototype/android-visual/assets/art/scenes.js | art/scenes.js |
+| Estilos | prototype/android-visual/assets/core/ui.css | core/ui.css |
+| Voz | prototype/android-visual/assets/audio/es/ | audio/es/ |
+| PWA | No aplica | manifest.webmanifest, sw.js, core/web.js |
+| Botones experimentales | No integrados | core/buttons.js solo en juego-para-ninos-botones |
+| Compilación Android | prototype/android-visual/build.ps1 y AndroidManifest.xml | No aplica |
+| Pruebas | prototype/android-visual/tests/ y evidence/ | Pruebas en navegador de las publicaciones |
+
+Los diez minijuegos comparten los mismos identificadores G01 a G10 y 30 niveles L01 a L30. Tres capítulos: Amor (1–10), Bondad (11–20), Alegría (21–30). El catálogo canónico se modifica primero en la fuente privada y se replica a las publicaciones aprobadas.
+
+## Historial de versiones
+
+| Versión | Alcance | Rama o publicación |
+|---|---|---|
+| 0.1 visual | Prototipo de tres juegos | Base histórica de juego-de-jesus |
+| 0.2 | 10 juegos y 30 niveles iniciales | copito-v02-visual |
+| 0.2.1 | Nombre Juego para niños | copito-v02-visual |
+| 0.3 | Interfaz preescolar y 27 audios offline | copito-v03-preschool; primera publicación web |
+| 0.3.1 | Casa y volver atrás durante el juego | copito-v031-navigation y web estable |
+| 0.3.2 | Catálogo único con 10 tarjetas y scroll vertical | copito-v032-catalog y web estable |
+| 0.3.3 | Inicio directo al catálogo y corrección de caché | Solo web estable |
+| 0.4.0 | 300 niveles: 30 por cada juego | copito-v04-300-levels y web estable |
+| 0.5.0 experimental | Pictogramas, colores y navegación contextual; 300 niveles | Solo web experimental independiente |
+
+## Referencias de código verificadas (antes de esta actualización documental)
+
+- Android 0.4.0: f02b57d9f3ad1a04c06c632f6a68f66c174f1eec, rama copito-v04-300-levels.
+- Base histórica Android main: 556e0dbddea6135c14a4d04ebc87bb9541de7abc.
+- Web estable 0.4.0: f880bb1e62a95fd6c3cda2e347b83a7515933d78.
+- Web experimental 0.5.0: de792483d4c0ab5b0ae19f1215dbd68f5e0db31d, revisión de recursos 051, derivada de web estable 0.4.0.
+- Seguimiento privado: Issue #1 y PR #2 (abiertos; sin integración de la rama Android a main).
+
+Estos SHA identifican el código de juego, no los commits posteriores de documentación.
+
+## Reglas de mantenimiento
+
+1. Mantener este registro idéntico en los tres repositorios, en REGISTRO_PROYECTO.md, y enlazarlo desde cada README.
+2. Registrar cada versión con fecha, cambios, rama, SHA del código, ruta de publicación, pruebas y limitaciones. Identificar siempre versión estable y experimental.
+3. No crear un cuarto repositorio sin decisión explícita del propietario. Si se necesita otra URL, evaluar una carpeta de versión en el repositorio web existente.
+4. No reemplazar la URL estable ni promover cambios experimentales sin autorización humana. Mantener separados los estados de aceptación y las pruebas técnicas.
+5. No publicar credenciales, enlaces privados de descarga, ni documentación interna sensible en los repositorios públicos.
+6. Verificar publicación real, compatibilidad y conservación de progreso. Las pruebas actuales son automatizadas en Chromium; faltan validación física específica de iPhone/Android y evaluación de usabilidad con niños de tres años.
+
+Estado: 0.4.0 completa a nivel de implementación y pruebas automatizadas (300 niveles en cada modo); 0.5.0 experimental con 300 niveles y navegación probada en navegador. Aceptación visual y pedagógica definitiva pendiente.
