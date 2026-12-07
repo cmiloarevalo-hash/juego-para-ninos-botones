@@ -89,3 +89,11 @@ Publicación experimental adicional, en la carpeta v060 del repositorio existent
 - Evidencia: 180/180 nuevas y 300/300 originales (modo preescolar) en pruebas locales de Chromium; publicación web verificada por HTTPS. Pruebas físicas y aceptación pedagógica pendientes; APK 0.6.0 no generada.
 - Entrada v060/index.html; nuevos datos y motores v060/expansion/; audios v060/audio/extra/; caché independiente v060/sw.js.
 - Las versiones v0.4.0 y v0.5.0 conservan sus URLs, código de juego y datos. La expansión copia el progreso base previo cuando está disponible y mantiene el progreso nuevo por separado.
+
+## Corrección v0.6.1 — Pantalla completa (7 de diciembre de 2026)
+Actualiza solo la expansión de 100 juegos en v060/; misma URL https://cmiloarevalo-hash.github.io/juego-para-ninos-botones/v060/
+- Código e9ec62ac38cbfbda3da996317d7fd4b3426f9fe7, rama main, archivo v060/expansion/fullscreen.js.
+- Solicita Fullscreen API al comenzar los juegos desde un toque real. Volver a la galería solicita salir; pausa y cambio de nivel conservan el modo. Sin forzar reentrada tras la salida nativa durante una partida.
+- El navegador decide el aviso y permiso. Safari iPhone puede no admitir fullscreen de elementos; modo web app desde inicio como alternativa. Ante denegación o ausencia de API se juega normalmente.
+- Prueba local: solicitud nativa emitida correctamente, Chromium headless la denegó; se validó flujo de aprobación mediante API simulada y ambas rutas de fallback. Pendiente validación nativa en móvil físico.
+- No cambia las 480 actividades ni los datos de guardado. No altera las otras versiones ni crea repositorios.
