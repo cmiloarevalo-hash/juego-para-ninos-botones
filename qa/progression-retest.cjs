@@ -1,6 +1,6 @@
 // Browser-driven regression of six redesigned games. No direct input-handler calls.
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
-const base=process.env.QA_ORIGIN||'http://127.0.0.1:58943/',cdp=process.env.QA_CDP||'http://127.0.0.1:9241',root=path.resolve('qa/evidence/progresion/rework01');
+const base=process.env.QA_ORIGIN||'http://127.0.0.1:58943/',cdp=process.env.QA_CDP||'http://127.0.0.1:9241',root=path.resolve(process.env.QA_REWORK||'qa/evidence/progresion/rework01');
 const ids=process.argv.slice(2);if(!ids.length)throw Error('Specify game ids');
 const sleep=t=>new Promise(r=>setTimeout(r,t)),q=JSON.stringify;
 (async()=>{const tab=await(await fetch(cdp+'/json/new?'+encodeURIComponent(base),{method:'PUT'})).json(),ws=new WebSocket(tab.webSocketDebuggerUrl);await new Promise((ok,no)=>{ws.onopen=ok;ws.onerror=no});let n=0,pend=new Map(),errs=[];ws.onmessage=({data})=>{let m=JSON.parse(data);if(m.method==='Runtime.exceptionThrown')errs.push(m.params.exceptionDetails.exception?.description||m.params.exceptionDetails.text);if(m.id&&pend.has(m.id)){let [ok,no]=pend.get(m.id);pend.delete(m.id);m.error?no(Error(m.error.message)):ok(m.result)}};const call=(method,params={})=>new Promise((ok,no)=>{let id=++n;pend.set(id,[ok,no]);ws.send(JSON.stringify({id,method,params}))});const ev=async expression=>{let r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value};
@@ -14,7 +14,7 @@ for(let l=1;l<=30;l++){let rec={id,level:l,steps:[],checks:[]},begin=errs.length
  await start(id,l);await sleep(85);rec.config=await ev('JSON.parse(JSON.stringify(exState.l))');rec.goal=await ev('exState.goal');rec.previousCompletion=await completed();
  const name='L'+String(l).padStart(2,'0');rec.sha256=await snap(dir,name);
  assert(!(await won()),'Premature reward');assert(await count()===0,'Nonzero initial score');assert(await ev('!document.querySelector("[data-ex-action=finish]")'),'Guided bypass exists');
- if(id!=='G020'){
+ if(!['G020','G021','G082'].includes(id)){
   const config=rec.config,sequence=config.pattern?config.pattern.map(i=>config.items[i]):config.model;
   const selector=id==='G013'||id==='G014'?'.r80-key':'.r80-choice';
   let wrong=config.items.find(x=>x!==sequence[0]),label=x=>'[aria-label='+q((id==='G013'||id==='G014'||id==='G015'?'Tocar ':'Añadir ')+x)+']';

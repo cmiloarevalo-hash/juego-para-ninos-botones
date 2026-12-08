@@ -11,7 +11,8 @@ cfg=SynthesisConfig(speaker_id=1,length_scale=1.15,volume=.85,sentence_silence=.
 rows=[]
 for k,t in json.loads((root/'qa'/'progression-voice-text.json').read_text(encoding='utf8')).items():
     p=out/(k+'.wav')
-    with wave.open(str(p),'wb') as w: voice.synthesize_wav(t,w,cfg)
+    if not p.exists() or k in sys.argv[2:]:
+        with wave.open(str(p),'wb') as w: voice.synthesize_wav(t,w,cfg)
     with wave.open(str(p),'rb') as w: secs=w.getnframes()/w.getframerate()
     if secs<.12: raise RuntimeError("Invalid WAV")
     rows.append(dict(file='audio/qa/'+p.name,text=t,seconds=round(secs,3),sha256=hashlib.sha256(p.read_bytes()).hexdigest()))

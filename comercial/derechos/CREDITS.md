@@ -24,4 +24,4 @@ Los pictogramas Unicode se renderizan con las fuentes disponibles del dispositiv
 
 rain.wav y shaker.wav: efectos originales sintetizados mediante ruido filtrado y transitorios (qa/synthesize-effects.py); no contienen muestras externas.
 
-Las ocho instrucciones de audio/qa se sintetizan con el mismo modelo Piper Sharvard, hablante F, y las mismas atribuciones. Generación reproducible en qa/generate-progression-voice.py.
+Las 27 instrucciones de audio/qa se sintetizan con el mismo modelo Piper Sharvard, hablante F, y las mismas atribuciones. Generación reproducible en qa/generate-progression-voice.py.

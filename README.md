@@ -43,3 +43,6 @@ Consultar el [registro común del proyecto](REGISTRO_PROYECTO.md) antes de desar
 
 ## QA de jugabilidad (actividad #2)
 Control de los 100 juegos en la rama qa-jugabilidad-100-v01. Registro y evidencias: [qa/JUGABILIDAD.md](qa/JUGABILIDAD.md). No modifica despliegues ni pagos.
+
+### Resultado consolidado QA #2
+100 juegos y 3.000 niveles con resolución funcional conforme. 25 rediseños, 19 mejoras específicas adicionales, 21.429 acciones de retest. [Informe de ejecución](qa/INFORME_REWORK.md) y [tabla maestra](qa/JUGABILIDAD.md). Cobertura funcional completa; coherencia pedagógica y percepción auditiva integral aún en observación. Rama aislada, sin publicación comercial.
