@@ -7,12 +7,12 @@ const hex=bytes=>Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'
 const validTxn=v=>typeof v==='string'&&/^txn_[a-z0-9]{26}$/.test(v);
 const validOrder=v=>typeof v==='string'&&/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(v);
 const sha=async v=>hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)));
-const config=e=>({mode:e.MODE==='paddle-live'?'live':'sandbox',apiKey:e.PADDLE_API_KEY,priceId:e.PADDLE_PRICE_ID});
+const config=e=>({mode:e.MODE==='paddle-live'?'live':'sandbox',apiKey:e.PADDLE_API_KEY,priceId:e.PADDLE_PRICE_ID,amount:Number(e.PADDLE_AMOUNT||4990),currency:e.PADDLE_CURRENCY||'CLP'});
 function enabled(e,u){return ['paddle-sandbox','paddle-live'].includes(e.MODE)&&u.protocol==='https:'&&u.origin===e.PUBLIC_ORIGIN&&!!e.PADDLE_WEBHOOK_SECRET&&!!e.PADDLE_API_KEY&&/^pri_[a-z0-9]{26}$/.test(e.PADDLE_PRICE_ID||'')&&!!e.DB}
 async function localOrder(e,txn){return sql(e,'SELECT p.order_id AS id,p.transaction_id AS transactionId,p.subject_hash,o.state,o.amount,o.currency FROM paddle_orders p JOIN orders o ON o.id=p.order_id WHERE p.transaction_id=?',txn).first()}
 async function reconcile(e,order,transport){
  const d=await readPaddleTransaction(config(e),order.transactionId,transport,true);
- if(!isCompletedCopito(config(e),order,d)||order.amount!==4990||order.currency!=='CLP')return 'unconfirmed';
+ if(!isCompletedCopito(config(e),order,d)||order.amount!==config(e).amount||order.currency!==config(e).currency)return 'unconfirmed';
  // A partial refund also blocks automatic access until manual review; do not
  // auto-restore revoked access if a later or duplicated event arrives.
  const adjustments=d.adjustments??[];
@@ -60,7 +60,7 @@ export async function paddleRoute(r,e,transport=fetch){
  }
  const orderId=crypto.randomUUID(),codeHash=await sha(crypto.randomUUID()+crypto.randomUUID());
  try{await e.DB.batch([
-  sql(e,"INSERT INTO orders(id,code_hash,amount,currency,state,created) VALUES(?, ?,4990,'CLP','pending',?)",orderId,codeHash,Date.now()),
+  sql(e,"INSERT INTO orders(id,code_hash,amount,currency,state,created) VALUES(?, ?,?,?,'pending',?)",orderId,codeHash,config(e).amount,config(e).currency,Date.now()),
   sql(e,'INSERT INTO account_orders(order_id,subject_hash) VALUES(?,?)',orderId,subject),
   sql(e,'INSERT INTO paddle_orders(order_id,subject_hash,accepted_at) VALUES(?,?,?)',orderId,subject,Date.now())
  ])}catch{return json({error:'Orden existente o no disponible'},409)}

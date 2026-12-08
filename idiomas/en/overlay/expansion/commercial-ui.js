@@ -18,7 +18,7 @@ function parentPanel(){
  verify.onclick=()=>{if(answer.value.trim()!==String(a+b)){feedback.textContent="Try again.";return}
  card.replaceChildren(close);el('h2',"Copito · For parents");let credits=el('a',"Credits and licences");credits.href='credits.html';el('p',"A game for children without ads, in-game purchases or subscriptions.");
  el('h3',"Copito Free");el('p',"20 games · 600 activities · both painting notebooks.");
- el('h3',"Copito Full");el('p',"100 games · 3,000 activities · proposed single payment: $4,990 CLP.");
+ el('h3',"Copito Full");el('p',"100 games · 3,000 activities · proposed single payment: US$5.00.");
  el('p',"Private English preview. No real payments.");
  el('p','English language preview. Payments are not available here.');
  el('p',"The full edition requires a verified licensing system. This screen does not unlock games.");
