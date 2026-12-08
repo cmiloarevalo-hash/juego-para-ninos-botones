@@ -3,7 +3,7 @@ const fs=require('fs'),path=require('path');
 module.exports=function preschool(md){
  const file=path.join(__dirname,'preescolar','ESTADO.json');if(!fs.existsSync(file))return md;
  const a=JSON.parse(fs.readFileSync(file,'utf8')),m=new Map(a.games.map(g=>[g.id,g]));
- const esc=s=>String(s||'—').replaceAll('|','\|').replace(/\r?\n/g,' ');
+ const esc=s=>String(s||'—').replaceAll('|','\\|').replace(/\r?\n/g,' ');
  let inTable=false;
  md=md.split('\n').map(line=>{
   if(line.startsWith('| ID | Juego | Tanda | Resolución |')){inTable=true;return line+' Preescolar ES / EN | Hallazgo / corrección | Evidencia por nivel |'}
