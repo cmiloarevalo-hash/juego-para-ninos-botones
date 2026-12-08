@@ -1,0 +1,1401 @@
+[
+  {
+    "id": "G001",
+    "name": "Lluvia de corazones",
+    "mode": "catch",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Corazón"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "corazón recogido con toque en modo tranquilo"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G001",
+    "name": "Lluvia de corazones",
+    "mode": "catch",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Corazón"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "corazón recogido con toque en modo tranquilo"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G002",
+    "name": "Globos de alegría",
+    "mode": "pop",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Explotar globo"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "globo tocado desaparece y cuenta"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G002",
+    "name": "Globos de alegría",
+    "mode": "pop",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Explotar globo"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "globo tocado desaparece y cuenta"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G003",
+    "name": "Ovejitas escondidas",
+    "mode": "find",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Buscar ovejita"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "oveja encontrada cuenta"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G003",
+    "name": "Ovejitas escondidas",
+    "mode": "find",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Buscar ovejita",
+      "Buscar ovejita"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "escondite vacío no cuenta"
+      },
+      {
+        "ok": true,
+        "msg": "oveja encontrada cuenta"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      430,
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G004",
+    "name": "Rompecabezas del amor",
+    "mode": "puzzle",
+    "level": 1,
+    "status": "DESAPROBADO",
+    "steps": [
+      "Seleccionar pieza",
+      "Colocar aquí",
+      "Colocar aquí"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "destino incorrecto no cuenta"
+      },
+      {
+        "ok": false,
+        "msg": "pieza entregada al destino correspondiente"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [],
+    "endCount": 0
+  },
+  {
+    "id": "G004",
+    "name": "Rompecabezas del amor",
+    "mode": "puzzle",
+    "level": 2,
+    "status": "DESAPROBADO",
+    "steps": [
+      "Seleccionar pieza",
+      "Colocar aquí",
+      "Colocar aquí"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "destino incorrecto no cuenta"
+      },
+      {
+        "ok": false,
+        "msg": "pieza entregada al destino correspondiente"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      480,
+      330
+    ],
+    "endCount": 0
+  },
+  {
+    "id": "G005",
+    "name": "Sigue la luz",
+    "mode": "trace",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Siguiente estrella"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "primera estrella de ruta cuenta"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G005",
+    "name": "Sigue la luz",
+    "mode": "trace",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Siguiente estrella"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "primera estrella de ruta cuenta"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G006",
+    "name": "El jardín del amor",
+    "mode": "grow",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Regar planta"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "regar planta aumenta contador"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G006",
+    "name": "El jardín del amor",
+    "mode": "grow",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Regar planta"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "regar planta aumenta contador"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G007",
+    "name": "Regala amor",
+    "mode": "deliver",
+    "level": 1,
+    "status": "DESAPROBADO",
+    "steps": [
+      "Seleccionar pieza",
+      "Colocar aquí",
+      "Colocar aquí"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "destino incorrecto no cuenta"
+      },
+      {
+        "ok": false,
+        "msg": "pieza entregada al destino correspondiente"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      480,
+      330
+    ],
+    "endCount": 0
+  },
+  {
+    "id": "G007",
+    "name": "Regala amor",
+    "mode": "deliver",
+    "level": 2,
+    "status": "DESAPROBADO",
+    "steps": [
+      "Seleccionar pieza",
+      "Colocar aquí",
+      "Colocar aquí"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "destino incorrecto no cuenta"
+      },
+      {
+        "ok": false,
+        "msg": "pieza entregada al destino correspondiente"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      480,
+      330
+    ],
+    "endCount": 0
+  },
+  {
+    "id": "G008",
+    "name": "Parejas del arca",
+    "mode": "memory",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Animal lamb",
+      "Animal lamb"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "pareja correspondiente cuenta"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G008",
+    "name": "Parejas del arca",
+    "mode": "memory",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Animal lamb",
+      "Animal lamb"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "pareja correspondiente cuenta"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G009",
+    "name": "Arcoíris de colores",
+    "mode": "sort",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Seleccionar figura",
+      "Clasificar figura",
+      "Clasificar figura"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "destino incorrecto no cuenta"
+      },
+      {
+        "ok": true,
+        "msg": "pieza entregada al destino correspondiente"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      490,
+      330,
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G009",
+    "name": "Arcoíris de colores",
+    "mode": "sort",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Seleccionar figura",
+      "Clasificar figura",
+      "Clasificar figura"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "destino incorrecto no cuenta"
+      },
+      {
+        "ok": true,
+        "msg": "pieza entregada al destino correspondiente"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      490,
+      330,
+      685
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G010",
+    "name": "Construye sobre la roca",
+    "mode": "stack",
+    "level": 1,
+    "status": "DESAPROBADO",
+    "steps": [
+      "Seleccionar pieza",
+      "Colocar aquí",
+      "Colocar aquí"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "destino incorrecto no cuenta"
+      },
+      {
+        "ok": false,
+        "msg": "pieza entregada al destino correspondiente"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      480,
+      330
+    ],
+    "endCount": 0
+  },
+  {
+    "id": "G010",
+    "name": "Construye sobre la roca",
+    "mode": "stack",
+    "level": 2,
+    "status": "DESAPROBADO",
+    "steps": [
+      "Seleccionar pieza",
+      "Colocar aquí",
+      "Colocar aquí"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "destino incorrecto no cuenta"
+      },
+      {
+        "ok": false,
+        "msg": "pieza entregada al destino correspondiente"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      480,
+      330
+    ],
+    "endCount": 0
+  },
+  {
+    "id": "G011",
+    "name": "Pintar con el dedito",
+    "mode": "draw",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "arrastre de lápiz",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "trazo real modifica lienzo"
+      },
+      {
+        "ok": true,
+        "msg": "finalización dibujo"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      392,
+      490,
+      588
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G011",
+    "name": "Pintar con el dedito",
+    "mode": "draw",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "arrastre de lápiz",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "trazo real modifica lienzo"
+      },
+      {
+        "ok": true,
+        "msg": "finalización dibujo"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      392,
+      490,
+      588
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G012",
+    "name": "Colorear con un toque",
+    "mode": "fill",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Naranja",
+      "Zona 1",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "zona cambia de color"
+      },
+      {
+        "ok": true,
+        "msg": "finalización color"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      392,
+      392,
+      392,
+      490,
+      588
+    ],
+    "endCount": 10
+  },
+  {
+    "id": "G012",
+    "name": "Colorear con un toque",
+    "mode": "fill",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Naranja",
+      "Zona 1",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "zona cambia de color"
+      },
+      {
+        "ok": true,
+        "msg": "finalización color"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      392,
+      392,
+      392,
+      490,
+      588
+    ],
+    "endCount": 11
+  },
+  {
+    "id": "G013",
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Nota 1",
+      "Nota 2",
+      "Nota 3",
+      "Nota 4",
+      "Nota 5",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          261
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 261"
+      },
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          294
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 294"
+      },
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          330
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 330"
+      },
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          349
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 349"
+      },
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          392
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 392"
+      },
+      {
+        "ok": true,
+        "msg": "finalización música"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      392,
+      523,
+      653.75,
+      784.5
+    ],
+    "endCount": 5
+  },
+  {
+    "id": "G013",
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Nota 1",
+      "Nota 2",
+      "Nota 3",
+      "Nota 4",
+      "Nota 5",
+      "Nota 6",
+      "Nota 7",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          261
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 261"
+      },
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          294
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 294"
+      },
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          330
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 330"
+      },
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          349
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 349"
+      },
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          392
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 392"
+      },
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          440
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 440"
+      },
+      {
+        "ok": true,
+        "msg": "entrada ♪",
+        "audio": [],
+        "notes": [
+          494
+        ]
+      },
+      {
+        "ok": true,
+        "msg": "frecuencia esperada 494"
+      },
+      {
+        "ok": true,
+        "msg": "finalización música"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      494,
+      523,
+      653.75,
+      784.5
+    ],
+    "endCount": 7
+  },
+  {
+    "id": "G014",
+    "name": "Tambor de lluvia",
+    "mode": "rhythm",
+    "level": 1,
+    "status": "DESAPROBADO",
+    "steps": [
+      "Nota 1",
+      "Nota 2",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "entrada 🥁",
+        "audio": [
+          {
+            "src": "http://127.0.0.1:58942/audio/effects/drum.wav",
+            "playing": true
+          }
+        ],
+        "notes": []
+      },
+      {
+        "ok": true,
+        "msg": "tambor reproduce tambor"
+      },
+      {
+        "ok": true,
+        "msg": "entrada 🌧️",
+        "audio": [],
+        "notes": [
+          370
+        ]
+      },
+      {
+        "ok": false,
+        "msg": "lluvia reproduce sonido de lluvia"
+      },
+      {
+        "ok": true,
+        "msg": "finalización música"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      370,
+      130,
+      162.5,
+      195
+    ],
+    "endCount": 4
+  },
+  {
+    "id": "G014",
+    "name": "Tambor de lluvia",
+    "mode": "rhythm",
+    "level": 2,
+    "status": "DESAPROBADO",
+    "steps": [
+      "Nota 1",
+      "Nota 2",
+      "Nota 3",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "entrada 🥁",
+        "audio": [
+          {
+            "src": "http://127.0.0.1:58942/audio/effects/drum.wav",
+            "playing": true
+          }
+        ],
+        "notes": []
+      },
+      {
+        "ok": true,
+        "msg": "tambor reproduce tambor"
+      },
+      {
+        "ok": true,
+        "msg": "entrada 🌧️",
+        "audio": [],
+        "notes": [
+          370
+        ]
+      },
+      {
+        "ok": false,
+        "msg": "lluvia reproduce sonido de lluvia"
+      },
+      {
+        "ok": true,
+        "msg": "entrada 🪇",
+        "audio": [],
+        "notes": [
+          520
+        ]
+      },
+      {
+        "ok": false,
+        "msg": "maraca reproduce maraca"
+      },
+      {
+        "ok": true,
+        "msg": "finalización música"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      520,
+      130,
+      162.5,
+      195
+    ],
+    "endCount": 6
+  },
+  {
+    "id": "G015",
+    "name": "Collar de cuentas",
+    "mode": "pattern",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Añadir 🟡",
+      "Añadir 🔴",
+      "Añadir 🟡",
+      "Añadir 🔴",
+      "Añadir 🟡"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "cuenta incorrecta no avanza"
+      },
+      {
+        "ok": true,
+        "msg": "collar completo"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      660,
+      660,
+      660,
+      660,
+      660,
+      825,
+      990
+    ],
+    "endCount": 4
+  },
+  {
+    "id": "G015",
+    "name": "Collar de cuentas",
+    "mode": "pattern",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Añadir 🟢",
+      "Añadir 🟣",
+      "Añadir 🟢",
+      "Añadir 🟠",
+      "Añadir 🟣",
+      "Añadir 🟢",
+      "Añadir 🟠"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "cuenta incorrecta no avanza"
+      },
+      {
+        "ok": true,
+        "msg": "collar completo"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      660,
+      660,
+      660,
+      660,
+      660,
+      660,
+      660,
+      825,
+      990
+    ],
+    "endCount": 6
+  },
+  {
+    "id": "G016",
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Añadir ⭐",
+      "Añadir 💛",
+      "Añadir 🌙",
+      "Añadir ☁️",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "accesorios responden"
+      },
+      {
+        "ok": true,
+        "msg": "finalización composición"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      500,
+      500,
+      500,
+      500,
+      500,
+      625,
+      750
+    ],
+    "endCount": 4
+  },
+  {
+    "id": "G016",
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Añadir 🐇",
+      "Añadir 🐑",
+      "Añadir 🌸",
+      "Añadir 🦋",
+      "Añadir ❤️",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "accesorios responden"
+      },
+      {
+        "ok": true,
+        "msg": "finalización composición"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      500,
+      500,
+      500,
+      500,
+      500,
+      500,
+      625,
+      750
+    ],
+    "endCount": 6
+  },
+  {
+    "id": "G017",
+    "name": "Títeres del cuento",
+    "mode": "story",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Escuchar escena",
+      "Continuar cuento"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "audio de escena asociado"
+      },
+      {
+        "ok": true,
+        "msg": "escena cambia al avanzar"
+      }
+    ],
+    "errors": [],
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58942/audio/guide/r80-story-G017-0-0.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "endCount": 1
+  },
+  {
+    "id": "G017",
+    "name": "Títeres del cuento",
+    "mode": "story",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Escuchar escena",
+      "Continuar cuento"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "audio de escena asociado"
+      },
+      {
+        "ok": true,
+        "msg": "escena cambia al avanzar"
+      }
+    ],
+    "errors": [],
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58942/audio/guide/r80-story-G017-1-0.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "endCount": 1
+  },
+  {
+    "id": "G018",
+    "name": "Caritas de arcilla",
+    "mode": "compose",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Añadir 👀",
+      "Añadir 😊",
+      "Añadir 👓",
+      "Añadir 🎀",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "accesorios responden"
+      },
+      {
+        "ok": true,
+        "msg": "finalización composición"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      392,
+      392,
+      392,
+      392,
+      392,
+      490,
+      588
+    ],
+    "endCount": 3
+  },
+  {
+    "id": "G018",
+    "name": "Caritas de arcilla",
+    "mode": "compose",
+    "level": 2,
+    "status": "DESAPROBADO",
+    "steps": [
+      "Añadir 👓",
+      "Añadir 👃",
+      "Añadir 😃",
+      "Añadir 🎩",
+      "Añadir 🌸",
+      "Terminé"
+    ],
+    "checks": [
+      {
+        "ok": false,
+        "msg": "nariz en zona central, y=35"
+      },
+      {
+        "ok": true,
+        "msg": "accesorios responden"
+      },
+      {
+        "ok": true,
+        "msg": "finalización composición"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      392,
+      392,
+      392,
+      392,
+      392,
+      392,
+      490,
+      588
+    ],
+    "endCount": 4
+  },
+  {
+    "id": "G019",
+    "name": "Orquesta de animales",
+    "mode": "listen",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Conocer sonidos",
+      "Escuchar 🐦",
+      "Escuchar 🐄",
+      "Escuchar 🐱",
+      "Escuchar",
+      "Opción 2",
+      "Opción 1"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "audio 🐦 -> bird"
+      },
+      {
+        "ok": true,
+        "msg": "audio 🐄 -> cow"
+      },
+      {
+        "ok": true,
+        "msg": "audio 🐱 -> cat"
+      },
+      {
+        "ok": true,
+        "msg": "animal incorrecto no cuenta"
+      },
+      {
+        "ok": true,
+        "msg": "animal correspondiente cuenta"
+      }
+    ],
+    "errors": [],
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58942/audio/effects/cat.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58942/audio/effects/bird.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58942/audio/effects/cow.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "endCount": 1
+  },
+  {
+    "id": "G019",
+    "name": "Orquesta de animales",
+    "mode": "listen",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Conocer sonidos",
+      "Escuchar 🐶",
+      "Escuchar 🐑",
+      "Escuchar 🐔",
+      "Escuchar 🐸",
+      "Escuchar",
+      "Opción 3",
+      "Opción 2"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "audio 🐶 -> dog"
+      },
+      {
+        "ok": true,
+        "msg": "audio 🐑 -> sheep"
+      },
+      {
+        "ok": true,
+        "msg": "audio 🐔 -> hen"
+      },
+      {
+        "ok": true,
+        "msg": "audio 🐸 -> frog"
+      },
+      {
+        "ok": true,
+        "msg": "animal incorrecto no cuenta"
+      },
+      {
+        "ok": true,
+        "msg": "animal correspondiente cuenta"
+      }
+    ],
+    "errors": [],
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58942/audio/effects/frog.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58942/audio/effects/sheep.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58942/audio/effects/hen.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "endCount": 1
+  },
+  {
+    "id": "G020",
+    "name": "Pincel de luz",
+    "mode": "rub",
+    "level": 1,
+    "status": "OBSERVACION",
+    "steps": [
+      "Descubrir"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "nube descubre elemento"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      620
+    ],
+    "endCount": 1
+  },
+  {
+    "id": "G020",
+    "name": "Pincel de luz",
+    "mode": "rub",
+    "level": 2,
+    "status": "OBSERVACION",
+    "steps": [
+      "Descubrir"
+    ],
+    "checks": [
+      {
+        "ok": true,
+        "msg": "nube descubre elemento"
+      }
+    ],
+    "errors": [],
+    "audio": [],
+    "notes": [
+      620
+    ],
+    "endCount": 1
+  }
+]
