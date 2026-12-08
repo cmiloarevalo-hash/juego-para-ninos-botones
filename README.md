@@ -1,3 +1,16 @@
+# Copito — English edition activity
+
+**Separate English localization activity — 8 December 2026.**
+
+- Activity: [#1 — Copito EN](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/1)
+- Branch: `idioma-ingles-copito-v01`
+- [English playable preview instructions and status](idiomas/en/README.md)
+- 100 games, 3,000 activities, 565 regenerated English voice files.
+- Private web preview prepared; machine-assisted language review remains limited. No English commercial release or APK yet.
+- The original Spanish commercial launch and Paddle decision remain unchanged.
+
+---
+
 # Copito — estado actual del proyecto
 
 **Actualizado: 8 de diciembre de 2026. Estado: desarrollo funcional cerrado; pendiente de habilitación comercial.**

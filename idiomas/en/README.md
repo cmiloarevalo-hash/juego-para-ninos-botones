@@ -1,0 +1,25 @@
+# Copito EN — English localization
+
+Activity [#1](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/1). Branch `idioma-ingles-copito-v01`, based on `3f6a441`. This activity is separate from the Spanish commercial release. No changes to main, Paddle, Flow, or the installed Spanish APK.
+
+## Deliverable
+
+Private playable English web preview, **Copito – Jesus Loves Me**. Preserves 100 games, 3,000 activities (300 base + 2,700 expansion), two sketchbooks, art, mechanics, original IDs and Christian content. English US text and local voice preference; separate progress/storage keys. A local OPUS-MT Spanish-English draft was processed at string/sentence level, with manually curated child-friendly titles, common controls, theological phrases, and functional adaptations. All 565 recorded voice references have English text and regenerated WAV files using Piper en_US-ljspeech-medium; the dataset is public domain according to the included model card. Original nonverbal sound effects and attribution are retained.
+
+Rhyme game G069 preserves the same image positions and answer logic; English spoken prompts: hat/cat, power/flower, dish/fish, house/mouse, chair/bear, sleep/sheep. Full translated catalogue and local audio were built and checked: 100 games, 3000 activities and 565 WAV hashes. Verified Brave displayed the English catalogue. No commercial payments or publication.
+
+## Build and view
+
+From the repository root:
+
+```sh
+node idiomas/en/build.cjs /path/to/new-output
+```
+
+Use a local HTTP server bound to loopback and open the output in a browser. On the ASUS, the private preview was opened in the regular Brave window. The full preview is for the owner; do not publish it as an unrestricted paid catalogue.
+
+## Scope and remaining limits
+
+This is a complete-coverage initial localization of game resources, not a certified human linguistic review of every phrase. The machine-generated translations can still need stylistic adjustments. The native Android interface, commercial landing and purchase flow, packaging of English Android release, and release integration are not translated or delivered by this activity yet. No additional experiments on the Spanish commercial line. No public paid release or live checkout. The Spanish launch remains waiting for Paddle as previously agreed.
+
+Sources for tooling: https://huggingface.co/Helsinki-NLP/opus-mt-es-en (Apache-2.0); https://huggingface.co/Xenova/opus-mt-es-en (local ONNX conversion); https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/en/en_US/ljspeech/medium/MODEL_CARD . Model weights are not included.
