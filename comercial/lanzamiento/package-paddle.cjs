@@ -20,4 +20,5 @@ portal=change(portal,"$('portal-download').disabled=!signed","$('portal-download
 portal=change(portal,"location.assign('/adult.html')","location.assign('/comprar.html')");
 portal=change(portal,"$('portal-download').onclick=()=>go(true)","$('portal-download').onclick=null");
 fs.writeFileSync(path.join(out,'presentacion','portal.js'),portal);
+require('child_process').execFileSync(process.execPath,[path.join(here,'seo.cjs'),out,'es'],{stdio:'inherit'});
 console.log(JSON.stringify({candidate:out,androidIncluded:false,checkout:true}));

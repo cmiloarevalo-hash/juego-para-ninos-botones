@@ -5,8 +5,8 @@ const json=(v,status=200)=>new Response(JSON.stringify(v),{status,headers:{'cont
 const modes=['paddle-sandbox','paddle-live'];
 export function paddleConfig(e){
  const live=e.MODE==='paddle-live',token=e.PADDLE_CLIENT_TOKEN||'',price=e.PADDLE_PRICE_ID||'';
- const ready=modes.includes(e.MODE)&&e.PADDLE_SALES_ENABLED==='true'&&(!live||e.PADDLE_LIVE_APPROVED==='true')&&!!e.PADDLE_API_KEY&&!!e.PADDLE_WEBHOOK_SECRET&&/^pri_[a-z0-9]{26}$/.test(price)&&token.startsWith(live?'live_':'test_')&&googleEnabled(e);
- return {mode:e.MODE,amount:4990,currency:'CLP',googleSignIn:googleEnabled(e),checkoutEnabled:ready,...(ready?{clientToken:token}:{})};
+ const amount=Number(e.PADDLE_AMOUNT||4990),currency=e.PADDLE_CURRENCY||'CLP';const priceValid=(currency==='USD'&&amount===500)||(currency==='CLP'&&amount===4990);const ready=priceValid&&modes.includes(e.MODE)&&e.PADDLE_SALES_ENABLED==='true'&&(!live||e.PADDLE_LIVE_APPROVED==='true')&&!!e.PADDLE_API_KEY&&!!e.PADDLE_WEBHOOK_SECRET&&/^pri_[a-z0-9]{26}$/.test(price)&&token.startsWith(live?'live_':'test_')&&googleEnabled(e);
+ return {mode:e.MODE,amount,currency,googleSignIn:googleEnabled(e),checkoutEnabled:ready,...(ready?{clientToken:token}:{})};
 }
 export async function paddleFetch(r,e,transport=fetch,keyset){
  const u=new URL(r.url),p=u.pathname,method=r.method;

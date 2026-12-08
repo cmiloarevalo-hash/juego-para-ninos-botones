@@ -11,13 +11,13 @@ async function call(cfg,path,body,transport=fetch){
 }
 export async function createPaddleTransaction(cfg,orderId,transport=fetch){
  if(!/^[a-f0-9-]{36}$/.test(orderId))throw Error('Invalid order reference');
- const d=await call(cfg,'/transactions',{items:[{price_id:cfg.priceId,quantity:1}],collection_mode:'automatic',currency_code:'CLP',custom_data:{copito_order:orderId}},transport);
+ const d=await call(cfg,'/transactions',{items:[{price_id:cfg.priceId,quantity:1}],collection_mode:'automatic',currency_code:cfg.currency||'CLP',custom_data:{copito_order:orderId}},transport);
  if(!id(d?.id,'txn'))throw Error('Invalid transaction response');
  return d.id;
 }
 export async function readPaddleTransaction(cfg,txn,transport=fetch,includeAdjustments=false){if(!id(txn,'txn'))throw Error('Invalid transaction');return call(cfg,'/transactions/'+txn+(includeAdjustments?'?include=adjustments':''),undefined,transport)}
 export function isCompletedCopito(cfg,order,d){
- return !!(id(order?.transactionId,'txn')&&d?.id===order.transactionId&&d.status==='completed'&&d.currency_code==='CLP'&&d.custom_data?.copito_order===order.id&&d.items?.length===1&&d.items[0].price?.id===cfg.priceId&&d.items[0].quantity===1&&d.items[0].price?.billing_cycle===null&&d.details?.totals?.grand_total==='4990'&&d.details?.totals?.currency_code==='CLP'&&d.details?.totals?.balance==='0'&&!d.subscription_id);
+ return !!(id(order?.transactionId,'txn')&&d?.id===order.transactionId&&d.status==='completed'&&d.currency_code===(cfg.currency||'CLP')&&d.custom_data?.copito_order===order.id&&d.items?.length===1&&d.items[0].price?.id===cfg.priceId&&d.items[0].quantity===1&&d.items[0].price?.billing_cycle===null&&d.details?.totals?.grand_total===String(cfg.amount??4990)&&d.details?.totals?.currency_code===(cfg.currency||'CLP')&&d.details?.totals?.balance==='0'&&!d.subscription_id);
 }
 export async function verifyPaddleSignature(raw,header,key,now=Date.now()){
  if(typeof raw!=='string'||raw.length>262144||typeof header!=='string'||header.length>4096||!key)return false;

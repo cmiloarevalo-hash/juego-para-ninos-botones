@@ -40,3 +40,6 @@ Consultar el [registro común del proyecto](REGISTRO_PROYECTO.md) antes de desar
 - [Web experimental — repositorio](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones) | [Jugar v0.5.0](https://cmiloarevalo-hash.github.io/juego-para-ninos-botones/)
 
 - [Web ampliada v0.6.0 — 100 minijuegos y 480 actividades](https://cmiloarevalo-hash.github.io/juego-para-ninos-botones/v060/)
+
+## SEO y marketing internacional — 08-12-2026
+Precio único comercial definitivo US$5 (USD 500 centavos) para español e inglés. Sin activación de pagos. [Estrategia SEO y marketing](comercial/lanzamiento/SEO_MARKETING.md). La rama de jugabilidad QA permanece independiente.
