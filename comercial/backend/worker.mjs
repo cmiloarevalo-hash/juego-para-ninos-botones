@@ -73,6 +73,9 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
   if(!await access(e,r))return fail('Se necesita una licencia de prueba válida',403);
   let a=await e.ASSETS.fetch(r),h=new Headers(a.headers);h.set('cache-control','private, no-store');return new Response(a.body,{status:a.status,headers:h})
  }
+ if(p==='/descargas/Copito_Gratis_v0.8.4_piloto.apk'&&method==='GET'){
+ let a=await e.ASSETS.fetch(r),h=new Headers(a.headers);h.set('content-type','application/vnd.android.package-archive');h.set('content-disposition','attachment; filename="Copito_Gratis_v0.8.4_piloto.apk"');h.set('x-content-type-options','nosniff');return new Response(a.body,{status:a.status,headers:h})
+ }
  return e.ASSETS.fetch(r)
  }catch(_){return fail('No se pudo completar la operación',500)}
 }};
