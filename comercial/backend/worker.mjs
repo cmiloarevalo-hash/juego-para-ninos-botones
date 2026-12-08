@@ -18,8 +18,9 @@ export async function flow(e,endpoint,params,post=false){
  if(post&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email))throw flowError({kind:'email_format',endpoint});
  p.s=await sign(p,secretKey);
  const body=new URLSearchParams(Object.entries(p).map(([k,v])=>[k,String(v)])).toString(),u='https://sandbox.flow.cl/api/payment/'+endpoint;
- let r;try{r=await fetch(post?u:u+'?'+body,post?{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded','accept':'application/json'},body,redirect:'error',signal:AbortSignal.timeout(15000)}:{headers:{accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(15000)})}
+ let r;try{r=await fetch(post?u:u+'?'+body,post?{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded','accept':'application/json'},body,redirect:'manual',signal:AbortSignal.timeout(15000)}:{headers:{accept:'application/json'},redirect:'manual',signal:AbortSignal.timeout(15000)})}
  catch(ex){throw flowError({kind:ex?.name==='TimeoutError'?'network_timeout':'network_failure',endpoint})}
+ if(r.status>=300&&r.status<400)throw flowError({kind:'unexpected_redirect',http:r.status,endpoint});
  let data;try{data=await r.json()}catch(_){throw flowError({kind:'non_json_response',http:r.status,endpoint})}
  if(!r.ok){
   let code=/^-?\d{1,8}$/.test(String(data?.code))?String(data.code):'unknown';
@@ -40,10 +41,26 @@ async function refresh(e,o){if(!o.provider_token||o.state==='revoked')return;
  if(validPayment(o,p))await sql(e,"UPDATE orders SET state='paid' WHERE id=? AND state IN ('pending','paid')",o.id).run();
  else if(p.commerceOrder===o.id&&String(p.flowOrder)===o.flow_order&&[3,4].includes(Number(p.status)))await sql(e,"UPDATE orders SET state='revoked' WHERE id=?",o.id).run()
 }
+const ORDER_SESSION_SECONDS=7200;
+const orderCookieValue=r=>(r.headers.get('cookie')||'').match(/(?:^|;\s*)__Host-copito_test_order=(\d{13}\.[a-f0-9]{64})(?:;|$)/)?.[1];
+async function orderSessionSignature(e,code,expires){
+ return sign({purpose:'copito-sandbox-order-v1',codeHash:await hash(code),expires:String(expires)},e.FLOW_TEST_ACCESS)
+}
+async function orderSessionCookie(e,code){
+ const expires=Date.now()+ORDER_SESSION_SECONDS*1000;
+ return '__Host-copito_test_order='+expires+'.'+await orderSessionSignature(e,code,expires)+'; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age='+ORDER_SESSION_SECONDS
+}
+async function validOrderSession(e,r,code){
+ const v=orderCookieValue(r);if(!v||!codeOK(code))return false;
+ const [expiry,sig]=v.split('.'),expires=Number(expiry),now=Date.now();
+ if(expires<=now||expires>now+ORDER_SESSION_SECONDS*1000)return false;
+ return await hash(sig)===await hash(await orderSessionSignature(e,code,expires))
+}
 async function orderByCode(e,c){if(!codeOK(c))return null;return sql(e,'SELECT * FROM orders WHERE code_hash=?',await hash(c)).first()}
 async function access(e,r){let c=(r.headers.get('cookie')||'').match(/(?:^|;\s*)copito_session=([a-f0-9]{48})(?:;|$)/)?.[1];if(!c)return false;return !!await sql(e,"SELECT s.order_id FROM sessions s JOIN orders o ON s.order_id=o.id WHERE s.token_hash=? AND s.expires>? AND o.state='paid'",await hash(c),Date.now()).first()}
 async function body(r){if(Number(r.headers.get('content-length')||0)>4096)throw Error('body');let t=await r.text();if(t.length>4096)throw Error('body');return JSON.parse(t)}
 export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.method,mode=e.MODE||'disabled',mock=mode==='mock'&&loopback(u),sandbox=mode==='flow-sandbox'&&e.PUBLIC_ORIGIN&&u.origin===e.PUBLIC_ORIGIN&&u.protocol==='https:';
+ let operatorAuthorized=false;
  try{
  if(p.includes('%'))return fail('Ruta inválida',400);
  if(p==='/api/config'&&method==='GET')return json({mode:mock?'mock':sandbox&&e.FLOW_TEST_ACCESS?.length>=24&&e.FLOW_API_KEY&&e.FLOW_SECRET_KEY&&e.FLOW_TEST_EMAIL?'flow-sandbox':'disabled',amount:PRICE,currency:CUR,licensed:await access(e,r)});
@@ -57,12 +74,19 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
   if(method!=='POST'||r.headers.get('origin')!==u.origin)return fail('Origen o método inválido',403);
   if(!mock&&!sandbox)return fail('Ventas deshabilitadas',503);
   // Sandbox is for authorized adult testers, not public checkout. No production mode.
+  let b;
   if(sandbox){
    if(!e.FLOW_TEST_ACCESS||e.FLOW_TEST_ACCESS.length<24)return fail('Prueba no habilitada',503);
-   let supplied=r.headers.get('x-copito-test-access')||'';
-   if(supplied.length>256||await hash(supplied)!==await hash(e.FLOW_TEST_ACCESS))return fail('Acceso de prueba requerido',403);
+   const supplied=r.headers.get('x-copito-test-access')||'';
+   operatorAuthorized=supplied.length>0&&supplied.length<=256&&await hash(supplied)===await hash(e.FLOW_TEST_ACCESS);
+   if(!operatorAuthorized){
+    if(!['/api/status','/api/redeem'].includes(p)||!orderCookieValue(r))return fail('Acceso de prueba requerido',403);
+    b=await body(r);
+    operatorAuthorized=await validOrderSession(e,r,b.code);
+    if(!operatorAuthorized)return fail('Acceso de prueba requerido',403)
+   }
   }
-  let b=await body(r);
+  if(!b)b=await body(r);
   if(p==='/api/order'){
    let id=crypto.randomUUID(),code=secret();
    if(sandbox&&(!e.FLOW_TEST_EMAIL||!e.FLOW_API_KEY||!e.FLOW_SECRET_KEY))return fail('Faltan credenciales de prueba',503);
@@ -71,7 +95,7 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
    let a=await flow(e,'create',{commerceOrder:id,subject:'Copito Completo (PRUEBA)',currency:CUR,amount:PRICE,timeout:1800,email:e.FLOW_TEST_EMAIL,urlConfirmation:e.PUBLIC_ORIGIN+'/api/flow-confirm',urlReturn:e.PUBLIC_ORIGIN+'/api/flow-return'},true);
    let checkout=checkoutResponse(a);
    await sql(e,'UPDATE orders SET provider_token=?,flow_order=? WHERE id=?',a.token,String(a.flowOrder),id).run();
-   return json({code,amount:PRICE,currency:CUR,state:'pending',checkout,simulation:true},201)
+   return json({code,amount:PRICE,currency:CUR,state:'pending',checkout,simulation:true},201,{'set-cookie':await orderSessionCookie(e,code)})
   }
   let o=await orderByCode(e,b.code);if(!o)return fail('Código no encontrado',404);
   if(p==='/api/mock-result'){
@@ -97,5 +121,5 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
  let a=await e.ASSETS.fetch(r),h=new Headers(a.headers);h.set('content-type','application/vnd.android.package-archive');h.set('content-disposition','attachment; filename="Copito_Gratis_v0.8.4_piloto.apk"');h.set('x-content-type-options','nosniff');return new Response(a.body,{status:a.status,headers:h})
  }
  return e.ASSETS.fetch(r)
- }catch(ex){if(sandbox&&ex.flowDiagnostic&&e.FLOW_TEST_ACCESS&&r.headers.get('x-copito-test-access')===e.FLOW_TEST_ACCESS)return json({error:'Flow sandbox rechazó la solicitud',diagnostic:ex.flowDiagnostic},502);return fail('No se pudo completar la operación',500)}
+ }catch(ex){if(sandbox&&ex.flowDiagnostic&&operatorAuthorized)return json({error:'Flow sandbox rechazó la solicitud',diagnostic:ex.flowDiagnostic},502);return fail('No se pudo completar la operación',500)}
 }};
