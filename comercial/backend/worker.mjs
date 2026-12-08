@@ -9,18 +9,31 @@ const codeOK=s=>typeof s==='string'&&/^[a-f0-9]{48}$/.test(s);
 const loopback=u=>['127.0.0.1','localhost','[::1]'].includes(u.hostname);
 export async function sign(params,key){let k=await crypto.subtle.importKey('raw',enc.encode(key),{name:'HMAC',hash:'SHA-256'},false,['sign']);return hex(await crypto.subtle.sign('HMAC',k,enc.encode(Object.keys(params).sort().map(x=>x+params[x]).join(''))))}
 export function validPayment(o,p){return !!p&&p.commerceOrder===o.id&&String(p.flowOrder)===o.flow_order&&p.currency===o.currency&&Number(p.amount)===o.amount&&Number(p.status)===2&&p.paymentData?.currency===o.currency&&Number(p.paymentData?.amount)===o.amount}
-async function flow(e,endpoint,params,post=false){
- if(!e.FLOW_API_KEY||!e.FLOW_SECRET_KEY)throw Error('Flow sandbox no configurado');
- const p={...params,apiKey:e.FLOW_API_KEY};p.s=await sign(p,e.FLOW_SECRET_KEY);let body=new URLSearchParams(p),u='https://sandbox.flow.cl/api/payment/'+endpoint;
- const r=await fetch(post?u:u+'?'+body,post?{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded'},body,redirect:'error',signal:AbortSignal.timeout(10000)}:{redirect:'error',signal:AbortSignal.timeout(10000)});
+function flowError(d){let ex=Error('Flow sandbox no completó la operación');ex.flowDiagnostic=d;return ex}
+export async function flow(e,endpoint,params,post=false){
+ const apiKey=String(e.FLOW_API_KEY||'').trim(),secretKey=String(e.FLOW_SECRET_KEY||'').trim();
+ if(!apiKey||!secretKey)throw flowError({kind:'credentials_missing',endpoint});
+ if(!['create','getStatus'].includes(endpoint))throw Error('Invalid endpoint');
+ const p={...params,apiKey};if(post)p.email=String(p.email||'').trim();
+ if(post&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email))throw flowError({kind:'email_format',endpoint});
+ p.s=await sign(p,secretKey);
+ const body=new URLSearchParams(Object.entries(p).map(([k,v])=>[k,String(v)])).toString(),u='https://sandbox.flow.cl/api/payment/'+endpoint;
+ let r;try{r=await fetch(post?u:u+'?'+body,post?{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded','accept':'application/json'},body,redirect:'error',signal:AbortSignal.timeout(15000)}:{headers:{accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(15000)})}
+ catch(ex){throw flowError({kind:ex?.name==='TimeoutError'?'network_timeout':'network_failure',endpoint})}
+ let data;try{data=await r.json()}catch(_){throw flowError({kind:'non_json_response',http:r.status,endpoint})}
  if(!r.ok){
-  let err={};try{err=await r.json()}catch(_){}
-  let code=/^\d{1,8}$/.test(String(err.code))?String(err.code):'unknown';
-  let m=String(err.message||'').toLowerCase();
+  let code=/^-?\d{1,8}$/.test(String(data?.code))?String(data.code):'unknown';
+  let m=String(data?.message||'').toLowerCase();
   let kind=/firma|signature|secret|api.?key|credencial|autoriz|authentication/.test(m)?'credentials':/email|correo|mail/.test(m)?'email':/url|callback|confirmation|return/.test(m)?'callback':/currency|moneda|amount|monto/.test(m)?'amount':/comercio|merchant|cuenta|account/.test(m)?'account':'other';
-  let ex=Error('Flow sandbox rejected');ex.flowDiagnostic={http:r.status,code,kind,endpoint};throw ex
+  throw flowError({http:r.status,code,kind,endpoint})
  }
- return r.json()
+ if(!data||typeof data!=='object')throw flowError({kind:'invalid_response',http:r.status,endpoint});
+ return data
+}
+export function checkoutResponse(a){
+ let dest;try{dest=new URL(a?.url)}catch(_){throw flowError({kind:'checkout_url_invalid',endpoint:'create'})}
+ if(dest.protocol!=='https:'||dest.hostname!=='sandbox.flow.cl'||dest.username||dest.password||dest.port||typeof a.token!=='string'||!a.token||!a.flowOrder)throw flowError({kind:'checkout_response',https:dest.protocol==='https:',sandboxHost:dest.hostname==='sandbox.flow.cl',tokenPresent:!!a.token,flowOrderPresent:!!a.flowOrder});
+ dest.searchParams.set('token',a.token);return dest.href
 }
 async function refresh(e,o){if(!o.provider_token||o.state==='revoked')return;
  let p=await flow(e,'getStatus',{token:o.provider_token});
@@ -55,10 +68,10 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
    if(sandbox&&(!e.FLOW_TEST_EMAIL||!e.FLOW_API_KEY||!e.FLOW_SECRET_KEY))return fail('Faltan credenciales de prueba',503);
    await sql(e,'INSERT INTO orders(id,code_hash,amount,currency,state,created) VALUES(?,?,?,?,?,?)',id,await hash(code),PRICE,CUR,'pending',Date.now()).run();
    if(mock)return json({code,amount:PRICE,currency:CUR,state:'pending',simulation:true},201);
-   let a=await flow(e,'create',{commerceOrder:id,subject:'Copito Completo (PRUEBA)',currency:CUR,amount:PRICE,email:e.FLOW_TEST_EMAIL,urlConfirmation:e.PUBLIC_ORIGIN+'/api/flow-confirm',urlReturn:e.PUBLIC_ORIGIN+'/api/flow-return'},true);
-   let dest=new URL(a.url);if(dest.protocol!=='https:'||dest.hostname!=='sandbox.flow.cl'||!a.token||!a.flowOrder){let ex=Error('Checkout inesperado');ex.flowDiagnostic={kind:'checkout_response',https:dest.protocol==='https:',sandboxHost:dest.hostname==='sandbox.flow.cl',tokenPresent:!!a.token,flowOrderPresent:!!a.flowOrder};throw ex}
+   let a=await flow(e,'create',{commerceOrder:id,subject:'Copito Completo (PRUEBA)',currency:CUR,amount:PRICE,timeout:1800,email:e.FLOW_TEST_EMAIL,urlConfirmation:e.PUBLIC_ORIGIN+'/api/flow-confirm',urlReturn:e.PUBLIC_ORIGIN+'/api/flow-return'},true);
+   let checkout=checkoutResponse(a);
    await sql(e,'UPDATE orders SET provider_token=?,flow_order=? WHERE id=?',a.token,String(a.flowOrder),id).run();
-   dest.searchParams.set('token',a.token);return json({code,amount:PRICE,currency:CUR,state:'pending',checkout:dest.href,simulation:true},201)
+   return json({code,amount:PRICE,currency:CUR,state:'pending',checkout,simulation:true},201)
   }
   let o=await orderByCode(e,b.code);if(!o)return fail('Código no encontrado',404);
   if(p==='/api/mock-result'){

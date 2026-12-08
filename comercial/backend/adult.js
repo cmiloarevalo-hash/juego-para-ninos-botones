@@ -1,7 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id),msg=t=>$('message').textContent=t;
 const recoveryKey='copito-sandbox-recovery';
-async function call(p,b){const key=$('test-access').value;const r=await fetch('/api/'+p,{method:'POST',headers:{'content-type':'application/json',...(key?{'x-copito-test-access':key}:{})},body:JSON.stringify(b)});let j=await r.json();if(!r.ok)throw Error(j.error);return j}
+async function call(p,b){const key=$('test-access').value;const r=await fetch('/api/'+p,{method:'POST',headers:{'content-type':'application/json',...(key?{'x-copito-test-access':key}:{})},body:JSON.stringify(b)});let j=await r.json();if(!r.ok){let d=j.diagnostic;throw Error(j.error+(d?' · '+d.kind+(d.http?' · HTTP '+d.http:'')+(d.code?' · código '+d.code:''):''));}return j}
 const run=fn=>async()=>{try{await fn()}catch(e){msg(e.message)}};
 try{const saved=sessionStorage.getItem(recoveryKey);if(saved&&/^[a-f0-9]{48}$/.test(saved))$('code').value=saved}catch(_){}
 (async()=>{let c=await fetch('/api/config').then(r=>r.json());$('mode').textContent=c.mode==='mock'?'Simulador local activo':c.mode==='flow-sandbox'?'Sandbox de Flow (sin dinero real)':'Compras deshabilitadas';$('order').disabled=c.mode==='disabled';$('check').disabled=c.mode==='disabled';$('redeem').disabled=c.mode==='disabled';$('simulate').hidden=c.mode!=='mock';$('test-access-section').hidden=c.mode!=='flow-sandbox';$('play').hidden=!c.licensed})().catch(()=>msg('No hay conexión con el servidor'));
