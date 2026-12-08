@@ -13,7 +13,14 @@ async function flow(e,endpoint,params,post=false){
  if(!e.FLOW_API_KEY||!e.FLOW_SECRET_KEY)throw Error('Flow sandbox no configurado');
  const p={...params,apiKey:e.FLOW_API_KEY};p.s=await sign(p,e.FLOW_SECRET_KEY);let body=new URLSearchParams(p),u='https://sandbox.flow.cl/api/payment/'+endpoint;
  const r=await fetch(post?u:u+'?'+body,post?{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded'},body,redirect:'error',signal:AbortSignal.timeout(10000)}:{redirect:'error',signal:AbortSignal.timeout(10000)});
- if(!r.ok)throw Error('Flow sandbox no disponible');return r.json()
+ if(!r.ok){
+  let err={};try{err=await r.json()}catch(_){}
+  let code=/^\d{1,8}$/.test(String(err.code))?String(err.code):'unknown';
+  let m=String(err.message||'').toLowerCase();
+  let kind=/firma|signature|secret|api.?key|credencial|autoriz|authentication/.test(m)?'credentials':/email|correo|mail/.test(m)?'email':/url|callback|confirmation|return/.test(m)?'callback':/currency|moneda|amount|monto/.test(m)?'amount':/comercio|merchant|cuenta|account/.test(m)?'account':'other';
+  let ex=Error('Flow sandbox rejected');ex.flowDiagnostic={http:r.status,code,kind,endpoint};throw ex
+ }
+ return r.json()
 }
 async function refresh(e,o){if(!o.provider_token||o.state==='revoked')return;
  let p=await flow(e,'getStatus',{token:o.provider_token});
@@ -49,7 +56,7 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
    await sql(e,'INSERT INTO orders(id,code_hash,amount,currency,state,created) VALUES(?,?,?,?,?,?)',id,await hash(code),PRICE,CUR,'pending',Date.now()).run();
    if(mock)return json({code,amount:PRICE,currency:CUR,state:'pending',simulation:true},201);
    let a=await flow(e,'create',{commerceOrder:id,subject:'Copito Completo (PRUEBA)',currency:CUR,amount:PRICE,email:e.FLOW_TEST_EMAIL,urlConfirmation:e.PUBLIC_ORIGIN+'/api/flow-confirm',urlReturn:e.PUBLIC_ORIGIN+'/api/flow-return'},true);
-   let dest=new URL(a.url);if(dest.protocol!=='https:'||dest.hostname!=='sandbox.flow.cl'||!a.token||!a.flowOrder)throw Error('Checkout inesperado');
+   let dest=new URL(a.url);if(dest.protocol!=='https:'||dest.hostname!=='sandbox.flow.cl'||!a.token||!a.flowOrder){let ex=Error('Checkout inesperado');ex.flowDiagnostic={kind:'checkout_response',https:dest.protocol==='https:',sandboxHost:dest.hostname==='sandbox.flow.cl',tokenPresent:!!a.token,flowOrderPresent:!!a.flowOrder};throw ex}
    await sql(e,'UPDATE orders SET provider_token=?,flow_order=? WHERE id=?',a.token,String(a.flowOrder),id).run();
    dest.searchParams.set('token',a.token);return json({code,amount:PRICE,currency:CUR,state:'pending',checkout:dest.href,simulation:true},201)
   }
@@ -77,5 +84,5 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
  let a=await e.ASSETS.fetch(r),h=new Headers(a.headers);h.set('content-type','application/vnd.android.package-archive');h.set('content-disposition','attachment; filename="Copito_Gratis_v0.8.4_piloto.apk"');h.set('x-content-type-options','nosniff');return new Response(a.body,{status:a.status,headers:h})
  }
  return e.ASSETS.fetch(r)
- }catch(_){return fail('No se pudo completar la operación',500)}
+ }catch(ex){if(sandbox&&ex.flowDiagnostic&&e.FLOW_TEST_ACCESS&&r.headers.get('x-copito-test-access')===e.FLOW_TEST_ACCESS)return json({error:'Flow sandbox rechazó la solicitud',diagnostic:ex.flowDiagnostic},502);return fail('No se pudo completar la operación',500)}
 }};
