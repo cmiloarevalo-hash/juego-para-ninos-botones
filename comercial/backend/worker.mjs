@@ -26,7 +26,7 @@ async function body(r){if(Number(r.headers.get('content-length')||0)>4096)throw 
 export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.method,mode=e.MODE||'disabled',mock=mode==='mock'&&loopback(u),sandbox=mode==='flow-sandbox'&&e.PUBLIC_ORIGIN&&u.origin===e.PUBLIC_ORIGIN&&u.protocol==='https:';
  try{
  if(p.includes('%'))return fail('Ruta inválida',400);
- if(p==='/api/config'&&method==='GET')return json({mode:mock?'mock':sandbox?'flow-sandbox':'disabled',amount:PRICE,currency:CUR,licensed:await access(e,r)});
+ if(p==='/api/config'&&method==='GET')return json({mode:mock?'mock':sandbox&&e.FLOW_TEST_ACCESS?.length>=24&&e.FLOW_API_KEY&&e.FLOW_SECRET_KEY&&e.FLOW_TEST_EMAIL?'flow-sandbox':'disabled',amount:PRICE,currency:CUR,licensed:await access(e,r)});
  if(p.startsWith('/api/')){
   if(p==='/api/flow-confirm'||p==='/api/flow-return'){
    if(!sandbox||method!=='POST')return fail('No disponible',404);
@@ -36,6 +36,12 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
   }
   if(method!=='POST'||r.headers.get('origin')!==u.origin)return fail('Origen o método inválido',403);
   if(!mock&&!sandbox)return fail('Ventas deshabilitadas',503);
+  // Sandbox is for authorized adult testers, not public checkout. No production mode.
+  if(sandbox){
+   if(!e.FLOW_TEST_ACCESS||e.FLOW_TEST_ACCESS.length<24)return fail('Prueba no habilitada',503);
+   let supplied=r.headers.get('x-copito-test-access')||'';
+   if(supplied.length>256||await hash(supplied)!==await hash(e.FLOW_TEST_ACCESS))return fail('Acceso de prueba requerido',403);
+  }
   let b=await body(r);
   if(p==='/api/order'){
    let id=crypto.randomUUID(),code=secret();

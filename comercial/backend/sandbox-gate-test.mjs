@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import worker from './worker.mjs';
+const origin='https://test.example',env={MODE:'flow-sandbox',PUBLIC_ORIGIN:origin,FLOW_TEST_ACCESS:'a'.repeat(32),FLOW_API_KEY:'test-only',FLOW_SECRET_KEY:'test-only',FLOW_TEST_EMAIL:'tester@example.invalid'};
+const req=(path,headers={},body={})=>new Request(origin+path,{method:'POST',headers:{origin,'content-type':'application/json',...headers},body:JSON.stringify(body)});
+let a=await worker.fetch(req('/api/order'),env);assert.equal(a.status,403);
+let b=await worker.fetch(req('/api/order',{'x-copito-test-access':'incorrect'}),env);assert.equal(b.status,403);
+let c=await worker.fetch(req('/api/order'),{...env,FLOW_TEST_ACCESS:''});assert.equal(c.status,503);
+let d=await worker.fetch(req('/api/order'),{...env,MODE:'disabled'});assert.equal(d.status,503);
+let e=await worker.fetch(req('/api/mock-result',{'x-copito-test-access':'a'.repeat(32)},{code:'invalid',result:'paid'}),env);assert.notEqual(e.status,200);
+console.log(JSON.stringify({sandboxGate:true,unauthorizedOrderDenied:true,missingGateDenied:true,disabledDenied:true,mockNotAllowed:true,realFlowCalls:0}));
