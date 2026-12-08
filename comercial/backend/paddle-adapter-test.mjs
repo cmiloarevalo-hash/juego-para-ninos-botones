@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {createHmac} from 'node:crypto';
+import {createPaddleTransaction,readPaddleTransaction,isCompletedCopito,verifyPaddleSignature} from './paddle-adapter.mjs';
+const cfg={mode:'sandbox',apiKey:'fixture',priceId:'pri_'+'a'.repeat(26)},order={id:'12345678-1234-1234-1234-123456789abc',transactionId:'txn_'+'b'.repeat(26)};
+const transport=async(url,opts)=>{assert.ok(url.startsWith('https://sandbox-api.paddle.com/'));assert.equal(opts.headers.Authorization,'Bearer fixture');if(opts.method==='POST'){const b=JSON.parse(opts.body);assert.equal(b.custom_data.copito_order,order.id);assert.equal(b.items[0].price_id,cfg.priceId);assert.equal(b.currency_code,'CLP')}return Response.json({data:{id:order.transactionId}})};
+assert.equal(await createPaddleTransaction(cfg,order.id,transport),order.transactionId);
+assert.equal((await readPaddleTransaction(cfg,order.transactionId,transport)).id,order.transactionId);
+await assert.rejects(createPaddleTransaction({...cfg,mode:'unknown'},order.id,transport));
+const d={id:order.transactionId,status:'completed',currency_code:'CLP',custom_data:{copito_order:order.id},items:[{price:{id:cfg.priceId,billing_cycle:null},quantity:1}],details:{totals:{grand_total:'4990',currency_code:'CLP',balance:'0'}},subscription_id:null};
+assert.ok(isCompletedCopito(cfg,order,d));
+for(const bad of [{...d,status:'paid'},{...d,currency_code:'USD'},{...d,custom_data:{copito_order:'other'}},{...d,details:{totals:{grand_total:'1',currency_code:'CLP',balance:'0'}}},{...d,items:[{price:{id:'other',billing_cycle:null},quantity:1}]},{...d,subscription_id:'sub_fake'},{...d,details:{totals:{grand_total:'4990',currency_code:'CLP',balance:'1'}}}])assert.equal(isCompletedCopito(cfg,order,bad),false);
+const now=1800000000000,ts=String(now/1000),raw='{"event_type":"transaction.completed"}',key='fixture-secret',h=createHmac('sha256',key).update(ts+':'+raw).digest('hex'),header='ts='+ts+';h1='+h;
+assert.equal(await verifyPaddleSignature(raw,header,key,now),true);
+assert.equal(await verifyPaddleSignature(raw+' ',header,key,now),false);
+assert.equal(await verifyPaddleSignature(raw,header,key,now+31000),false);
+assert.equal(await verifyPaddleSignature(raw,header,'other',now),false);
+console.log('PASS: 15 assertions, mocked API and signatures; no external transactions');
