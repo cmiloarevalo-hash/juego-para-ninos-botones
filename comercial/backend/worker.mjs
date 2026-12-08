@@ -1,3 +1,4 @@
+import {nativeRoute} from './native-auth.mjs';
 import {androidRoute,androidEnabled} from './android-api.mjs';
 import {googleEnabled,accountFor,paidFor,bindOrder,orderOwner,googleRoute} from './google-auth.mjs';
 const PRICE=4990, CUR='CLP', enc=new TextEncoder();
@@ -67,6 +68,7 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
  if(p.includes('%'))return fail('Ruta inválida',400);
  if(p==='/api/config'&&method==='GET')return json({mode:mock?'mock':sandbox&&e.FLOW_TEST_ACCESS?.length>=24&&e.FLOW_API_KEY&&e.FLOW_SECRET_KEY&&e.FLOW_TEST_EMAIL?'flow-sandbox':'disabled',amount:PRICE,currency:CUR,googleSignIn:sandbox&&googleEnabled(e),licensed:await access(e,r)});
  if(p.toLowerCase().startsWith('/android-pack'))return fail('Descarga no autorizada',403);
+ if(p.startsWith('/api/native/'))return await nativeRoute(r,e);
  if(p.startsWith('/api/android/'))return await androidRoute(r,e);
  if(p.startsWith('/api/auth/'))return await googleRoute(r,e);
  if(p.startsWith('/api/')){

@@ -1,0 +1,13 @@
+{
+  "tests": [
+    "disabled without Android client ID",
+    "native JWT nonce and Android authorized party enforced",
+    "native session is bound to account and device",
+    "checkout handoff single-use, origin protected and same account",
+    "purchase paid on web is recognized by original native session",
+    "download license is signed for the device and retryable without new payment",
+    "logout invalidates session; same account on a new device recovers purchase"
+  ],
+  "passed": 7,
+  "fixtureOnly": true
+}

@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import fs from 'node:fs';
+import {generateKeyPair,SignJWT,exportJWK,createLocalJWKSet,exportPKCS8,compactVerify} from 'jose';
+import {nativeRoute} from './native-auth.mjs';
+import {accountFor,paidFor} from './google-auth.mjs';
+import {createHash} from 'node:crypto';
+const db=new DatabaseSync(':memory:');db.exec(fs.readFileSync(new URL('./schema.sql',import.meta.url),'utf8'));
+const origin='https://fixture.example.invalid',web='fixture-web.apps.googleusercontent.com',android='fixture-android.apps.googleusercontent.com',device='a'.repeat(64),other='b'.repeat(64),sha='c'.repeat(64);
+const {publicKey,privateKey}=await generateKeyPair('RS256',{extractable:true}),jwk=await exportJWK(publicKey);jwk.kid='test';
+const keys=createLocalJWKSet({keys:[jwk]});const signing=await generateKeyPair('RS256',{extractable:true});
+const env={MODE:'flow-sandbox',PUBLIC_ORIGIN:origin,GOOGLE_CLIENT_ID:web,GOOGLE_ANDROID_CLIENT_ID:android,ANDROID_SIGNING_KEY:await exportPKCS8(signing.privateKey),ANDROID_PACK_SHA256:sha,ANDROID_PACK_BYTES:'100',ANDROID_PACK_PARTS:'1',DB:{prepare(q){return{bind(...args){return{first:async()=>db.prepare(q).get(...args)||null,run:async()=>db.prepare(q).run(...args)}}}}}};
+const hash=s=>createHash('sha256').update(s).digest('hex');
+const token=(nonce,subject,azp=android)=>new SignJWT({sub:subject,nonce,azp,email:'fixture@example.invalid',email_verified:true}).setProtectedHeader({alg:'RS256',kid:'test'}).setIssuer('https://accounts.google.com').setAudience(web).setIssuedAt().setExpirationTime('5m').sign(privateKey);
+const req=(p,b,h={},e=env)=>nativeRoute(new Request(origin+'/api/native/'+p,{method:'POST',headers:{origin,'content-type':'application/json',...h},body:JSON.stringify(b)}),e,keys);
+const login=async(d,subject)=>{const c=await (await req('challenge',{device:d})).json();const r=await req('login',{device:d,nonce:c.nonce,credential:await token(c.nonce,subject)});assert.equal(r.status,200);return r.json()};
+let a,b,headers,ticket,tests=[];
+const check=async(name,fn)=>{await fn();tests.push(name);console.log('PASS '+name)};
+try{
+ await check('disabled without Android client ID',async()=>assert.equal((await req('challenge',{device},{},{...env,GOOGLE_ANDROID_CLIENT_ID:''})).status,503));
+ await check('native JWT nonce and Android authorized party enforced',async()=>{let c=await(await req('challenge',{device})).json();let t=await token(c.nonce,'adult-a','wrong.apps.googleusercontent.com');assert.equal((await req('login',{device,nonce:c.nonce,credential:t})).status,403);assert.equal((await req('login',{device,nonce:c.nonce,credential:await token(c.nonce,'adult-a')})).status,403);c=await(await req('challenge',{device})).json();assert.equal((await req('login',{device:other,nonce:c.nonce,credential:await token(c.nonce,'adult-a')})).status,403)});
+ await check('native session is bound to account and device',async()=>{a=await login(device,'adult-a');b=await login(other,'adult-b');headers={authorization:'Bearer '+a.session};assert.equal(a.licensed,false);assert.equal((await req('state',{device},headers)).status,200);assert.equal((await req('state',{device:other},headers)).status,401);assert.equal((await req('download',{device},headers)).status,409)});
+ await check('checkout handoff single-use, origin protected and same account',async()=>{let r=await req('checkout',{device},headers);assert.equal(r.status,200);ticket=new URL((await r.json()).url).hash.slice(8);assert.match(ticket,/^[a-f0-9]{64}$/);assert.equal((await req('checkout-exchange',{ticket},{origin:'https://wrong.invalid'})).status,403);r=await req('checkout-exchange',{ticket});assert.equal(r.status,200);let cookie=r.headers.get('set-cookie').split(';')[0];let subject=await accountFor(env,new Request(origin,{headers:{cookie}}));assert.equal(subject,hash('google:adult-a'));assert.equal((await req('checkout-exchange',{ticket})).status,403)});
+ await check('purchase paid on web is recognized by original native session',async()=>{db.prepare('INSERT INTO orders(id,code_hash,amount,currency,state,created) VALUES(?,?,?,?,?,?)').run('order','fixturehash',4990,'CLP','paid',Date.now());db.prepare('INSERT INTO account_orders VALUES(?,?)').run('order',hash('google:adult-a'));assert.equal((await(await req('state',{device},headers)).json()).licensed,true);assert.equal((await(await req('state',{device:other},{authorization:'Bearer '+b.session})).json()).licensed,false);assert.equal((await req('checkout',{device},headers)).status,409)});
+ await check('download license is signed for the device and retryable without new payment',async()=>{for(let i=0;i<2;i++){const r=await req('download',{device},headers);assert.equal(r.status,200);const j=await r.json(),m=JSON.parse(new TextDecoder().decode((await compactVerify(j.license,signing.publicKey,{algorithms:['RS256']})).payload));assert.equal(m.device,device);assert.equal(m.sha256,sha);assert.equal(m.edition,'full')}});
+ await check('logout invalidates session; same account on a new device recovers purchase',async()=>{assert.equal((await req('logout',{device},headers)).status,200);assert.equal((await req('state',{device},headers)).status,401);const c=await login('d'.repeat(64),'adult-a');assert.equal(c.licensed,true)});
+ fs.writeFileSync(process.argv[2],JSON.stringify({tests,passed:tests.length,fixtureOnly:true},null,2));
+}finally{db.close()}

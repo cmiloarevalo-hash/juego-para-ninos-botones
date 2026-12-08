@@ -1,0 +1,14 @@
+{
+  "tests": [
+    "disabled signing configuration denies enrollment",
+    "raw pack paths and unauthorized downloads blocked",
+    "native enrollment creates pending request, proof required",
+    "only paid signed-in account can approve, origin checked",
+    "signed license binds edition, device and exact pack, single-use exchange",
+    "authorized part download, invalid index and revoked purchase denied",
+    "expired pair cannot be approved"
+  ],
+  "passed": 7,
+  "fixtureOnly": true,
+  "realProviderCalls": 0
+}

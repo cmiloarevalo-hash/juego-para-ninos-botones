@@ -67,7 +67,8 @@ public class MainActivity extends Activity {
  }
  @Override protected void onActivityResult(int request,int result,Intent data){super.onActivityResult(request,result,data);if(request!=SAVE)return;byte[] png=pendingPng;pendingPng=null;if(result==RESULT_OK&&data!=null&&data.getData()!=null&&png!=null){try(OutputStream out=getContentResolver().openOutputStream(data.getData())){if(out==null)throw new IOException();out.write(png);toast("Dibujo guardado.");}catch(IOException ex){toast("No se pudo guardar el dibujo.");}}}
  @Override public void onBackPressed(){web.evaluateJavascript("(function(){let modal=document.querySelector('.commercial-modal');if(modal){modal.remove();return true}if(location.pathname.endsWith('/credits.html')){location.href='index.html';return true}if(typeof view==='undefined')return false;if(view==='catalog')return false;if(view==='ex-play'){if(exState?.finished)catalog();else if(exState?.paused)exMap(exGame);else exPause();return true}if(view==='ex-map'){catalog();return true}if(typeof androidBack==='function'){androidBack();return true}catalog();return true})()",v->{if("false".equals(v))finish();});}
- @Override public void onPause(){super.onPause();if(web!=null){web.evaluateJavascript("if(typeof exActive==='function'&&exActive())exPause();else if(typeof active==='function'&&active())pause()",null);web.onPause();}}
- @Override public void onResume(){super.onResume();immersive();if(web!=null)web.onResume();}
+ @Override public void onPause(){super.onPause();if(commercial!=null)commercial.pause();if(web!=null){web.evaluateJavascript("if(typeof exActive==='function'&&exActive())exPause();else if(typeof active==='function'&&active())pause()",null);web.onPause();}}
+ @Override public void onResume(){super.onResume();immersive();if(web!=null)web.onResume();if(commercial!=null)commercial.resume();}
+ @Override protected void onNewIntent(Intent intent){super.onNewIntent(intent);if(commercial!=null)commercial.resume();}
  @Override public void onWindowFocusChanged(boolean has){super.onWindowFocusChanged(has);if(has)immersive();}
 }

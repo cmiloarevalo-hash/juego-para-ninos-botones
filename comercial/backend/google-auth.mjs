@@ -10,10 +10,10 @@ const validSecret=s=>typeof s==='string'&&/^[a-f0-9]{64}$/.test(s);
 const reply=(data,status=200,extra={})=>new Response(JSON.stringify(data),{status,headers:{'content-type':'application/json;charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff',...extra}});
 const fail=(error,status)=>reply({error},status);
 export const googleEnabled=e=>typeof e.GOOGLE_CLIENT_ID==='string'&&/^[A-Za-z0-9_-]+\.apps\.googleusercontent\.com$/.test(e.GOOGLE_CLIENT_ID);
-export async function verifyIdentity(token,clientId,nonce,keyset=keys){
+export async function verifyIdentity(token,clientId,nonce,keyset=keys,authorizedParty=clientId){
  if(typeof token!=='string'||token.length>8192||!validSecret(nonce))throw Error('invalid assertion');
  const {payload:p}=await jwtVerify(token,keyset,{algorithms:['RS256'],audience:clientId,issuer:['https://accounts.google.com','accounts.google.com'],requiredClaims:['sub','exp','iat','nonce'],maxTokenAge:'10m',clockTolerance:10});
- if(p.nonce!==nonce||typeof p.sub!=='string'||p.sub.length>255||!p.sub||p.email_verified!==true||typeof p.email!=='string'||(p.azp&&p.azp!==clientId))throw Error('identity claims');
+ if(p.nonce!==nonce||typeof p.sub!=='string'||p.sub.length>255||!p.sub||p.email_verified!==true||typeof p.email!=='string'||(p.azp&&p.azp!==clientId&&p.azp!==authorizedParty))throw Error('identity claims');
  // Persistent pseudonymous identity, not an email lookup. No profile or Google token retained.
  return hash('google:'+p.sub)
 }

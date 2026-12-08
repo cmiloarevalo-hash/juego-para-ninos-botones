@@ -47,13 +47,17 @@ export async function androidRoute(r,e){
   if(!await paidFor(e,row.subject_hash))return fail('Compra pendiente',409);
   const consumed=await sql(e,'DELETE FROM android_pairs WHERE id=? AND verifier_hash=? AND subject_hash=? AND expires>? RETURNING id',b.id,verifierHash,row.subject_hash,Date.now()).first();
   if(!consumed)return fail('Solicitud utilizada',409);
+  return issueAndroidDownload(e,row.subject_hash,b.id)
+ }
+ return fail('No disponible',404)
+}
+export async function issueAndroidDownload(e,subject,device){
+ if(!enabled(e))return fail('Activación Android no disponible',503);
   const t=random();
   await sql(e,'DELETE FROM android_downloads WHERE expires<=?',Date.now()).run();
-  await sql(e,'INSERT INTO android_downloads(token_hash,subject_hash,expires) VALUES(?,?,?)',await hash(t),row.subject_hash,Date.now()+3600000).run();
-  const manifest={type:'copito-android-license-v1',mode:'sandbox',edition:'full',device:b.id,sha256:e.ANDROID_PACK_SHA256,bytes:Number(e.ANDROID_PACK_BYTES),parts:Number(e.ANDROID_PACK_PARTS),issued:Date.now()};
+  await sql(e,'INSERT INTO android_downloads(token_hash,subject_hash,expires) VALUES(?,?,?)',await hash(t),subject,Date.now()+3600000).run();
+  const manifest={type:'copito-android-license-v1',mode:'sandbox',edition:'full',device:device,sha256:e.ANDROID_PACK_SHA256,bytes:Number(e.ANDROID_PACK_BYTES),parts:Number(e.ANDROID_PACK_PARTS),issued:Date.now()};
   const key=await importPKCS8(e.ANDROID_SIGNING_KEY,'RS256');
   const license=await new CompactSign(enc.encode(JSON.stringify(manifest))).setProtectedHeader({alg:'RS256',typ:'copito-license'}).sign(key);
   return json({license,downloadToken:t})
- }
- return fail('No disponible',404)
 }

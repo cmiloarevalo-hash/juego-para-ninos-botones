@@ -1,0 +1,14 @@
+{
+  "tests": [
+    "Google disabled without configured ID",
+    "untrusted origin and challenge replay denied",
+    "JWT audience, nonce, expiry and verified email enforced",
+    "adult identity required in addition to sandbox authorization",
+    "order bound to authenticated account, not browser supplied identity",
+    "only verified provider payment unlocks account",
+    "same Google account recovers purchase on another device",
+    "logout and verified revocation close access"
+  ],
+  "passed": 8,
+  "mode": "signed identity and provider fixtures, no live Google or Flow calls"
+}
