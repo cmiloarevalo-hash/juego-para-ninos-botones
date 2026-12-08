@@ -1,0 +1,3474 @@
+[
+  {
+    "id": "G069",
+    "level": 1,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "311a6198f4c48b82870aed171692c7663b57050e93bdb287c32e4a7a23b7a629",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "fb47de9b759ef75b",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 2,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        1,
+        0,
+        2
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "e9d0a58623a4f171ea327efa985ea3d7659664ba5130c1c1bba087c6ac560710",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "5c496c44626a781d",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 3,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 3",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "c6d7d0a52a94f4d292a3256edf70ce6f2b9e147c268b072fc3f311ebd36ee319",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "c655d63ec67b1e5a",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 4,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 4",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "1c4d71b17a37f212c752b655e1b7aa8c219f3ea1369101acf5f799c49e1425b6",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "9fc85b3ee4c95fc2",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 5,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 5",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "892f69cb088723cd22ce5dddc57e61c9f40a1641e8925d58bcd8faa27b0ad72b",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "ab6234c5dc8ec199",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 6,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 6",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "fecdf98eb052ced3b27bb9d1825c534a7ea4c6b89de884581e4784cdcc6d3df8",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "2b36a5c9ae114d0b",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 7,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 7",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "1f400ca22f7470f9cb06440a9276618e697717fdab659a421cfe6d7156353b71",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "714200f55ea21388",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 8,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 8",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "d6281c6b1583d30e97713579b54eaa415a19e81a23bfb04dbc173d900cea6ff9",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "2718fe4dc2ef4c56",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 9,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 9",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "6f70932fb09027051d5b67eb83eb22de672427b771cf8bcf1de93ad18d95b4ef",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "78138b707dc9a006",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 10,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 10",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "94a3f2186f3cd864fc06b1d2efe1ac00656a91380d9e2639436309d3abf247f9",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "b46686f87c94d7e3",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 11,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 11",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "de4db6f0d965ad58eff6e4f377e489b60366055c246ac28125c467be9d24d6bd",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "ad9c341cdcd33c85",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 12,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 12",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "9e813ca2d8110e8e1151f20983db20b416e381678f14cc90e09d3fa67f69998d",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "fd3afd8905c2dac4",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 13,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 13",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "760f72c6a64f9e81ab688f6d63ee57f55e8170f0f53b3bd376467790e3ccac52",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "78669df602b7fad7",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 14,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 14",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "81e6a74c825792bf45b8377ee1e7db10bb8b135a74df5400f7a49bad4fcf4d82",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "c2721475adea80d5",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 15,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 15",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "39d1ff514cec4ee62a327c575a09250e6aefa4fb31f621f85c1986b1334edbfd",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "553587a73a18f026",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 16,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 16",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "82bfcd1856f9d723f6ede591ffe2fd98c0fa974defb09b3ea64d37b9721806bf",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "def76251bcf260d6",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 17,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 17",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        0,
+        2,
+        1,
+        2,
+        1
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "0a32ce17b5cdede02c10b44bc19ecad3f6cc7c933aab11d9170859de6767f5b6",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "99ec50f5fa4a68b8",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 18,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 18",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "529fa56437db2d357fd3469111314adcc33a0f1dbfcdc7bf5c7b4133a898c5a3",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "3be8c99afe1d072e",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 19,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 19",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "d8afea7449328d86e92f878b70a1ced129965ec6dad1cf01c135e5d22bd2be30",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "7e5de0d75fd68e0c",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 20,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 20",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "11e9f5f8cb6bf4f5553fcd545c17e07de0231c34ab8b5bcf76c66abeec5b7187",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "46a7272a88e3e48a",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 21,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 21",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "70abe916e1bfe3c4f94bf716c85c8ed4c1454fbeadf8d3aec6ad91f689637ff3",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "1a9dde77e34afac5",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 22,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 22",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "a89e198f2b9ca1122dfa90f9ce68fd2f4d079c961d849a473dd577a0be9e16f7",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "b7ace05195b8882d",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 23,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 23",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        2,
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "fba7de66f9c01db9390b30b676fee7e3f6899ae1139283cad1245f953b4f9f55",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "b193f0cd1a13ca97",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 24,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 24",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        2,
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "d6d4cedff360384d959a1620bf2a4a24d7e33a7a1d01d3dab92d975f7b4ee50a",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "91c8bcb1d9893174",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 25,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 25",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "6916c5ca8d8775de0c0eb7af621a3b80fae430eec1535443c12894188b433a1b",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "d8c2160d61ea9eb2",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 26,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 26",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "a0e4d5f2dd3d16391203cae1fe380afdf44ce37451d14c7e4bbc80ef20be38f8",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "ec54391867c76ff1",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 27,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 27",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        2,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "8100c73d8375849837ef4d918cfe3afdfb49cfc6a6421f596de8e951ae240e2e",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "b2df71379ca2d331",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 28,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 28",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "9455866d3523929167f8f350956b121b7bef26760bca8606c5104ec2deb39164",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "ca9d870ce03cedf5",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 29,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas sencillas · 29",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐱",
+        "🌸",
+        "🐟"
+      ],
+      "answer": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "audio": [
+        "Zapato. Gato",
+        "Color. Flor",
+        "Tres. Pez"
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "b3d78fb626e949f19b014dd20071c6ab189648b5c03c85f0b0ea02793a0ae9f1",
+    "layoutSignature": "d5f03bf6ebbb70bc",
+    "configSignature": "d6e5ffc47ad9565b",
+    "errors": []
+  },
+  {
+    "id": "G069",
+    "level": 30,
+    "name": "La pareja que rima",
+    "mode": "listen",
+    "config": {
+      "title": "Rimas de amigos · 30",
+      "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+      "items": [
+        "🐭",
+        "🐻",
+        "🐑"
+      ],
+      "answer": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "audio": [
+        "Camión. Ratón",
+        "Hermoso. Oso",
+        "Abeja. Oveja"
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar",
+        "icon": "🔊",
+        "text": "🔊Escuchar",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐭",
+        "text": "🐭",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": true,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ayuda",
+        "icon": "💡",
+        "text": "💡Ayuda",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Escuchar opciones",
+        "icon": "👂",
+        "text": "👂Escuchar opciones",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "67a70d454f379ade96a644f636b690fbe0f174f19b89c6d15c52f51416872a07",
+    "layoutSignature": "6778c2a8f3187597",
+    "configSignature": "55615a76d12bc4cc",
+    "errors": []
+  }
+]

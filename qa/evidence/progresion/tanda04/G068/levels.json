@@ -1,0 +1,2440 @@
+[
+  {
+    "id": "G068",
+    "level": 1,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes",
+      "prompt": "Toca el dibujo que coincide con la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca el dibujo que coincide con la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "519d2831f1fb5e50e2ea56174357eb39c866f391c4e9c8cea502981ac45263a2",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "9c99f7647665c72b",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 2,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales",
+      "prompt": "Mira la silueta y elige el animal.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Mira la silueta y elige el animal.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "419e034614cd0a6000cb95ba1f2175d2bd549d7448b7c39d36376a8c507fcc23",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "ce4e66981d1159fd",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 3,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 3",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "5153397e42ec03e55af209ceab573251b4bf06b23e0e4c4921baf96113e9864c",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "1933fc2da23a78e9",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 4,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 4",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "b000487470faf03b5a914b2bcc88e196876d048e493b765fb93dd2884dc13a98",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "5e2ea3a9880c4bd6",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 5,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 5",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "1a47d1bb16a747df896ca1ff567e3be6a28bb9e55591dd6bb1c0bc3215cfda60",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "2fa351666cf48d51",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 6,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 6",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "b30e8ea0a6d40ad7c42e4f4e6f7b0694a90f06d8b7c5ea206cc2bf6dc14ffc39",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "0881688092155bfe",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 7,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 7",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "1393a392c1cdfbb619f24eda8cb746be45ff1ea8a6875099c71ad41a3a19dbf0",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "7e87f252c33c4d3e",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 8,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 8",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "298c0febc965535a83435745d0b5489efee2166db5bce23c21726c5d36f42236",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "376481fd9409f063",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 9,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 9",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "d67544f4d00cbbb813c638628b6b5d9a7e31f6b2b6f557de2dd107ee0282f9f8",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "c345f10f958d33d7",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 10,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 10",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "884a1a92143ededcbaa5ff6eecfce9c14f3b63a42ed8d8d1303467fabd054f4d",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "5d4f6bada2ffa71d",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 11,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 11",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "c1253c8a8569ce1f09ae7fadc3a9e850c5fa5509b5b324b46b6838b07051f896",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "63328c7fc70b0046",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 12,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 12",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        3,
+        0,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "a425d9b91f7106e2676689a6022019696c447853be136c79ef52e9cc9adaa1dc",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "4c1c2c5cf7976367",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 13,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 13",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "9c2b3b509729fa689f30261f1ecab1b88187ca041576d236b651baee7a94bdc9",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "7ae225fc49a2719d",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 14,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 14",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        0,
+        3,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "287d1f80175a9f6db4e0fa2c93119eba9f1c228c425a7ae42d3f0e0fe4050d26",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "dac401b7d738f654",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 15,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 15",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "5d1900c876d3330e636b5ff84a97ccf6954e8936de55ec38e8abb4b9b3530b6b",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "bc8bdf4220a224aa",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 16,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 16",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "c040317ace80b4883153b05d7b7ad3b089f1a5f2a347ddb7e299b1bdcc83332c",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "b533b2fbde3c3785",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 17,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 17",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "c9e9f3f3d161bbad3b8134e49bf465797eec2b5fbd163ba6d9e783fd48fc6ae2",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "72119c6ab07b25e2",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 18,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 18",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "afe60bca82e1dea877e16bd8f73e058186d51fd5dfb60447a324a629abd57f02",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "72efeabaebb5757e",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 19,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 19",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "ee788c40313da18e13920041d053e713570480255b09a9daccdaf2e9f72f1077",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "43a60771bf2ad687",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 20,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 20",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        2,
+        1,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "bc5b6594b9c4903dcd30bf82b35778eb00f23d8f6cd0b6291bfec5f4f71dbcfd",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "1ff9d8bd1d0de6cb",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 21,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 21",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "2d184d1531be28622ea284e1c02b97c1e9d7bc74d5e0730037792d9eba48e846",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "814a4f7602efcd14",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 22,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 22",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        2,
+        3,
+        1,
+        0,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "2e58bfc424437b50570db02be2f8da96fbfc7795b81844326a8b5f1821e6dc40",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "23668aefff7338e6",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 23,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 23",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "eda39e8da94bc4522e2e6cccf8edd2135582b559674549e7ff938a2ad2290ed4",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "ac596ca53ba4ab31",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 24,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 24",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        2,
+        3,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "ae86443f7296f7825297b8b7af32e8a34045c57b0183c40e80ea0e5378acb090",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "fb830b9553604e95",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 25,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 25",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "11bea5ca7bc11255b5b175c7129394ca6eecd902c38f08009a8bd6b24c2a487d",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "89ef694ed9d595e2",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 26,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 26",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        3,
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "0ef7be36f3ec4e2846029e03f9b40445a95591b79071e95abfeca4b9ff8506e6",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "4d9246bf61e2fadd",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 27,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 27",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "afdda80b0474041a7f0d9c78fd46aa802a6a7f6fe6265900b174d9de8c28310a",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "2512ee5ea1396ed4",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 28,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 28",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        1,
+        3,
+        0,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "0bc5cd45285c4bdb1d21347a36dbd7d9b9a990ada7ff92a3f0affc30dff18823",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "9a662c22b0a2ed06",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 29,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de juguetes · 29",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🚗",
+        "🧸",
+        "⚽"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "032dc480453a7dacd8a071fff3467c43d3ca0f4c53acd17e65c0fa302e78cd05",
+    "layoutSignature": "cae169c04f392917",
+    "configSignature": "3ff7b4de379c2e51",
+    "errors": []
+  },
+  {
+    "id": "G068",
+    "level": 30,
+    "name": "Encuentra la silueta",
+    "mode": "shadow",
+    "config": {
+      "title": "Sombras de animales · 30",
+      "prompt": "Busca el dibujo que corresponde a la sombra.",
+      "items": [
+        "🐈",
+        "🐇",
+        "🐘",
+        "🐦"
+      ],
+      "targets": [
+        0,
+        1,
+        3,
+        2,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que corresponde a la sombra.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "99f012de35b8a86255e2b473083afd560409ab54150f72a25f4d28683d0012cf",
+    "layoutSignature": "482fdffee2676d1e",
+    "configSignature": "344c7fdc7c18300e",
+    "errors": []
+  }
+]

@@ -1,0 +1,3896 @@
+[
+  {
+    "id": "G078",
+    "level": 1,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ]
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "89b3c3ed39d63883ff6502fd4e4a57eccc6faa4a670679ecef0db799207c3df3",
+    "layoutSignature": "53b0aa8b30f19c34",
+    "configSignature": "1b73a9d5f1f6cd5f",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 2,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ]
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "4293923f2d17d5aca9ade68cb6f901232f472d1f828595d8f64e190bcf03bcf4",
+    "layoutSignature": "fa6a5ef6f77eecec",
+    "configSignature": "3b03b2a55206bb36",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 3,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 3",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "50afff008d4235925b974eece6208a1c8343587fb124a0e083f9df7cd17f1bc2",
+    "layoutSignature": "280f207bd182a1e2",
+    "configSignature": "70f1abe6b5ce6d0c",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 4,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 4",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "94f3b08aa0af86cdf59f7d8db6b05d33b62f36f736810e572471c3ab3084d513",
+    "layoutSignature": "663e4513acb0eb0e",
+    "configSignature": "cea5aaa6fa015fa9",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 5,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 5",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐑",
+          "🐏"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "daf670baf653bc9c6b6e4aa8b88d32cfc460931983d29c54fba458b86da8baf4",
+    "layoutSignature": "cc88758dd2e94be2",
+    "configSignature": "cc66a312b9255874",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 6,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 6",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "6b67dc26535e7cd5f619f192ab20f6158b5c3258ac875054603aa9a20bfe9c82",
+    "layoutSignature": "d027dfb10e0da39c",
+    "configSignature": "d70fc7f775f5c495",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 7,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 7",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "d6bcf771e5fa5c087f6f5e1cb6fb1c6926386ef7e34ae85895272b4440077c61",
+    "layoutSignature": "53b0aa8b30f19c34",
+    "configSignature": "1b73a9d5f1f6cd5f",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 8,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 8",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "59024e071e329cb411ab15ada52259900c2c4300515ddb83f8b3fc3c534b63e9",
+    "layoutSignature": "98b4fdca326bef95",
+    "configSignature": "04dc9b5e31925dc8",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 9,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 9",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "f5d0f467fb9d4b29502af297765bf56671beb8c8549f31fe94f68e7ba4d76554",
+    "layoutSignature": "051697c782e35b56",
+    "configSignature": "269a6db238909f44",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 10,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 10",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "d3ab0dd3db0ce24279fbb2abfd42f2c1c0c9bcaba65418d90e9fda0ad50fcc31",
+    "layoutSignature": "fa6a5ef6f77eecec",
+    "configSignature": "3b03b2a55206bb36",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 11,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 11",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "b7b250d40474481774be420f1952bacb28d4bf5ed7075e325cf9fc967fbd9c40",
+    "layoutSignature": "53b0aa8b30f19c34",
+    "configSignature": "1b73a9d5f1f6cd5f",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 12,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 12",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "3390ec70c908c3ea051c9a23a3e44617ad2bcd167d62b0ca8be4b7365dd5a96f",
+    "layoutSignature": "70bff68cb52d51a9",
+    "configSignature": "fd0d1d149bd64d14",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 13,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 13",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐑",
+          "🐏"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "95e2ed16c23aa820d0b4fd864d82f644c9ed699390da436c1160cf309fd2e8ef",
+    "layoutSignature": "0f9c193765d491d4",
+    "configSignature": "dd094df380b0bd1d",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 14,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 14",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "f3aab30b518cd5e7c1a4bb66c406e73ce5c449d48c8973ae0689b8efe625d8ac",
+    "layoutSignature": "18792a9b17e3bd67",
+    "configSignature": "99e42dfd795d71b9",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 15,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 15",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "d398e11792978adc052bf48e4f9e7d34148a5c529b83f3b24d73c5b91da8f316",
+    "layoutSignature": "70d57c0566c6a3f1",
+    "configSignature": "3bf38efc71102e0e",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 16,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 16",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐱",
+          "🐈"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "bf7cd98527ca0434bb6a3164689fed6648177002bec753fa54fab5d24dc78bde",
+    "layoutSignature": "1bafd5e5d472895e",
+    "configSignature": "4f9a447a3170384a",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 17,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 17",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "847c9cdc9b96a695e0619ee7d4c37f8d7dad72e60f98d242100e046e47822e37",
+    "layoutSignature": "280f207bd182a1e2",
+    "configSignature": "70f1abe6b5ce6d0c",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 18,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 18",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐱",
+          "🐈"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "ad5dd1715920d5718a4742490d637251c63ede86f35a34539c6f2b320a4b36f0",
+    "layoutSignature": "0e2de52ae9815814",
+    "configSignature": "9a482384599ad346",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 19,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 19",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐑",
+          "🐏"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "2780f7cd3cc47a4b38206fea3e39c64c31f9394b0c64d3c45ba47965ba04f9f1",
+    "layoutSignature": "cc88758dd2e94be2",
+    "configSignature": "cc66a312b9255874",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 20,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 20",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "f83a9eea12d46f2e1a9bd6a1eefc44d3dae7511a387fa581e22cff32fb5fbfc7",
+    "layoutSignature": "d027dfb10e0da39c",
+    "configSignature": "d70fc7f775f5c495",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 21,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 21",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "84f13b22dce566391b06a8f66a0f953908885601a5780959998aa1f350c6dbad",
+    "layoutSignature": "53b0aa8b30f19c34",
+    "configSignature": "1b73a9d5f1f6cd5f",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 22,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 22",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "c727f699bc6dc1cbbdbef747f8bd9f5a8b8dfc0ad5e62f09246c3255b89b86e8",
+    "layoutSignature": "98b4fdca326bef95",
+    "configSignature": "04dc9b5e31925dc8",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 23,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 23",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "038b7de8d11ddd61bbf1b4ab8ca8574177354829613b0d3c61ca1eb47ad78249",
+    "layoutSignature": "051697c782e35b56",
+    "configSignature": "269a6db238909f44",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 24,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 24",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "45163023a2690c084e5008bf3c67d2fc717f72708e94b2153e91e007488a8438",
+    "layoutSignature": "2eaf480b109ff555",
+    "configSignature": "87241074c12824a9",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 25,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 25",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "404992c18e688e158c4f3bfe753971d6744c9e203b5635709d4a8d4ff2619195",
+    "layoutSignature": "53b0aa8b30f19c34",
+    "configSignature": "1b73a9d5f1f6cd5f",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 26,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 26",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "9e81809f358fba3155a33b67a53bf0d5288eddafd60a328323d6cbe6b3f758d1",
+    "layoutSignature": "e9f1f3540b54d95d",
+    "configSignature": "2e1c31615a6b4dab",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 27,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 27",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐑",
+          "🐏"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "38d0c425090cd01b1c573d7c7aadff4058c0788a6eaa93b52f02c08a71c8def3",
+    "layoutSignature": "0f9c193765d491d4",
+    "configSignature": "dd094df380b0bd1d",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 28,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 28",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐱",
+          "🐈"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "4df9c681dc9f0aa488d6f881d112a6dc53c75644f39ec03ea244c9fb4497b02c",
+    "layoutSignature": "18792a9b17e3bd67",
+    "configSignature": "99e42dfd795d71b9",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 29,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Mamá y cría · 29",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐣"
+      ],
+      "pairs": [
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐑",
+          "🐏"
+        ],
+        [
+          "🐣",
+          "🐔"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐏",
+        "text": "🐏",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "77fc956446976eedac6eda106ebb8be511e745cb4f6c78cb8b2520232def4a77",
+    "layoutSignature": "70d57c0566c6a3f1",
+    "configSignature": "3bf38efc71102e0e",
+    "errors": []
+  },
+  {
+    "id": "G078",
+    "level": 30,
+    "name": "Familia de la granja",
+    "mode": "match",
+    "config": {
+      "title": "Más familias · 30",
+      "prompt": "Busca al animal adulto que se parece a cada cría.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐣",
+          "🐔"
+        ],
+        [
+          "🐶",
+          "🐕"
+        ],
+        [
+          "🐮",
+          "🐄"
+        ],
+        [
+          "🐱",
+          "🐈"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐈",
+        "text": "🐈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐔",
+        "text": "🐔",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐄",
+        "text": "🐄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cría",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca al animal adulto que se parece a cada cría.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "4942e67108f0b4db2f00b55aeee6ccaa2c5bdb2a14c7c29546fa3e28fc67002f",
+    "layoutSignature": "1bafd5e5d472895e",
+    "configSignature": "4f9a447a3170384a",
+    "errors": []
+  }
+]

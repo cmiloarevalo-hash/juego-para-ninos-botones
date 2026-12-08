@@ -1,0 +1,3896 @@
+[
+  {
+    "id": "G099",
+    "level": 1,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔴",
+          "🔴"
+        ],
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "478d55e8b83661d70403d4b96cab061ad8480dbc251c3aba1480a57278e8a09f",
+    "layoutSignature": "2d0c54652f9b98af",
+    "configSignature": "14f3a168cb5ee615",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 2,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ]
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "bf0f99a1c342dca48300dba0cc02d1b6fe5fc61a5e556d661fccd6e35847b3e7",
+    "layoutSignature": "a236f91221a1b6c7",
+    "configSignature": "a155dbe390aed6a7",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 3,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 3",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ],
+        [
+          "🔴",
+          "🔴"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "150291da36e8dcb1c28ed3ee89ea357cd1b74d8debe038230aa54d6fa6ada066",
+    "layoutSignature": "9ef2224c26e32011",
+    "configSignature": "058db62818d7b13a",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 4,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 4",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ],
+        [
+          "💛",
+          "💛"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "b4171a6e49b9b9faf0aab579b4463a0e002e621d16bc1fbe71e4eb760368ed84",
+    "layoutSignature": "94079bd8e251f216",
+    "configSignature": "3e02ed0c32503fa8",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 5,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 5",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔴",
+          "🔴"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ],
+        [
+          "🔵",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "90c204aafa18558989216003d50be0750687c1a89883fddb3279253aff98aba7",
+    "layoutSignature": "f218afb3ed407f8f",
+    "configSignature": "ffdb027ac9962f12",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 6,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 6",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ],
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "3c64bf6c46eea3a36f6266744faa5a916dd01f2dd07200207434a2e3b74aa7a3",
+    "layoutSignature": "ad252582eb6ee588",
+    "configSignature": "fb0b2653ef9c9da8",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 7,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 7",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🟢",
+          "🟢"
+        ],
+        [
+          "🔴",
+          "🔴"
+        ],
+        [
+          "🔵",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "891f68b2ad74a9a5433d0002f60b75dd6598cb2ea66a7b5e002a66c568114873",
+    "layoutSignature": "e2bf83cedbbd78d2",
+    "configSignature": "f6bf10d623660b11",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 8,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 8",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "bdf065c29eeb961b3eeafc950cad26c92e5fb41cacc2e2fc5d2a2e92d07fa6b2",
+    "layoutSignature": "a8698b3c9f35c5ca",
+    "configSignature": "614c49d09b3030ff",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 9,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 9",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🔴",
+          "🔴"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "3b0f53a9945f2663904fbe4bad5a3b1d95a99c6cddd759a7e52417be43aa8f14",
+    "layoutSignature": "f717132a676b4d58",
+    "configSignature": "f13ce2a775abfb81",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 10,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 10",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "0117e3cad0b41bd0017ed619b91d6242bc8a78b81d5ba70011d6ccdbbd0a321a",
+    "layoutSignature": "8b7aecddbae9c483",
+    "configSignature": "6d55fd492f460de3",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 11,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 11",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔴",
+          "🔴"
+        ],
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "fa1ed15112c1308c3c388227c79dd93df3cb3c1a28e9ef87ced547a51dd52c54",
+    "layoutSignature": "2d0c54652f9b98af",
+    "configSignature": "14f3a168cb5ee615",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 12,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 12",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "72a6e0c27ff3d3ac38adefc32d8b6898bfdede68c11df1ca410ba314c81998f1",
+    "layoutSignature": "a236f91221a1b6c7",
+    "configSignature": "a155dbe390aed6a7",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 13,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 13",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ],
+        [
+          "🔴",
+          "🔴"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "99ddf3f22293ecbdc0beade549e7df726022145e8644418d12dce5de8af27b5b",
+    "layoutSignature": "9ef2224c26e32011",
+    "configSignature": "058db62818d7b13a",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 14,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 14",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🟣",
+          "🟣"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "⭐",
+          "⭐"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "ed80613d792637b91198593ffcbc15cb4b780be0c15f04d2e03ac05016a2d3ee",
+    "layoutSignature": "81a554c83e009735",
+    "configSignature": "71373570188ee715",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 15,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 15",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🟢",
+          "🟢"
+        ],
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🔴",
+          "🔴"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "877f92bef3781efcaf642be8f9fa578c5dbffe4bd89dd40400355991879a2b4d",
+    "layoutSignature": "d6ae706a405d3092",
+    "configSignature": "36921a196d6e5339",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 16,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 16",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ],
+        [
+          "⭐",
+          "⭐"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "22488ca64c7c1d8cbacf577c81a6c880d35d7e704468358e948c1886880d959a",
+    "layoutSignature": "2d0443b1a620b2c9",
+    "configSignature": "2e915691089f1f8c",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 17,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 17",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ],
+        [
+          "🔴",
+          "🔴"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "6ee0065107b7871faefbb7fa6fb32ae24e94f4ed84b752791db0bf8e91140f54",
+    "layoutSignature": "9ef2224c26e32011",
+    "configSignature": "058db62818d7b13a",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 18,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 18",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ],
+        [
+          "💛",
+          "💛"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "b59c792b0a34e5ec3f24ed5f6b1e812c0696623775cc667ec6f6d504ef4933fe",
+    "layoutSignature": "94079bd8e251f216",
+    "configSignature": "3e02ed0c32503fa8",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 19,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 19",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔴",
+          "🔴"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ],
+        [
+          "🔵",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "d1aca95623cbbd8afb2ecaf7f9a93ec08036902ea34307506986f9ce1794a4d5",
+    "layoutSignature": "f218afb3ed407f8f",
+    "configSignature": "ffdb027ac9962f12",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 20,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 20",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ],
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "1f749ee895db1ffac180979c24753f47de9a92a67a59780fea683ba2fba7c14a",
+    "layoutSignature": "ad252582eb6ee588",
+    "configSignature": "fb0b2653ef9c9da8",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 21,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 21",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🟢",
+          "🟢"
+        ],
+        [
+          "🔴",
+          "🔴"
+        ],
+        [
+          "🔵",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "032c37249fdfda326225b0666db03769880d71b49340b378f0eaea4536ee0589",
+    "layoutSignature": "e2bf83cedbbd78d2",
+    "configSignature": "f6bf10d623660b11",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 22,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 22",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "4d7426de164dc434703e711017f9f57ed080ef382492bce348d29ae42c966b74",
+    "layoutSignature": "a8698b3c9f35c5ca",
+    "configSignature": "614c49d09b3030ff",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 23,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 23",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🔴",
+          "🔴"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "9316b50b8dd94ad92cdbb6a28ec6240ac8877e6fa9ffa7edf71c332810afc779",
+    "layoutSignature": "f717132a676b4d58",
+    "configSignature": "f13ce2a775abfb81",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 24,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 24",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "1bd9f4305e0a8f8eaaae420f052438b61ce26e0fd66dda9fcebccf750cb72322",
+    "layoutSignature": "78f56e4636ffd0a6",
+    "configSignature": "13ab9b6c98d86aa8",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 25,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 25",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔴",
+          "🔴"
+        ],
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "e9c63c2808028d44c65c3897c9fdf5221b808952b12dc6f11e4fc5c0d8a2abbf",
+    "layoutSignature": "2d0c54652f9b98af",
+    "configSignature": "14f3a168cb5ee615",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 26,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 26",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "⭐",
+          "⭐"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "c882f8e8006f48736f97f7d63f733574980c4bc6232337c8b5f42962c6c6b0de",
+    "layoutSignature": "4788b0c473bcf79c",
+    "configSignature": "a5d73fde46e49445",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 27,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 27",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🔴",
+          "🔴"
+        ],
+        [
+          "🟢",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "050b7c3ff86b695b983facc2c129a6ae2e68975837b4ce32eefe0cff5c4bf0d0",
+    "layoutSignature": "f717132a676b4d58",
+    "configSignature": "f13ce2a775abfb81",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 28,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 28",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🟣",
+          "🟣"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "⭐",
+          "⭐"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "31602e3e57ae2c4cb65f9e138084edcbec53229b75a0bcc43b7579344a45af3c",
+    "layoutSignature": "81a554c83e009735",
+    "configSignature": "71373570188ee715",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 29,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Llaves de colores · 29",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "🟢",
+          "🟢"
+        ],
+        [
+          "🔵",
+          "🔵"
+        ],
+        [
+          "🔴",
+          "🔴"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟢",
+        "icon": "🔑",
+        "text": "🔑🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(104, 183, 128);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔵",
+        "icon": "🔑",
+        "text": "🔑🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(77, 149, 220);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔴",
+        "icon": "🔑",
+        "text": "🔑🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 98, 117);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "e52be97f351543f915ef6b21de702fcea1f3bf79640f342c7f9306fd92f2c896",
+    "layoutSignature": "d6ae706a405d3092",
+    "configSignature": "36921a196d6e5339",
+    "errors": []
+  },
+  {
+    "id": "G099",
+    "level": 30,
+    "name": "Puertas y llaves",
+    "mode": "match",
+    "config": {
+      "title": "Puertas de formas · 30",
+      "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+      "items": [
+        "🔑"
+      ],
+      "pairs": [
+        [
+          "💛",
+          "💛"
+        ],
+        [
+          "🟣",
+          "🟣"
+        ],
+        [
+          "🔺",
+          "🔺"
+        ],
+        [
+          "⭐",
+          "⭐"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪💛",
+        "disabled": false,
+        "transform": "",
+        "style": "border-color: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 💛",
+        "icon": "🔑",
+        "text": "🔑💛",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(243, 203, 85);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🟣",
+        "icon": "🔑",
+        "text": "🔑🟣",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(161, 123, 210);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🔺",
+        "icon": "🔑",
+        "text": "🔑🔺",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(216, 104, 118);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⭐",
+        "icon": "🔑",
+        "text": "🔑⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(232, 182, 76);",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige una llave y abre la puerta del mismo color o forma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "1565ecbe4b122532e422f7f0e437d03a5ff059cbbf6390f902d3ac87131c5468",
+    "layoutSignature": "433a274ec2146be9",
+    "configSignature": "8ba25a34b275609f",
+    "errors": []
+  }
+]

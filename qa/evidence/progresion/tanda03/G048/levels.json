@@ -1,0 +1,3295 @@
+[
+  {
+    "id": "G048",
+    "level": 1,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🌸",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "61363763081bf3197e37127aec4e76ccdd7ede9b8d41e4e14ea1a51a6a82fc32",
+    "layoutSignature": "65d29fdb40e11131",
+    "configSignature": "077d18883c746484",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 2,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "8c9c95d6a4f0298cf7f98845ccaf1f9bd676204c33fff794a152f3e5d35df4cb",
+    "layoutSignature": "a62de473319d9146",
+    "configSignature": "211db07a908dd59a",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 3,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 3",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "f3fd714234c620aebbf3b6be7aa559618d2bb7c981e8800a1e5b4b6d07b1a48e",
+    "layoutSignature": "3750860921695002",
+    "configSignature": "4f9bdc1df10d5efd",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 4,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 4",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐶",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "75ff92c882497a267f9e82db1cdcb8f653c5692fbd45b124371dc0fd0088a91a",
+    "layoutSignature": "4cdb1272d1b0de98",
+    "configSignature": "b37f40b582d33713",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 5,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 5",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🌸",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "f41b3e3e4783126c6187abd168e26e853971283aae5bf2d37439f61ebb192b4a",
+    "layoutSignature": "65d29fdb40e11131",
+    "configSignature": "8e5e16f9e8ff5930",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 6,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 6",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "19d035b65e479c4793a1c6f5701579e8f6ffbd382f6433d94f3ea6226a07f695",
+    "layoutSignature": "897a54ea4c6493cd",
+    "configSignature": "4b1ace3fe88a5afd",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 7,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 7",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "265fd237777088d0fe084705638e5197f51ee765e4e8bb5690498aaca9c05a2d",
+    "layoutSignature": "3750860921695002",
+    "configSignature": "fcadb0a9c81be69a",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 8,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 8",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "a771d487c06755090e678783f00e5e3da3e79e29a1a68367c298c2fb634e5ea0",
+    "layoutSignature": "a62de473319d9146",
+    "configSignature": "91bb04e5c96e4912",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 9,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 9",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "⭐",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "c05889ac9e7151fa58fe07c40a34a2f871227257351250533cffab09559fc3df",
+    "layoutSignature": "d938a27e064f8ec4",
+    "configSignature": "f4cccf51877a3298",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 10,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 10",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "bd350b90bee538996c441a04563cdff6667fea3c6f2ff870d31f5fea118cb782",
+    "layoutSignature": "897a54ea4c6493cd",
+    "configSignature": "8e1d08c10ad8baae",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 11,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 11",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "⭐",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "1be34d1a6fefaf0e37c32a8443b3234f1ed5d26662ed275e2e2d56099e31b49f",
+    "layoutSignature": "d938a27e064f8ec4",
+    "configSignature": "5a12ec6d11b69c1f",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 12,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 12",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        0,
+        3,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐶",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "8c9be183fad3f324f5aba1a0fdee2a7bdbfd68b0858ec2af1b015dca33511505",
+    "layoutSignature": "4cdb1272d1b0de98",
+    "configSignature": "c4d7a42e739321cd",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 13,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 13",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "⭐",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "eda4299abd574b4eba97c3c498ff6673a8eb382556deb446f0cd30065e2f902a",
+    "layoutSignature": "d938a27e064f8ec4",
+    "configSignature": "ffc3a75e6a732c0a",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 14,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 14",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        0,
+        3,
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐶",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "febc1bd46286869bd72afaacb819fd445a38e762ea4c23cd6da227a2a896136b",
+    "layoutSignature": "4cdb1272d1b0de98",
+    "configSignature": "d0b8966c528a8b42",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 15,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 15",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🌸",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "118715a2e55ccde69206f64b491503764fb7c39f719cc4bd6975a10b14c6cad8",
+    "layoutSignature": "65d29fdb40e11131",
+    "configSignature": "8db75401bc53763a",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 16,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 16",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        1,
+        0,
+        3,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "b5f940b3b15d424f1f79e21178ffa3b0a827b167be17712c66cced03e759cdd0",
+    "layoutSignature": "897a54ea4c6493cd",
+    "configSignature": "513e1ff0ffd9469e",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 17,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 17",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "0e1b84a7cc23db681f1f1865b9addba5025b7a48f6ae59db9948ff93ab51f951",
+    "layoutSignature": "3750860921695002",
+    "configSignature": "4553b972547ef6eb",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 18,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 18",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐶",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "90a3b8213d1dc21cd2a5b678245d66826435115a2d2f21f2927afa33651c12f8",
+    "layoutSignature": "4cdb1272d1b0de98",
+    "configSignature": "fb30b24a0b58654d",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 19,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 19",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🌸",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "d08fc97d88fb070124f2ae87f67257a30befe24faa52155485d23e1bb97353fc",
+    "layoutSignature": "65d29fdb40e11131",
+    "configSignature": "1f493bc8326c9f3f",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 20,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 20",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "d8ca4cede27a763d70f326153629fd847b3e4fd73247d29afb1f928a057ecb23",
+    "layoutSignature": "897a54ea4c6493cd",
+    "configSignature": "e876ffbcc9006493",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 21,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 21",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "9821c38cb88b3ab73700d850c6200c559dc46e46f9d90b2f191d32fe152b9b69",
+    "layoutSignature": "3750860921695002",
+    "configSignature": "a929f95f9a8d4387",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 22,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 22",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        3,
+        2,
+        1,
+        0,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "3d3120ae28f87033fd277148b55c1e281a130d1a1eb8ebb852a2f3ba0033207f",
+    "layoutSignature": "a62de473319d9146",
+    "configSignature": "d16e981b922c4483",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 23,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 23",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "⭐",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "f3466d7fccb42ffac778e1a442b95015e85723db0328c2f01f58a662f0523a03",
+    "layoutSignature": "d938a27e064f8ec4",
+    "configSignature": "81c4509b0e2b132e",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 24,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 24",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        1,
+        2,
+        3,
+        0,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "d666608ce1121255ded7467ab914cb99965885a69a963ad0933ad4c2a2bb54c9",
+    "layoutSignature": "897a54ea4c6493cd",
+    "configSignature": "be239af09e12a6d6",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 25,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 25",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "ac5fc9f36a958c495187f0ae0b30d17a31851c4f6004b7e17ecd03b1d83ef9f7",
+    "layoutSignature": "3750860921695002",
+    "configSignature": "f11e6ab5b402c2b3",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 26,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 26",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        3,
+        0,
+        2,
+        1,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "d09644aeb05be2967ebb63a2ca3c2699fd373283a2ded6397ba4e5ee7d0900f3",
+    "layoutSignature": "a62de473319d9146",
+    "configSignature": "c26a928b3b76d8c8",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 27,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 27",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "⭐",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "4a89712b0685cd8f2b4c337d1b912a18f914cff3a7ec470a2f99ac85b45dec57",
+    "layoutSignature": "d938a27e064f8ec4",
+    "configSignature": "f2a52bd61c75f080",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 28,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 28",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        0,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐶",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "ee1d5cd89193763ebf5d3c01a0d76c54932cbc484f03ef01864744c9a3c932d2",
+    "layoutSignature": "4cdb1272d1b0de98",
+    "configSignature": "756535354d4d6d84",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 29,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Piso de colores · 29",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🌸",
+        "🐱",
+        "⭐"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌸",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "103.5"
+      },
+      {
+        "text": "⭐",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🌸",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "b52d0e4afcf9107b9b69123a6a145d6e56ee2ccbb009b18195c603882a76999e",
+    "layoutSignature": "65d29fdb40e11131",
+    "configSignature": "de0c5cdee580e5dc",
+    "errors": []
+  },
+  {
+    "id": "G048",
+    "level": 30,
+    "name": "Ascensor del edificio",
+    "mode": "elevator",
+    "config": {
+      "title": "Visita a los amigos · 30",
+      "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+      "items": [
+        "🐶",
+        "🐦",
+        "🐇",
+        "🐱"
+      ],
+      "targets": [
+        1,
+        0,
+        3,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Visitar piso",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "218",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "218",
+        "y": "129.33333333333334"
+      },
+      {
+        "text": "🐇",
+        "x": "218",
+        "y": "77.66666666666667"
+      },
+      {
+        "text": "🐱",
+        "x": "218",
+        "y": "26"
+      },
+      {
+        "text": "🐑",
+        "x": "101",
+        "y": "181"
+      },
+      {
+        "text": "🐦",
+        "x": "20",
+        "y": "20"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "2616b2240a74983929e4b974bf9861e4aab549feccbfa2c63bf72d7eb573f3ab",
+    "layoutSignature": "897a54ea4c6493cd",
+    "configSignature": "7f0cae810687ce33",
+    "errors": []
+  }
+]

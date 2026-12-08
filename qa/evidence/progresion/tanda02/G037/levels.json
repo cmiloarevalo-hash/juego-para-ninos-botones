@@ -1,0 +1,3926 @@
+[
+  {
+    "id": "G037",
+    "level": 1,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "70f66dbc5ac8711e85d2fe887db883756c32b2e1ced75c521bb6a8b83c6ab780",
+    "layoutSignature": "a770bdc56a4b60d5",
+    "configSignature": "a99949b29d049e10",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 2,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ]
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "e36acd0491bf665fd77a264077c8a6751c5c53756e000841252d53854a8c7685",
+    "layoutSignature": "034c66aa7ccf9fa3",
+    "configSignature": "e70feecc56c00f9e",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 3,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 3",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "50ec77637bb182f285d8887eea6a1ff034350e5ba06aa9b7b175e7bb5510ac3b",
+    "layoutSignature": "f819c514e53ef5fc",
+    "configSignature": "4d01df591677dff3",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 4,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 4",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "ac4333bcbd6c2ee72680e3082f0688c248b940539ee3321a94ef4698e628d95a",
+    "layoutSignature": "919e21bce71d9cb5",
+    "configSignature": "c72d51afee8f301a",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 5,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 5",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "fea0b4a67961aeebfcce3a33fa65a672a52ac9c81c82c69c7fd5034774446997",
+    "layoutSignature": "1d6786489b0f0ece",
+    "configSignature": "29505fa58ba6c512",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 6,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 6",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "01eb5d9292093559e82a686f1f19a440ab7ae480687b72867d8a4c12e8ed4c68",
+    "layoutSignature": "d8700bb8045913d1",
+    "configSignature": "a8d1967fffc51593",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 7,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 7",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "462eb41bebd28dd1dd8e892cf66e6a7a152ded7aa84b098baf1d01668ff83f70",
+    "layoutSignature": "995754300f28440d",
+    "configSignature": "fbf2aaa2abcebb27",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 8,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 8",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "d455c69c2c2e9b4fe2901c5dbb23891a7565e14da6957a8194434deaef021d80",
+    "layoutSignature": "b65694acbf18f3ef",
+    "configSignature": "61b435649250b630",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 9,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 9",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "1f7b52fdb8f794cadfd1ac3058e22a3932dfa9aa21285a8797a9471b7732448a",
+    "layoutSignature": "a770bdc56a4b60d5",
+    "configSignature": "a99949b29d049e10",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 10,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 10",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "56ca11c122751f37a3fc21d18a66e0c4860b1640ca7ac6d6cddaa377964c42ac",
+    "layoutSignature": "f1f4f21175d2cd41",
+    "configSignature": "2c0a04090afd0995",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 11,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 11",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "cee39ed1635bf85f3e8ac959f414a706d230401897353c49b7b8632e2ee44f65",
+    "layoutSignature": "995754300f28440d",
+    "configSignature": "fbf2aaa2abcebb27",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 12,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 12",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "873dea924b8389d9ddd5c589684e94a488cb2c2c094d9772fba3a4ebf9127e2b",
+    "layoutSignature": "c8a89555c9c3af04",
+    "configSignature": "75b4191a8a73e0d2",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 13,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 13",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "afe6a08ff35a4abcf1192bc09810d7039d2155f62a103fc27e2718e931b0781b",
+    "layoutSignature": "f86f68faedff15ae",
+    "configSignature": "0a6558a0ca59f2ba",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 14,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 14",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "fa99a8110f76086f49a30de8e20af7aa392d930133bb54982868a92ee046e6c4",
+    "layoutSignature": "63f2e728af4e352a",
+    "configSignature": "2ac839cebb79c2b7",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 15,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 15",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "c7ed295c031360db1cd1022ad826376b245303cf9be706c8aac75c9f9dfbb527",
+    "layoutSignature": "f86f68faedff15ae",
+    "configSignature": "0a6558a0ca59f2ba",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 16,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 16",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "3783ff480bd5d4716b4f486169a357a6d71f18571c336c762886b27676a8ed8a",
+    "layoutSignature": "62006b314a5e3951",
+    "configSignature": "8ee4c4e6b4ed5e8b",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 17,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 17",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "082035e8581ebff8b04c1212e298ac57ef87d431443a029c4ade37030d8e2381",
+    "layoutSignature": "f819c514e53ef5fc",
+    "configSignature": "4d01df591677dff3",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 18,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 18",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "7c78bcb37d1ff5153492a179e79f58a47dd3121f15ca9352972b7deab6661018",
+    "layoutSignature": "919e21bce71d9cb5",
+    "configSignature": "c72d51afee8f301a",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 19,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 19",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "4156d4b9bbd67a6620313f929dfc5d4fed771be1390e3766ea2f93e6ccdb40ad",
+    "layoutSignature": "1d6786489b0f0ece",
+    "configSignature": "29505fa58ba6c512",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 20,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 20",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "553ebacdbf700885bd8dda8f933e39489fee87868ab336ec2d22b1a7b60920a2",
+    "layoutSignature": "d8700bb8045913d1",
+    "configSignature": "a8d1967fffc51593",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 21,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 21",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "a7208e0a73289312c425466eeda05c78cc9d44d53d624cc3e9be73878d6cbace",
+    "layoutSignature": "995754300f28440d",
+    "configSignature": "fbf2aaa2abcebb27",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 22,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 22",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "d754045c3c9b3ab59e14717e4306814399ba686f020e9061fd2a7312c2cc9744",
+    "layoutSignature": "26371339ec858e35",
+    "configSignature": "5911fb2f66814bd8",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 23,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 23",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "c6edb320ad4d2eceefbca547dc2b1431adc943a2b27912b63c450d9db0a24564",
+    "layoutSignature": "a770bdc56a4b60d5",
+    "configSignature": "a99949b29d049e10",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 24,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 24",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "29b9b2e3c15c147427ed7f187ccd955f8a5c7fdf048ed39465f4722b267b160e",
+    "layoutSignature": "f1f4f21175d2cd41",
+    "configSignature": "2c0a04090afd0995",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 25,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 25",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "fc80b4f8205468be4f622ebc8de22d164c64b45ebeffdc45a5b10c959cb42837",
+    "layoutSignature": "995754300f28440d",
+    "configSignature": "fbf2aaa2abcebb27",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 26,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 26",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "5f8dbf470bcb4c1a31c160cb98fa146411dc6fb3be722d179fba468033b9d61a",
+    "layoutSignature": "48e6cd92436bb713",
+    "configSignature": "dd4e819d5974dbaa",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 27,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 27",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "3b0ab444e247c1509d6951703cd9c93433447b371940ff1d34ad0e3875fb2ab5",
+    "layoutSignature": "f86f68faedff15ae",
+    "configSignature": "0a6558a0ca59f2ba",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 28,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 28",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "698b534f13d17b04d66bb7519a2654bf3f1fe16b307115bac94e731317c1cf59",
+    "layoutSignature": "63f2e728af4e352a",
+    "configSignature": "2ac839cebb79c2b7",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 29,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Una mesa · 29",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️",
+        "🥄",
+        "🥛"
+      ],
+      "pairs": [
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ],
+        [
+          "🍽️",
+          "🍽️"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "f0de7a2c2687c68f375fb42ae9528063428871e54805b4c83d14a2a657d21150",
+    "layoutSignature": "6557addb0f732ed1",
+    "configSignature": "274cb1005115444c",
+    "errors": []
+  },
+  {
+    "id": "G037",
+    "level": 30,
+    "name": "Mesa para amigos",
+    "mode": "place",
+    "config": {
+      "title": "Mesa de picnic · 30",
+      "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+      "items": [
+        "🍽️"
+      ],
+      "pairs": [
+        [
+          "🍽️",
+          "🍽️"
+        ],
+        [
+          "🍎",
+          "🍎"
+        ],
+        [
+          "🥄",
+          "🥄"
+        ],
+        [
+          "🥛",
+          "🥛"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍽️",
+        "icon": "🍽️",
+        "text": "🍽️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥄",
+        "icon": "🥄",
+        "text": "🥄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥛",
+        "icon": "🥛",
+        "text": "🥛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca el plato, el vaso y los cubiertos sobre la mesa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "57da00a0783b5f58d47bfe5aa974a60d5fad061a67ca851107ce7dac46e7d5e2",
+    "layoutSignature": "62006b314a5e3951",
+    "configSignature": "8ee4c4e6b4ed5e8b",
+    "errors": []
+  }
+]

@@ -1,0 +1,2891 @@
+[
+  {
+    "id": "G071",
+    "level": 1,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        0,
+        1,
+        2
+      ],
+      "situations": [
+        "🎁",
+        "💔",
+        "🎈"
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎁",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "814675a68308d623ed19f3976deffe190ad490b75d859786c35cf3f7231ca37e",
+    "layoutSignature": "a74b23bbb8f2a89f",
+    "configSignature": "4dbe5406ad08261e",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 2,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "situations": [
+        "🌙",
+        "🎉",
+        "🧸",
+        "❤️"
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌙",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "f232317fc7a7ac57b590682b85a96624eefa744ac42ceb9b846fd3d4b3beb030",
+    "layoutSignature": "56f9127ce1413322",
+    "configSignature": "9d79a2c490142de2",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 3,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 3",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        1,
+        2,
+        0
+      ],
+      "situations": [
+        "💔",
+        "🎈",
+        "🎁"
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💔",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "5c1231bd35ebfce975f3d318fb2e7aed1752feb3a21d32df3e055b65276b4e2b",
+    "layoutSignature": "31e9a9d0057430bb",
+    "configSignature": "8119ae28d567d93a",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 4,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 4",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "situations": [
+        "🧸",
+        "❤️",
+        "🎉",
+        "🌙"
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🧸",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "3b6226a04a50193c05d96d3315154982b98c77ec376090243c02b42d47a7bb13",
+    "layoutSignature": "6d4c73fc48a6215c",
+    "configSignature": "b2c6184855fbb61e",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 5,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 5",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        2,
+        1,
+        0
+      ],
+      "situations": [
+        "🎈",
+        "💔",
+        "🎁"
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎈",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "1655ec72b0ae62576f53758f24a9b106fbecfdbf2215f9487a87ce626910a38c",
+    "layoutSignature": "df7a82e14da81d2b",
+    "configSignature": "5bf6289546e02d83",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 6,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 6",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "situations": [
+        "🧸",
+        "❤️",
+        "🌙",
+        "🎉"
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🧸",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "1ff1f010caaa02224d29db8726893fda668b7be889a9881f6e48c08e7548c870",
+    "layoutSignature": "6d4c73fc48a6215c",
+    "configSignature": "69f5f5b229137907",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 7,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 7",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        2,
+        0,
+        1
+      ],
+      "situations": [
+        "🎈",
+        "🎁",
+        "💔"
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎈",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "5541834ec85a4d1deafb3742f09a48420e52a467334d3ca6ef5f186c1fc6371b",
+    "layoutSignature": "df7a82e14da81d2b",
+    "configSignature": "169f518caa944174",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 8,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 8",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "situations": [
+        "🧸",
+        "🌙",
+        "❤️",
+        "🎉"
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🧸",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "328ca7caac3d37fbb4abd12289775b1b1556fd55137200fbf1b4c0c4a675bcb9",
+    "layoutSignature": "6d4c73fc48a6215c",
+    "configSignature": "59a9281ebf3eb2f0",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 9,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 9",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        0,
+        2,
+        1
+      ],
+      "situations": [
+        "🎁",
+        "🎈",
+        "💔"
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎁",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "9b0982eb6d38b033630c300e66060c11bb572733f8c44dfdf3bc224ffdfc46d1",
+    "layoutSignature": "a74b23bbb8f2a89f",
+    "configSignature": "542da3b768f281b9",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 10,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 10",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "situations": [
+        "🎉",
+        "❤️",
+        "🌙",
+        "🧸"
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎉",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "30bfb7d0d7021fe2ebdd16df3fbc04312caf3cfea43079efe877ad0cb81d6187",
+    "layoutSignature": "1a75529df67633ba",
+    "configSignature": "831eead940256c47",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 11,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 11",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        1,
+        0,
+        2
+      ],
+      "situations": [
+        "💔",
+        "🎁",
+        "🎈"
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💔",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "7e1c584e65714a4ac987b9b71e96c45ec8f816206934aff093004d2d6dec8a1f",
+    "layoutSignature": "31e9a9d0057430bb",
+    "configSignature": "b5a33ecf13c51e24",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 12,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 12",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "situations": [
+        "🌙",
+        "🎉",
+        "🧸",
+        "❤️"
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌙",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "7b2bf4944a05471911b9475dbb88f051d232dd2033082d8db68b98539c7f2dda",
+    "layoutSignature": "56f9127ce1413322",
+    "configSignature": "9d79a2c490142de2",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 13,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 13",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        1,
+        0,
+        2
+      ],
+      "situations": [
+        "💔",
+        "🎁",
+        "🎈"
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💔",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "d76def024c979155dcbfbaad75df5f7e8e6aedeff319a7d475e51e471c4aac89",
+    "layoutSignature": "31e9a9d0057430bb",
+    "configSignature": "b5a33ecf13c51e24",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 14,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 14",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "situations": [
+        "🎉",
+        "🧸",
+        "🌙",
+        "❤️"
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎉",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "13359d31cdde9a1339ecc75fb6405d314e35e46f2d0c1e5e778aba9379f54baa",
+    "layoutSignature": "1a75529df67633ba",
+    "configSignature": "5418e7aea3afdb18",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 15,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 15",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        0,
+        1,
+        2
+      ],
+      "situations": [
+        "🎁",
+        "💔",
+        "🎈"
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎁",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "f51b57637e06c7142c86f9601a5821faf99d5bd59fa1f36a1298cd9000e84b8a",
+    "layoutSignature": "a74b23bbb8f2a89f",
+    "configSignature": "4dbe5406ad08261e",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 16,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 16",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "situations": [
+        "❤️",
+        "🎉",
+        "🧸",
+        "🌙"
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "❤️",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "4f5c1c7cab7344db65c8cc10c62d3091edc433184aa96fa8ecefa99b7ad8743a",
+    "layoutSignature": "2b613677850ad988",
+    "configSignature": "831b4dd69c6f9b6b",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 17,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 17",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        1,
+        2,
+        0
+      ],
+      "situations": [
+        "💔",
+        "🎈",
+        "🎁"
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💔",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "b18c5b21bb45a69040147d2be5146a69d740668cfaf27d14056088e2e4fa2788",
+    "layoutSignature": "31e9a9d0057430bb",
+    "configSignature": "8119ae28d567d93a",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 18,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 18",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "situations": [
+        "🧸",
+        "❤️",
+        "🎉",
+        "🌙"
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🧸",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "fe4df733c6fff79d07ef1ad25aca1886ee6e0a4e461ecc9e95ecc0b3df76431f",
+    "layoutSignature": "6d4c73fc48a6215c",
+    "configSignature": "b2c6184855fbb61e",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 19,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 19",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        2,
+        1,
+        0
+      ],
+      "situations": [
+        "🎈",
+        "💔",
+        "🎁"
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎈",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "212636069b97b8a1efb36b79e961d8c4ffeaae6d8e2af4dfd75b7eade713ef59",
+    "layoutSignature": "df7a82e14da81d2b",
+    "configSignature": "5bf6289546e02d83",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 20,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 20",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "situations": [
+        "❤️",
+        "🌙",
+        "🧸",
+        "🎉"
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "❤️",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "341ea08142cecc64dd07d8c404d24b5cbe877e82cfbd3d03d480643f4f865ac2",
+    "layoutSignature": "2b613677850ad988",
+    "configSignature": "1168c826ab15cd12",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 21,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 21",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        2,
+        0,
+        1
+      ],
+      "situations": [
+        "🎈",
+        "🎁",
+        "💔"
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎈",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "90b15a11a3aa2b4d4112d4458331bcacda124c376feb4c849ba0dcd23af2e3b3",
+    "layoutSignature": "df7a82e14da81d2b",
+    "configSignature": "169f518caa944174",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 22,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 22",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "situations": [
+        "🌙",
+        "🧸",
+        "❤️",
+        "🎉"
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌙",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "194a9067f3bb640beb01827344e251a4d0db70ffc5a461a053eaba9d85eac95d",
+    "layoutSignature": "56f9127ce1413322",
+    "configSignature": "88db62e3fed5fad9",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 23,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 23",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        0,
+        2,
+        1
+      ],
+      "situations": [
+        "🎁",
+        "🎈",
+        "💔"
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎁",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "831e898c04e6b9adf19af8a4c3bd03531b890411842eafc877c34c176c3f10c6",
+    "layoutSignature": "a74b23bbb8f2a89f",
+    "configSignature": "542da3b768f281b9",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 24,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 24",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "situations": [
+        "🎉",
+        "❤️",
+        "🌙",
+        "🧸"
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎉",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "379d073d0e9ece49026e3655e056556b88869686b3e83e9ce9fafbde7d8ef1eb",
+    "layoutSignature": "1a75529df67633ba",
+    "configSignature": "831eead940256c47",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 25,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 25",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        2,
+        0,
+        1
+      ],
+      "situations": [
+        "🎈",
+        "🎁",
+        "💔"
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎈",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "8f60044cc95b70f09862782cdaa7b7ea2bf0cf52357b56e8c0f56e80fd4982ee",
+    "layoutSignature": "df7a82e14da81d2b",
+    "configSignature": "169f518caa944174",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 26,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 26",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "situations": [
+        "🌙",
+        "🎉",
+        "❤️",
+        "🧸"
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌙",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "7e51884c219b3b36bc53a3ed770db2f2a737eb55171e8d3bc763a00ae5860955",
+    "layoutSignature": "56f9127ce1413322",
+    "configSignature": "f98e42fd43df5cee",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 27,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 27",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        0,
+        1,
+        2
+      ],
+      "situations": [
+        "🎁",
+        "💔",
+        "🎈"
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎁",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "10084379bcb675e009a8de5c53e6c534a17f39243496347d4473a4b7a9fafe56",
+    "layoutSignature": "a74b23bbb8f2a89f",
+    "configSignature": "4dbe5406ad08261e",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 28,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 28",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "situations": [
+        "🎉",
+        "🧸",
+        "🌙",
+        "❤️"
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎉",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "c94c9a7b129156bb600a4bef42ead793cbf2514a87c6c66ee9a0c1d4d28825f1",
+    "layoutSignature": "1a75529df67633ba",
+    "configSignature": "5418e7aea3afdb18",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 29,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Caritas conocidas · 29",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😢",
+        "😮"
+      ],
+      "targets": [
+        0,
+        1,
+        2
+      ],
+      "situations": [
+        "🎁",
+        "💔",
+        "🎈"
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎁",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "f04ad72c732a6fef90dad2691da11dcfcd4bfe126affe0065636a7a14e53c926",
+    "layoutSignature": "a74b23bbb8f2a89f",
+    "configSignature": "4dbe5406ad08261e",
+    "errors": []
+  },
+  {
+    "id": "G071",
+    "level": 30,
+    "name": "Las emociones",
+    "mode": "emotion",
+    "config": {
+      "title": "Cómo te sientes · 30",
+      "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+      "items": [
+        "😊",
+        "😌",
+        "😮",
+        "😢"
+      ],
+      "targets": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "situations": [
+        "❤️",
+        "🎉",
+        "🧸",
+        "🌙"
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😊",
+        "text": "😊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😌",
+        "text": "😌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😮",
+        "text": "😮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "¿Cómo se siente?",
+        "icon": "😢",
+        "text": "😢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "❤️",
+        "x": "75",
+        "y": "104"
+      },
+      {
+        "text": "🐑",
+        "x": "214",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Mira qué pasó. Elige cómo crees que se siente tu amigo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "140514ed29f58d295d2ce28bec1a0a5090128c8b28ebb62e8b7dfbf0a862732f",
+    "layoutSignature": "2b613677850ad988",
+    "configSignature": "831b4dd69c6f9b6b",
+    "errors": []
+  }
+]

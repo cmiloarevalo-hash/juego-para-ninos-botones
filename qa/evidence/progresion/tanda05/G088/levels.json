@@ -1,0 +1,2248 @@
+[
+  {
+    "id": "G088",
+    "level": 1,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río",
+      "prompt": "Toca las piedras que brillan para cruzar sin prisa.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca las piedras que brillan para cruzar sin prisa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "ea4a6a2a373a02decfd83804319c2d0d0398e96efed16f617349ee68b189b74a",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "8369f335958e4289",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 2,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras",
+      "prompt": "Sigue las piedras iluminadas hasta la otra orilla.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras iluminadas hasta la otra orilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "56bc21885fff70c2dc7a6b1beb6606fde7f82cb49a5fd7af50b6ae5947952c86",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "86b91d6a0af4b917",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 3,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 3",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "a2708e277f3c14283cc1df340dd5c7061deed405d51175db6d208aa6c2114a3e",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "8369f335958e4289",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 4,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 4",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "213d05009e3a77f0728600c544e41f25a0574c23513ccf63dafa0aae092abd26",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "aaab32e8cd6b23b7",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 5,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 5",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "57f623d2e4091d236a881cfe78e61da8bd410033491a3a404185529d2bcf5550",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "46850f50a83667ef",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 6,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 6",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "bffab3c624d00a0395b6c0cf5ecaa9f3dc431c0b74f322da5d0c9c01eb043947",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "071d5cc360e41f4c",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 7,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 7",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "85ed4d3221d5ba72b83fe1521f8f67b22ccf04b71be836248f16a4e95397ead5",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "071d5cc360e41f4c",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 8,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 8",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "f2c275b513510d59a881d555fc22fd9bac16aa38f2ae1cdd6ce738714c446014",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "20a9292f0f3eb311",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 9,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 9",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "bac999c389d003288dcb32cc6d0458f0d10b085a8d6eaaf8478e7f4d8813684d",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "20a9292f0f3eb311",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 10,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 10",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "ee41b57961239e3fbd516474147765e2754f073b8c24378a2e9c83a2bb271b61",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "daee678a1ecf028e",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 11,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 11",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "1095496f859ccaa8f371a6738ef553f65693a7f4a4ac84f6dc68311c6c83083a",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "1d8f4b1b725b1e1d",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 12,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 12",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "060e14ec2cc36f17dc46da0612c1b64a09e0ca30a9a71727fa529dd2edd2100d",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "545e5d5aaab13fa3",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 13,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 13",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "8fc8b516322fe449ccc07e51d208a18a58108229817d158284bd586e56584d1c",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "0363ebf9a1604bb5",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 14,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 14",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "4d8f01e729abab3c187f924dbbf326e8a54f9e3f21e29bd10327b485595bc1f2",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "9d80a0b1d827d180",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 15,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 15",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "0d20e98cd1f3938726a0fe79556d835ca8e520ff54173b194cc971a30d90ff7c",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "8265b9cfdec83207",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 16,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 16",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "e3cf9a28402d0b500d223c744bfc8d15fcee0b041a72b01d17a15eee8925d627",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "6fb696be4d72db30",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 17,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 17",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "d8396ec99db5ceafff2739f1ad33d5ae8d7132e65560a066ea52092faa5e4283",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "4453eeb6b92d0575",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 18,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 18",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "13195e109259c8f79d214f3cbea7c96f6555f477de917c6b83d75c0bb55df332",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "e3baad7d3b07ac8e",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 19,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 19",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "30cb2a0b07cbc656731873975be5a92a88c226e38495ce7d5643f99470c7707f",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "438728719393a5d6",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 20,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 20",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "104272bd0236e47a4ad077a5393ccc977bf274f17513f93f75c75c3b5d0684ba",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "312d4b30b7ca1569",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 21,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 21",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "da19e7306c27b8d6a759991436b66e167038fef084d0de940697a8f690ece04a",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "bac3e6d94b895a86",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 22,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 22",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "3b935fe5fc937db2a3d79f9539ac4fd5580305c5ebb3bc5e916349b3e3af84bd",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "4b65f407d0f48788",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 23,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 23",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "7d6a61cc5b08ffdc887640b21502aed38bbb96fd5bd1ee84e2506ed3f45879d9",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "5716c7fed7174596",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 24,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 24",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "0bf6652e918ff0725b2e1cd3a4983826eb49c23f7389942ff6bc7db6f287d856",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "2cf1d710abb966a8",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 25,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 25",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "2c4e6696aec0fca6c85433a342a378513d80188b813b4ae7f58053ad6077785a",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "2cf1d710abb966a8",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 26,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 26",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "098cd553728bb563ba8ce408ffc6bb476512f8392e552c9f1a2146a742ec55fb",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "eb281544eaaebb95",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 27,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 27",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        1,
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "8a4eccae6abe6701837cf71de5cef332b3b00c1eb29d40e43f0551846742b4b8",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "cec40fdcd044750d",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 28,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 28",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "727deae6eec7ba68d919986cbef4d3190f4311e2d6166002b82f13e65cb7e06c",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "253dbda8031eebe1",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 29,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Cruza el río · 29",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        2,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "2e7836a94d25b1d90cf6f8cf1f49c4567b01aec189b26710ef259655112b24ca",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "90fe20285f5bf71f",
+    "errors": []
+  },
+  {
+    "id": "G088",
+    "level": 30,
+    "name": "Río de piedras",
+    "mode": "step",
+    "config": {
+      "title": "Puente de piedras · 30",
+      "prompt": "Sigue las piedras que brillan.",
+      "items": [
+        "🪨",
+        "🪨",
+        "🪨"
+      ],
+      "path": [
+        2,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 1",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 2",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Piedra 3",
+        "icon": "🪨",
+        "text": "🪨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Sigue las piedras que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "536226fe9908c665e8b1cb250a205e0c0179bf3b447b252a21d7f3e56b214200",
+    "layoutSignature": "1034ff61baa422e1",
+    "configSignature": "2e6ffe161927a134",
+    "errors": []
+  }
+]

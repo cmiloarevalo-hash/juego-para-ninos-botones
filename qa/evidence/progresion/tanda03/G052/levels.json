@@ -1,0 +1,1436 @@
+[
+  {
+    "id": "G052",
+    "level": 1,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza",
+      "prompt": "Pon frutas a un lado hasta que la balanza quede pareja.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Pon frutas a un lado hasta que la balanza quede pareja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "94aebdf5180fa0a99223a349ab0ccc5c9b7448245d8970d7dedcc1077c7c90ab",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "ea57b618913fe9eb",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 2,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta",
+      "prompt": "Equilibra la balanza con otras frutas.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        2,
+        3,
+        4
+      ],
+      "voiceBase": 2
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Equilibra la balanza con otras frutas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "dac1e5a526cd430148fe7d1998631093bb9a39f90b615a9411ae9b86a2416581",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "e30111a79ca70d77",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 3,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 3",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "5c9010c0aaed98a6625834d1609d10996071287e1fe8798111f1fd12492e6c98",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "ea57b618913fe9eb",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 4,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 4",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "11e7cdcfb30b1480993466e54aefba5bf028f850b9c7438b000fc1ea42e58343",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "eb99ac9bb6318d2d",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 5,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 5",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "6dec38b83bf8cbc02d7fedc7f40f37ae818123e6676c7582e3c26b993c081fe0",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "d1d9ee2f8c3f74cb",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 6,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 6",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "3e22d8c06c1a618336bda14f3e7602667b92ee37ea12541eb461df8d6305b071",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "f7bae19d564153f6",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 7,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 7",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        3,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "5a42a0b7da3a23819f83e7378d76f963ca1b344bee9afc3ec02eb5b70ccce844",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "58180792a462596c",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 8,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 8",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        2,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "b69cb7cb6f6090cb55ac3d740c880faee55f8a2621317d6bd6ce11ffdc2a397d",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "c661ceaa61525e45",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 9,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 9",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        3,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "f3cee800b405348c1bf24923e8dc1058e6bb8700a2c66f84f8587924ead186d5",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "58180792a462596c",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 10,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 10",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        3,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "dcddb6214434d08fc83436fedda897d3ec076dcb8fcb91b5d4ec447c88fd0182",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "8787654d76a70420",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 11,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 11",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "33529ac26d40a2a1b6bf0e00c3d24d8f4761464d6bd0aa8f79baef3e65e9724d",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "42a0cbe3dc8291ba",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 12,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 12",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "e5f94b7e1d6272f460c103486314e1486cf3a69b7d51a7608839a3c3c5fb67c3",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "c4783f9c12beb9b5",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 13,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 13",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        4,
+        1,
+        3,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "6e2db1f070f8a9aa5ee7c2d9286ebf3176ae138f585c58f582cce71fb96de4da",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "dc0000c3b690d120",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 14,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 14",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "6bfcca898bb02edeaf150b36838809f9c3c9f427e8baae08caadf5e8e740363e",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "81b297c982405319",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 15,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 15",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        4,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "973603a55781ff57a1eef694cb75dd46584bf0de5e58270f78bc71a362493f0b",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "d2b3ae099fceb9e8",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 16,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 16",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "1ad8b12785506b92db973bc3244ccf78fb96786a79e078123fb7bdd3fbe5c72f",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "6632b62dd8d9375c",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 17,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 17",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "7ed523d5a55b13038822c44790c41645ea8bb27d74127dfacd3ad8b740626ddb",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "52301df5c93a3647",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 18,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 18",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "bf427d0d7aa887985a16dbd5c8d12619ae808d7860120fcbbd7d17bb18865f8a",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "94f59e066fc20fab",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 19,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 19",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "5f8c59e6a4815274ee1a36543d1ce5955daefb926482a28a1d2f6340e2be7cb5",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "fa06f90a12b952f4",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 20,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 20",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "4b87467d3005f8dc0a245a4e6441bc9b1995b52bc435e8e5c7815f4aac4d9f26",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "9a833ffcea4484dc",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 21,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 21",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        2,
+        5,
+        3,
+        4,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "7d3680b6e0033dfe0b3769464523a01f8914e2cc7b6de82e545833882be0335b",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "767b9929ddaf812c",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 22,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 22",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        2,
+        3,
+        4,
+        5,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "0d253085a6031ee430835d870819da4eb68ece68931c363d9949738a0d132326",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "377cf3a77f818dbc",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 23,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 23",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        5,
+        4,
+        2,
+        3,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "dec440c46c01602fa8fc5d4c39aae27e5939b15fe148ba013665518ebc288865",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "c56d1c205e66a66d",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 24,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 24",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        1,
+        3,
+        5,
+        4,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "e3d1452783766dc0558e89df55bc4b45277152d3602c8d6340dd1c7026be1bd8",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "27de06be033bd85c",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 25,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 25",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        4,
+        5,
+        3,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "921f2882d9afb93671d775bf4c5040c4e992c4515747b791a00ba57a73049962",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "1b0c3ee1cbcff5ac",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 26,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 26",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        1,
+        4,
+        3,
+        5,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "a7a1065b78d0da775fb04fbada99edc043e7861bec0b777cd6073cf3f8fe938e",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "b297e5a6bfcf0607",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 27,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 27",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        2,
+        4,
+        1,
+        5,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "9efbfa8e425c57167dfe28405e7193712c9bcda41e361f267404110ff88561b9",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "0a443718e8243881",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 28,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 28",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        5,
+        1,
+        2,
+        4,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "3b3b60f9207f38861b27c4d65efbd56f5b9dc20a676639188b953ed61f75830b",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "978cc51fb3152912",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 29,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Equilibra la balanza · 29",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍎"
+      ],
+      "weights": [
+        5,
+        4,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍎",
+        "text": "🍎Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "57b65b23ce03d85f08d49b54f155d9e489812c56ef958955bee4f6fa4e4ecea7",
+    "layoutSignature": "546e7498b08c76d7",
+    "configSignature": "e4ca8cc3bbde48d7",
+    "errors": []
+  },
+  {
+    "id": "G052",
+    "level": 30,
+    "name": "Balanza de frutas",
+    "mode": "balance",
+    "config": {
+      "title": "Balanza de la huerta · 30",
+      "prompt": "Añade frutas hasta equilibrar los dos lados.",
+      "items": [
+        "🍐"
+      ],
+      "weights": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Poner fruta",
+        "icon": "🍐",
+        "text": "🍐Poner fruta",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Añade frutas hasta equilibrar los dos lados.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "f68459ac0fad86ae469806489a78d1d8af2fcce5e2c38f7398eff251c5531a6c",
+    "layoutSignature": "8a2f36fc86664a4f",
+    "configSignature": "9256aafb733b0f39",
+    "errors": []
+  }
+]

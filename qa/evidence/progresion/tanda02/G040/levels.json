@@ -1,0 +1,4061 @@
+[
+  {
+    "id": "G040",
+    "level": 1,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros",
+      "prompt": "Lleva los juguetes a la caja y los libros al estante.",
+      "items": [
+        "🧸",
+        "📚",
+        "🚗",
+        "📕"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva los juguetes a la caja y los libros al estante.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "8cf6b764583afcb96f65f3ea5960c48801012c247bf0c61f4f0b00503f163cd8",
+    "layoutSignature": "2361d2c65f4d5730",
+    "configSignature": "a89b72bd68130981",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 2,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego",
+      "prompt": "Guarda ropa, juguetes y libros en sus lugares.",
+      "items": [
+        "👕",
+        "🧸",
+        "📗",
+        "🧦",
+        "🚂",
+        "📘"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda ropa, juguetes y libros en sus lugares.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "bcc26deba39120cd510f6886d8dfb84cbd356f4bab431cb1657ad56abe1e0065",
+    "layoutSignature": "2afddc9bf089fa41",
+    "configSignature": "eaea10f99ea5a366",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 3,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 3",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "📕",
+        "📚",
+        "🧸",
+        "🚗"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "f69c16d24095530d19b71f1f415245ed5bc5d5b1c9a9371afe445807b8291913",
+    "layoutSignature": "30586b87b364bf3c",
+    "configSignature": "a3ed2b374ec925f8",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 4,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 4",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "📘",
+        "📗",
+        "👕",
+        "🧦",
+        "🧸",
+        "🚂"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        2,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "3c9c46020a8835dbb7ec16a2ad78b4497598f41a566bc9f9e747fa91f1e064ee",
+    "layoutSignature": "2121f9ac27014487",
+    "configSignature": "57cdcbc142bbf50e",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 5,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 5",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🚗",
+        "🧸",
+        "📚",
+        "📕"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "a58c27ae1d16d304987a456b372d78d34b302cd1acc1186ced1b76756bbf32d7",
+    "layoutSignature": "314e40d8d0123473",
+    "configSignature": "5cd05820f34f7791",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 6,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 6",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "👕",
+        "📗",
+        "🧦",
+        "🧸",
+        "🚂",
+        "📘"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        0,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "cbb483c4f1402cfdc87705dd38676fd866ac06863a315519779b2719e805b5fb",
+    "layoutSignature": "2f6f17003ad7d095",
+    "configSignature": "2fcb137eede2fe7f",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 7,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 7",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🚗",
+        "📚",
+        "🧸",
+        "📕"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "a2ef776abda04544ef485ee12799083b7f969547f435ffc1f7703640e94c89c0",
+    "layoutSignature": "81e568d8a423bbf0",
+    "configSignature": "9a1fd237593af9e0",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 8,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 8",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🧦",
+        "📘",
+        "🧸",
+        "🚂",
+        "📗",
+        "👕"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "3b223143233f58ce2ce2a5c4852869b2fd1e529aa6d05fad04486ab90fb7083e",
+    "layoutSignature": "b91327b7c155eaea",
+    "configSignature": "5a77805af779d448",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 9,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 9",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "📕",
+        "📚",
+        "🚗",
+        "🧸"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "6bac909736de160d19efd3767175b27c4a9a4b15c21fdab7768f4687a65a0780",
+    "layoutSignature": "2338accb5aac0bd3",
+    "configSignature": "6ec532413bcf67f9",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 10,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 10",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🧦",
+        "📘",
+        "📗",
+        "🚂",
+        "👕",
+        "🧸"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "fa8576a9c28ca64493c8712e8e39dfa050fc0eb927353b5fc8f503d58703404c",
+    "layoutSignature": "725633e4515aaee2",
+    "configSignature": "e986ec2c21518adf",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 11,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 11",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🚗",
+        "🧸",
+        "📕",
+        "📚"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "6b8c9fdf8490a0b1b67dacf3aae8a08119142d4a14214da4cdb67cc8ced45c27",
+    "layoutSignature": "6d51ccc433475cdd",
+    "configSignature": "a2ccf3bef3dabab5",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 12,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 12",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "📘",
+        "🚂",
+        "👕",
+        "📗",
+        "🧦",
+        "🧸"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "9266264ca344447484fb9d97d4f11d78f284de65405b9d1f8635c9332fc4f944",
+    "layoutSignature": "38de84e30554e6c1",
+    "configSignature": "a6faa508a2876a02",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 13,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 13",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🧸",
+        "📕",
+        "🚗",
+        "📚"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "634a5d22843da51fa8ae8031801d6b294677f2f65015a3f724c581cae9e8cbc6",
+    "layoutSignature": "fa330e1d61ac941f",
+    "configSignature": "d46ca12994baf28c",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 14,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 14",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🚂",
+        "📘",
+        "🧸",
+        "🧦",
+        "👕",
+        "📗"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "7b31a9aa065fed7ba03eb04b12ceb8461ad7567779c795e7b78b6344f40a4324",
+    "layoutSignature": "3f955522d4c54338",
+    "configSignature": "d7758cab91e05dd2",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 15,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 15",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "📕",
+        "🧸",
+        "📚",
+        "🚗"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "0e4b49291af7e58267f7a1b1d3888076a7007855bb3d00f5923fffeb7af4ce03",
+    "layoutSignature": "90b63010e1197bbd",
+    "configSignature": "d5445ba9020f4222",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 16,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 16",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🚂",
+        "👕",
+        "📗",
+        "🧸",
+        "📘",
+        "🧦"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "8ed25b10db202c85802fe753c215a65fbdd7a5f4e37453b701fa70eda70bb420",
+    "layoutSignature": "dd92a97e1f2c82b4",
+    "configSignature": "6cfd1270b69fdf39",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 17,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 17",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "📕",
+        "📚",
+        "🧸",
+        "🚗"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "9a48a3249de92b179b03c380eda0c66bb3069d836ce6a20a39dd43d5bdee5dbb",
+    "layoutSignature": "30586b87b364bf3c",
+    "configSignature": "a3ed2b374ec925f8",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 18,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 18",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "👕",
+        "📘",
+        "📗",
+        "🧦",
+        "🧸",
+        "🚂"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        0,
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "281745d3be43708ec21fcba41806de95e39209d77b1ba8908e5b57b61040dc1c",
+    "layoutSignature": "4eba87652a9e7388",
+    "configSignature": "f411c6bdbe7c6460",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 19,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 19",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🧸",
+        "🚗",
+        "📚",
+        "📕"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "48e5b5a97117b689beaadf2d3f7e186d129af5b242f6da8388f0bc5142d8e8e6",
+    "layoutSignature": "da1b6d21a6daaefc",
+    "configSignature": "5be1b1491ff81f68",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 20,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 20",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🧸",
+        "📗",
+        "🧦",
+        "👕",
+        "🚂",
+        "📘"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "2f473d9d9aacb66a9507575f88093703b6a2498d36a6f2d2567df5274e9b8400",
+    "layoutSignature": "4c430187f6610c78",
+    "configSignature": "3983b99f5aa9837b",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 21,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 21",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "📚",
+        "🚗",
+        "🧸",
+        "📕"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "a3057a928a81627f2f4d79a3a119a91a28613b412770430e115ae2bcf7671118",
+    "layoutSignature": "8e9379b811bfd6d0",
+    "configSignature": "b20dabd0dbf0f9f3",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 22,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 22",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "📘",
+        "🧦",
+        "🧸",
+        "🚂",
+        "📗",
+        "👕"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "576b3d2a16355d547df17bebe8af94da9d71100ba82e6d7b737321e083af7a36",
+    "layoutSignature": "7abe7405587e737d",
+    "configSignature": "920ab97dd5fda9db",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 23,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 23",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "📕",
+        "📚",
+        "🚗",
+        "🧸"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "10f0f9afac74840c2f1859c25807d97f1d338af9094ccc84a15f3840d2d6db58",
+    "layoutSignature": "2338accb5aac0bd3",
+    "configSignature": "6ec532413bcf67f9",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 24,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 24",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🧸",
+        "🚂",
+        "📗",
+        "🧦",
+        "📘",
+        "👕"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        1,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "fd7b2d90f8659e4d8a48718bfb4bb0e2d1bd89216383c84c67772c29bc67d6fa",
+    "layoutSignature": "42bef82a3a994341",
+    "configSignature": "cc530d7b882e1f3b",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 25,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 25",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "📚",
+        "🚗",
+        "📕",
+        "🧸"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "761497b38509a57f5572c97372b742b356df33ae71991380d714c48bac5bfe58",
+    "layoutSignature": "e02bfcc82962a88d",
+    "configSignature": "86532fc431bc71ff",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 26,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 26",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🚂",
+        "🧦",
+        "👕",
+        "📘",
+        "📗",
+        "🧸"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        1,
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "c05f4157caaae0c51d717a2e807afa9d6e246644c9d7cd5ebc693ad73bb806c5",
+    "layoutSignature": "bee9bc8c00c8451b",
+    "configSignature": "9d9cebed691b3b9b",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 27,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 27",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🧸",
+        "📕",
+        "🚗",
+        "📚"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "c33a29c65cd6a67856d07493b74e8201173daa239986c2fc3e1ba31f40f77721",
+    "layoutSignature": "fa330e1d61ac941f",
+    "configSignature": "d46ca12994baf28c",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 28,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 28",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🧸",
+        "📘",
+        "🚂",
+        "🧦",
+        "👕",
+        "📗"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "3a0b2ec08dbaed817d4ceea8c4e3fdb8c77b077212d2659533454e8d4ad7a6a5",
+    "layoutSignature": "47de6b7c5fc62a31",
+    "configSignature": "6d3671f7a79d4121",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 29,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "Juguetes y libros · 29",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🚗",
+        "🧸",
+        "📕",
+        "📚"
+      ],
+      "bins": [
+        "🧺",
+        "📚"
+      ],
+      "targets": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📚",
+        "text": "📚📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "📕",
+        "text": "📕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "1636b027fde0ee45c9d0c5464d15a4cbd33fd97f7c8da5f6b0ffd0e473492e68",
+    "layoutSignature": "6d51ccc433475cdd",
+    "configSignature": "a2ccf3bef3dabab5",
+    "errors": []
+  },
+  {
+    "id": "G040",
+    "level": 30,
+    "name": "Ordena los juguetes",
+    "mode": "bins",
+    "config": {
+      "title": "El rincón de juego · 30",
+      "prompt": "Guarda cada objeto en su recipiente.",
+      "items": [
+        "🚂",
+        "📗",
+        "🧸",
+        "👕",
+        "📘",
+        "🧦"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "📚"
+      ],
+      "targets": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 1",
+        "icon": "🧺",
+        "text": "🧺👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 2",
+        "icon": "📦",
+        "text": "📦🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Recipiente 3",
+        "icon": "📚",
+        "text": "📚📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 1",
+        "icon": "🚂",
+        "text": "🚂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 2",
+        "icon": "📗",
+        "text": "📗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 3",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 4",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 5",
+        "icon": "📘",
+        "text": "📘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Guardar objeto 6",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guarda cada objeto en su recipiente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "ab84406cf7022974e15dd98f82e57cdad9f6bbc026547f0d5a7b6409fe329b1b",
+    "layoutSignature": "2dfc5d60c08fc6b6",
+    "configSignature": "da2f167fb61b2eee",
+    "errors": []
+  }
+]

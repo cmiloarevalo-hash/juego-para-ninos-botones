@@ -1,0 +1,3085 @@
+[
+  {
+    "id": "G060",
+    "level": 1,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "6496c9f96201e446251881d20acf1ebd106eac35ea04dca7fbf6cf07886ce655",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "ea4d0226f9932e95",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 2,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "cc2b7e2e59a23cc47387a504d1db46e643d5a7598e3f9d0eaec395b27b0e0878",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "c5bf16d7e4752368",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 3,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 3",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "ecfb2d118420fdbab7bb21ad738e2db1bef80a81e34a8bd638293ad10ed70f9e",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "5405734b66153b44",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 4,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 4",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "263435d75b0758db9b178e3a85be496afe1cf2fcadb6a2713e4b48c6fcb0510d",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "cd4fea5305c72f85",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 5,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 5",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "fcf6da98a7695e81cc2e99a2bf4d2f3c6e178d671d27720f6796d5e09dc6aa1d",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "5405734b66153b44",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 6,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 6",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        3,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "85be567dfcfc9a4cd7740723582cd8673c8354f7a5a0220848a6ce20b324a34c",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "ebb8baa151208378",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 7,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 7",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "0f09ccc6c1801e3f66ae9a1361c3104572373ad341833966b3bcf84d1f375545",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "09bd7421602a2b7c",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 8,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 8",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "dea03bad0bacd235627afbe603f4530e1a4f34aa2780e87d4dda4f91b9db220f",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "9c078eed727268fe",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 9,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 9",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "e85ed040be5c4eb2a621d853962f05dfb5aa8cb739e3a4f24b017ccbb3f370d1",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "09bd7421602a2b7c",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 10,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 10",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "81afeb57ce5261e268a8a26ca06b23525c80d1d95ec3f3aa31ff636cb551a354",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "ef52b5339f481a7f",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 11,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 11",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "2f7981dcdf006df36ebf53f8a17d89c30131e641a6bcc931d06be46b8f8dbcd6",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "0f36796822aa58e8",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 12,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 12",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "7fddb3bf8c7eb6bbb28198e229f327d309134d39b9f416fa474c589fcd8eae84",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "021d94f7375cadf3",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 13,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 13",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "9db46ad42b6d409dda3b7340dc0456490f4b9aee99dc2b5eb07dcd055283ef1e",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "8109a90b33d64519",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 14,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 14",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        0,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "eee42b8a26f413278df49ecd5c4f6f8ee2c88a5f98940a89bd8ee38639371fbc",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "86a95852a05dabf7",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 15,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 15",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "97c5ca728231e535356ffb92d0c1fad889bb012f9c0260a15d8046ada70bd3e9",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "8109a90b33d64519",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 16,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 16",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        3,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "87021a8eb98d39863afc54f76efded930bc7bf1239e570ca640df5c87f0118cd",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "b384b419cf0e3d05",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 17,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 17",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "b3d168984130d01d230fc95b010065927404222f549635761bc6c8977500f755",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "8109a90b33d64519",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 18,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 18",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        3,
+        0,
+        2,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "14861aadd2951e584d2109ebf596de2f92bf353a44ce9ff9856db81bb57095c7",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "d5db866265cee660",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 19,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 19",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "4f84af0fccff57bd952a463236909cdc05ce0cbe916c0b589320bf4e8243fccc",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "8109a90b33d64519",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 20,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 20",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        3,
+        2,
+        0,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "1d7aebeedc38a5452ad722cf58cfb68ff80ee4a8b5b752ec44f3a3126a4eb2eb",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "1f89e89f6a943d84",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 21,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 21",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "a2a6792af3ea78df9aa15ba1865ad3ab6c8f8c10a931995db08258f591f5cc21",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "2dd30d9eb142aa7e",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 22,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 22",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "062dfb70004d09f77059a3adc03cda8e8690dffe4a5f049f055e86e22687b798",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "c7d00a8b331cce6b",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 23,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 23",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "10f468ea3a19ef3e0ca6a100d9d10b5092f1726975aeb1cb9db36db4a80c0001",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "2dd30d9eb142aa7e",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 24,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 24",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        3,
+        1,
+        3,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "d5366e704ddcb86bdf73f7fb21886d84eb549d7201dc63b322e4d89afe7fcceb",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "3c6aa7244e7dbc77",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 25,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 25",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "73ede15b9a329bc4f9511a3386749ad7369d50c6ec3f85d82c7af678df8ab4f3",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "2dd30d9eb142aa7e",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 26,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 26",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        3,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "d1762b732d92ef96e6eaf13b6fe803c701f598043952c1a2638855269537dd9e",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "d6cc753d1aaf5db3",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 27,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 27",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "588f3d2c3669d86da7542aa17ec11bd5af2e2a5044c3a3e61f24a7bd5081a8d2",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "2dd30d9eb142aa7e",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 28,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 28",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        0,
+        2,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "ce2c945be16f3251f2c2f13038c1da4e2c5750903d21fecfb6d79e5d58808b73",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "10ce8eab2573794c",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 29,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "Sol y luna · 29",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌙"
+      ],
+      "states": [
+        "☀️",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "8628acc2409f0d2a7a4f64f8cdb9f0bce06d5318f6e45b8c4f4570918e2d3adf",
+    "layoutSignature": "27e210f5c05cdb64",
+    "configSignature": "075977085510e5c1",
+    "errors": []
+  },
+  {
+    "id": "G060",
+    "level": 30,
+    "name": "Día y noche",
+    "mode": "dial",
+    "config": {
+      "title": "El cielo cambia · 30",
+      "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        3,
+        2,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌅",
+        "text": "🌅",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌇",
+        "text": "🌇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🐑",
+        "x": "46",
+        "y": "168"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca el sol o la luna para cambiar el paisaje. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "f31c122e66bf79d77146ef6e58577cd176b50c5773f1e6dfeddc3e98f25712c6",
+    "layoutSignature": "a53b2e2d89610b31",
+    "configSignature": "5c0f552e24a9e8e5",
+    "errors": []
+  }
+]

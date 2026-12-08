@@ -1,0 +1,4734 @@
+[
+  {
+    "id": "G025",
+    "level": 1,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "db36cbcf120240cd2630d325b6af9e3f487ca616649e3e95bdef184bb9f5e4b7",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "cd937807c1dc2db9",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 2,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "9c75822e6a1f945f091243afc3523a23902f67306e5058eaffa9a28a96f83fa4",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "480892e731bcc48c",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 3,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 3",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "29cad9cf830289f04a1251ddb8c855f3c4ec40cd23625c70123d96aa5512be02",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "dc1d1506c45d88ce",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 4,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 4",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "6e007160b183f77c614bc55bbe52099ec62c78732d1d79dbefd70c3291a4d004",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "25ab071e11e4835e",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 5,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 5",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "83f4c4d74a802de2d6440f2b38b7fa049abdfaf750797346f06df0adc8c8e925",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "dc1d1506c45d88ce",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 6,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 6",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "07d6e757e7c2aeb05fb5509d01a36a233b962b3ef0faf100251697f2053c2c46",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "9ef4b5d8968302e8",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 7,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 7",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "f415abf4716d42ecd0756195b64101713b7a2ea710fa28c4e5da8ebe9b931460",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "71b30632468a146f",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 8,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 8",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        2,
+        3,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "4480aae0f470bb83ce36f6130415d10d594337a235e6044fb623989e1b8568b9",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "a1f346c39d028173",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 9,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 9",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "0b5e188793846bf39d78b9ebb5c55766a0e15f5775b0fbcbb66312d6e7a34655",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "71b30632468a146f",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 10,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 10",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        3,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "c1e6c34f8d48afca2653cbb9b16ac52adbead5760525a05ddd2adfcf28feb9bc",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "1e5ce4599d0b0438",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 11,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 11",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "fe13809b77430f333f716ef72e43d70280b39fa4bfdff3f098bc282f1d576592",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "69bf051e254ef5d6",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 12,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 12",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        3,
+        2,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "0da9ed9fe2d5749be54d27e4d56f8c93da952bb654f1784c147ea41ae3621c2d",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "044fd47cae5832ce",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 13,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 13",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "19d569f03f55dc00386c82a2322dc571c3b44fa9f83d9163490e472942028520",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "501d5edee4bcc5fe",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 14,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 14",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        0,
+        2,
+        3,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "b5f09980a67618643642e8a1cb9c24a4b831fe4cd94f10cfac4993414f26ea92",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "9502f27893224a01",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 15,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 15",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "6475183759638900c3018063fb64ee93d66e4b7a924af8f151cb25989349883c",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "501d5edee4bcc5fe",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 16,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 16",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "0a4c8df0ad93077332793cf73804a478297a4d42654399267d42cffebdae1032",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "8161fcbe4424322b",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 17,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 17",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "130c2a9e683e5ddb3c2fba7e70ce8c73079c0160ee0ee24decc8497a58a6a086",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "501d5edee4bcc5fe",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 18,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 18",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        1,
+        2,
+        1,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "9c45680aa04238bcf8d77cca2d91c19bc6f8c4652766406404e8309efa0d87b8",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "ce1b949f8e59894e",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 19,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 19",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "0a3f741f0f9ec0d86086125713a702bbb833c11c376d6d887c6cc990f3c88932",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "501d5edee4bcc5fe",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 20,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 20",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        2,
+        0,
+        3,
+        0,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "af6d8db3b44dd2c48ce182bc4e3bea082e1d22d145e72559ab6166329c68afda",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "bcf0440b4e75a8ed",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 21,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 21",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "aac66991fed2ef17aa50280cbc9ae019af67af580bbe78dc0b9fb3f8a7295936",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "acca050dbbe8dbf8",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 22,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 22",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        2,
+        3,
+        1,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "3279e004537093900c4ef26b4b751c470a51ceabf7d3805e7f6e502b5bd05505",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "fcf32e99ddf35000",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 23,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 23",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "13a2cf76dd8d784478cd396577709000421aea5bc650991792a93fe6645c532d",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "acca050dbbe8dbf8",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 24,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 24",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        3,
+        0,
+        3,
+        1,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "cb80f9bd423e725988cacae7a002e67d69b7aa13d6b3635d1a7dbce8514a46b9",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "4bf3d0bf685fdece",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 25,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 25",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "9377e70a2f3da7ebe76c3cb721cb53cc44cb5ccbb92fc2181b421d446f8cd0a3",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "acca050dbbe8dbf8",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 26,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 26",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        3,
+        2,
+        0,
+        3,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "7791b7d1169ddc01e6e363674e5a01c88be4827a461334877aff5a85d0c20ccd",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "bab17501ac8f886b",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 27,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 27",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "2c5f2a9d96c097e587463b1710d07edbe9d06ec94bb29f4d39d628ccc9193362",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "0bfa1e308ae75bc5",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 28,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 28",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "7fdd2c120c03f056e7ad27812fc054737e08ad30690ad1bf1c8deb3e3d7ba986",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "26511fadea8a9d85",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 29,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Primavera y otoño · 29",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "7041a571c371f7a64de715e636fd2e3edf16e89c1f429a95991efbda35ac7e24",
+    "layoutSignature": "f9f3e6946536d27b",
+    "configSignature": "0bfa1e308ae75bc5",
+    "errors": []
+  },
+  {
+    "id": "G025",
+    "level": 30,
+    "name": "El árbol de estaciones",
+    "mode": "dial",
+    "config": {
+      "title": "Las cuatro estaciones · 30",
+      "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        0,
+        3,
+        2,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "🍂",
+        "text": "🍂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Cambiar paisaje",
+        "icon": "❄️",
+        "text": "❄️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "☀️",
+        "x": "266",
+        "y": "37"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "38"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "70"
+      },
+      {
+        "text": "🌸",
+        "x": "85",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "127",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "169",
+        "y": "102"
+      },
+      {
+        "text": "🌸",
+        "x": "211",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flores y hojas para cambiar el árbol. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "43ee7b02734bd6298a461f5589c55a1d0bf65fe3a3d8edd7aa72e3135da07f38",
+    "layoutSignature": "37b004944f2c559c",
+    "configSignature": "67c75aeeeae47edd",
+    "errors": []
+  }
+]

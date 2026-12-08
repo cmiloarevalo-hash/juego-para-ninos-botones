@@ -1,0 +1,2380 @@
+[
+  {
+    "id": "G030",
+    "level": 1,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "a166a534e5919a2e422f4640a3e3d5772fa4c539fbf97f2f5917848d5c2b1754",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "ed580686dcb4500a",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 2,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "02ee81d40f5b1e9b39cad8bf40228e57789306ecd0f3ade5532296c28d1fd759",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "1c42835ecfeb0285",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 3,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 3",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "eaae9b9c7d42823c92b4abfd755bd0e9cae6d20d23da7b45ed8c0a74cfeb71d7",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "4e5a904b2fa6b968",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 4,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 4",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "67d52c978771db3f0b9e7b4010e981d9afc3efd0924e2b83f46c5e3e72471434",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "8e5c6164a614336d",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 5,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 5",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "eec998c448664b118f3e247d9eda093191f693db2dd89a1f58dd20b6389e93f0",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "1328dc5a62a6739d",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 6,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 6",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "b36ec442cf76f0feaf4c7eadc4a9fcd46f471aa5ce035df5c47ae2c3d21fd7a7",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "1c42835ecfeb0285",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 7,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 7",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "97981b02578526f78b6a4203b5b9fc0ae6328eb29624b99a06b006b247a89fd1",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "3607ae28f86a03f9",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 8,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 8",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "9f616a63f10fa7df0df6de6f1df4bdb6a8898e48648d7e203c358c2c4c2b8667",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "996c5ca85f170712",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 9,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 9",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "52a771e5cce04172103b77a15e13bc2df03509a8dab6b3f18f69205d760e3a99",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "194f467103c210b8",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 10,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 10",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "219a1cb3c5c0ccb34447818ad0f549e25bfa83217a3a1fc06e3eabd861aa3e03",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "698fd0137294584b",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 11,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 11",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "994c3b341bc78a09143de1426d8c842bb792683261e966e3ff6c05379f6af9e7",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "48161a1899032911",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 12,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 12",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        3,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "42f028b9a132f62dff2a6d88e4cfbc2866b054dbabc64b31c770ab6bf6aa99c6",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "fc0e1727d844b621",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 13,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 13",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "b3c1b15a7e857ad69339fe52b39a0edb79ac4afa069490374c60854809192848",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "a374e4c23cc1d3b5",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 14,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 14",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "13fbbc001645f2152a2090330e1923a9cfdcbe079efee0941d48893752a42eb0",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "39c1da254bda75cb",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 15,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 15",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "030dbda8e840348549689f418477840415020413823a744d6886f222356603b8",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "18d17f61a55c08bb",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 16,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 16",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        2,
+        1,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "58e2636ad707654ab7755368d2217c65de1e808504c28aa4538dea2c02fff1b9",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "1ba590462ca26e23",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 17,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 17",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "0f06fa0753766f6fde00abbda604b882d9f5ec4aca671799440f267e87d0aff5",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "ed0be257057896b2",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 18,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 18",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        3,
+        1,
+        2,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "40b51ab57a3614cce0b1405e6094176232619c966b1c03c6261ebf636031bb2f",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "3d3ba79bb5505003",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 19,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 19",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "5cef88de7e07c390d8e71ff30a1157c98616a0307877cc3e97d555d52a352d11",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "585f13cec5119557",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 20,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 20",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        2,
+        0,
+        3,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "2b2d7a539d73345984bd76ffecdf67c9c1a68c0a04b8c02f224f4c8f2b7d82ab",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "a4304ee316ca161d",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 21,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 21",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "6ae4002f5e2f1b5d3b06f1cf97a92a58e917fab4de881bca9aaa26d81f2fa4ee",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "89d0193b525d4034",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 22,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 22",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        0,
+        3,
+        2,
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "6acb03a9ac330a9764466e251e832abc137c54f675e16b9bc596cf323e5da8a7",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "967a8bd8f5684162",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 23,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 23",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "cc2bf37e9884aab2cf506bd53cd6539ee3c445fdaf7f5f354cba503c38bbf875",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "9abb58913f7c99b3",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 24,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 24",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        3,
+        0,
+        1,
+        2,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "e9e50d6d7ac65e099e7c3fbb143a5b61f766a2a88bfd9cc642fdaf97de40643d",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "3d71b9bce71a7386",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 25,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 25",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "dffa93d17ca3c54e6ac0d6009c8b46db3c26e34da72bdba51d3e2c6bfa99ad3c",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "ddf2835c5fcc2d65",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 26,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 26",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        3,
+        1,
+        0,
+        2,
+        0,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "21939268ab11edfd30c3eca350afec62fe37cae7292c32f39a97e73bf6d30046",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "f6f62ea82df6a8fe",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 27,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 27",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "a43d702be7179022d41b0395cb6d585724ef741a4091b378176041b03659fb4f",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "5fa81fec8340af47",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 28,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 28",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        3,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "9bb41f78d1df7185c84a1a79370f4319f7e53bcdc294011b7875768c978a06c7",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "76638543bb4e0411",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 29,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari tranquilo · 29",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦒",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "bc3a745091453a4ade4ba5e20fc47df5a424d27d112ca5baa2abe2d3c1bdcf4f",
+    "layoutSignature": "b7f00f923f109f4d",
+    "configSignature": "403befb3a1fa566f",
+    "errors": []
+  },
+  {
+    "id": "G030",
+    "level": 30,
+    "name": "Fotos de safari",
+    "mode": "observe",
+    "config": {
+      "title": "Safari de amigos · 30",
+      "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+      "items": [
+        "🦁",
+        "🦒",
+        "🐘",
+        "🦓"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        3,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mirar otro animal",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tomar foto",
+        "icon": "📷",
+        "text": "📷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "48",
+        "y": "95"
+      },
+      {
+        "text": "🦁",
+        "x": "160",
+        "y": "110"
+      },
+      {
+        "text": "🌿",
+        "x": "281",
+        "y": "150"
+      }
+    ],
+    "caption": "",
+    "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "9b8be643b2a20d26a3193bbd9ab0d13815f3d153c7609a3213ec3e8fde78d0de",
+    "layoutSignature": "dd1b55c482da7142",
+    "configSignature": "5106d83a63a64265",
+    "errors": []
+  }
+]

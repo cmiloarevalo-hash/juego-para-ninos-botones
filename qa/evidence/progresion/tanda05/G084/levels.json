@@ -1,0 +1,3581 @@
+[
+  {
+    "id": "G084",
+    "level": 1,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🐚",
+        "🚩",
+        "⭐",
+        "🪣"
+      ],
+      "slots": 3,
+      "base": "🏰",
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "778399d1e51f776cde7773e139f68f9bf3cfb66d3df3a6b9ad71a721d12349fb",
+    "layoutSignature": "32f6d605bd581b95",
+    "configSignature": "29922486ba4338ff",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 2,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🐚",
+        "🪸",
+        "🚩",
+        "⭐",
+        "🌼"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 2
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "8478320c817cbd375fd6763d88c24346000393ef72f818e0e639f91c622adc72",
+    "layoutSignature": "c8742e225d152a2b",
+    "configSignature": "26ae485eef0a21b1",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 3,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 3",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🐚",
+        "🚩",
+        "🪣"
+      ],
+      "slots": 3,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "cbda3f00c6ddbcc821cdbbc80418dc11694c2ddb1b99d112fb9038ad2264bd1f",
+    "layoutSignature": "352fdc40c0ce3e8a",
+    "configSignature": "483c2f692d2ad15f",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 4,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 4",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🪸",
+        "🌼",
+        "🚩",
+        "⭐",
+        "🐚"
+      ],
+      "slots": 3,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "fab563166b3c3629470c715d67632335e5be6e32316a2280ddcfc3f23c45a107",
+    "layoutSignature": "44331145a209c18e",
+    "configSignature": "d9928d16eb855e58",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 5,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 5",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🚩",
+        "🪣",
+        "🐚"
+      ],
+      "slots": 3,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "2a9e3dbefba624ea01a908ca65dd4ae392ca905f663b17a22d561172c20abb35",
+    "layoutSignature": "ed89afa3a36f8501",
+    "configSignature": "01148791df38cb04",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 6,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 6",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🚩",
+        "🌼",
+        "🪸",
+        "🐚"
+      ],
+      "slots": 3,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "4e3dc9e49e3f95175c123223bc3e369d225362eb95c0f35ed2a7e3c3c9463c5f",
+    "layoutSignature": "ae227fe0581aaa3a",
+    "configSignature": "64da9595e5c4a12d",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 7,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 7",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🪣",
+        "🐚",
+        "⭐",
+        "🚩"
+      ],
+      "slots": 3,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "f7211ad0ac51079b6c0b8810195855d3a7a2a870595c2f4a1afe188e4091f2ec",
+    "layoutSignature": "c6043b0122bdc4c0",
+    "configSignature": "e3254ec4e7d2b88d",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 8,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 8",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🚩",
+        "🌼",
+        "🐚",
+        "🪸"
+      ],
+      "slots": 3,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "c9b52db4be0a4d73dc8398ab1487f2b684efb78e78b76403cb16040bb15b10f5",
+    "layoutSignature": "0cecb59eda713776",
+    "configSignature": "4db506759f5173ce",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 9,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 9",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🪣",
+        "🐚",
+        "🚩"
+      ],
+      "slots": 3,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "de3b125f9f5d767b20c2eb988bb70ffbbaa5c5b0e6bfecd0fb53965f9fea4b6f",
+    "layoutSignature": "dd6734cf6af2666b",
+    "configSignature": "5665a2fda8d27bc9",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 10,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 10",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🐚",
+        "🪸",
+        "⭐",
+        "🌼",
+        "🚩"
+      ],
+      "slots": 3,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "c15f6ab5d6c062d5eb0432cff6b7ffc5b556ea939da8e695198fccd93bc4f5e6",
+    "layoutSignature": "e2c0df54133c0d4f",
+    "configSignature": "537a8b13008caa3e",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 11,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 11",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🚩",
+        "🐚",
+        "🪣",
+        "⭐"
+      ],
+      "slots": 4,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "211d5ae0fd00c00a7bb0b6853b1ed76e0144280f282b06ece1c80685e0245a47",
+    "layoutSignature": "96b708a0d7d26b5d",
+    "configSignature": "d20e2a6098d367da",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 12,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 12",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🪸",
+        "🚩",
+        "🌼",
+        "🐚",
+        "⭐"
+      ],
+      "slots": 4,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "f48e14c5342433d9b2e0ee960655a162d8c38560caf7d6bfe503bcb6470917ec",
+    "layoutSignature": "8540ddf51f36ed8a",
+    "configSignature": "d8c9583aec17ebcd",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 13,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 13",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🐚",
+        "🪣",
+        "🚩",
+        "⭐"
+      ],
+      "slots": 4,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "02a13ee8b614c71472033afd091241cdcc39bee596ccff563b88f576b96f3a8c",
+    "layoutSignature": "164bc438a495cce2",
+    "configSignature": "8052492de180650a",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 14,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 14",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🪸",
+        "🐚",
+        "🌼",
+        "🚩",
+        "⭐"
+      ],
+      "slots": 4,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "12d17afa288ab8abaff5b0719b5be1aed1935817220d1504769282104e5c602a",
+    "layoutSignature": "29f361e576273f15",
+    "configSignature": "b3c22004f353a42e",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 15,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 15",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🚩",
+        "🐚",
+        "🪣"
+      ],
+      "slots": 4,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "21a18b2f85dc201247b6c5fcf2de36f291d0843703905b72848a39fe8b7cf39d",
+    "layoutSignature": "4903b1669b3378bd",
+    "configSignature": "744895f0756eb812",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 16,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 16",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🚩",
+        "⭐",
+        "🐚",
+        "🪸",
+        "🌼"
+      ],
+      "slots": 4,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "8cbd3dfbd56e027c79752a1b43b09ee90cf9d45fb62d99a09c1bb03272654255",
+    "layoutSignature": "f94b64b98a5bf161",
+    "configSignature": "7714cf59498647b9",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 17,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 17",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🐚",
+        "🚩",
+        "🪣"
+      ],
+      "slots": 4,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "d23a493f43d4306f6b3baed83f347482de25295a35f4709bf61e4ae39534055b",
+    "layoutSignature": "352fdc40c0ce3e8a",
+    "configSignature": "976c255649d9b608",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 18,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 18",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🌼",
+        "🚩",
+        "🪸",
+        "⭐",
+        "🐚"
+      ],
+      "slots": 4,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "c59b7ceba628aca72b1282b30572112d4d34377166fd3285ea7560de18689ee1",
+    "layoutSignature": "1d9957e98518a660",
+    "configSignature": "c649541d47daf6ca",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 19,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 19",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🚩",
+        "🪣",
+        "🐚"
+      ],
+      "slots": 4,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "2a42714aad44a9695d8c5fb4713e348e7e7b49231d052509a45aba828edf992d",
+    "layoutSignature": "ed89afa3a36f8501",
+    "configSignature": "bc59894318ee017f",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 20,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 20",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🌼",
+        "🚩",
+        "🪸",
+        "🐚"
+      ],
+      "slots": 4,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "c0eb82147b2898d34bcd5c6ceb6299032b72d3281e59fcc5285747b83246f654",
+    "layoutSignature": "3daa57aa6e803a41",
+    "configSignature": "e4131f3222a719fa",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 21,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 21",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🚩",
+        "🪣",
+        "⭐",
+        "🐚"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "130b10222c2af16989131688e82c2f0d5c5c450a9d3d66fdcd6e919b2ddf04b2",
+    "layoutSignature": "adf67bf6718170e8",
+    "configSignature": "f9a45e1f5e02d6f4",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 22,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 22",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🚩",
+        "🐚",
+        "🌼",
+        "⭐",
+        "🪸"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "77d834972dd56ce1c2cf55f8c05606367721996cb9e0fd139a39d5074f9f7ddc",
+    "layoutSignature": "30361c237ce5c5ad",
+    "configSignature": "e85ea91fc1f58fc5",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 23,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 23",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🪣",
+        "🐚",
+        "🚩"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "3113e8500603cb347055e225abb78b328e15b9e8e6c67653c3ef30dc28b9e6f5",
+    "layoutSignature": "dd6734cf6af2666b",
+    "configSignature": "edba68a3b1bc160c",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 24,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 24",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🐚",
+        "🪸",
+        "⭐",
+        "🌼",
+        "🚩"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "71fc0a2b18cdafe600f2d5a2a0d08fb8bcb1a0bb74270bed57d600304ce8bfd5",
+    "layoutSignature": "e2c0df54133c0d4f",
+    "configSignature": "b33436e5a0a49104",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 25,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 25",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🐚",
+        "🪣",
+        "⭐",
+        "🚩"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "7ea18d0a00b32ce8733412a25039080c3b021b6a110b24416963762fb7924c5c",
+    "layoutSignature": "f1d2c54179c52983",
+    "configSignature": "ccad737ef025f560",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 26,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 26",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🌼",
+        "🪸",
+        "⭐",
+        "🐚",
+        "🚩"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "ab69f85645888957266422e50288b3d93eba6cfb6467f52162be375575c32269",
+    "layoutSignature": "936b2dcd4ff6faae",
+    "configSignature": "b084d484a2270106",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 27,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 27",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🪣",
+        "🐚",
+        "🚩",
+        "⭐"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "3e71903cabe44fabab35bd324b5cf7692407e9488633067a5bfd3a62e797b7d4",
+    "layoutSignature": "59aa7a5666a4363e",
+    "configSignature": "bfd577143dfa490f",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 28,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 28",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🌼",
+        "🐚",
+        "🪸",
+        "🚩",
+        "⭐"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "eb05742e03eb391edd07bb87aa517adcf40ea1460516f5ecac198e639aa2af29",
+    "layoutSignature": "eebe242dd7dbe451",
+    "configSignature": "fde1d3c6a9854466",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 29,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo pequeño · 29",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "🐚",
+        "🚩",
+        "⭐",
+        "🪣"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪣",
+        "icon": "🪣",
+        "text": "🪣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "fb81b5ca4f8c6f5dc569f4fc580c90c0ef502282f20e27965a790ac5097917af",
+    "layoutSignature": "32f6d605bd581b95",
+    "configSignature": "be75ab928cf5a239",
+    "errors": []
+  },
+  {
+    "id": "G084",
+    "level": 30,
+    "name": "Castillo de arena",
+    "mode": "compose",
+    "config": {
+      "title": "Castillo de playa · 30",
+      "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "🐚",
+        "🚩",
+        "🪸",
+        "🌼"
+      ],
+      "slots": 5,
+      "base": "🏰",
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐚",
+        "icon": "🐚",
+        "text": "🐚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚩",
+        "icon": "🚩",
+        "text": "🚩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🪸",
+        "icon": "🪸",
+        "text": "🪸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🏰",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora tu castillo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "ab1824ea8cb2c7114c0626a93bf922763f8bee9c56f9137f8c5a5627e848b83e",
+    "layoutSignature": "42ff94d67e8ca774",
+    "configSignature": "4da12342e514cfa3",
+    "errors": []
+  }
+]

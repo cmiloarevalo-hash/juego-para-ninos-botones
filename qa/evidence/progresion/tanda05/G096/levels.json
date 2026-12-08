@@ -1,0 +1,3758 @@
+[
+  {
+    "id": "G096",
+    "level": 1,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "0e43d182bbf8e86763e0194ba7b7c618a49d7a5805424474b324c7161e5a5a08",
+    "layoutSignature": "c2655a7ce1be67f7",
+    "configSignature": "063bfb8d61b948c8",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 2,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "f52c4ed38099f8be03c9bd2e0127413a63f30df8f9fa2544e562da5e3e2ce1d9",
+    "layoutSignature": "c753aab5c490afb4",
+    "configSignature": "b48a4bf6a294e390",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 3,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 3",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "f6eb0f4cfb23348954a3f81bb9b68a6ea96e3689470d32437d710976a34a7d0c",
+    "layoutSignature": "1006e508c91af7a5",
+    "configSignature": "d343458982cd443b",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 4,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 4",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "634bcbf5104ca189a26aeb80eeff31d11da1ba5dd914808221b26522a5809ecb",
+    "layoutSignature": "279d5dd088dcb9e9",
+    "configSignature": "3270fff8b5757fc9",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 5,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 5",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "92"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "68d29b646d31f827b7a8cce90e2943d80dd200eee65bf6646ce0573fa1ab67ba",
+    "layoutSignature": "3958fb5097e52a42",
+    "configSignature": "29780e1bd31826bc",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 6,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 6",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "e3d8cdc0de388480776d0ec52d5edb3c4f7646e458ed70edd0d6b221c31a7706",
+    "layoutSignature": "3a687252d15381f2",
+    "configSignature": "d4fa82573425354f",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 7,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 7",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "af0a392c6832da553b7dd198b160d86b3e54ee864ecb3b965f611fcb4d71d6a9",
+    "layoutSignature": "33dcadd3aec00a1f",
+    "configSignature": "6cd60fc1463acea3",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 8,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 8",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "0693acc767c97c47258783f6858eb96e47b85fee39d2f9b74ea5427ca5148131",
+    "layoutSignature": "baa3d9a7d4221775",
+    "configSignature": "85f856d56d3949a6",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 9,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 9",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "11c1025d511969944bca5bf033359bd8b913a05d17b6bada6ec76ec79db00c0e",
+    "layoutSignature": "6d4905c1df4301bd",
+    "configSignature": "7d5a5d86eecdf88b",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 10,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 10",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "0243dd129fdf123edfb2c1ad7052f4896de015f68fcdbc49f7b50952517ea2ca",
+    "layoutSignature": "6d4905c1df4301bd",
+    "configSignature": "7d5a5d86eecdf88b",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 11,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 11",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "b87d748c0699ba1d7f721abc50e055f35b47096eec008c44efe9596fa5a8ea65",
+    "layoutSignature": "20ae5f083518da9d",
+    "configSignature": "c3440c036a08d9b3",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 12,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 12",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "27267de87563e9e14013c9c49b7df8e86560beb00285be0ca125d0a3382c808a",
+    "layoutSignature": "fdf6e9f187288a6b",
+    "configSignature": "8c08fff4770da97a",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 13,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 13",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "b54663b98ad624ac740d5af3ee3d9aee62518b85908cb5b71808db8cb474bb33",
+    "layoutSignature": "e9e09149506c4682",
+    "configSignature": "60911c510dae215f",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 14,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 14",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "eab4f3a99168c0ce0fb491eab68f1d3cea7dc8e8981b124f202e50f2dd7ee5f5",
+    "layoutSignature": "e333b6471d2821f7",
+    "configSignature": "427c9f22e73eac6f",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 15,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 15",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "5898c7ec2ce3161200ff1b83676a7146e17f2f7fba1aece1d4a0ca246ded2a11",
+    "layoutSignature": "df8768f98f2ab61e",
+    "configSignature": "d4afada641bac6ee",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 16,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 16",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "187b3e5dbc91633942f72633612a3342f90239ad9b987435343b87ef4db32330",
+    "layoutSignature": "3b1c61f163a2c7ff",
+    "configSignature": "06f704bf9b9414ee",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 17,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 17",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "7081276f7f23b4dee32bd78b623e402e9eb3a83c6940ae7e01ed3257e0ae1399",
+    "layoutSignature": "11f5e2b638b4a82d",
+    "configSignature": "6c5c0388796ffca2",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 18,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 18",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "94121fddf7358ca90183403371dbfafbcd6bc41993fa78d9cb360d3871e4cca4",
+    "layoutSignature": "005ae80365d5ce91",
+    "configSignature": "d3e486f91afc8685",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 19,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 19",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "21d3faf0e0945c3556ab4e50e883de0a948ba8df5cf340b19437e5b34f8ce0b2",
+    "layoutSignature": "005ae80365d5ce91",
+    "configSignature": "d3e486f91afc8685",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 20,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 20",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "8d966859791bcaf7083e5f149e05418b0336b9bf288b647a2b04d8493f3c806c",
+    "layoutSignature": "6608090af653b02c",
+    "configSignature": "650e802b05664cb4",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 21,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 21",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "df4b058097eeca3158f86100b2c0891c0992d0b6bc1b129cafe214cd66f7ad26",
+    "layoutSignature": "e60b6b25a518349d",
+    "configSignature": "ba78192b5fe9650c",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 22,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 22",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "979158899bbb4d1414fdc993aefcc7a5bd3299f374207fef7620f8a5cda3935f",
+    "layoutSignature": "8dddba0a5508012a",
+    "configSignature": "a681d6d059413198",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 23,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 23",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "c519069012c0a55b672343b29d73efc2c10f11d1df3710ff67c475462f34e2bc",
+    "layoutSignature": "9332da00efb20af0",
+    "configSignature": "3091abd81c05afd2",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 24,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 24",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "bcf9a47344a4e200a606ba52d3ee5ac9f4cc8ab25bbe5e3ae8e8341baec4553b",
+    "layoutSignature": "4680ed916f31392d",
+    "configSignature": "0b491bdc6c33dd22",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 25,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 25",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "5795e4203161f6a50880cec6564c28240618841a9ec657e13b08083efd8a1964",
+    "layoutSignature": "869bd731ff6f05d6",
+    "configSignature": "e499dd7a13a7fe65",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 26,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 26",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "84d343b9568400b724088f25426078efac6a35bec565a8c8371fd89cf68d6bc8",
+    "layoutSignature": "4e378fcfe18f2a5a",
+    "configSignature": "3c925be6712c58ff",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 27,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 27",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        2,
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "368a5f3f96d1036dd11cb7c233e83f3eeb124cbb88553afa3bfbace0c3f18b95",
+    "layoutSignature": "231faffee409ac52",
+    "configSignature": "89cc415268eda51f",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 28,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 28",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "1794036f0f8ada56aa51e6bc155431bd1fe0afcf46346bebc4e8b7a82960ebe5",
+    "layoutSignature": "2ee67b0ac23a5634",
+    "configSignature": "814c30a465c0336e",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 29,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Dos alas · 29",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        2,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🔵",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "edf67bcb41c3890a01424adc5a4553340b13027df139cb8bfcfe85bc5b583400",
+    "layoutSignature": "f201a2d9049018a6",
+    "configSignature": "5b9ea3155521c499",
+    "errors": []
+  },
+  {
+    "id": "G096",
+    "level": 30,
+    "name": "Sello simétrico",
+    "mode": "mirror",
+    "config": {
+      "title": "Alas de colores · 30",
+      "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "pattern": [
+        2,
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Crear libremente",
+        "icon": "🎨",
+        "text": "🎨Crear libremente",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "50"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "50"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "92"
+      },
+      {
+        "text": "🔴",
+        "x": "102",
+        "y": "92"
+      },
+      {
+        "text": "🔵",
+        "x": "60",
+        "y": "134"
+      },
+      {
+        "text": "🟡",
+        "x": "102",
+        "y": "134"
+      }
+    ],
+    "caption": "",
+    "prompt": "Copia los colores de un ala de la mariposa o crea tu diseño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "c22348076211428e2563c75319a2bcee7556d91c07da0765a05f42e85121a495",
+    "layoutSignature": "231faffee409ac52",
+    "configSignature": "89cc415268eda51f",
+    "errors": []
+  }
+]

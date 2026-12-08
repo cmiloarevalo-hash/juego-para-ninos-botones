@@ -1,0 +1,2621 @@
+[
+  {
+    "id": "G041",
+    "level": 1,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "6b6bfc303aadee98cc9357c0c5af2ec4022899cbfcae934328043a259a1fd31a",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "17e236810187a5b7",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 2,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        2,
+        0,
+        3,
+        1,
+        0
+      ],
+      "voiceBase": 2
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "4d13787a13619ca3d76e7247697b78812abe39b46b22f3ace3a512f526fad089",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "307080beb96b43b3",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 3,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 3",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "d1811c906d788dc09f8dedf956cf8e0588ec83637647e250865fe354fe092b6f",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "b255aa6289adca1f",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 4,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 4",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        2,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "1b67959b57bfa156485803560876efd9056e6599e3f70878aac7b782306bbbe9",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "e7c8bd49c724c1e9",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 5,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 5",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "5c41e720bbe4cf0060a82c6875a62eb5156867f2919a889d9f08412ad4ea8d27",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "c1f2f6403bbbc381",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 6,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 6",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "bd2ac27225080b2841d813e6be797dfcd394a2f2de15a2994ef4523e3273df12",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "e2ef745928ecc4dd",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 7,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 7",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "ca87fce02f0d00686d7007f546812fcb1272302e6206d46c851ad753e9667e8f",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "1775df51142d7779",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 8,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 8",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "00a01b041db82cadca13f9e2fefccc65ccd0ebd91c18ab34c6cc2146d4a4c3a3",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "01b446ef82012376",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 9,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 9",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "96be76080c38f7d7071b689ef41ec1ef60f1fd36c0f52c711b3805d11ef4e197",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "674f1dd0540fe572",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 10,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 10",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        3,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "4b4009363cdad594a8930583301a692cad650f91bea017b6acc2d32f8c78ced4",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "d02af2a8cb0a0a4a",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 11,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 11",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "a1514402f0be19c2ac770e073c2fed71ce7a4b3efe4c28911275f7b398aa26af",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "6e801f02f1bf420f",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 12,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 12",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        0,
+        1,
+        2,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "45dc02feb49236ae1499a1b223fcc780572623e745b027b8700dd300237a50f7",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "92600fa57172e998",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 13,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 13",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "04db5e5a1199cd7a3624e79a56d8b28f5a4d02543eedb981a871fe6bbacdadd1",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "0963b6dad6c5ee36",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 14,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 14",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        0,
+        3,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "1e994e2c6b6b2573b396cc2bdffafad4d39e43b68fdf70343f287b640da656a7",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "d17d734d6f98da52",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 15,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 15",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "f07e6ae179437468b63b841044c9b2e2f9290480b398f7e8fb3414e60565c52b",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "bec51008ea5bedf3",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 16,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 16",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "6bf71cd81324913f951e64f9e4f4ed58b50e94476b2e9350a797a4a8dbdf8e58",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "499bb4c12c93cfc2",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 17,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 17",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "958ccdc2da41d1e41512a2ee667b4d4a09a8369dbec38e3202e77c32437c974a",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "f7925a7c63127c7f",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 18,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 18",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "3c8041c3d73b4501040f9dfe9a77c9505658b3b3073cd333dd2549eea1f2ea85",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "9e06a49a6af321aa",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 19,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 19",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "3ca6d2922f131a22eeaa4bc02003510ea2478d087d46fa70b0429f217390b736",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "aaa3937cfb94cf59",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 20,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 20",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        2,
+        1,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "aebf87d433ba9c280e57139da519fd0bf24b06619179a1b408ad4f4cd7ca7bef",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "41a07581da2b1e01",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 21,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 21",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        2,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "ded87f91633d60b38dd2e72b58f24abef4d82e8795a13f198ad9e27397085513",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "255debc5803229e2",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 22,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 22",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        3,
+        0,
+        2,
+        0,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "d9f474948474b7d2867ebe817b104576f4c5d3c3fdb86eed15ca1194ab60d822",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "f5eb7da293fc40d3",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 23,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 23",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        2,
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "c03d181251b8aca8cfab2b5c96b5fde7511114a3bedd0dc0db5255ab7ff077af",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "e33ffddf712b9f50",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 24,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 24",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        3,
+        2,
+        3,
+        1,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "2fccb8f751c41a0a30c8c0b96d2ba23d93c1ef916c8cfa0941edc1e958d00d2b",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "42f5255f24aa466e",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 25,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 25",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        2,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "be8eff1d5a7405b4cb414e6355109c705d35454a0c0a86ab276ed233b9aaac05",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "2451b0cbb281311b",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 26,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 26",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        0,
+        1,
+        0,
+        3,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "980dbb7753e00bb96c4798262be24670d69f50281d834c4250a4b8cd5719249f",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "18cbb980371cca0c",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 27,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 27",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "55d255191ddeba18da842e826a91362c72b54a3896f1b617b3450740025e1ed7",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "b72c044a94aa03cc",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 28,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 28",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        0,
+        3,
+        2,
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "3ec65d747df8bb822f402d5f23e7dd5603293815dc06c3a82818e9eb540ae4a9",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "087063f480cbb101",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 29,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren corto · 29",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄"
+      ],
+      "pattern": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "dab75a3a8fe859e44308d1a08f5043fbe9a92438f638f1db51f1c499a471c1ed",
+    "layoutSignature": "f4c980ad79a2134c",
+    "configSignature": "b1f82891d4e83d4e",
+    "errors": []
+  },
+  {
+    "id": "G041",
+    "level": 30,
+    "name": "Tren de colores",
+    "mode": "train",
+    "config": {
+      "title": "Tren de fiesta · 30",
+      "prompt": "Engancha los vagones en el orden del modelo.",
+      "items": [
+        "🚃",
+        "🚋",
+        "🚄",
+        "🚞"
+      ],
+      "pattern": [
+        1,
+        2,
+        0,
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚃",
+        "icon": "🚃",
+        "text": "🚃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚋",
+        "icon": "🚋",
+        "text": "🚋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚄",
+        "icon": "🚄",
+        "text": "🚄",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🚞",
+        "icon": "🚞",
+        "text": "🚞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🚂",
+        "x": "39",
+        "y": "125"
+      }
+    ],
+    "caption": "",
+    "prompt": "Engancha los vagones en el orden del modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "a552f83317edb8bc374388f3c49eb8b71552d752a0826538b9debc5034b20d7d",
+    "layoutSignature": "e072265d9275fe44",
+    "configSignature": "234f02445f3dfd52",
+    "errors": []
+  }
+]

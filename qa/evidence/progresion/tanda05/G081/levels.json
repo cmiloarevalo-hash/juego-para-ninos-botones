@@ -1,0 +1,6145 @@
+[
+  {
+    "id": "G081",
+    "level": 1,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "1cac0e4273093bdedd5e1962ab96042c3446c4d02c094549a7b7b384c2e023bd",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "f96b07b4f2dd16c5",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 2,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "80b971ca1bbba2b8e940f6d666805a1ad4736614a310db31ad8f3c9f5899a9b9",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "ef6f1a154b6d498a",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 3,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 3",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "be053b68be81ebdb1faa12cf96b94231a467bf411da16a06a2dd61014b4cf86d",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "74aef65f5cae8d56",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 4,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 4",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "60d2823cc3e238285e63acb93a80a4c3bb57e3ee3980691ad74a0f9dfd3c5943",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "85f697c786895fe6",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 5,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 5",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "3c408443ae2b4d2110ed9ec23c26ce8027afad7a48cb246d26663d0361e65938",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "628b68bf26eb650b",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 6,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 6",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "a46e7518ad37dc23e3c7b6f81e4d5190fb576ecf717ec7d1645c8cac5c16a32d",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "630375cc2d04b702",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 7,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 7",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "f8dde3abb7ca1c19211f65a378239860a48b855ec2cb34bb04584687c28860f4",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "f5b0eb92c6ecefc3",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 8,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 8",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "98b4c1521ec716f22e65b821a8d1695f5c7c9f5785a63a81f4328ef46bb38771",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "1cf64856ac881be1",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 9,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 9",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "6345f281f42909840162ed9b27a3212dd04b8527d1d5c15c90f512f9f05d1463",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "d0342ab5ce90c41b",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 10,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 10",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "7794af6c9b412a5f1ec19b88ff39525b39f07003addb590f4fd5ad9bc1d6b98c",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "b6ac51fb321d0ac8",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 11,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 11",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "027b41fc698129a5140ec976a82fb5c3390763484d5eba78ae1475aefed944be",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "6a6a57a2ca8c157b",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 12,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 12",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "29061cd65ca5272dab672066ced8af88cda2706a6736996a93a1082032b6cf42",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "89e26a44ef68ac6e",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 13,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 13",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "f145bf54f1fee1c0dd2dfa59a2ae4b74426dedc025ef63d031f83105aeca4ea3",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "a7e29f90c45e0f4a",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 14,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 14",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        3,
+        0,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "0f179a82108185063f0f573c94a199c4c735be746bb66f314c9fa1b681f5d0a3",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "59e5538c8491c588",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 15,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 15",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "316d30650ab3cc4bd246771ba6482e415f316ba6139453d5e2a7d4b19a116421",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "9437c895fea45d6c",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 16,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 16",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "5ebea189dd9ebcbd49ab897e2eced7ec90f62ff68b5bcff171c10dcd582c64e6",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "4e96259bcd603f56",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 17,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 17",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "3c95444ba7e13102d4330512a186639f9a1b95cf81e3409f73f118e19fc09917",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "b41a655e702f8e4b",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 18,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 18",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        0,
+        1,
+        3,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "ea8f209c0276874dda6466488ab5b93f7c4860cd6bcea97029a7e869c1739559",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "adb97b72372a3fd8",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 19,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 19",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "7656eef5a4b2cbbec3ea7309c8a079feba41b9e696e5507f36c189f12cee1f0c",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "7d44de0e2798bcd6",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 20,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 20",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "629a878861f7e06d82898c948eb53f3ecfb7348d5b31e42b43873918ca0a14cc",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "633be8bcbb26ef39",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 21,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 21",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "5fd10f2e14d8586b0b768361f4f3a24c6da9ebf5c55fbadbe0ef7b5f1315a293",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "17676c8a72c1479f",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 22,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 22",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        2,
+        1,
+        3,
+        0,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "e8bff7583949c1cdc6d39078832a04c6b589c9687e9872cfb70a0814e26521a3",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "b92d10e611560117",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 23,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 23",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "a433658a81c1f44181c544cb3b70e3b6f57cd0c0cf5252df2475ed7a0955ee3d",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "b0ff1141a34f8012",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 24,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 24",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        2,
+        3,
+        1,
+        0,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "73de15cd7c560d68755244aa168c44901a24471e67b74afc7919e71987826188",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "8a3f99c9ed228db4",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 25,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 25",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "f9851837d6e508fa6db0167994d67b77cad8b099769e4c9e7af85376111c2521",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "5cbc9d24c91a8799",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 26,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 26",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        2,
+        3,
+        0,
+        1,
+        0,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "813a823f61db7269dbfa7d7229b9622765dd499e0eb8ae731e9ea16f0339cf79",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "33c3ec7892f810d8",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 27,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 27",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "55be2fd853838a67ec6ba13f4e205b57aeb9e25b9058ae4f5c8c86f15a2b3e7f",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "45bea4476f1693f6",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 28,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 28",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        0,
+        3,
+        2,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "c5fc7198f386cfc98f4186523cb426b117d47c3104168191ac65059ef9a8222d",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "511b21b923dc52b7",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 29,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Viaje al espacio · 29",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "160",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "7a6a890f0361fcaafcbff6f47738eef73d3506850039ed6f627666ac649a3729",
+    "layoutSignature": "3102997647f96695",
+    "configSignature": "219b62ac1cdee8d5",
+    "errors": []
+  },
+  {
+    "id": "G081",
+    "level": 30,
+    "name": "Planetas brillantes",
+    "mode": "orbit",
+    "config": {
+      "title": "Ruta de planetas · 30",
+      "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+      "items": [
+        "🌍",
+        "🪐",
+        "🌕",
+        "☀️"
+      ],
+      "targets": [
+        1,
+        3,
+        0,
+        2,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tierra, un planeta",
+        "icon": "🌍",
+        "text": "🌍",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Saturno, un planeta",
+        "icon": "🪐",
+        "text": "🪐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "La Luna",
+        "icon": "🌕",
+        "text": "🌕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "El Sol, una estrella",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "✦",
+        "x": "10",
+        "y": "8"
+      },
+      {
+        "text": "✦",
+        "x": "57",
+        "y": "45"
+      },
+      {
+        "text": "✦",
+        "x": "104",
+        "y": "82"
+      },
+      {
+        "text": "✦",
+        "x": "151",
+        "y": "119"
+      },
+      {
+        "text": "✦",
+        "x": "198",
+        "y": "156"
+      },
+      {
+        "text": "✦",
+        "x": "245",
+        "y": "193"
+      },
+      {
+        "text": "✦",
+        "x": "292",
+        "y": "40"
+      },
+      {
+        "text": "✦",
+        "x": "39",
+        "y": "77"
+      },
+      {
+        "text": "✦",
+        "x": "86",
+        "y": "114"
+      },
+      {
+        "text": "✦",
+        "x": "133",
+        "y": "151"
+      },
+      {
+        "text": "✦",
+        "x": "180",
+        "y": "188"
+      },
+      {
+        "text": "✦",
+        "x": "227",
+        "y": "35"
+      },
+      {
+        "text": "✦",
+        "x": "274",
+        "y": "72"
+      },
+      {
+        "text": "✦",
+        "x": "21",
+        "y": "109"
+      },
+      {
+        "text": "✦",
+        "x": "68",
+        "y": "146"
+      },
+      {
+        "text": "✦",
+        "x": "115",
+        "y": "183"
+      },
+      {
+        "text": "✦",
+        "x": "162",
+        "y": "30"
+      },
+      {
+        "text": "✦",
+        "x": "209",
+        "y": "67"
+      },
+      {
+        "text": "✦",
+        "x": "256",
+        "y": "104"
+      },
+      {
+        "text": "✦",
+        "x": "303",
+        "y": "141"
+      },
+      {
+        "text": "🌍",
+        "x": "60",
+        "y": "70"
+      },
+      {
+        "text": "🪐",
+        "x": "126.66666666666667",
+        "y": "70"
+      },
+      {
+        "text": "🌕",
+        "x": "193.33333333333334",
+        "y": "70"
+      },
+      {
+        "text": "☀️",
+        "x": "260",
+        "y": "70"
+      },
+      {
+        "text": "🚀",
+        "x": "60",
+        "y": "147"
+      }
+    ],
+    "caption": "",
+    "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "3c93d8354e2e5ed52ceb10247a19e783fe1d04ac3262f167191837cd933ec1b6",
+    "layoutSignature": "e1cf27f1a869884f",
+    "configSignature": "bec77d793c6678f1",
+    "errors": []
+  }
+]

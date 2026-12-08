@@ -1,0 +1,2966 @@
+[
+  {
+    "id": "G031",
+    "level": 1,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "💧",
+        "🍖",
+        "❤️"
+      ],
+      "pet": "🐶",
+      "steps": [
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🍖",
+        "icon": "🍖",
+        "text": "🍖",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "0f8e34bc54774ef7e80a4a8fbce9c1129ffc20694317dda7d42972681ce550bb",
+    "layoutSignature": "bba1879598eaa8f2",
+    "configSignature": "ba3274c90a7d04ae",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 2,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "💧",
+        "🐟",
+        "🪮",
+        "❤️"
+      ],
+      "pet": "🐱",
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪮",
+        "icon": "🪮",
+        "text": "🪮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐱",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "0c7d1e1594a3f8b04bdd96c1812ce815c1e9fa3d6aa911648965722d5f3dd98f",
+    "layoutSignature": "79561dfde7d4b1b5",
+    "configSignature": "fe293d9685801563",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 3,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 3",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🍖",
+        "💧",
+        "🪮"
+      ],
+      "pet": "🐶",
+      "steps": [
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🍖",
+        "icon": "🍖",
+        "text": "🍖",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪮",
+        "icon": "🪮",
+        "text": "🪮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "74f084adf5a493e44cdaef3b133dba8c1308adb17838a1c7829c3ed57d4c7554",
+    "layoutSignature": "a3fe5a36acd287ad",
+    "configSignature": "2e6c55513b1c34ec",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 4,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 4",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "💧",
+        "🐟",
+        "🪮"
+      ],
+      "pet": "🐱",
+      "steps": [
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪮",
+        "icon": "🪮",
+        "text": "🪮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐱",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "4ff28050311854459e0841ee51410934575236356f8541679fe3f282cb7df58d",
+    "layoutSignature": "6881af625cb67ed5",
+    "configSignature": "2755ffb1af68ea09",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 5,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 5",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🌿",
+        "🥬",
+        "💧"
+      ],
+      "pet": "🐇",
+      "steps": [
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🥬",
+        "icon": "🥬",
+        "text": "🥬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐇",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "007d600e08f4ad4d4b10bced0be8ea9ac18613f780e9a4bcc9314b452ca0abdd",
+    "layoutSignature": "4c78a9d147b791cd",
+    "configSignature": "1d50255c948e63d1",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 6,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 6",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🌾",
+        "🏠",
+        "💧"
+      ],
+      "pet": "🐹",
+      "steps": [
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐹",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "96464fc5191ba3b860bb987238dda567b5a04161aaea6c2605b1a0ce4c35b4df",
+    "layoutSignature": "a4b2c19b7bc8b706",
+    "configSignature": "6403fa41792afd34",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 7,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 7",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🥬",
+        "☀️",
+        "💧"
+      ],
+      "pet": "🐢",
+      "steps": [
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🥬",
+        "icon": "🥬",
+        "text": "🥬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐢",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "bfc0675efc15987f2328ef7c3691d351a4bdad55825af9f6ce60e630081787af",
+    "layoutSignature": "f3e9013bc5ea9722",
+    "configSignature": "1539666db447da24",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 8,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 8",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🪺",
+        "🌾",
+        "💧"
+      ],
+      "pet": "🐦",
+      "steps": [
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪺",
+        "icon": "🪺",
+        "text": "🪺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐦",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "48856ab02ff358adfc7b816e934956b9c98ee1dfb3cf6e53da86eca372937813",
+    "layoutSignature": "d4da085c7d24d901",
+    "configSignature": "4f6eea3dcc3299c8",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 9,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 9",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🪮",
+        "🌾",
+        "💧"
+      ],
+      "pet": "🐴",
+      "steps": [
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪮",
+        "icon": "🪮",
+        "text": "🪮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐴",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "89e406ac8e6150cdfc57231f0f4f1d829b3a37b4cf399d193257599ff1a6bead",
+    "layoutSignature": "c040fd6d31332269",
+    "configSignature": "3617299db3b096d4",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 10,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 10",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🪮",
+        "💧",
+        "🌿"
+      ],
+      "pet": "🐑",
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪮",
+        "icon": "🪮",
+        "text": "🪮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "9546cb5dd3d4b8548bdc01c9a929ba26ca1b0e582d505e93e82a612cc8489619",
+    "layoutSignature": "d6d18fd135c5003e",
+    "configSignature": "b666d187b1517ab5",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 11,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 11",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "💧",
+        "🏠",
+        "🌿"
+      ],
+      "pet": "🐐",
+      "steps": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐐",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "b3f397bc53bfe1ac79d45734b51090432f9d712b37aaff85b4015b6ced544c0e",
+    "layoutSignature": "ffe057a9c486a492",
+    "configSignature": "f6b64d870690fbb4",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 12,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 12",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "💧",
+        "🌿",
+        "🌾"
+      ],
+      "pet": "🐮",
+      "steps": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐮",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "2af7cccf4473d20aff24b805ac04b946e58f8540dbc46c6d524c7b38c099fd1a",
+    "layoutSignature": "72e69e9f8ffc1973",
+    "configSignature": "7fc92d93134c8ff4",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 13,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 13",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🪺",
+        "💧",
+        "🌾"
+      ],
+      "pet": "🐔",
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪺",
+        "icon": "🪺",
+        "text": "🪺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐔",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "752fc369531db89e970584d7594ee08a796a2e613abf25571524ff38c49480fb",
+    "layoutSignature": "b93d4ee47bf25de6",
+    "configSignature": "3b42419cc3b5e416",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 14,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 14",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🏠",
+        "💧",
+        "🌿"
+      ],
+      "pet": "🦆",
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🦆",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "e270ff48637f2a72f41d6bd5acb82266a5e7cecae5015fb0e8c36cb6d87487ab",
+    "layoutSignature": "02674edf5f793eea",
+    "configSignature": "7db7f1c87ef4c844",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 15,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 15",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "💧",
+        "🌾",
+        "🪵"
+      ],
+      "pet": "🦜",
+      "steps": [
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪵",
+        "icon": "🪵",
+        "text": "🪵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🦜",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "5632eb2ed6d78c80a1e75ecaf63b7eec15b81739821716f1f2ae69d55f1137e6",
+    "layoutSignature": "1b597dac0146d58c",
+    "configSignature": "ed220039a46eada5",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 16,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 16",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🌊",
+        "🫧",
+        "🌿"
+      ],
+      "pet": "🐟",
+      "steps": [
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌊",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🫧",
+        "icon": "🫧",
+        "text": "🫧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐟",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "056c9a38a9a9335439e4cd7fc9ccbf9c24975fa9b09d6cb9e7eef0acac1983ed",
+    "layoutSignature": "4a0d18cb4ed3b7a4",
+    "configSignature": "4140db766888d08e",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 17,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 17",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🪮",
+        "🍖",
+        "💧",
+        "❤️"
+      ],
+      "pet": "🐶",
+      "steps": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪮",
+        "icon": "🪮",
+        "text": "🪮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🍖",
+        "icon": "🍖",
+        "text": "🍖",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐶",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "3c3ab353b5d6df122a6d5b5d4909f18350849867b609de80559ef0c96e334a4e",
+    "layoutSignature": "14291afc78aa5bb3",
+    "configSignature": "05e2a97076963f39",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 18,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 18",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "💧",
+        "🪮",
+        "🐟",
+        "❤️"
+      ],
+      "pet": "🐱",
+      "steps": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪮",
+        "icon": "🪮",
+        "text": "🪮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐱",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "84bc3d84ccd897991bc9db27c58feb7956542c57b4b44338622f04d257fcd6b6",
+    "layoutSignature": "2e028e6f449fd593",
+    "configSignature": "492c6b14e053dbc4",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 19,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 19",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🥬",
+        "💧",
+        "🌿",
+        "❤️"
+      ],
+      "pet": "🐇",
+      "steps": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🥬",
+        "icon": "🥬",
+        "text": "🥬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐇",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "4ae7f567f303159984a80de0ee328ec3643be29a4075a8f09e91e5eea2eba96e",
+    "layoutSignature": "5acbb879995a2ef6",
+    "configSignature": "2d0af6aa4c53ae6c",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 20,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 20",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🌾",
+        "🏠",
+        "❤️",
+        "💧"
+      ],
+      "pet": "🐹",
+      "steps": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐹",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "3d8037265c73ca055ba1b4b7ddfa344e2537650f8f3db119fd157a3387093c82",
+    "layoutSignature": "e894ef71a86e9ffc",
+    "configSignature": "ce4c252ee487de95",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 21,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 21",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🥬",
+        "☀️",
+        "❤️",
+        "💧"
+      ],
+      "pet": "🐢",
+      "steps": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🥬",
+        "icon": "🥬",
+        "text": "🥬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐢",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "866e94899c38d191d57c9bdb48b1da0802423aca4c12c2f312faf5e7d1f9d238",
+    "layoutSignature": "c8cadd3f816cd9a4",
+    "configSignature": "795dd94a9ea1e4c5",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 22,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 22",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "❤️",
+        "🪺",
+        "🌾",
+        "💧"
+      ],
+      "pet": "🐦",
+      "steps": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪺",
+        "icon": "🪺",
+        "text": "🪺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐦",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "9c543b0c080f70d693c8cbb9fa4dfca22e425d1ff0b8d4280f4989c8a44aae77",
+    "layoutSignature": "1f1f3a1225a9559d",
+    "configSignature": "4f564166823979f0",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 23,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 23",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "💧",
+        "❤️",
+        "🪮",
+        "🌾"
+      ],
+      "pet": "🐴",
+      "steps": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪮",
+        "icon": "🪮",
+        "text": "🪮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐴",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "83015d4451d53a6e42570d27ff077828ab5b2ac4bbe211fb23d0e94e3adbca89",
+    "layoutSignature": "7abb8fdf4f2db6e6",
+    "configSignature": "2a93e21d0372296b",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 24,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 24",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "❤️",
+        "🪮",
+        "💧",
+        "🌿"
+      ],
+      "pet": "🐑",
+      "steps": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪮",
+        "icon": "🪮",
+        "text": "🪮",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "bbc8279dfdd5bf825592a099876346675d39d2cf8401c558529ca936d8eaa02d",
+    "layoutSignature": "976abb2e0f875a62",
+    "configSignature": "7deea3f928f5609d",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 25,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 25",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🏠",
+        "💧",
+        "❤️",
+        "🌿"
+      ],
+      "pet": "🐐",
+      "steps": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐐",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "05238f1028e2033d27f6a3d4a2eebbf0eca96acf190bf27de9db83593098b687",
+    "layoutSignature": "4b051da9067124f3",
+    "configSignature": "068fb79932c94c1f",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 26,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 26",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "❤️",
+        "💧",
+        "🌿",
+        "🌾"
+      ],
+      "pet": "🐮",
+      "steps": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐮",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "264272aea5f453899c9ee63314790adee60456961b2265c590bfe94d22efcd6b",
+    "layoutSignature": "9ed250e5c0baeae4",
+    "configSignature": "53f22c896d3dfaac",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 27,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 27",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "❤️",
+        "🌾",
+        "💧",
+        "🪺"
+      ],
+      "pet": "🐔",
+      "steps": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪺",
+        "icon": "🪺",
+        "text": "🪺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐔",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "67caece84c8b1cb0441550b675ce83acc9386e8c6f6ae0cd53806ec81bbd4b65",
+    "layoutSignature": "bc107b4e519a2065",
+    "configSignature": "7428a283c7549e22",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 28,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 28",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "❤️",
+        "🌿",
+        "💧",
+        "🏠"
+      ],
+      "pet": "🦆",
+      "steps": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🦆",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "13aafa6e510ce14490f49c5901de92b5cb0353a32a4274e20aae29c54f163351",
+    "layoutSignature": "785ae67a45d409c2",
+    "configSignature": "012e0846dc66b621",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 29,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Perrito contento · 29",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "❤️",
+        "💧",
+        "🌾",
+        "🪵"
+      ],
+      "pet": "🦜",
+      "steps": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌾",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪵",
+        "icon": "🪵",
+        "text": "🪵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🦜",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "31b8169b01feab5416a34e649038ea81054fec148b80ebd896c64edfa23918a1",
+    "layoutSignature": "07eba59b23c21e9b",
+    "configSignature": "1f514e39632b4a12",
+    "errors": []
+  },
+  {
+    "id": "G031",
+    "level": 30,
+    "name": "Cuida tu mascota",
+    "mode": "care",
+    "config": {
+      "title": "Gatito cuidado · 30",
+      "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+      "items": [
+        "🫧",
+        "🌊",
+        "🌿",
+        "❤️"
+      ],
+      "pet": "🐟",
+      "steps": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🫧",
+        "icon": "🫧",
+        "text": "🫧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌊",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌿",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐟",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige qué ofrecerle a tu mascota. Puedes cuidarla y darle cariño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "c1d5e32c8ee54c379398945ecd14f854d14ff235cdf5186ae02e40a9784c9798",
+    "layoutSignature": "68dce9cdb8966b87",
+    "configSignature": "4a6bfda86e0447bc",
+    "errors": []
+  }
+]

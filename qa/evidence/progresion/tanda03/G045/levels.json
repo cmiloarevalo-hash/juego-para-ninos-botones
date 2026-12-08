@@ -1,0 +1,2275 @@
+[
+  {
+    "id": "G045",
+    "level": 1,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla",
+      "prompt": "Guía el bote hacia las islas que brillan.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Guía el bote hacia las islas que brillan.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "bc547a2c6703929efa3776b33d063afe1a4bf246d7118657584d50269edff429",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "4f149cac4ed4845a",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 2,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje",
+      "prompt": "Lleva el bote a los cuatro puertos.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el bote a los cuatro puertos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "729545ff58e5815acaf0916a0d496a38d1cf329112c09f95e541309d2fca748b",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "ca37d00ea69a98a5",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 3,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 3",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "f05dbc23e81629942b6398c51d0baa77f1ef79eb401e798cd95a1abc7e0b931e",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "43efab72fcf459cd",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 4,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 4",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "88cbc815ee7ea46c1b28523dc1bea0329b8608cfae5b82dbd083757a4261b355",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "8b586c787b7e5600",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 5,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 5",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "3601e46dcfed2f2301132b863b94126877b7129539c736cd6b713202684f3372",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "ece76d0240a0fbf1",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 6,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 6",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "d47c817c5a068fb658d07d019dcd71824b2bb39c981040277b519801548f60a0",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "5cfb4da82cb29127",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 7,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 7",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "613f9902670c73d08b10a31fc3da7d36401637de2f51a5e5b6f67cc7ec8fef6c",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "8c4e49ee045dc0ae",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 8,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 8",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "05ff6629689fbfda5dc704447aca4fa55556edfd51a5aa0073e8db6235623693",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "7f74bc0f20048b35",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 9,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 9",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "09304905307951c2807cc9875fdb4e384169a702204d6ec4ef6c67d1359b5dfb",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "afca4f7708d746ed",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 10,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 10",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "5f38cf886c55bdcba8b8986fab1d43782c12ed2d1015032f9d4cbf641f54bdff",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "32ce124bc493874d",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 11,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 11",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        0,
+        2,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "2b07930f98b25afc07ecd89c09d310235047ec777feb155685c860baaf922c24",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "2868b091d61e2521",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 12,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 12",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "a153792755cffc641c31c8853967a514b63caca6dcaa560aaa6e25692b9979b5",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "bbc0a76ec9ec19a6",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 13,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 13",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "8e5217470eeae4aac9e070f21756e6b8bd83fecc64b238d474ba27455f0e3366",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "10a694507966c956",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 14,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 14",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "d62e417115d6701ae59c71f28869ee5958627b05e93d3c8849fc91b5af8931af",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "27361d684a5bea57",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 15,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 15",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "253b63d97d7c29803bf8633744e7797003fba3efaec1f2ea127a30084a0e075d",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "47c834ca06fcaca3",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 16,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 16",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "f5c197c773ed4d1af33f9364633d97540c882a5a444098bbceed9e5a08923425",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "2b0afe730864068c",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 17,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 17",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "c1d07f78496ceed0ec6f054a129e721657ee103cd8d221f8633504ff10d6adb8",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "5f8d5429d7732183",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 18,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 18",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "36ff817f9ca60f02b761998f6a3996b9f8d5016543a4dd427cacc0d87b024848",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "a54e59633a941825",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 19,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 19",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "9d8048779a7582ce13920577a5a4986e7ce58c4f7bda035db55b11d5ea648147",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "3b9bd228d837669f",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 20,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 20",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "abf930602330a23fd611683e0ad3dbc9b0623fdd22988202def25bfe3fa0a95b",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "a27a9574e15b3332",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 21,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 21",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        2,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "4e594e9189c326aece3e970d44634778e4db541c82a4f4442876f75b9a31fdca",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "79d3a752281d6cf9",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 22,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 22",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        2,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "2254f710a225ecdddbc891de845687c7c0e273247b2bb2f1f4b7f5e299cd6bec",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "56ca3b11a9eb2e54",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 23,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 23",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        2,
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "4bdb39febabafc8d9a376241c6cbc4873132386cc9d4a1a963a7ce532a94eebe",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "9a92c05f33bfa2c1",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 24,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 24",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "37caddbf68a401447f980618469892e25d6d7571b7192e92443d9a47484e587c",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "c956e46041ef4cdc",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 25,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 25",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        0,
+        2,
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "d64024871baedf22da94631c78393c230ac522229ff927c0c32415760ca29636",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "ce5c410ea4be7cf7",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 26,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 26",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        0,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "dfc2bbe970fed1a75136ccb8ceb458daeb531c8d7d1d798bb42757aeee94a47d",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "8dc8f44acbbb3564",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 27,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 27",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        0,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "ff4717736401251181ea6d68f1421bc9fe0a706894ce02907a54abe06b4fffce",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "5cd76affef6db67e",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 28,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 28",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "c0b7843ffdfe4c6986c3548933cce6dfe44267f5aee111045beccc5b7bf52822",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "1bc71cb08b2aad4c",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 29,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Bote a la isla · 29",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "🏝️",
+        "🏝️",
+        "🏝️"
+      ],
+      "avatar": "⛵",
+      "path": [
+        0,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "bc9891c91936aea42483cf61ce524a24e289320614c47af7c8d3abe1d248fc51",
+    "layoutSignature": "46c7417c96d85ce6",
+    "configSignature": "74888876c467f166",
+    "errors": []
+  },
+  {
+    "id": "G045",
+    "level": 30,
+    "name": "Botes en el lago",
+    "mode": "steer",
+    "config": {
+      "title": "Pequeño viaje · 30",
+      "prompt": "Lleva el personaje hacia el lugar que brilla.",
+      "items": [
+        "⚓",
+        "🏝️",
+        "⚓"
+      ],
+      "avatar": "⛵",
+      "path": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 1",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 17%; top: 25%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 2",
+        "icon": "🏝️",
+        "text": "🏝️",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 78%; top: 23%;",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Destino 3",
+        "icon": "⚓",
+        "text": "⚓",
+        "disabled": false,
+        "transform": "",
+        "style": "left: 28%; top: 72%;",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva el personaje hacia el lugar que brilla.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "9bb9dc5e821a39f7841b7fc92ae6927fd812fcd01f5ee7e756cdf866d4b8188b",
+    "layoutSignature": "aa85d2fdecb87360",
+    "configSignature": "72723b94255c30ba",
+    "errors": []
+  }
+]

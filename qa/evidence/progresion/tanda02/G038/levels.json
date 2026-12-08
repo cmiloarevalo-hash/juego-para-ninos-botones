@@ -1,0 +1,2581 @@
+[
+  {
+    "id": "G038",
+    "level": 1,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "6bb58f86d91603f9553f21a719b3b6a9d25f48bd5a99b7979c17c66496ad3c4e",
+    "layoutSignature": "aa10529646ebfc9f",
+    "configSignature": "eea46cd60f37587e",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 2,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "01a1a599c8429baa3acd5039b2d131c8909ed86dab722248466d7a4dca185c8b",
+    "layoutSignature": "38ef25ed94436f8e",
+    "configSignature": "afe0104abcd47613",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 3,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 3",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0
+      ],
+      "target": [
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "42c0fc5a328411867c964be32c1ca5e00d16f7a20a47cf08726f916c9682b192",
+    "layoutSignature": "aa10529646ebfc9f",
+    "configSignature": "5fbc0c358377c076",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 4,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 4",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        1
+      ],
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "650ef79a8b21c16b2f9bcc004bfb01645aa2e0edd9df2fe3603bd616c062e1c7",
+    "layoutSignature": "38ef25ed94436f8e",
+    "configSignature": "ca6fad4e798c1557",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 5,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 5",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "70657dcea075a78d769478f614467d7e5f4177bb49e26276c090b0f38dbff27a",
+    "layoutSignature": "aa10529646ebfc9f",
+    "configSignature": "caceae5c74ff462a",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 6,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 6",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "1d4bff0a89d3787e4953e4133bb7f39ef317247112bb742733cc1450f60bffb3",
+    "layoutSignature": "38ef25ed94436f8e",
+    "configSignature": "27837834ecd4c409",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 7,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 7",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0
+      ],
+      "target": [
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "53e1760a0876c7677dcaeed82119365c26f9325441709dca900cffebe1477ba0",
+    "layoutSignature": "aa10529646ebfc9f",
+    "configSignature": "5fbc0c358377c076",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 8,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 8",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1,
+        0
+      ],
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "9d79c9bb428ad7890ae1aa8433edd9b4daeb71e46f887826eac4e10f9c671007",
+    "layoutSignature": "204b82c22b673bc4",
+    "configSignature": "fce9195c9789733e",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 9,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 9",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "e1a25e8830052386aa1c8ea5891d42e6926ca2840636e08261d4e3f4a9e31400",
+    "layoutSignature": "a8cf2349c5a4e57e",
+    "configSignature": "d85e26a7196316c3",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 10,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 10",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        0,
+        1
+      ],
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "03a1620b75c09193da9920d4dfbdcd146d3d853a0341f6a744863df1d6b1b849",
+    "layoutSignature": "204b82c22b673bc4",
+    "configSignature": "b7978d3489c4e537",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 11,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 11",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "c7470616c98b95088a2895f815875040863e726ef7486e764b993e7fe1293265",
+    "layoutSignature": "a8cf2349c5a4e57e",
+    "configSignature": "d85e26a7196316c3",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 12,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 12",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "b1e9d36bae8c7ad45952831e73e03af4a1289e6d854de267e0315443af6b4341",
+    "layoutSignature": "204b82c22b673bc4",
+    "configSignature": "30a9d3a10434acdc",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 13,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 13",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        0,
+        0
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "5612219c89af79241399dd6ef5f490baa85aba3ab57303c39c47eccbeec228fd",
+    "layoutSignature": "a8cf2349c5a4e57e",
+    "configSignature": "6b29e2e50acecffa",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 14,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 14",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "eb17ff955a2885f266240212d35fc2e1fc8e3e6a7736cb1d62f52408c074714b",
+    "layoutSignature": "204b82c22b673bc4",
+    "configSignature": "1eb9aac32af48c49",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 15,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 15",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "1edff8fbb5262dec178550126e8d70d4f499af15b76be7ae9b471d1a516d111a",
+    "layoutSignature": "aa10529646ebfc9f",
+    "configSignature": "5afff58448cd06e2",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 16,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 16",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "fa2331fc623e6b927fffc1f24572b001b0fcb17e701484b0c7229c13cf77d33e",
+    "layoutSignature": "38ef25ed94436f8e",
+    "configSignature": "9a292ef5022fa983",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 17,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 17",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0
+      ],
+      "target": [
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "c9f63561139b33e1b0edb0a510a99530d18abdfa591c26a067f897391db6f4bc",
+    "layoutSignature": "aa10529646ebfc9f",
+    "configSignature": "5fbc0c358377c076",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 18,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 18",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "38099b061f1085864456f85b812dcc6ae595a66c99df324e915339a9bef45bde",
+    "layoutSignature": "38ef25ed94436f8e",
+    "configSignature": "9a292ef5022fa983",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 19,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 19",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "073665392585b0fda76945fe1216bdbe955cef5da7a5c33a41b85dd6374868d4",
+    "layoutSignature": "aa10529646ebfc9f",
+    "configSignature": "5afff58448cd06e2",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 20,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 20",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "05d2dbfd52b3e6e42b92c74d521a20e33f578107180b56f0f37385c6e0aa8165",
+    "layoutSignature": "38ef25ed94436f8e",
+    "configSignature": "5d20c6c2d52855c5",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 21,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 21",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "9f7d00be0a88afc6a741e52aadc8287e485a1bf68ab474fc5712881c2369ded9",
+    "layoutSignature": "aa10529646ebfc9f",
+    "configSignature": "32ba7a66fd586897",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 22,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 22",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        0
+      ],
+      "target": [
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "8bd7fe6d2b4db8fc719a6caf232fbe79c1b758936192f8dbf293d0d6e056bca8",
+    "layoutSignature": "38ef25ed94436f8e",
+    "configSignature": "28b0127773adaf30",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 23,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 23",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "da1909477e0fd37bbca69aa2453c7b5ba7ddd744a42cfdfa24f9bb00806c33e4",
+    "layoutSignature": "a8cf2349c5a4e57e",
+    "configSignature": "d85e26a7196316c3",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 24,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 24",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        0,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "23066c6f33afbbe86f13e6489c0f5f180adb480d5dfaed6b8dd1128d6982c447",
+    "layoutSignature": "204b82c22b673bc4",
+    "configSignature": "1dc192c343634fb6",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 25,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 25",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "856fb13927ac0a4045db41a27a64d8c36fc6c7ce79918f543e32b3c90f148cc8",
+    "layoutSignature": "a8cf2349c5a4e57e",
+    "configSignature": "d85e26a7196316c3",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 26,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 26",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1,
+        0
+      ],
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "47f5a0cd1333e0b3bb8ed3f1a941f1410d08f8110b73397bcd636d38b447cea1",
+    "layoutSignature": "204b82c22b673bc4",
+    "configSignature": "fce9195c9789733e",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 27,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 27",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        0,
+        0
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "15f658f4de06de1b0f67e1640e877416e6412bd33abafcec3a1edea476e289c5",
+    "layoutSignature": "a8cf2349c5a4e57e",
+    "configSignature": "6b29e2e50acecffa",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 28,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 28",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "5355b93ddcd5fd627aaf1b10d510e001e4f7b343195af2ae6252715e5695a7f6",
+    "layoutSignature": "204b82c22b673bc4",
+    "configSignature": "aec4fd8eab772647",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 29,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Apaga la lámpara · 29",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "target": [
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      },
+      {
+        "text": "🌙",
+        "x": "245",
+        "y": "59"
+      },
+      {
+        "text": "✦",
+        "x": "217",
+        "y": "93"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "78aa81286ffb4db5844dd7b98513d71b679018a9a11d6d4e3da2f260040b19b7",
+    "layoutSignature": "a8cf2349c5a4e57e",
+    "configSignature": "927a0f95907c50f4",
+    "errors": []
+  },
+  {
+    "id": "G038",
+    "level": 30,
+    "name": "Luz de buenas noches",
+    "mode": "switch",
+    "config": {
+      "title": "Noche tranquila · 30",
+      "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "💡",
+        "text": "💡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "93",
+        "y": "126"
+      },
+      {
+        "text": "💡",
+        "x": "45",
+        "y": "52"
+      }
+    ],
+    "caption": "",
+    "prompt": "Apaga la luz y deja el cielo preparado para que Copito duerma.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "38092441acd6a68cff31e8ef28ff88f2f5ad0f030d7bf2559af3bc0fb531ae99",
+    "layoutSignature": "38ef25ed94436f8e",
+    "configSignature": "ffcc8a7f3f5b039e",
+    "errors": []
+  }
+]

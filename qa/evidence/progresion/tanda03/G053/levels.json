@@ -1,0 +1,3365 @@
+[
+  {
+    "id": "G053",
+    "level": 1,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "65c055ced7cd678c6edc35cbbba962f240d336ab3d75e48791a48b5a74784a4f",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "6a30996049e4116b",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 2,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 2
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "5f92d2cca4489fdcac69f6ded9bfdaf024ec168980df0b80697d63e4ce9e3b06",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "3baed8c98d0c1e3d",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 3,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 3",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "d42f622ebbeaca67ebd6d8df4a1717f72ae2ea54f45f4ce1cbafba92fef38839",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "81e101e90d5e6149",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 4,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 4",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "8882de6b3b39f70c97e20e7fb1aa1fa63bbf2e51ab92d18641e31f4329c81c59",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "8d868cb85564c71e",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 5,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 5",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "f7b3697a739c6029dd993b03c33d7fd381e17d0563ebb700dbeacdd7a7da866d",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "4f9e1b2baaea278d",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 6,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 6",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "e0fdac70e1b6a37871229dc1c6b44a3e9e49de1528135a58264f845c5e8c087f",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "216387a656785ae3",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 7,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 7",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "8b167cab771a77df6ab8d7fbffcb570b2e11775947797983fecbee26f8a95ffa",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "81e101e90d5e6149",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 8,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 8",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "feb3c93ab306859d8e6694c6b90c94b00d531c14cfc19764f69577e59959aeb6",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "3baed8c98d0c1e3d",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 9,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 9",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "f55f29f3392865bb07acf24c0ada02480ec711cfccf704d951235b84b36b2497",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "4f9e1b2baaea278d",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 10,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 10",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "72beeab4de13268ac134a26a463c1f33c8bdbd378fa74fdf2d2d58ad3e916228",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "5caf997df1a9b316",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 11,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 11",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "2529c62ff11322e06bce6a4a5673db247b0b289e53047c6d53ffd6396203e018",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "fbd583415fef2c6e",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 12,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 12",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "93173132cfc8a1ae38981ddfec726c9283a6cbb0140a8231bfbe378e11e176dc",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "1ef95be0e43d1e70",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 13,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 13",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "26f6034350780791098858a96e29f2051459247be5845ac73516daffb9c8da1a",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "ab5ce866e8c9bca5",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 14,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 14",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "5ae9ab1e0dd1819c5a08b06714080ac9656d59a6515c968deb818b45badde44c",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "60a4b390662bc782",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 15,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 15",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "1e9b32fd743be9ea3fabe251cfe8963f38dbdb47561021be2a7a481c9d559ec2",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "fbd583415fef2c6e",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 16,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 16",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "c4d0e282c39231cef699990bfcb7daf30d6b2ed5022a86a436f82fb2022fd400",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "13567240044c729b",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 17,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 17",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "066556fc04528b99e408f9db2aa37be040b56e9198a184b2ff57a62efe3aad0d",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "ab5ce866e8c9bca5",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 18,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 18",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "f0aee17131f1227732ce74895b1b3e3a733810a55941684843d85599ef761ab2",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "cfd8194888407cb3",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 19,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 19",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "b7ddcdde6304da96c386b9075966b1b9e46cf21fc69d5d00467eab5bdc6c16e7",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "3804a81a40d0ef18",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 20,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 20",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "fd39d1bc41b4bb6f0d647e65c39e8cb3dc44163099b9699ef8dbef01a328c422",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "1f0d7bbf47d85186",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 21,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 21",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "54348701bd71a0a672cccfb1782e67e4c12a4b2bd7ef399ddcd45d25f23ea511",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "b90b4744fac0f217",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 22,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 22",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "9cb3fb4d7bad117e119adc0863e2a30fb756130eff0716feefac4fd44761beee",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "570cd392699fcdc9",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 23,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 23",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "96fdc1575664428a945d10ce0d8ca03223b16182788aff22fae3fcbc284afe54",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "2142448692b4d651",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 24,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 24",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "ea3ac3f2e5f05d94e3eb8a6c32601555ba88b78223e68aa86f8e4025312ba6b4",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "951465d0ce96aaf0",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 25,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 25",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "55cabdbc5e65ac204623deac097b48fc086e4e6270cb9139339b1f20dded1fdb",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "9418d965dd582cdb",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 26,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 26",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "716cb1a19ac9ecd5f91d1d72f0947f926296b7862449238ce24173f9858342f9",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "38799ed21f8c2123",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 27,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 27",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "97648cc559acd91ae48d34068d7bf222d379574dd3e540d34652a1609fcc5743",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "3c1dd2f94649085d",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 28,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 28",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "c71ef494da57d66c4d6bb562ab14a259ca31a40e1900ad5e06661a8ec05c19f6",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "d87237a9a12e752c",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 29,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Rojo y amarillo · 29",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          0,
+          1,
+          "#f6a348",
+          "🟠"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ],
+        [
+          1,
+          2,
+          "#64b985",
+          "🟢"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "3dc2cf78102e372a8e8dc246e7b8f852fca1d2905f55879ba99b674b55f33f71",
+    "layoutSignature": "6b2c169bc11bdd3a",
+    "configSignature": "c86cc51bdc4272e7",
+    "errors": []
+  },
+  {
+    "id": "G053",
+    "level": 30,
+    "name": "Mezcla de colores",
+    "mode": "mix",
+    "config": {
+      "title": "Nuevos colores · 30",
+      "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+      "items": [
+        "🔴",
+        "🔵",
+        "⚪",
+        "🟡"
+      ],
+      "recipes": [
+        [
+          1,
+          2,
+          "#8cc8ef",
+          "🔵"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          0,
+          2,
+          "#ed97b3",
+          "🩷"
+        ],
+        [
+          0,
+          1,
+          "#a98ad9",
+          "🟣"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔴",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🔵",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar ⚪",
+        "icon": "⚪",
+        "text": "⚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Mezclar 🟡",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige dos colores de pintura y mira cómo se mezclan. Prueba otras combinaciones.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "4e54ef993d34bd9f98f361103bb00499279e2cb8fcd4a7db5a72a442ac6d7456",
+    "layoutSignature": "03f6e4c1c73e7d60",
+    "configSignature": "c517c612f36cffb5",
+    "errors": []
+  }
+]

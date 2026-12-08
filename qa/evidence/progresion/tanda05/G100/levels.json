@@ -1,0 +1,3596 @@
+[
+  {
+    "id": "G100",
+    "level": 1,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        330,
+        392,
+        494,
+        587
+      ],
+      "goal": 4,
+      "voiceBase": 1
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "27eff6cf7cede09b350435ae3f5c4484a80955be8096488b4e4ec8f1f2b8123f",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "b2fe5324d9955d6b",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 2,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        262,
+        330,
+        392,
+        523,
+        659,
+        784
+      ],
+      "goal": 6,
+      "voiceBase": 2
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "b29f2a7c270f11bfbdc31ef1aeb6c29468920cc646bcda1c680351404a3edce8",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "cacf71ef894f9753",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 3,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 3",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        587,
+        392,
+        494,
+        330
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "304e0c3d9d54f9e70e7b2a0d64d8fb150ec8a7be391c2b3e4f741b825215aabd",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "890ad5829901b976",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 4,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 4",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        784,
+        659,
+        392,
+        523,
+        330,
+        262
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "f05003df0255f6d8b5ca8d988c54631bd396c419ea0011c096efb96cc49042b2",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "60d03e38ef52095d",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 5,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 5",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        587,
+        494,
+        392,
+        330
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "28d31c258d0ba30946d9d553bfcee2be668cfd0c61f47bfaac582e6225a9e095",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "2aac80e68fb6bfd3",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 6,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 6",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        784,
+        392,
+        523,
+        262,
+        659,
+        330
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "445cd9be9f218017c1d26b433269562d41087e9754bb2e08111c8be81cdf7265",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "95eb7b549b3464c5",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 7,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 7",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        587,
+        494,
+        330,
+        392
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "a5d5feb6bee178304de5224684c333446cd3fac76c689d95b4429c0ad146973f",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "694059cdc48dca4d",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 8,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 8",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        262,
+        523,
+        330,
+        659,
+        784,
+        392
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "b37b040ac463a339c23f3ba323ff1e2129dd2267567475226900fef02bca6038",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "0fe007357b8268be",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 9,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 9",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        330,
+        587,
+        494,
+        392
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "85dfb29fc11f93ea6812402ad2cfc06bb7064688e918c18a879f115520b68ab9",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "9641cc8c9a3859b0",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 10,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 10",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        330,
+        784,
+        392,
+        262,
+        659,
+        523
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "964bd281c3402981118140e194956bd57dcd9c43cb6653bfa1085f978f1d575d",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "ef5fb4b803f73fe8",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 11,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 11",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        392,
+        587,
+        330,
+        494
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "1713d996e16a5b996a4096bcf0566da872c9e55ec67bb8ea6dee8328d4207443",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "d78bf7fe42e149a0",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 12,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 12",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        784,
+        523,
+        262,
+        330,
+        392,
+        659
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "14c26e782c51b8b29172acad33e3e8cb20026309197277177a20583bc15f256e",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "2fe6bda8bc468467",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 13,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 13",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        330,
+        392,
+        494,
+        587
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "a77c5ec22a5a01fea8d0a0246c3bb23dc5825ac1624f56b92a3b50679c04204c",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "b2fe5324d9955d6b",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 14,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 14",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        330,
+        392,
+        659,
+        523,
+        262,
+        784
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "5c1c7e6b3aac2d281b979acd42cbed313741af119775f9ee42cfca227a2f67d7",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "46516029d90e4aa3",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 15,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 15",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        494,
+        330,
+        392,
+        587
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "c1375ff2207d81ee49f2e088ba8a62d8acf2c90c6b34e3e0b1f00e45b0b9e598",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "0a44240ff1b7f509",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 16,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 16",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        659,
+        392,
+        330,
+        262,
+        523,
+        784
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "4ce3cfa3e595cc524aba658e9e4c40987ae13fb40fa7f6f703fac0e3bdbda0cd",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "ab6d727cc7306bf1",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 17,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 17",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        392,
+        587,
+        494,
+        330
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "1a9d6a03f0215d497fe95c796e354cc164ec1957d4082db40457d01da8c72c1f",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "8d4ac8c6f2e54a65",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 18,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 18",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        659,
+        784,
+        523,
+        392,
+        330,
+        262
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "23e975dc1e502a6d7d346479d3df1293aff64f6939847b6d298930a37c982a8e",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "9c5b52d9b45ef35d",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 19,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 19",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        587,
+        494,
+        392,
+        330
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "ceefe4a6883ea4b227c418656c9834a399da7bf5328220ff76ce62e0e9a53c71",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "2aac80e68fb6bfd3",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 20,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 20",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        392,
+        784,
+        523,
+        262,
+        659,
+        330
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "8c00d0d3db8df46a961c604644e83bca01f1eb3db39a66ccd3d7ab2d364cf1d0",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "fb75d2998fb2aa8f",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 21,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 21",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        587,
+        494,
+        330,
+        392
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "4c3154dbc59e6c1eea230f681bfa844eb867420b3569f72a9cbd57b0e5941137",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "694059cdc48dca4d",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 22,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 22",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        784,
+        262,
+        523,
+        659,
+        330,
+        392
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "9b0f2670bb8ba44395a2b1fc727627f370438d80a29b35a39fa5d2cbc390c2a1",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "2ea467917d78ec58",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 23,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 23",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        330,
+        494,
+        587,
+        392
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "42e6d9f1ac89e887efe48a58b7a67f9d8e751e145499a26fed5f38f7ba450d5a",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "c2d293b89343ee6d",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 24,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 24",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        262,
+        392,
+        330,
+        784,
+        659,
+        523
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "c9dd728669ce0347f63641250bc0340b5f8440c439c3e962ab6f035e40c91f62",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "a4cc67195e700ff5",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 25,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 25",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        392,
+        587,
+        330,
+        494
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "7b8154d258ea31476682d541ae869ba09b077471202c20c24b231b6b02ca3ef3",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "d78bf7fe42e149a0",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 26,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 26",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        523,
+        262,
+        784,
+        330,
+        392,
+        659
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "4f940585b578b724373524a2d53a1db0407cacf74821fa3dde5a2ba6cc8299a6",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "dfd3de89e0eb4c2a",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 27,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 27",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        392,
+        330,
+        587,
+        494
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "094aee2f7423e2f0f68a992c8de368bd8fc46439e55473817e1f1a401a29faad",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "392b636dfdb6abb3",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 28,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 28",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        523,
+        330,
+        784,
+        392,
+        262,
+        659
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "42212f3321faf619d0a03659345b6628a3b4e3365659ef9c6357fff6a5eca41b",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "5c55cca02ad3d566",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 29,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Máquina de campanas · 29",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🔔",
+        "🔔",
+        "🔔",
+        "🔔"
+      ],
+      "notes": [
+        330,
+        494,
+        392,
+        587
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🔔",
+        "text": "🔔",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "5722139937b7330b0b4a40bebfc4b284b4d47a5a6afc8f4dbd62fe6b9e40cb28",
+    "layoutSignature": "a0130720b7898b80",
+    "configSignature": "4950e17a9e8eccb8",
+    "errors": []
+  },
+  {
+    "id": "G100",
+    "level": 30,
+    "name": "Invento musical",
+    "mode": "instrument",
+    "config": {
+      "title": "Caja de música · 30",
+      "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+      "items": [
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵",
+        "🎵"
+      ],
+      "notes": [
+        392,
+        659,
+        330,
+        262,
+        523,
+        784
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "🎵",
+        "text": "🎵",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🔔",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las campanas e inventa una melodía. Termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "6d39aab0603a59bf848ffd1d3ba4b0582fd8e490e53f0368e263a19c476304c2",
+    "layoutSignature": "5862a2d4afecf18e",
+    "configSignature": "31adc45f42807c53",
+    "errors": []
+  }
+]

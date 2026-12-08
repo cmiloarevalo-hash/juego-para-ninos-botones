@@ -1,0 +1,2981 @@
+[
+  {
+    "id": "G026",
+    "level": 1,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐟",
+        "🐡"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "f816fee29517dbe80af1d62c7084d86587da668299400b149653a3d628e4a7be",
+    "layoutSignature": "794d9b39f65afa40",
+    "configSignature": "b597178bec18b418",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 2,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐟",
+        "🐡",
+        "🐬"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "3a5215e1ae622a64dbe2e6b721ab028b28268e22a9112a382917a62dac541991",
+    "layoutSignature": "c9356e2ee397a584",
+    "configSignature": "493363bf80c9324e",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 3,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 3",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐟",
+        "🐠"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "08b8dd98f79cb96a206af2a4a84318b523096621715336e6d7263734e082813f",
+    "layoutSignature": "038db62dd44c84af",
+    "configSignature": "9dbee5e12e660dab",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 4,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 4",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐟",
+        "🐬",
+        "🐠"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "cb876c30e4d2a1b5dd4a50867b6950263728d859b92408aa648aea6bd0cf4a01",
+    "layoutSignature": "a950c51dde3b1e7b",
+    "configSignature": "e137f6e6b6b0bf73",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 5,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 5",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐟",
+        "🐠"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "daa5fc2e50bd39e07f545848f9ded366eabf536f26efeea250302be0f273f99e",
+    "layoutSignature": "038db62dd44c84af",
+    "configSignature": "9dbee5e12e660dab",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 6,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 6",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐬",
+        "🐡",
+        "🐟"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "9a161766c19fe0d877815158cae401db12e1000f892344cb204ab6476dd22336",
+    "layoutSignature": "07eab0796fb06699",
+    "configSignature": "9f911026a2514fd6",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 7,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 7",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐠",
+        "🐟"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "ee86fdcb3bedac9a4ffa6b756ae9a3e892255ce3e62fab2a15538b7fcbb7b943",
+    "layoutSignature": "01a9a10495756e65",
+    "configSignature": "a61b58451f52b124",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 8,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 8",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐠",
+        "🐬",
+        "🐟"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "147aa7203165eed30d38de35fe17c273cb5b57a3b69861ae5ee3a7859ffa7bb3",
+    "layoutSignature": "088fa7190cf8eec4",
+    "configSignature": "574160498e4a1cd5",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 9,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 9",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐡",
+        "🐟"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "76f88bc5e526319ff5d6cad81653bd33e1ced76bdcbe31d58c21f0a2db438a07",
+    "layoutSignature": "890a1723907be98b",
+    "configSignature": "f16da06c15375b55",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 10,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 10",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐟",
+        "🐬",
+        "🐡"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "ea0ad12f0d76b0907376f988e1d06177cc4e1f42e6822736314a0fd4215e3b19",
+    "layoutSignature": "b8d68908145d916b",
+    "configSignature": "66556e4d887b69fb",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 11,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 11",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐠",
+        "🐟"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "1b2f14ed2a637e75d8dee6274a3f66608312811b8b1b7b4da30473eb3e7fb4e5",
+    "layoutSignature": "01a9a10495756e65",
+    "configSignature": "a61b58451f52b124",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 12,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 12",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐬",
+        "🐠",
+        "🐟",
+        "🐡"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "460fcd0e570b17690b546d21ee90e0cdb1901e6472a355f3bb8f28a4e3aea391",
+    "layoutSignature": "c7aeaf5988f32f64",
+    "configSignature": "a1fe2ce0c062a586",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 13,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 13",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐟",
+        "🐡"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "91d6862d6b1ff54e9e3f3779cb283b2980be0b21b87eb3ac8cb7f6fdfeb5e964",
+    "layoutSignature": "794d9b39f65afa40",
+    "configSignature": "b597178bec18b418",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 14,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 14",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐟",
+        "🐠",
+        "🐬"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "31391f372f38ee1580e5b28634382bbed9ec2d699a7cb19c4d115dff8eb5ca76",
+    "layoutSignature": "707a21f648c3c3b1",
+    "configSignature": "2825a6e1f2d6a647",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 15,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 15",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐟",
+        "🐠",
+        "🐡"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "5ce6b453077133235f53766fd999b8f9de5f7ce205e95e21463daa386feabbaf",
+    "layoutSignature": "b5002b589d746b3e",
+    "configSignature": "4fc8e315f29819d4",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 16,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 16",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐟",
+        "🐬",
+        "🐡",
+        "🐠"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "d4e4181c497467be4523f6f53ee61cd68ae8acceb62daaa17da45ba751b859dc",
+    "layoutSignature": "54cc4b00eb402d3d",
+    "configSignature": "eb77d662b6de9a11",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 17,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 17",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐟",
+        "🐠"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "58955ccf5cbadf7a358e8be05c07f86f02e1cbcf583a14782a278db196403f48",
+    "layoutSignature": "038db62dd44c84af",
+    "configSignature": "9dbee5e12e660dab",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 18,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 18",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐟",
+        "🐡",
+        "🐬",
+        "🐠"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "435571bad20499a5ea9fbf362ccf0c1e01d9d13d90bea5a46da857b97bec997f",
+    "layoutSignature": "506ab45c1bc2aacf",
+    "configSignature": "0427ee714c5bc4a0",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 19,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 19",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐟",
+        "🐠"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "e997ed67e9fc742420851b387f2d975c95ea13e4a015c9a87a4ad18b34abf950",
+    "layoutSignature": "038db62dd44c84af",
+    "configSignature": "9dbee5e12e660dab",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 20,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 20",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐬",
+        "🐡",
+        "🐟"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "3e670b6bdd5451c022e622368eb7c215e2a513da34ed7535a7a82a6052dd4463",
+    "layoutSignature": "07eab0796fb06699",
+    "configSignature": "9f911026a2514fd6",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 21,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 21",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐠",
+        "🐟"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "7b781e936e7621655607525e8909ad49a5fa73c55d91024512e833e83a1a6716",
+    "layoutSignature": "01a9a10495756e65",
+    "configSignature": "a61b58451f52b124",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 22,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 22",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐠",
+        "🐬",
+        "🐟"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "6187c3ae5fe5cb7856fff21b01bf518f5c61d132eab99fc2cad0b01da42666e0",
+    "layoutSignature": "088fa7190cf8eec4",
+    "configSignature": "574160498e4a1cd5",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 23,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 23",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐡",
+        "🐟"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "6550618c02e68c7fae5a8edf135d4eb8f948d5e74f1cd299844c9886b1674578",
+    "layoutSignature": "890a1723907be98b",
+    "configSignature": "f16da06c15375b55",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 24,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 24",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐟",
+        "🐬",
+        "🐡"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "86b311c7734f318fec59de02a2631bdc2b09f746bbe1042c8cd2471793625d7a",
+    "layoutSignature": "b8d68908145d916b",
+    "configSignature": "66556e4d887b69fb",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 25,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 25",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐡",
+        "🐠",
+        "🐟"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "6dc87427990f038c560b127388ae15c21d3fd21b4f52de189faff83cf31e89bd",
+    "layoutSignature": "01a9a10495756e65",
+    "configSignature": "a61b58451f52b124",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 26,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 26",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐬",
+        "🐠",
+        "🐟",
+        "🐡"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "d7fc38b0666c7140358cc379a9002f0fb37624ce99d75129a97fce482c63f3c7",
+    "layoutSignature": "c7aeaf5988f32f64",
+    "configSignature": "a1fe2ce0c062a586",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 27,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 27",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐟",
+        "🐡"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "2e570179bf6e23c0343174cfdb99346afaf45847c431abd8e3207d9556073832",
+    "layoutSignature": "794d9b39f65afa40",
+    "configSignature": "b597178bec18b418",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 28,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 28",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐟",
+        "🐡",
+        "🐠",
+        "🐬"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "40ebc063d329dd22e7b2f950ddd5c4b48c9cf479be69b9adcbeba3717ded24ef",
+    "layoutSignature": "5a77fa737d4033c9",
+    "configSignature": "567650df36d58a45",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 29,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Peces al agua · 29",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐟",
+        "🐠",
+        "🐡"
+      ],
+      "dest": "🌊",
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "f446818c23004118e3d7acdb59563028e7966d828731563916a57610f1889b6e",
+    "layoutSignature": "b5002b589d746b3e",
+    "configSignature": "4fc8e315f29819d4",
+    "errors": []
+  },
+  {
+    "id": "G026",
+    "level": 30,
+    "name": "Rescata peces",
+    "mode": "drag",
+    "config": {
+      "title": "Laguna limpia · 30",
+      "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+      "items": [
+        "🐠",
+        "🐡",
+        "🐟",
+        "🐬"
+      ],
+      "dest": "🌊",
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🌊",
+        "text": "🌊",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐠",
+        "icon": "🐠",
+        "text": "🐠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐡",
+        "icon": "🐡",
+        "text": "🐡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐬",
+        "icon": "🐬",
+        "text": "🐬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌿",
+        "x": "47",
+        "y": "167"
+      },
+      {
+        "text": "🌿",
+        "x": "271",
+        "y": "165"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige un pez y llévalo al estanque. Mira cómo nada.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "30d09ae11f1cdd63c84a5fbdcf699d704c85e57e829a63f559f7219affdf155a",
+    "layoutSignature": "4b7c68c4efa43be3",
+    "configSignature": "f87b9c670b84de10",
+    "errors": []
+  }
+]

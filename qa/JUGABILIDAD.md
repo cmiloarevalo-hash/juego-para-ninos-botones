@@ -9,11 +9,11 @@ Baseline español 274ea055e8178c6eaae042ebe4cbe040de0becd5; inglés daeef46cb31e
 | Fase | Alcance | Estado |
 |---|---|---|
 | 01 | G001–G020 | EN CURSO — 600 capturas iniciales; 6 correcciones de progresión, 180 retests completos. Restan observaciones, escucha y regresión. |
-| 02 | G021–G040 | PENDIENTE |
-| 03 | G041–G060 | PENDIENTE |
+| 02 | G021–G040 | CAPTURAS COMPLETAS — pendiente interacción y corrección |
+| 03 | G041–G060 | CAPTURAS COMPLETAS — pendiente interacción y corrección |
 | 04 | REWORK G001–G060 | PENDIENTE |
-| 05 | G061–G080 | PENDIENTE |
-| 06 | G081–G100 | PENDIENTE |
+| 05 | G061–G080 | CAPTURAS COMPLETAS — pendiente interacción y corrección |
+| 06 | G081–G100 | CAPTURAS COMPLETAS — pendiente interacción y corrección |
 | 07 | REWORK G061–G100 | PENDIENTE |
 | 08 | REWORK/regresión G001–G100 | PENDIENTE |
 
@@ -45,86 +45,86 @@ Baseline español 274ea055e8178c6eaae042ebe4cbe040de0becd5; inglés daeef46cb31e
 | G018 | Caritas de arcilla | 1 | OBSERVACIÓN | 1–30 | Nariz se dibujaba a y=35 (cabeza). Corregida a x=160,y=109; sombrero y adornos tienen posición propia. Capturas antes/después; retest L1,2,11,21,30. | Sí — zona anatómica independiente, sombrero centrado y adornos laterales. Retest visual conforme. Seis tonos y cinco formas de cara, modelos de 2–6 elementos; nariz siempre incluida y situada x160/y109, ojos, boca, gafas y adornos diferenciados. REWORK funcional 30/30 conforme; pendiente aprobación integral. | [REWORK](evidence/progresion/rework01/G018/retest.json) | CORREGIDO — retest 30/30 | [30/30](evidence/progresion/tanda01/G018/comparativa.jpg) |
 | G019 | Orquesta de animales | 1 | OBSERVACIÓN | 1, 2, 11, 21, 30 | Siete iconos asociados a WAV de animal y reproducción playing; selección errónea no suma y correcta suma. Primer ensayo registraba currentSrc anterior, retest usa src real. Falta audición semántica. | — | [tanda01-retest](evidence/tanda01-retest/run.json), [tanda01-variantes](evidence/tanda01-variantes/run.json) | OBSERVACIÓN | [30/30](evidence/progresion/tanda01/G019/comparativa.jpg) |
 | G020 | Pincel de luz | 1 | OBSERVACIÓN | 1–30 | Nube tocada descubre elemento y suma; falta gesto de barrido y completar tablero. | Seis escenarios y cinco distribuciones, 3–6 elementos; desde L11 incorpora búsqueda de dibujos revelados, dos objetivos desde L21. Retroalimentación sin desplazar blanco táctil. REWORK funcional 30/30 conforme; pendiente aprobación integral. | [REWORK](evidence/progresion/rework01/G020/retest.json) | CORREGIDO — retest 30/30 | [30/30](evidence/progresion/tanda01/G020/comparativa.jpg) |
-| G021 | Huevos sorpresa | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G022 | Comedero de pajaritos | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G023 | Mariposa y flores | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G024 | Pistas del bosque | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G025 | El árbol de estaciones | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G026 | Rescata peces | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G027 | Detective de hojas | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G028 | Nubes y lluvia | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G029 | La casa del caracol | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G030 | Fotos de safari | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G031 | Cuida tu mascota | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G032 | Baño de burbujas | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G033 | Viste a Copito | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G034 | Cepilla los dientes | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G035 | Mi heladería | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G036 | Pequeño cocinero | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G037 | Mesa para amigos | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G038 | Luz de buenas noches | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G039 | Mi pequeña huerta de frutas | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G040 | Ordena los juguetes | 2 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G041 | Tren de colores | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G042 | Semáforo del peatón | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G043 | Estacionamiento de juguetes | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G044 | Avión de papel | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G045 | Botes en el lago | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G046 | Excavadora de arena | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G047 | Ruedas de bicicleta | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G048 | Ascensor del edificio | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G049 | Carretilla de flores | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G050 | Túneles del metro | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G051 | Grande y pequeño | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G052 | Balanza de frutas | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G053 | Mezcla de colores | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G054 | Flota o se hunde | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G055 | Imanes curiosos | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G056 | Sombras del sol | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G057 | Lupa de tesoros | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G058 | Llenar vasos | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G059 | Burbujas de jabón | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G060 | Día y noche | 3 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G061 | Sonidos de la casa | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G062 | ¿Qué falta? | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G063 | Mitades divertidas | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G064 | Caja de palabras | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G065 | Uno diferente | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G066 | Antes y después | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G067 | Cuenta con los dedos | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G068 | Encuentra la silueta | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G069 | La pareja que rima | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G070 | Busca en la habitación | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G071 | Las emociones | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G072 | Ayuda a un amigo | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G073 | Un abrazo para ti | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G074 | Turnos en el parque | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G075 | Compartimos la merienda | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G076 | Gracias por el día | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G077 | La caja de donaciones | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G078 | Familia de la granja | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G079 | Respira con Copito | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G080 | El camino de la amistad | 4 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G081 | Planetas brillantes | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G082 | Dinosaurios escondidos | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G083 | Buzo de tesoros | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G084 | Castillo de arena | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G085 | Mapa del tesoro | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G086 | Linterna en la cueva | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G087 | Cohete de papel | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G088 | Río de piedras | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G089 | Nieve y muñecos | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G090 | Paseo por las nubes | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G091 | Tubos de agua | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G092 | Robot de pasos | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G093 | Engranajes de colores | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G094 | Luces del robot | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G095 | Caja de herramientas | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G096 | Sello simétrico | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G097 | El tubo de pelotas | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G098 | Pequeño arquitecto | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G099 | Puertas y llaves | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
-| G100 | Invento musical | 5 | PENDIENTE | — | Sin prueba de jugabilidad. | — | — | PENDIENTE | — |
+| G021 | Huevos sorpresa | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G021/comparativa.jpg) |
+| G022 | Comedero de pajaritos | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G022/comparativa.jpg) |
+| G023 | Mariposa y flores | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G023/comparativa.jpg) |
+| G024 | Pistas del bosque | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G024/comparativa.jpg) |
+| G025 | El árbol de estaciones | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G025/comparativa.jpg) |
+| G026 | Rescata peces | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G026/comparativa.jpg) |
+| G027 | Detective de hojas | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G027/comparativa.jpg) |
+| G028 | Nubes y lluvia | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G028/comparativa.jpg) |
+| G029 | La casa del caracol | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G029/comparativa.jpg) |
+| G030 | Fotos de safari | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G030/comparativa.jpg) |
+| G031 | Cuida tu mascota | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G031/comparativa.jpg) |
+| G032 | Baño de burbujas | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G032/comparativa.jpg) |
+| G033 | Viste a Copito | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G033/comparativa.jpg) |
+| G034 | Cepilla los dientes | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G034/comparativa.jpg) |
+| G035 | Mi heladería | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G035/comparativa.jpg) |
+| G036 | Pequeño cocinero | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G036/comparativa.jpg) |
+| G037 | Mesa para amigos | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G037/comparativa.jpg) |
+| G038 | Luz de buenas noches | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G038/comparativa.jpg) |
+| G039 | Mi pequeña huerta de frutas | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G039/comparativa.jpg) |
+| G040 | Ordena los juguetes | 2 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda02/G040/comparativa.jpg) |
+| G041 | Tren de colores | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G041/comparativa.jpg) |
+| G042 | Semáforo del peatón | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G042/comparativa.jpg) |
+| G043 | Estacionamiento de juguetes | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G043/comparativa.jpg) |
+| G044 | Avión de papel | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G044/comparativa.jpg) |
+| G045 | Botes en el lago | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G045/comparativa.jpg) |
+| G046 | Excavadora de arena | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G046/comparativa.jpg) |
+| G047 | Ruedas de bicicleta | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G047/comparativa.jpg) |
+| G048 | Ascensor del edificio | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G048/comparativa.jpg) |
+| G049 | Carretilla de flores | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G049/comparativa.jpg) |
+| G050 | Túneles del metro | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G050/comparativa.jpg) |
+| G051 | Grande y pequeño | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G051/comparativa.jpg) |
+| G052 | Balanza de frutas | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G052/comparativa.jpg) |
+| G053 | Mezcla de colores | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G053/comparativa.jpg) |
+| G054 | Flota o se hunde | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G054/comparativa.jpg) |
+| G055 | Imanes curiosos | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G055/comparativa.jpg) |
+| G056 | Sombras del sol | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G056/comparativa.jpg) |
+| G057 | Lupa de tesoros | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G057/comparativa.jpg) |
+| G058 | Llenar vasos | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G058/comparativa.jpg) |
+| G059 | Burbujas de jabón | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G059/comparativa.jpg) |
+| G060 | Día y noche | 3 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda03/G060/comparativa.jpg) |
+| G061 | Sonidos de la casa | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G061/comparativa.jpg) |
+| G062 | ¿Qué falta? | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G062/comparativa.jpg) |
+| G063 | Mitades divertidas | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G063/comparativa.jpg) |
+| G064 | Caja de palabras | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G064/comparativa.jpg) |
+| G065 | Uno diferente | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G065/comparativa.jpg) |
+| G066 | Antes y después | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G066/comparativa.jpg) |
+| G067 | Cuenta con los dedos | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G067/comparativa.jpg) |
+| G068 | Encuentra la silueta | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G068/comparativa.jpg) |
+| G069 | La pareja que rima | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G069/comparativa.jpg) |
+| G070 | Busca en la habitación | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G070/comparativa.jpg) |
+| G071 | Las emociones | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G071/comparativa.jpg) |
+| G072 | Ayuda a un amigo | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G072/comparativa.jpg) |
+| G073 | Un abrazo para ti | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G073/comparativa.jpg) |
+| G074 | Turnos en el parque | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G074/comparativa.jpg) |
+| G075 | Compartimos la merienda | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G075/comparativa.jpg) |
+| G076 | Gracias por el día | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G076/comparativa.jpg) |
+| G077 | La caja de donaciones | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G077/comparativa.jpg) |
+| G078 | Familia de la granja | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G078/comparativa.jpg) |
+| G079 | Respira con Copito | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G079/comparativa.jpg) |
+| G080 | El camino de la amistad | 4 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda04/G080/comparativa.jpg) |
+| G081 | Planetas brillantes | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G081/comparativa.jpg) |
+| G082 | Dinosaurios escondidos | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G082/comparativa.jpg) |
+| G083 | Buzo de tesoros | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G083/comparativa.jpg) |
+| G084 | Castillo de arena | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G084/comparativa.jpg) |
+| G085 | Mapa del tesoro | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G085/comparativa.jpg) |
+| G086 | Linterna en la cueva | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G086/comparativa.jpg) |
+| G087 | Cohete de papel | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G087/comparativa.jpg) |
+| G088 | Río de piedras | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G088/comparativa.jpg) |
+| G089 | Nieve y muñecos | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G089/comparativa.jpg) |
+| G090 | Paseo por las nubes | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G090/comparativa.jpg) |
+| G091 | Tubos de agua | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G091/comparativa.jpg) |
+| G092 | Robot de pasos | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G092/comparativa.jpg) |
+| G093 | Engranajes de colores | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G093/comparativa.jpg) |
+| G094 | Luces del robot | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G094/comparativa.jpg) |
+| G095 | Caja de herramientas | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G095/comparativa.jpg) |
+| G096 | Sello simétrico | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G096/comparativa.jpg) |
+| G097 | El tubo de pelotas | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G097/comparativa.jpg) |
+| G098 | Pequeño arquitecto | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G098/comparativa.jpg) |
+| G099 | Puertas y llaves | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G099/comparativa.jpg) |
+| G100 | Invento musical | 5 | OBSERVACIÓN | — | Sin prueba de jugabilidad. | — | — | OBSERVACIÓN | [30/30](evidence/progresion/tanda05/G100/comparativa.jpg) |
 
 ## Defectos confirmados y retest
 
@@ -138,7 +138,7 @@ No desplegar la rama QA ni mezclarla con Paddle o traducciones. Portar cambios c
 
 ## Progresión entre niveles — requisito adicional del titular
 
-600/3000 capturas iniciales, 6 juegos desaprobados inicialmente por progresión (histórico). Se revisaron los 20 mosaicos comparativos (niveles 1–10,15,16,21,30); los 30 niveles por juego tienen captura individual y configuración observada. Las capturas muestran el estado de entrada, no todas las fases. Se usó movimiento reducido para comparar escenas fijas; no mide velocidad real. Las páginas creativas muestran algunos dibujos guardados de pruebas QA anteriores. Las firmas de controles no miden identidad visual: un lienzo diferente puede tener los mismos controles.
+3000/3000 capturas iniciales, 6 juegos desaprobados inicialmente por progresión (histórico). Se revisaron visualmente los 20 mosaicos iniciales; los otros 80 están disponibles para inspección. (niveles 1–10,15,16,21,30); los 30 niveles por juego tienen captura individual y configuración observada. Las capturas muestran el estado de entrada, no todas las fases. Se usó movimiento reducido para comparar escenas fijas; no mide velocidad real. Las páginas creativas muestran algunos dibujos guardados de pruebas QA anteriores. Las firmas de controles no miden identidad visual: un lienzo diferente puede tener los mismos controles.
 
 | ID | Estado de progresión | Diferencia observada y orden | Corrección propuesta en auditoría inicial | Evidencia |
 |---|---|---|---|---|
@@ -162,6 +162,86 @@ No desplegar la rama QA ni mezclarla con Paddle o traducciones. Portar cambios c
 | G018 | DESAPROBADO | Dos conjuntos de accesorios alternan con orden diferente sobre misma cara. Meta 3→4→3; Terminé con 0 accesorios completa nivel. La posición de nariz corregida no soluciona la repetición. | Crear caras/modelos y consignas anatómicas graduales; mantener modo libre, distinguir reto y finalización. | [Comparativa](evidence/progresion/tanda01/G018/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda01/G018/levels.json) |
 | G019 | OBSERVACIÓN | Dos grupos fijos de animales (3 y 4), cambian secuencias de respuestas y número de rondas de 3/4 a 6. Hay diferencia auditiva real, pero repertorio visual limitado. | Variar combinaciones de los siete audios ya validados, aumentar distractores gradualmente y revisar semántica. | [Comparativa](evidence/progresion/tanda01/G019/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda01/G019/levels.json) |
 | G020 | DESAPROBADO | L2 seis nubes, L3–10 cuatro; L11–20 cinco, L21–30 seis. Misma escena y posiciones, solo permutación de símbolos ocultos y número de nubes. | Diversificar escenas/posiciones y tareas de descubrimiento; progresión gradual sin retroceso L2→3. | [Comparativa](evidence/progresion/tanda01/G020/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda01/G020/levels.json) |
+| G021 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G021/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G021/levels.json) |
+| G022 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G022/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G022/levels.json) |
+| G023 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G023/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G023/levels.json) |
+| G024 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G024/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G024/levels.json) |
+| G025 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G025/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G025/levels.json) |
+| G026 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G026/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G026/levels.json) |
+| G027 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G027/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G027/levels.json) |
+| G028 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G028/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G028/levels.json) |
+| G029 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G029/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G029/levels.json) |
+| G030 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G030/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G030/levels.json) |
+| G031 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G031/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G031/levels.json) |
+| G032 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G032/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G032/levels.json) |
+| G033 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G033/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G033/levels.json) |
+| G034 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G034/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G034/levels.json) |
+| G035 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G035/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G035/levels.json) |
+| G036 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G036/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G036/levels.json) |
+| G037 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G037/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G037/levels.json) |
+| G038 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G038/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G038/levels.json) |
+| G039 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G039/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G039/levels.json) |
+| G040 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda02/G040/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda02/G040/levels.json) |
+| G041 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G041/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G041/levels.json) |
+| G042 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G042/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G042/levels.json) |
+| G043 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G043/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G043/levels.json) |
+| G044 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G044/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G044/levels.json) |
+| G045 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G045/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G045/levels.json) |
+| G046 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G046/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G046/levels.json) |
+| G047 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G047/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G047/levels.json) |
+| G048 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G048/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G048/levels.json) |
+| G049 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G049/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G049/levels.json) |
+| G050 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G050/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G050/levels.json) |
+| G051 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G051/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G051/levels.json) |
+| G052 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G052/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G052/levels.json) |
+| G053 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G053/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G053/levels.json) |
+| G054 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G054/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G054/levels.json) |
+| G055 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G055/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G055/levels.json) |
+| G056 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G056/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G056/levels.json) |
+| G057 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G057/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G057/levels.json) |
+| G058 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G058/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G058/levels.json) |
+| G059 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G059/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G059/levels.json) |
+| G060 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda03/G060/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda03/G060/levels.json) |
+| G061 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G061/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G061/levels.json) |
+| G062 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G062/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G062/levels.json) |
+| G063 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G063/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G063/levels.json) |
+| G064 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G064/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G064/levels.json) |
+| G065 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G065/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G065/levels.json) |
+| G066 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G066/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G066/levels.json) |
+| G067 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G067/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G067/levels.json) |
+| G068 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G068/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G068/levels.json) |
+| G069 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G069/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G069/levels.json) |
+| G070 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G070/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G070/levels.json) |
+| G071 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G071/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G071/levels.json) |
+| G072 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G072/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G072/levels.json) |
+| G073 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G073/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G073/levels.json) |
+| G074 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G074/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G074/levels.json) |
+| G075 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G075/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G075/levels.json) |
+| G076 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G076/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G076/levels.json) |
+| G077 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G077/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G077/levels.json) |
+| G078 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G078/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G078/levels.json) |
+| G079 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G079/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G079/levels.json) |
+| G080 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda04/G080/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda04/G080/levels.json) |
+| G081 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G081/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G081/levels.json) |
+| G082 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G082/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G082/levels.json) |
+| G083 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G083/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G083/levels.json) |
+| G084 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G084/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G084/levels.json) |
+| G085 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G085/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G085/levels.json) |
+| G086 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G086/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G086/levels.json) |
+| G087 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G087/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G087/levels.json) |
+| G088 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G088/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G088/levels.json) |
+| G089 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G089/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G089/levels.json) |
+| G090 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G090/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G090/levels.json) |
+| G091 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G091/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G091/levels.json) |
+| G092 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G092/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G092/levels.json) |
+| G093 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G093/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G093/levels.json) |
+| G094 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G094/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G094/levels.json) |
+| G095 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G095/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G095/levels.json) |
+| G096 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G096/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G096/levels.json) |
+| G097 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G097/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G097/levels.json) |
+| G098 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G098/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G098/levels.json) |
+| G099 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G099/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G099/levels.json) |
+| G100 | OBSERVACIÓN | Capturas pendientes de interpretación. | — | [Comparativa](evidence/progresion/tanda05/G100/comparativa.jpg) · [Datos de los 30 niveles](evidence/progresion/tanda05/G100/levels.json) |
 
 Pruebas dirigidas adicionales: [registro de interacciones](evidence/progresion/interacciones/run.json). G013/G014/G015/G016/G018: en L1,2,3,10,15,30 se pulsó Terminé con contador cero y se obtuvo celebración; en L3,10,15 la finalización previa era falsa y pasó a verdadera. G014: en seis niveles se tocó un instrumento distinto del primero del patrón y el contador subió; G015 sí rechaza la cuenta incorrecta. Estos resultados son incompatibles con un reto guiado diferenciado; la finalización voluntaria en creación libre por sí misma no es un defecto. Este párrafo documenta el diagnóstico anterior al REWORK; no representa el estado actual.
 
@@ -180,4 +260,4 @@ Pruebas dirigidas adicionales: [registro de interacciones](evidence/progresion/i
 
 - Ocho nuevas guías WAV de Piper Sharvard F, misma voz autorizada y atribuciones; [texto, duración y hash](progression-voice-report.json). Mapeo de notas/WAV validado por instrumentación; no equivale a escucha humana.
 - Fallos del método: la primera instrumentación sobrescribía el nombre global qaAudio; se corrigió el nombre del registro de prueba, sin atribuirlo a un fallo de producción. El retest de Pincel de luz encontró tres clics fallidos tras respuesta incorrecta, por transformación del botón durante animación; se reemplazó por feedback cromático sin desplazamiento y 30/30 conformes. Se corrigió también representación de ojo individual como par y se preservó nariz en el modelo de todos los niveles; G018 volvió a pasar 30/30.
-- Decisión de diseño: conservar exploración libre (sin acreditación del reto) y crear modelos visibles sin tiempo límite. No se exige aumento continuo de score a cuadernos libres. Quedan las 14 observaciones de la primera tanda y las tandas 2–5; falta portar a inglés (incluidas guías EN), integración APK y revisión final. No desplegar ni alterar pagos.
+- Decisión de diseño: conservar exploración libre (sin acreditación del reto) y crear modelos visibles sin tiempo límite. No se exige aumento continuo de score a cuadernos libres. Quedan las 14 observaciones de la primera tanda y las interacciones y correcciones de las tandas 2–5; falta portar a inglés (incluidas guías EN), integración APK y revisión final. No desplegar ni alterar pagos.

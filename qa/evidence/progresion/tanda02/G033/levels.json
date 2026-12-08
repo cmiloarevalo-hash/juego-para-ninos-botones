@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "G033",
+    "level": 1,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "👕",
+        "🩳",
+        "🧢",
+        "👟"
+      ],
+      "base": "🐑",
+      "slots": 3,
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "1f14f56374293df35624d35410d4459685266ea087d0f3acdcdd37aa83aedba3",
+    "layoutSignature": "7b5d5484112753ae",
+    "configSignature": "590f5fe794f96e9b",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 2,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧥",
+        "🧣",
+        "🥾",
+        "☂️"
+      ],
+      "base": "🐑",
+      "slots": 3,
+      "voiceBase": 2
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "6ac1551ab0a0d38c8671ec7836b813c9ebc0db14b4cf9edc169741ed35995cdc",
+    "layoutSignature": "cb02722f69170eb3",
+    "configSignature": "a02cb26a6310faaf",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 3,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 3",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "👕",
+        "🧢",
+        "👟",
+        "🩳"
+      ],
+      "base": "🐑",
+      "slots": 3,
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "d4d7333b63c3abd140601ed027c11754c42fd92ecf48a796c274be0558449090",
+    "layoutSignature": "43a29d5da5e85200",
+    "configSignature": "debc114deeb4dd96",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 4,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 4",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧥",
+        "☂️",
+        "🥾",
+        "🧣"
+      ],
+      "base": "🐑",
+      "slots": 3,
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "37ba8f749acedf5afd65d6569f81c7232145a6228e24543a528d8eb113bd7f74",
+    "layoutSignature": "d45eda3c781b9d7e",
+    "configSignature": "8cfd2b845e5deeb6",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 5,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 5",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "👟",
+        "🩳",
+        "👕",
+        "🧢"
+      ],
+      "base": "🐑",
+      "slots": 3,
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "dcbffbc4d6d6b3bd0eaa0230ce70c8d9b5a22f0dcf337530208cf47fbdb45e87",
+    "layoutSignature": "5c7ac97303e029c5",
+    "configSignature": "fb29c2b0bc727f8d",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 6,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 6",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "☂️",
+        "🧥",
+        "🧣",
+        "🥾"
+      ],
+      "base": "🐑",
+      "slots": 3,
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "893ccc4805a68a274be1ad38b53d238184263ea810a56368bee906e24458ff47",
+    "layoutSignature": "ad1836d5603da266",
+    "configSignature": "9988de70d1b83925",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 7,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 7",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "👟",
+        "👕",
+        "🩳",
+        "🧢"
+      ],
+      "base": "🐑",
+      "slots": 3,
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "e61c40b0a213750ac9cea6911f7fda9171b0ffb09d90cbf64a595a37f9fd03ae",
+    "layoutSignature": "91ea9907390b39ea",
+    "configSignature": "fc4f7d984362bd71",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 8,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 8",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧥",
+        "🧣",
+        "☂️",
+        "🥾"
+      ],
+      "base": "🐑",
+      "slots": 3,
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "1f74ca40d189220394b0d1ba0adf92b7b494e14cdc1c7599d55dd13d05db8e69",
+    "layoutSignature": "67743ca52fbd7168",
+    "configSignature": "e14bcf9c4ea6d2fe",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 9,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 9",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧢",
+        "🩳",
+        "👕",
+        "👟"
+      ],
+      "base": "🐑",
+      "slots": 3,
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "5a5fddbc78b3c8be6a77383f03876650e234ef14ef06d66ee5f0203f129eafc7",
+    "layoutSignature": "8e165426b9281b4c",
+    "configSignature": "a3ed02209a707cad",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 10,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 10",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧥",
+        "🥾",
+        "🧣",
+        "☂️"
+      ],
+      "base": "🐑",
+      "slots": 3,
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "863b906e25fe7db69ae3b2fd038d3fa4c6b6f8191f59032b0a46d0678ea5408a",
+    "layoutSignature": "0567c49f95f2c68d",
+    "configSignature": "140b703177c95aaf",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 11,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 11",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🩳",
+        "👕",
+        "🧢",
+        "👟"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "e4ce5206305ba87e8cf5f9a70b17a95ed17233307d91f1466f4141cc7d05d566",
+    "layoutSignature": "46a1fd94abedd830",
+    "configSignature": "ed6acc50a9d96d60",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 12,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 12",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧣",
+        "🥾",
+        "☂️",
+        "🧥"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "a9bc80e84ea56cd0d26486658a46c18635baf8fe1cfbd97460ea65bff5097cd4",
+    "layoutSignature": "9dd4cf2de5330fd7",
+    "configSignature": "93d67267aa573b9a",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 13,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 13",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "👟",
+        "🧢",
+        "🩳",
+        "👕"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "45ad214556a29bdd710cfa9d5c19df20a7e044a161f124fb6c40a22618d2bec8",
+    "layoutSignature": "fc89e635b037c73f",
+    "configSignature": "560a4991789c9397",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 14,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 14",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "☂️",
+        "🥾",
+        "🧣",
+        "🧥"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "42305078209b278c2ab3329238f8cd564129aae5802d781f3a6b2b7c32373951",
+    "layoutSignature": "48e5400d8a849854",
+    "configSignature": "37c93cb1a3d85cf6",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 15,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 15",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "👟",
+        "🩳",
+        "🧢",
+        "👕"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "7b2e76e68bc36e6bf11bc6120d498d1ae01454661a1dd347965a564ece2cec67",
+    "layoutSignature": "9af4b81e6d8a2877",
+    "configSignature": "cdb620853670a379",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 16,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 16",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "☂️",
+        "🥾",
+        "🧥",
+        "🧣"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "613099d3d40947008d7e938419548ebab7cb1dbcb4885b4ddea097d578b328e1",
+    "layoutSignature": "73a8f5ae729e4e64",
+    "configSignature": "63c50d744b46d1ab",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 17,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 17",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧢",
+        "👕",
+        "👟",
+        "🩳"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "04bdf16f7fa8839d23240c0c760940c3580f8a8d58dc133b603bcb566eb93bc4",
+    "layoutSignature": "884d41ec26c884a7",
+    "configSignature": "dd492dc8f8fe0c13",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 18,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 18",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧥",
+        "☂️",
+        "🥾",
+        "🧣"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "b45c4ff5944fce60e1c7a1a2ca8fa20b6cfe6d584dab13ae526ed3c5ae1710dc",
+    "layoutSignature": "d45eda3c781b9d7e",
+    "configSignature": "0f8332ede544fd7f",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 19,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 19",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "👟",
+        "🩳",
+        "👕",
+        "🧢"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "8dcaf4b708c42ad2bfeebf235c8c371a08b86c5d1a917d09773a978918e93ee8",
+    "layoutSignature": "5c7ac97303e029c5",
+    "configSignature": "5584587d29b1a6b7",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 20,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 20",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "☂️",
+        "🧥",
+        "🧣",
+        "🥾"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "906882e8139173fadefa72a544c682f8b0c408732424cade15c4a19fb9ca417e",
+    "layoutSignature": "ad1836d5603da266",
+    "configSignature": "8c8242087decfbaf",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 21,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 21",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "👟",
+        "👕",
+        "🩳",
+        "🧢"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "ccc29ec4790a374bc5330aaa1c42941da875042899d5a4329298a167de97d003",
+    "layoutSignature": "91ea9907390b39ea",
+    "configSignature": "c9410a3f9ade1938",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 22,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 22",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧣",
+        "🧥",
+        "☂️",
+        "🥾"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "19ef86919015ef5bb685f05a321d0867e11d5e45d900f41e20d4fe764d51c2bf",
+    "layoutSignature": "f1b3ab7b3fd9b051",
+    "configSignature": "f3ce69f9e51e3d16",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 23,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 23",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧢",
+        "🩳",
+        "👕",
+        "👟"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "9eaa7b4af83ae2b8a40ad16c96ce1cb459655efe80b18c27a4ca015eb0b2dfca",
+    "layoutSignature": "8e165426b9281b4c",
+    "configSignature": "cec84ec9dbc6255f",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 24,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 24",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧥",
+        "🥾",
+        "🧣",
+        "☂️"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "dbe221a3c7259035a32bb94c3f6f67255ca04f00b92e1a2215fcfc3c933e39f8",
+    "layoutSignature": "0567c49f95f2c68d",
+    "configSignature": "eaa4e17faf7e8bae",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 25,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 25",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🩳",
+        "👕",
+        "🧢",
+        "👟"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "73efb1462a6632d88f877c2a9d4773ad8503cae72c0ce412096d6b9209993250",
+    "layoutSignature": "46a1fd94abedd830",
+    "configSignature": "ed6acc50a9d96d60",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 26,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 26",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🧣",
+        "🥾",
+        "🧥",
+        "☂️"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "f386553ec4834e590c0dca8ef0f4a0600de372a95a94d5dc0a3a74172ce5c28c",
+    "layoutSignature": "32ba1659a9534a6b",
+    "configSignature": "de54eadcb2d5b07a",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 27,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 27",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "🩳",
+        "🧢",
+        "👟",
+        "👕"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "312ee9066f2f213686c4b3bb700265439f7710b3911bfe0b6ceee7541de58c61",
+    "layoutSignature": "2a647673c99b1521",
+    "configSignature": "2f57091cda222e1e",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 28,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 28",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "☂️",
+        "🥾",
+        "🧣",
+        "🧥"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "483c733ce51e823e736f2eebdae6e697df4ffc8de235fafd8178be9709f8eb38",
+    "layoutSignature": "48e5400d8a849854",
+    "configSignature": "37c93cb1a3d85cf6",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 29,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día soleado · 29",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "👟",
+        "🩳",
+        "🧢",
+        "👕"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👟",
+        "icon": "👟",
+        "text": "👟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🩳",
+        "icon": "🩳",
+        "text": "🩳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧢",
+        "icon": "🧢",
+        "text": "🧢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "d81d0f67220b004695559a45513cc4b117b863dabf31b9d3cae695f694394d71",
+    "layoutSignature": "9af4b81e6d8a2877",
+    "configSignature": "cdb620853670a379",
+    "errors": []
+  },
+  {
+    "id": "G033",
+    "level": 30,
+    "name": "Viste a Copito",
+    "mode": "dress",
+    "config": {
+      "title": "Día de lluvia · 30",
+      "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+      "items": [
+        "☂️",
+        "🥾",
+        "🧥",
+        "🧣"
+      ],
+      "base": "🐑",
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir ☂️",
+        "icon": "☂️",
+        "text": "☂️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🥾",
+        "icon": "🥾",
+        "text": "🥾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧥",
+        "icon": "🧥",
+        "text": "🧥",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Vestir 🧣",
+        "icon": "🧣",
+        "text": "🧣",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige ropa para Copito. Cámbiala cuando quieras y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "994bb3d59e7d5c01bde67fab05651bc5d9af64b799c4b184edb12e1ed814e463",
+    "layoutSignature": "73a8f5ae729e4e64",
+    "configSignature": "63c50d744b46d1ab",
+    "errors": []
+  }
+]

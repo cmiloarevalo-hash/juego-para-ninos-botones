@@ -1,0 +1,3584 @@
+[
+  {
+    "id": "G065",
+    "level": 1,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente",
+      "prompt": "Toca el objeto distinto de los demás.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          2,
+          2
+        ]
+      ],
+      "targets": [
+        2,
+        1
+      ],
+      "voiceBase": 1
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍌",
+        "text": "🍌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca el objeto distinto de los demás.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "10a5820fb34529ab1eb387d3c3a61c9abf7010080b52e5d8a13cc9b446cf3cb9",
+    "layoutSignature": "9819df5ccee5c163",
+    "configSignature": "ebbbe9819ea0b0de",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 2,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle",
+      "prompt": "Encuentra el dibujo distinto en cada grupo.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          5,
+          4,
+          4
+        ]
+      ],
+      "targets": [
+        1,
+        3,
+        2
+      ],
+      "voiceBase": 2
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo distinto en cada grupo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "ae6ecd2d843948fa255ac65a1b8879b6334c253eb960d9524ee8b3a12928d61b",
+    "layoutSignature": "b5152d97e4a7a573",
+    "configSignature": "b5fa55df138c0dec",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 3,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 3",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "targets": [
+        2,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍌",
+        "text": "🍌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "22615439b69e84d345b591c713e4071485889f53cbc64bb869b49672360bb26e",
+    "layoutSignature": "41237d8191987e45",
+    "configSignature": "999b7db550fd30ac",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 4,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 4",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          4,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0
+        ]
+      ],
+      "targets": [
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "af8ffd8a3afefe399fa29c620b174e63d08b3b167d3489573935c8c13d6c5529",
+    "layoutSignature": "825826dcb70912a6",
+    "configSignature": "38cd38a2a58d53da",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 5,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 5",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "targets": [
+        3,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍌",
+        "text": "🍌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍌",
+        "text": "🍌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍌",
+        "text": "🍌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "dd3d417139e91b334e55110fa60dd1448cfef923c3fc78000188de3ab41794f4",
+    "layoutSignature": "76726597709cc57a",
+    "configSignature": "511a72cc384d032b",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 6,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 6",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4,
+          5
+        ],
+        [
+          0,
+          0,
+          5,
+          0
+        ]
+      ],
+      "targets": [
+        3,
+        2,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "3c66143615ba2d6f08491a3ccc948d977a2e4125577c9072ce0da9dcd9db66f4",
+    "layoutSignature": "afd813c3209ed389",
+    "configSignature": "1ae785ca8bc60a09",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 7,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 7",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "targets": [
+        0,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "282e9dacc6bfcb2c64e745303b4ded1ea8dd7e47df17c95dde907752c436e4df",
+    "layoutSignature": "67ba063c4ef21937",
+    "configSignature": "f763727213287fe2",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 8,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 8",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          1,
+          4,
+          4,
+          4
+        ],
+        [
+          2,
+          2,
+          4,
+          2
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "targets": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "3fc7b29b29cf3699a2e49591f8aa3826c26245979b7a6274abd42cfadef52079",
+    "layoutSignature": "3b47a44b50d905d9",
+    "configSignature": "c675eb1cb230e18b",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 9,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 9",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "targets": [
+        1,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍌",
+        "text": "🍌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "3fe5fd38b8237e26edb7844c233f4f8c9c2cc541b51cf0b400e6aa54eb396e42",
+    "layoutSignature": "3c69ef58ccb25e76",
+    "configSignature": "0595050de85f6a9f",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 10,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 10",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          4,
+          2,
+          4
+        ],
+        [
+          3,
+          5,
+          5,
+          5
+        ]
+      ],
+      "targets": [
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "4ce393b87d05d5952b0d40d9bfe34be6c2b24477956408e0fd4ba6b8dac174de",
+    "layoutSignature": "6e9d4a6df599bbec",
+    "configSignature": "97c1dcba5041af18",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 11,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 11",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          2,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "targets": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "3cde154cfe3972fe29de12e6890cdccb2eab68dda5e3a1637e41ee3bb4a89ea7",
+    "layoutSignature": "8be591c8dbad2105",
+    "configSignature": "b5bf90e54632d498",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 12,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 12",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          5,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          2
+        ]
+      ],
+      "targets": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "d403a087de50cdc2651b776c1caaa9338d48d2073e10f10a56204ecccb652808",
+    "layoutSignature": "7cbd618d3759c65e",
+    "configSignature": "0436803446d12913",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 13,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 13",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          0,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "targets": [
+        4,
+        3,
+        3,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "806413ccf8167be0efce4dffb437c57a10d3ba81d2856f6af815352176e21a2c",
+    "layoutSignature": "88e697b610d9f638",
+    "configSignature": "2961bb3ab0d5ebea",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 14,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 14",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          1,
+          1,
+          1,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          5,
+          4,
+          5
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          1,
+          3,
+          3
+        ]
+      ],
+      "targets": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "a198d23ec5686cf5dfbb6c60ad9f541e1885c4e89e832164c44be1837049f882",
+    "layoutSignature": "915fad847bfb68df",
+    "configSignature": "50fad7ad1f8d5ba6",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 15,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 15",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          3,
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "targets": [
+        1,
+        3,
+        3,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "5f286c95fb137c237da386abfece1e0037656864cc6d1ba0ac0d08a46c1e718e",
+    "layoutSignature": "dd9edf9692a61768",
+    "configSignature": "e72c29bd563041ad",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 16,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 16",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          5,
+          4,
+          5,
+          5,
+          5
+        ],
+        [
+          3,
+          2,
+          3,
+          3,
+          3
+        ]
+      ],
+      "targets": [
+        0,
+        4,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "daf4c7538b8f7d2fe450c5036c64f921786afd1030fa554ee4909dab2b81ff7f",
+    "layoutSignature": "0d6a5d12e1d0d01d",
+    "configSignature": "256a734bda9b1dbb",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 17,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 17",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          3,
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          2,
+          3,
+          3
+        ]
+      ],
+      "targets": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍌",
+        "text": "🍌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "728ccd75c02d6cff1f677f626207295222e4ded091d2b868fd7fad8e7778452d",
+    "layoutSignature": "2e225be3ffdb3b08",
+    "configSignature": "aafa1d78ea1c4af4",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 18,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 18",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          4,
+          0,
+          4,
+          4,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "targets": [
+        1,
+        4,
+        4,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "c487da00b91257e43a34fdad6ddd6a0b5729e1e362a74194916ff30dbfb9c0ce",
+    "layoutSignature": "a5269e24e8fbd1bf",
+    "configSignature": "f9919502a99d0ada",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 19,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 19",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          3,
+          3
+        ]
+      ],
+      "targets": [
+        3,
+        4,
+        4,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍌",
+        "text": "🍌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "360b6009c9747bd5d42b051c71a95109c2e0c1da0d127df549e09c3482487968",
+    "layoutSignature": "40376c70425575fe",
+    "configSignature": "ceb631f5d0539963",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 20,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 20",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          3,
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          5,
+          2
+        ]
+      ],
+      "targets": [
+        2,
+        4,
+        3,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "5e9b14f9b3bed7036ead4cd91fb01d2e3f4c1d160ca12b2638d10fe82e695877",
+    "layoutSignature": "a12f1b507db2c028",
+    "configSignature": "fb1b771b64228d26",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 21,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 21",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          3,
+          3
+        ]
+      ],
+      "targets": [
+        0,
+        3,
+        3,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "ac9817eab76bc4282039ca3a182a77b2e316320115e6c7838d3e3799b42668a2",
+    "layoutSignature": "211a29350ad87389",
+    "configSignature": "f3ee7c240f439ba7",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 22,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 22",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          1,
+          1,
+          1,
+          4
+        ],
+        [
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          0,
+          5
+        ],
+        [
+          1,
+          1,
+          2,
+          1
+        ]
+      ],
+      "targets": [
+        3,
+        3,
+        1,
+        2,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "ba3816f6bfcfebe1e598a36a63d003659f84e94788d12d2be91df9fe7b674090",
+    "layoutSignature": "8e2c4c09d203e50c",
+    "configSignature": "9de77549b2ec19b7",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 23,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 23",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          3
+        ]
+      ],
+      "targets": [
+        1,
+        3,
+        0,
+        2,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍌",
+        "text": "🍌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "1b03757ac040c37cdd3dcb80aaca6b9904e494da34e1dee568c80a67e11964cb",
+    "layoutSignature": "93ba9eb1680961b1",
+    "configSignature": "e6c06bceadf2f834",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 24,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 24",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          4,
+          2
+        ]
+      ],
+      "targets": [
+        3,
+        0,
+        0,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "4718cb00819b7e6f344faf60d1dd45210bddaa6581f0c9a2c3316de33a06b606",
+    "layoutSignature": "afd813c3209ed389",
+    "configSignature": "1c4e6d586c2ddf0b",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 25,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 25",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          0,
+          3
+        ]
+      ],
+      "targets": [
+        2,
+        3,
+        0,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "c01d8c10a7dfca9a82c0dc7bc0c31978305c39c0cacdddba3ab7570d6bd10eb0",
+    "layoutSignature": "649577f3920ac2b5",
+    "configSignature": "3c4ca0fcc0fb6143",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 26,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 26",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          5
+        ],
+        [
+          2,
+          2,
+          1,
+          2
+        ]
+      ],
+      "targets": [
+        0,
+        0,
+        3,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "723ff6bc0577bc3be8ea1830ed3e09a7f3c06a98d862372942babd3d365904ff",
+    "layoutSignature": "1353da632794a0ab",
+    "configSignature": "0b373f32c1b0d869",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 27,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 27",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          2,
+          3
+        ]
+      ],
+      "targets": [
+        3,
+        3,
+        0,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐱",
+        "text": "🐱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "a2ce36b78c6983cb3d6abab0c618217a71554041a51891447c07438b20278994",
+    "layoutSignature": "503df1f954f5ffc6",
+    "configSignature": "ec3a2d3b1747bbc0",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 28,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 28",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          3,
+          4,
+          3
+        ]
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        2,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "bce3d8dcdfc40429091306b39255106e510575c54ff1be26f19254d30c3ffd79",
+    "layoutSignature": "94d66b004bd75777",
+    "configSignature": "55b174d756b244e6",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 29,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Encuentra al diferente · 29",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "🍎",
+        "🍌",
+        "🐶",
+        "🐱"
+      ],
+      "sets": [
+        [
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "targets": [
+        0,
+        3,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🐶",
+        "text": "🐶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "16d3f661c24a0f3df52914ed0af672dc98c30d3cecf77efd4e4d1cb063ed59b6",
+    "layoutSignature": "211a29350ad87389",
+    "configSignature": "4915fddf8c075675",
+    "errors": []
+  },
+  {
+    "id": "G065",
+    "level": 30,
+    "name": "Uno diferente",
+    "mode": "odd",
+    "config": {
+      "title": "Busca el detalle · 30",
+      "prompt": "Encuentra el dibujo diferente.",
+      "items": [
+        "⭐",
+        "🌙",
+        "🟢",
+        "🔵",
+        "🐑",
+        "🐇"
+      ],
+      "sets": [
+        [
+          3,
+          3,
+          5,
+          3
+        ],
+        [
+          1,
+          5,
+          5,
+          5
+        ],
+        [
+          5,
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          1,
+          4,
+          4
+        ],
+        [
+          0,
+          0,
+          3,
+          0
+        ]
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el dibujo diferente.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "72722f03e115cfc33cf300fbf259de6cddc5e761c3e0e7f0c5f57ae50863c686",
+    "layoutSignature": "42b9b0bee52cd88f",
+    "configSignature": "6cbdb7f75b4ccd29",
+    "errors": []
+  }
+]

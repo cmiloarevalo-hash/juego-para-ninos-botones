@@ -1,0 +1,3320 @@
+[
+  {
+    "id": "G062",
+    "level": 1,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes",
+      "prompt": "Mira los juguetes del modelo y toca el que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "missing": [
+        1,
+        2
+      ],
+      "voiceBase": 1
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Mira los juguetes del modelo y toca el que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "8836edd11d7d5c06df97851c538392666c83e402fc8234a5c624c4660502beb4",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "3614c8c37938ee78",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 2,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas",
+      "prompt": "Encuentra el objeto que falta en la fila.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          4,
+          0,
+          3,
+          2
+        ]
+      ],
+      "missing": [
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el objeto que falta en la fila.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "85c9ad691a747104f569c7866d1e0f21d1fcc1dc25ba6393cfd8892666d84dda",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "8e89651b21c73f08",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 3,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 3",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "missing": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "03d516f1f3eb16e0e47a1330e203f20f7ccc12abd0923ef7025e89178b14e48e",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "d3d40c8ab54dd06a",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 4,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 4",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          3,
+          1,
+          0,
+          4
+        ],
+        [
+          3,
+          4,
+          1,
+          2
+        ],
+        [
+          4,
+          3,
+          1,
+          2
+        ]
+      ],
+      "missing": [
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "737b6b1814d9ebc5e9f5f77fe6ed2df3d38655052b0a284b4c7bd8e3733ecd6a",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "634f2f5b284e2993",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 5,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 5",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "missing": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "fd3575a0fa8107735b2148b3e57da5d43bf0462b33aaf1f87d1f9aa774f9d960",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "db9066910e6131a4",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 6,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 6",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          3,
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          4
+        ],
+        [
+          4,
+          3,
+          1,
+          2
+        ]
+      ],
+      "missing": [
+        2,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "d7526c7e1a55ce5b37c9ca97c02293f1ee1ca842679e991223b504f006c9631e",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "1ff1eb9dd91ae51c",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 7,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 7",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "missing": [
+        2,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "40e298db1ebc0d16e0c72eb20d8a6f6074930dc5e99a39f0f454816621fbf53d",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "84a9d16c573d0f8a",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 8,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 8",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          1,
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          1
+        ]
+      ],
+      "missing": [
+        0,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "5e867e122fcab135d0d0807dde39580dbeb0ae0fbe5359a49a930bf4f47e76a2",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "57e472b3318c5271",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 9,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 9",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "missing": [
+        1,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "1181ff363c56f7169ba2b03754b4ec9355e4e3363d1646bf55cb6f793940f683",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "2bd8bcefe864a2ac",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 10,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 10",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "missing": [
+        2,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "4fb183ecdd6ac7d2a8541d6cb0b95083192471f0dc16ca4cb717cab87a6f3319",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "38a6b202ebb7dab7",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 11,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 11",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "missing": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "5bed4b11b49c15097db82c603b0d3b2df1d469650afe0821c33a1300432f2cd0",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "c263f5f979835f9d",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 12,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 12",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          3,
+          2
+        ],
+        [
+          3,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          1,
+          4,
+          2
+        ]
+      ],
+      "missing": [
+        0,
+        2,
+        3,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "46f65df9faf20f0982ae819f118d4a8d31dec57763707347539828ed33a8d28c",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "e482b2d689a85db1",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 13,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 13",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "missing": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "fe9522300d4fb64ae3f3d134000b8050771c78457e35490b7ba7a73dac030e8f",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "0c0bb39f2785b1fc",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 14,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 14",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          0,
+          4,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          4,
+          1
+        ]
+      ],
+      "missing": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "ac93a4aba67901ae120983a80e8952728b80b3d8be414e988952f85d71e5c304",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "f0380da31145093d",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 15,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 15",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "missing": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "0e48ab5492550d94d8b86290a0eb4ea6454b42aff8484eaa512ebb5ffde3dd57",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "e2772befbc8b9349",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 16,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 16",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          4
+        ]
+      ],
+      "missing": [
+        2,
+        0,
+        3,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "c42b1f1f9e60a6329ea8f969e6c85d62cd2b8a585d2b7e81b2f5fcd09e351e88",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "aa02cd9ce51de90b",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 17,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 17",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "missing": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "c28d6b74837ba38fd2b08495cc92ff3c5745b15c04b23534bbedf6874c3ff24a",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "b6a8fd1f7da35816",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 18,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 18",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          4,
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          4,
+          0
+        ]
+      ],
+      "missing": [
+        0,
+        3,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "2ddbf7a28f08cbce0b035d2d2e6cc4cf50c911001a00a1c7592ad3bc8f059b96",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "c368e96e968863a2",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 19,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 19",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "missing": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "eee18336f8624517268e7f9a48c625d66de13cd6ac1d4a4b463e6a110d08c784",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "f9995b9958669973",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 20,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 20",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          3,
+          4,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          3,
+          2
+        ],
+        [
+          4,
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          4,
+          3,
+          0
+        ]
+      ],
+      "missing": [
+        3,
+        1,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "ce506e0a04ceb7122293ee1d86b5d6b3259a8d961bbc9c3e9a9b4e9f2dd80232",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "b514021842bfcb70",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 21,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 21",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "missing": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "9daaf740fbc56657199b463f08d19baec36dc15dc1eef473432a5e53cdeafd79",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "3fd559ce508463dd",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 22,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 22",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          0,
+          1,
+          4,
+          2
+        ],
+        [
+          0,
+          4,
+          1,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          4,
+          0
+        ]
+      ],
+      "missing": [
+        0,
+        3,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "c5e6df8c0e8b56d123532724c27dcfcfdc4727b2b0a3662822b35369f46e099c",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "a06adf4ad785f884",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 23,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 23",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "missing": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "c2bf4f2711e6c0af55b88faf294432b48102e5f8d0becb94325b0b021b84f974",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "1c42a01ac4a74363",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 24,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 24",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          2,
+          0,
+          4,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          2,
+          3
+        ]
+      ],
+      "missing": [
+        2,
+        0,
+        1,
+        3,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "0007ff29841cf15dd31f971b41ac4b6b9b1ea1f0560a1bb0876a0971b410ce6e",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "f0117d9d57f6368c",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 25,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 25",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "missing": [
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "388b24b3b31b094f51cca8fdeb6ebb27e7d106e6487534fb8ab7a298f543d74f",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "afe771b8e92b3cde",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 26,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 26",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ]
+      ],
+      "missing": [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "425de6e24a5ba5c544c78fc5807e87bd9d22a17e14d557a1bd4a20d9e7499f68",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "27f398be96c67e20",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 27,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 27",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "missing": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "8cd2652a2ceae868894b913a1c51a5816e012728028ef48fd6a486ccd310845f",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "8617be9eb2a7e20f",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 28,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 28",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          4,
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          4,
+          1
+        ]
+      ],
+      "missing": [
+        1,
+        0,
+        3,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "a35601b86cacb71d9f91b7e013f37b9320a919f6b37168c6b8364643f6a8d4d7",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "bbc7887bb0358304",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 29,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Dos juguetes · 29",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽"
+      ],
+      "sets": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "missing": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "82f4c47a06c39f11be4434d67f6b36116efd63c0c52b4629c66b31e11a156570",
+    "layoutSignature": "47e9003cab68aa59",
+    "configSignature": "2c5c16062db30854",
+    "errors": []
+  },
+  {
+    "id": "G062",
+    "level": 30,
+    "name": "¿Qué falta?",
+    "mode": "missing",
+    "config": {
+      "title": "Cuatro cosas · 30",
+      "prompt": "Busca el dibujo que falta.",
+      "items": [
+        "🧸",
+        "🚗",
+        "⚽",
+        "🎈",
+        "📚"
+      ],
+      "sets": [
+        [
+          0,
+          2,
+          4,
+          3
+        ],
+        [
+          0,
+          3,
+          1,
+          4
+        ],
+        [
+          1,
+          0,
+          4,
+          3
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          4
+        ]
+      ],
+      "missing": [
+        3,
+        1,
+        3,
+        3,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🎈",
+        "text": "🎈",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "📚",
+        "text": "📚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca el dibujo que falta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "638fd1816ddfaa11a4a85265e89108cc419aeae7be59f4f80311438820c19cf4",
+    "layoutSignature": "8dd0432c7f87f3d6",
+    "configSignature": "514bc46960730f81",
+    "errors": []
+  }
+]

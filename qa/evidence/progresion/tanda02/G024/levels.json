@@ -1,0 +1,3836 @@
+[
+  {
+    "id": "G024",
+    "level": 1,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son?",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🐾",
+          "🐕"
+        ],
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🥕",
+          "🐇"
+        ]
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "19ce841b7fc8260c9bfa9a3894c09f1623e259723531f58f1041b1632854bf11",
+    "layoutSignature": "0b490a633648c948",
+    "configSignature": "b46fa4e99bd86149",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 2,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🦉"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ],
+        [
+          "🌰",
+          "🐿️"
+        ]
+      ],
+      "voiceBase": 2
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "f30c447c0e6f6ea333b40d427329ee51570926dc8edaf985db19f69e4f240654",
+    "layoutSignature": "7ca902b93c3816b9",
+    "configSignature": "8cc8c520acad33b0",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 3,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 3",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🐾",
+          "🐕"
+        ],
+        [
+          "🥕",
+          "🐇"
+        ],
+        [
+          "🪶",
+          "🐦"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "4bd0df1fb336987cf09feee21b5779525c47ab6a3f270eeb642e44a4a7b81d67",
+    "layoutSignature": "7329b12ce783ab88",
+    "configSignature": "762e69f0963d9fde",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 4,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 4",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🦉"
+        ],
+        [
+          "🌰",
+          "🐿️"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "8bfe2309ce17281bc6f3caed09f2b6e8e74a44dfd3a212150113ccccd5c0bb50",
+    "layoutSignature": "df4b389569871e50",
+    "configSignature": "19b81a422633ec96",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 5,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 5",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🐾",
+          "🐕"
+        ],
+        [
+          "🥕",
+          "🐇"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "0635860477558d2cf6637fdd026326c58f53d2ad5ff2ff418925800b2e743bdb",
+    "layoutSignature": "34901287c39a29f3",
+    "configSignature": "66b275bb23322fcc",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 6,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 6",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🦉"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ],
+        [
+          "🌰",
+          "🐿️"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "d51341b67a4dbffc7a95ba7463e43108b7bcfe6591ba4e49da474d077fdb1a72",
+    "layoutSignature": "7ca902b93c3816b9",
+    "configSignature": "8cc8c520acad33b0",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 7,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 7",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🐾",
+          "🐕"
+        ],
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🥕",
+          "🐇"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "73fb8293bb93c375a893fa5dfb15a1c4aee3565a386b766cf0b510bfdb9568ac",
+    "layoutSignature": "0b490a633648c948",
+    "configSignature": "b46fa4e99bd86149",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 8,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 8",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐟",
+          "🐻"
+        ],
+        [
+          "🪶",
+          "🦉"
+        ],
+        [
+          "🌰",
+          "🐿️"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "bfd2087a745530047343574e590dbbd91d537cdd7482a7b0100188f083f7ce62",
+    "layoutSignature": "7796521e075c40a9",
+    "configSignature": "d7f67b15a9335b84",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 9,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 9",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🥕",
+          "🐇"
+        ],
+        [
+          "🐾",
+          "🐕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "00be15e6091ee82ac8b74f7a25c8a57e04c8b324013f95834cf9fd2ec9c3150e",
+    "layoutSignature": "51aa687d38dd4bc6",
+    "configSignature": "112bf7bcc81998e4",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 10,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 10",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🌰",
+          "🐿️"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ],
+        [
+          "🪶",
+          "🦉"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "2b25aa63f3d6d0bf36ca77782da33aa850fae0c6a0a6af28d17f6af31ff2f3a7",
+    "layoutSignature": "07cb3d269b067335",
+    "configSignature": "6a9072c529ab1916",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 11,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 11",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🥕",
+          "🐇"
+        ],
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🐾",
+          "🐕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "3fea80eb0fd9cd40047d6a58636e92e9f8b60c3360d6067faae902032b2d927c",
+    "layoutSignature": "475cf44c5eb62972",
+    "configSignature": "e4f4d96b0d116365",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 12,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 12",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐟",
+          "🐻"
+        ],
+        [
+          "🌰",
+          "🐿️"
+        ],
+        [
+          "🪶",
+          "🦉"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "87fb0ba660f7cd765923656d75ff736cf22332216014729792387948c664b937",
+    "layoutSignature": "1fcabaf0f22bfda5",
+    "configSignature": "231617e941668db9",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 13,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 13",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🥕",
+          "🐇"
+        ],
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🐾",
+          "🐕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "b582ede9d4b63ee36dce1c01aa11b4d2d64567eff55de97233e901fa08a5b867",
+    "layoutSignature": "475cf44c5eb62972",
+    "configSignature": "e4f4d96b0d116365",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 14,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 14",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🦉"
+        ],
+        [
+          "🌰",
+          "🐿️"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "bff11692d3da8b6421c032a44bddd41fd60940ed98ee408ebd342acf4ee5d01e",
+    "layoutSignature": "df4b389569871e50",
+    "configSignature": "19b81a422633ec96",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 15,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 15",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🥕",
+          "🐇"
+        ],
+        [
+          "🐾",
+          "🐕"
+        ],
+        [
+          "🪶",
+          "🐦"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "c3609025eff51f6ca0d4b54186d4d684bd9f82df8827fbb4be527334eeaf634c",
+    "layoutSignature": "3168a3f54553436e",
+    "configSignature": "9a3f1628bb01960e",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 16,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 16",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🌰",
+          "🐿️"
+        ],
+        [
+          "🪶",
+          "🦉"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "93188b7aa6d5ab4eaa82103a88d1e066405129de86c7631650228c06c8574108",
+    "layoutSignature": "d381bed35e6c86fc",
+    "configSignature": "4cf75404ac97fc5b",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 17,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 17",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🐾",
+          "🐕"
+        ],
+        [
+          "🥕",
+          "🐇"
+        ],
+        [
+          "🪶",
+          "🐦"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "142e7759d52e345ab1de25af6291219cdee574ceb556dafe877d2c6e1677acfb",
+    "layoutSignature": "7329b12ce783ab88",
+    "configSignature": "762e69f0963d9fde",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 18,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 18",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🦉"
+        ],
+        [
+          "🌰",
+          "🐿️"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "fed53cc7dc32542c3af78369c9903d48c3a383a09d7eb336c5a0d1b3dcebe6a8",
+    "layoutSignature": "df4b389569871e50",
+    "configSignature": "19b81a422633ec96",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 19,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 19",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🐾",
+          "🐕"
+        ],
+        [
+          "🥕",
+          "🐇"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "ae59d0d1f95bb921322333b53ae938c8d8362f019a93ad8ea6afb1a7f63070c7",
+    "layoutSignature": "34901287c39a29f3",
+    "configSignature": "66b275bb23322fcc",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 20,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 20",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🦉"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ],
+        [
+          "🌰",
+          "🐿️"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "398646774fd4371e22af0ff47575d058f312820d912759859624f33eb873a91b",
+    "layoutSignature": "7ca902b93c3816b9",
+    "configSignature": "8cc8c520acad33b0",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 21,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 21",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🐾",
+          "🐕"
+        ],
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🥕",
+          "🐇"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "019b3f346cc2956992114c9ea4505ac3f0e172eddfe0894207cdee56d548018c",
+    "layoutSignature": "0b490a633648c948",
+    "configSignature": "b46fa4e99bd86149",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 22,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 22",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐟",
+          "🐻"
+        ],
+        [
+          "🪶",
+          "🦉"
+        ],
+        [
+          "🌰",
+          "🐿️"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "a8a1459555b656b85abf8f746892295c44335618e66c6bed88abb4b1bc338c1c",
+    "layoutSignature": "7796521e075c40a9",
+    "configSignature": "d7f67b15a9335b84",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 23,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 23",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🐾",
+          "🐕"
+        ],
+        [
+          "🥕",
+          "🐇"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "ed6b5eca91485bd174cb8805bf088c659e7e43b903a0ba38675b55eab7bc1e4f",
+    "layoutSignature": "34901287c39a29f3",
+    "configSignature": "66b275bb23322fcc",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 24,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 24",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🌰",
+          "🐿️"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ],
+        [
+          "🪶",
+          "🦉"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "28c0fde4b592c99409e3633cb112edd4472f44a44c0c46d0ec9b90830f50b61c",
+    "layoutSignature": "07cb3d269b067335",
+    "configSignature": "6a9072c529ab1916",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 25,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 25",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🥕",
+          "🐇"
+        ],
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🐾",
+          "🐕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "7b5c24bb48541934d27081c440a0ad112542799f806600fe2cc33c2c9672d484",
+    "layoutSignature": "475cf44c5eb62972",
+    "configSignature": "e4f4d96b0d116365",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 26,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 26",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🐟",
+          "🐻"
+        ],
+        [
+          "🌰",
+          "🐿️"
+        ],
+        [
+          "🪶",
+          "🦉"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "1d331817d16ef694207d46b0292bc375366c49897dbc62418231342d4e6dc448",
+    "layoutSignature": "1fcabaf0f22bfda5",
+    "configSignature": "231617e941668db9",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 27,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 27",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🪶",
+          "🐦"
+        ],
+        [
+          "🥕",
+          "🐇"
+        ],
+        [
+          "🐾",
+          "🐕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "0bbc8675ecfee08c543fcc4917240644375ebd17cc2134a140d91fd410dd8080",
+    "layoutSignature": "51aa687d38dd4bc6",
+    "configSignature": "112bf7bcc81998e4",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 28,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 28",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🌰",
+          "🐿️"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ],
+        [
+          "🪶",
+          "🦉"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "389362fc5e497158af35e8e7ea0281db083a824cad84620db1ebfec775e28035",
+    "layoutSignature": "07cb3d269b067335",
+    "configSignature": "6a9072c529ab1916",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 29,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "¿De quién son? · 29",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾",
+        "🐇",
+        "🐦"
+      ],
+      "pairs": [
+        [
+          "🥕",
+          "🐇"
+        ],
+        [
+          "🐾",
+          "🐕"
+        ],
+        [
+          "🪶",
+          "🐦"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🐕",
+        "text": "🐕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐦",
+        "text": "🐦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🥕",
+        "icon": "🥕",
+        "text": "🥕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐾",
+        "icon": "🐾",
+        "text": "🐾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "cbd8ac69fdec035b4ce29122908b0cfb00304c783b4dea9dc01a75eaf7707ab1",
+    "layoutSignature": "3168a3f54553436e",
+    "configSignature": "9a3f1628bb01960e",
+    "errors": []
+  },
+  {
+    "id": "G024",
+    "level": 30,
+    "name": "Pistas del bosque",
+    "mode": "match",
+    "config": {
+      "title": "Rastros de amigos · 30",
+      "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+      "items": [
+        "🐾"
+      ],
+      "pairs": [
+        [
+          "🌰",
+          "🐿️"
+        ],
+        [
+          "🪶",
+          "🦉"
+        ],
+        [
+          "🐟",
+          "🐻"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🦉",
+        "text": "🦉",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🐿️",
+        "text": "🐿️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌰",
+        "icon": "🌰",
+        "text": "🌰",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪶",
+        "icon": "🪶",
+        "text": "🪶",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🐟",
+        "icon": "🐟",
+        "text": "🐟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🌳",
+        "x": "32",
+        "y": "39"
+      },
+      {
+        "text": "🌳",
+        "x": "284",
+        "y": "39"
+      }
+    ],
+    "caption": "",
+    "prompt": "Une cada señal con el animal. Algunas son huellas, plumas o alimentos.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "f8c746c545558cf580e8f0b72fb62318c9436ebdb5f86106d0f01d7a419e8408",
+    "layoutSignature": "d381bed35e6c86fc",
+    "configSignature": "4cf75404ac97fc5b",
+    "errors": []
+  }
+]

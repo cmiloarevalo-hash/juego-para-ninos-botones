@@ -1,0 +1,2574 @@
+[
+  {
+    "id": "G074",
+    "level": 1,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "fcd940fde822d3fab4fc4f64db263a562b42d3133bd0280b23e40644d5ffed8f",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "c4aaafd20205560c",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 2,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "15489a6c5197d1d7bacf4abb74ef8e40ca0c9772da85ffb01cc28eea26e47967",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "12ef8e8425dff5da",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 3,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 3",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "8bffe794915bef56546c24bfb560b3479c833b682ff2267d081289d5080ad850",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "685f5748c215dae1",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 4,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 4",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "4b3894107e1f9445295af4cdc1c312eb8ebecc2477ca4f80595d0787b61a0502",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "073a7851fceaca32",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 5,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 5",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "41a73cdd296ff6a6e1b387b1d6e056dc3dd1dfd4c08f0140967d7f8ad3cdf8d2",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "5806e7a44f9fa07b",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 6,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 6",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        0,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "26181c30199aa31ce836b00ce1d7d807699787cab34ea1dacb01f70c925aa9d1",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "2d4ee86aa3d1136f",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 7,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 7",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "760eb83c39351334c41b37a7891150ff56f49f43c74486057d893d880b22c448",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "4b696bf08561a875",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 8,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 8",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "16beddba94a419d17b87701c8777e638fd3314727415997800e704881c70b2d8",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "29a242ea6b790b1d",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 9,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 9",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "c687a8f17d08be335f7da0f9f39cb4763657a318287bbfa8e8078a4556ec2cb6",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "6b98cf60c5968130",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 10,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 10",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "ce826726f9823794134555a9e98e4808ecb466bfd5c3f43a70d900677c56cb3b",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "b6bc74c64b50d01a",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 11,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 11",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 8,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "3d8eb889b62c3ce8e4e4557583a04ea163cc4cee3efa21a659da78b4c05ae62a",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "7611f06b56569df3",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 12,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 12",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        2,
+        1,
+        0,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 8,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "174f07eb48b6d81a64132de097ef836a7fa837ff4176fd50469964cbb84a61a8",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "b777fe552206f7a2",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 13,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 13",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 8,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "b7bd2d88e1ff7a7c245fd7179c3eb577231d333662fb46861b8fee13bd91d522",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "22cb0c49b2bdd252",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 14,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 14",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 8,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "ec2b59bc3fc4c6d6a5a1ac739be53a17610821ab16793fc53fd8d1924781a586",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "fc794bcb4d3e90ff",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 15,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 15",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 8,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "4b3fdcf83d92abcb0bbd863cc401a150e163f8a8ca03d45a482692b8dfabc0e7",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "c156733b18e778a3",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 16,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 16",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        2,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 8,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "e61d5b7e1630c13b426f8d700ee1aacef97cb36ba86f23df469cd604708cccdd",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "d23a93e6be952b5e",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 17,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 17",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 8,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "e5de9cc0c522ca491d32b18c50704b50aa95e482b6ee1c50a283e1a247f85525",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "1b2f17aff8ad28e8",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 18,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 18",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        2,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 8,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "df4c8ae9b74dc5029b5ac81a8126cd9779d7a3a2d8688cde4f1cc024a0b9fbcc",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "bb2347578084827f",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 19,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 19",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 8,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "9baadee6a8f00e107c03500aaf960a5640807c429dcf1f1758c851faac6efb62",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "c77ecf3cc7d0ea98",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 20,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 20",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        0,
+        2,
+        1,
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 8,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "af94965785536b324e2fad1387073222c13b8f04265a05827d9d52036eb26382",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "c7127acf948fff90",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 21,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 21",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 10,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "da4a71328fec4a25495d746de4b48b64f0233e39775bb4f2dd2554561897d257",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "29388a6141f8e02e",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 22,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 22",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 10,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "6363bfd719dbb5d662c1d4ea76f913d17f4af2577e40aa1f071b8182d1c1a025",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "f370facf230a6978",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 23,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 23",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 10,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "2f9904c9c1145b96d7c19dfda3e7aef5786c4433954d42313fca3a352ed6d6a8",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "a019879db4266eac",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 24,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 24",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        1,
+        0,
+        2,
+        1,
+        0,
+        2,
+        0,
+        2,
+        1,
+        1
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 10,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "953b7ff3f3bb94ad24e741a222e04cf9f900657217a8543b33cabbbdd38c49ba",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "2ac107791fb0c648",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 25,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 25",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 10,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "4774060d9633c423c295e5994f19067bf9ebd90ca5b6e83371fd65ee584ee0f7",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "9a8591cc0ae2f140",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 26,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 26",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        2,
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 10,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "60dbd9de9ac1f2ee274bb2b46b353c3273aa9178a0f9a7c7f2aa26fde9de255a",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "9d344e0015f21b3c",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 27,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 27",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 10,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "cd0283ad48dc83560a8d5c1fb969b6dc47c938cc9ccf531346b9701d0106a4d6",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "310cb59a09359b13",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 28,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 28",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 10,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "2c37ddd8db3cf32f86c84fe1c806dd1a3ca1a6a1948d63fda6d730ec476e5aae",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "7d48c0a45ed6782b",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 29,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Turno de jugar · 29",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇"
+      ],
+      "order": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "equipment": "🛝",
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 10,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "ca2bed5bda3d3b56a6be8361170993fc79bffe98e9f4da19a3e37fd40357edb3",
+    "layoutSignature": "4f92dbdf945b308a",
+    "configSignature": "db06de6be4b809e7",
+    "errors": []
+  },
+  {
+    "id": "G074",
+    "level": 30,
+    "name": "Turnos en el parque",
+    "mode": "turn",
+    "config": {
+      "title": "Todos participan · 30",
+      "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🐻"
+      ],
+      "order": [
+        2,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "equipment": "🎠",
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 10,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Turno del amigo",
+        "icon": "🐻",
+        "text": "🐻",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "40",
+        "y": "188"
+      },
+      {
+        "text": "🐇",
+        "x": "100",
+        "y": "188"
+      },
+      {
+        "text": "🐻",
+        "x": "160",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Dale un turno a cada amigo y mira cómo juega.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "5eb745950dd46d7c5844049124560666d4d72895ebf0daffe944c50561cb18a6",
+    "layoutSignature": "35323392ddb04434",
+    "configSignature": "e21382f139eb4650",
+    "errors": []
+  }
+]

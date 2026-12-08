@@ -1,0 +1,2816 @@
+[
+  {
+    "id": "G092",
+    "level": 1,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "2908b83e4e4e304d43565aebe92bfea3da80b551f01c146784babf45aef8944b",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "dbe9712f7beb59a6",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 2,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        1,
+        0,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "0bdf921f8d03503deb2e3e3938e1258f04613edafc614fffec9a33812e37942b",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "f87f262e64dfa0a1",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 3,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 3",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        0,
+        3,
+        1,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "4cb4abc0c6d0b004e394ace370a78a768984293dda0d04dca6bdcbed2ea76f0d",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "1eb190553aa4f319",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 4,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 4",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "6263397d93f67341a322ed2a48ae44f149eaa1c81ec0eb7ebcd11c8e7fc3c5d7",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "c59d53d913e40bda",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 5,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 5",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        0,
+        2,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "539b23fb418d25c1d544855a3b8d9bfd8a5f867857b531ccd24ac4773f713d21",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "b33d0ae68ba24c06",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 6,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 6",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "10b29f0877865cdf2d842675f0978c659fa98e1150fca4eaa2483172d3746b12",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "af3c25d66cd68ab4",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 7,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 7",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        1,
+        3,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "7556903fd5483a0dffe31d5d0f957d57d62f530cd803ca0d4483cc641bd72c5e",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "4055299ba5d5285e",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 8,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 8",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "33ae2cf15639413cb38577f455df4161b61ec27a298d44d4abddea9ddb63ad60",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "879d821311e7420b",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 9,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 9",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        1,
+        2,
+        3,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "43af3b429df852c91bc0889d323027f1853f05f60e2386ea983370e1b9f7f222",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "e32a4bb4e348ed97",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 10,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 10",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "a595dea505a4a3836121e6b1ca42c884e0b041e109e5235066e6067977d88b7c",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "2033f91bcdc51192",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 11,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 11",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        2,
+        0,
+        1,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "28e72517207cff845fe4786031700dc38a92cc743582a4e4ffbf393690f28e06",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "7103737f9c10efbf",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 12,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 12",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        0,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "6227c3fb023d40d660b473608e57c2b8d2d1080cc64c22a47d20b1f6db30ae27",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "4627d1a93c330ca1",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 13,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 13",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "a1b813e8f3df98fa9036829ac4f25fa7415e68d42fb2bafe030e557b39d79441",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "2a6f0cefdedf2bbb",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 14,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 14",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        3,
+        2,
+        3,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "0b183aec5a8a55c5b591b6507dbb6c20421226ad3040c83323a910e5ea6c7b31",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "aa8a02cbb69b92ba",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 15,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 15",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        3,
+        0,
+        3,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "9f5fe81edd7974b5ca05f3443999ae678bd4720399194dd0ed880502c5487081",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "78d46f3f6f9fb1f1",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 16,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 16",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        3,
+        1,
+        0,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "5882ff161fd231ce74ca3242a02a0f1e6cf6ba4df63930d8b5980fab827b7a65",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "644b07f29fa8c500",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 17,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 17",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        3,
+        2,
+        1,
+        3,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "0e0927914f81f655f28ef6be5bbae6cee0a22fb12344fb6509f20a55e61d39dc",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "274ab9510cd48d0c",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 18,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 18",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        0,
+        1,
+        2,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "9c43bfaa893c790e908146df8e507fc71fb30ce146a23d3f5ee4833940ab9bde",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "53cbaddb1d0a5e66",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 19,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 19",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        0,
+        1,
+        3,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "130c068ad94cd5eec1bb0c0c20dda3218b441c6ee83fe83139ad8b1a3b892744",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "45d933772468df80",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 20,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 20",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        0,
+        2,
+        0,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "d420caf7c2a2734997792f5fef3b52e8f095670ec25461f329318c113e1037ca",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "b58dd8ac6da4cdcd",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 21,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 21",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        1,
+        3,
+        0,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "3c5f351a41d934f2941a4cb46219546918c157ca1e21505191598f00b541044f",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "dd1c16d6c8651309",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 22,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 22",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        1,
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "930c2a56353df9e47770c3e031714748f922262be702332761cfc2b452b031e8",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "1c71b6a9fe647ffa",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 23,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 23",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        1,
+        2,
+        1,
+        2,
+        0,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "0210340b04cd15586c7d2405a64a9589de4d4d29de7873ea3a3d8cf368994076",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "b61b688b041eba9c",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 24,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 24",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        1,
+        3,
+        2,
+        1,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "085652f443f6c07f4ee59c63f3f44dab450c7d6e2d8c8dfe4b037c879f187a8c",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "1e04b27a36fcb7a4",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 25,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 25",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        2,
+        0,
+        1,
+        3,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "5faf9235500cb699726c8602575ad8375086396ebf483a9e735e06205d8a8fcd",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "53e8a3e740765576",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 26,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 26",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        2,
+        0,
+        1,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "1ecd3c869090b50475218e227efa5d81980a045f283e3428a9d4e026659da56e",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "7ebc7cb72822df51",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 27,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 27",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "13dc63128e8c2266aceb1a2a7c92117566b1bb26aad7e1ec9e648c5caf09e41d",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "653e14040cbc3bc9",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 28,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 28",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        3,
+        2,
+        1,
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "8e0bfe89c8f904f2569d8d3f1ab53971b6f9e7e9c6615e121ae88e7d51e7644f",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "513d96c254f4b0cd",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 29,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Dos pasos · 29",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        3,
+        0,
+        3,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "498f0ca292a7e484cd0d93bf69977d345529f384163752b629f473c3e1e530cd",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "b1e6cd31f910201e",
+    "errors": []
+  },
+  {
+    "id": "G092",
+    "level": 30,
+    "name": "Robot de pasos",
+    "mode": "program",
+    "config": {
+      "title": "Robot explorador · 30",
+      "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+      "items": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "pattern": [
+        3,
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬆️",
+        "icon": "⬆️",
+        "text": "⬆️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ➡️",
+        "icon": "➡️",
+        "text": "➡️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬇️",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⬅️",
+        "icon": "⬅️",
+        "text": "⬅️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🤖",
+        "x": "161",
+        "y": "129"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "a8809fb7af97c513763db8d6aec8a7c2bb6c042ce7747d6484db8ef052cbdf65",
+    "layoutSignature": "e27538f39619bb5e",
+    "configSignature": "60402553e33c07b4",
+    "errors": []
+  }
+]

@@ -1,0 +1,4616 @@
+[
+  {
+    "id": "G077",
+    "level": 1,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍎",
+        "👕",
+        "🍞",
+        "🧦"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "86d41469f172c43d13d1edc8181924720c39b24f55c2afe3abc2609e75a20992",
+    "layoutSignature": "82e6e2c861c7d5b8",
+    "configSignature": "a0923a0382c158ce",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 2,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍞",
+        "👕",
+        "🧸",
+        "🍎",
+        "🧦",
+        "⚽"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "a898a93b00e47e01ec76d86900b1719037a1f2147c244acb31924221da63869a",
+    "layoutSignature": "dd6ed64a7fdcbe45",
+    "configSignature": "1feed7facbf8af1e",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 3,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 3",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "👕",
+        "🧦",
+        "🍎",
+        "🍞"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "c9df07b0956c63be52e3b082b146944fbc2fd02c79232b1c6c5d66453c723939",
+    "layoutSignature": "0dd2e107f571fb51",
+    "configSignature": "6d19f792e3913b89",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 4,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 4",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍞",
+        "⚽",
+        "🍎",
+        "🧸",
+        "👕",
+        "🧦"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        0,
+        2,
+        0,
+        2,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "bfb1649b9830a93f56e18c9ee73bada81b38cd18fb431ee3f1a8eb6d8662625e",
+    "layoutSignature": "1e603dfa4f62e1e4",
+    "configSignature": "e77b2a6e2a52ed08",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 5,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 5",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍎",
+        "🍞",
+        "👕",
+        "🧦"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "32f515f4feca3f119e00f8e64a2bae0445e43f86a9519520a821e9ad26b5be1f",
+    "layoutSignature": "7bbb4a85e57d0fa5",
+    "configSignature": "e1afc1e14d07a60b",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 6,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 6",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "👕",
+        "🧸",
+        "🍞",
+        "🍎",
+        "🧦",
+        "⚽"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "76733581f2dacb8b8bfc613c57cd0df724eab10680ebc1a4c3c00caf2c3d6f97",
+    "layoutSignature": "517d29518c10ab0f",
+    "configSignature": "e045eec4017d910c",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 7,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 7",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "👕",
+        "🍞",
+        "🍎",
+        "🧦"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "bf6c6035e973159ae97cbdff7fa1111c379beeb5b66c6649ec03ec72f9c7393a",
+    "layoutSignature": "ea49eb8b948bed23",
+    "configSignature": "f1bb277de9fa3ba8",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 8,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 8",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍎",
+        "🧦",
+        "⚽",
+        "👕",
+        "🧸",
+        "🍞"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "903264944ed3c4832065c3a13b9ee7c2387f45a742540ec42881d2588f0479e8",
+    "layoutSignature": "cfd454d6b2c3a27b",
+    "configSignature": "0c3b07abef1f3e70",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 9,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 9",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🧦",
+        "👕",
+        "🍞",
+        "🍎"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "1c0a32a25f0d2c31a6d6465358acfc4204e7326ee10e787bf353d6d020161784",
+    "layoutSignature": "6232c18bb8acf223",
+    "configSignature": "819c0ffdb2dc87df",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 10,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 10",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🧦",
+        "🍎",
+        "⚽",
+        "🧸",
+        "🍞",
+        "👕"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "a73f11d1683d515f135a962aac5315caf7996120fec56fca380458cc8b564e0f",
+    "layoutSignature": "9ae43204a18f48fc",
+    "configSignature": "e1f9b78649234ea1",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 11,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 11",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🧦",
+        "🍞",
+        "👕",
+        "🍎"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "bbc89b26032f9ca65d413dc91f8f4f4285962592fec26cf47f8f7555958582cb",
+    "layoutSignature": "54b7522da80c2be4",
+    "configSignature": "112bd687770e3da3",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 12,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 12",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "⚽",
+        "🧦",
+        "🧸",
+        "🍞",
+        "🍎",
+        "👕"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        2,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "06424a20d174dd54dbf620d922766b42ee2a632177012199fdd56160001b24aa",
+    "layoutSignature": "5de75f01a09ff1bf",
+    "configSignature": "161740955a584e0d",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 13,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 13",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🧦",
+        "🍎",
+        "🍞",
+        "👕"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "dfc00ede48f5d61644f8c1a32f76f4f46d3df48430e35bcad9ee93f747577b51",
+    "layoutSignature": "2035bccb32f2c2dc",
+    "configSignature": "561113b5ee3ca4ac",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 14,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 14",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍎",
+        "👕",
+        "🧦",
+        "⚽",
+        "🍞",
+        "🧸"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "f23c985040e2c0f36146f53043932bd90822b66c90d2e4c757e2c9c40bb86a1f",
+    "layoutSignature": "4542fde25601a891",
+    "configSignature": "a29757f7d10dc3f7",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 15,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 15",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍎",
+        "🧦",
+        "👕",
+        "🍞"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "c76b1272f90758ba4e16951e67a5e0c4b9e3047725647dccb61d468a8d8551af",
+    "layoutSignature": "4c14f284e085e864",
+    "configSignature": "aa1db7044e233b5d",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 16,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 16",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🧸",
+        "🍞",
+        "👕",
+        "🧦",
+        "⚽",
+        "🍎"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "d6fb94cc90855559714a7a9d4619a9a4618ee524716791f3f3e31fef9031e9c0",
+    "layoutSignature": "23ced4bd00827b57",
+    "configSignature": "4e9a4c6bec1182d1",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 17,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 17",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "👕",
+        "🧦",
+        "🍎",
+        "🍞"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "dc6e4918c09e8c0d580cd49fa2098c96002766756bd5b0a1b5ebad5043feda7f",
+    "layoutSignature": "0dd2e107f571fb51",
+    "configSignature": "6d19f792e3913b89",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 18,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 18",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍞",
+        "🧸",
+        "🍎",
+        "⚽",
+        "👕",
+        "🧦"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        0,
+        2,
+        0,
+        2,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "2edee5da0a895f2066ca76f767660832fa458a6d0136553f7173db1526ae18d8",
+    "layoutSignature": "8d6ffd12d3f55475",
+    "configSignature": "5ef0c035f971bf3e",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 19,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 19",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍎",
+        "🍞",
+        "👕",
+        "🧦"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "6a86aaab7c19d3026f5b30052e5752eceaac523cd06786a0782617bd40a9c385",
+    "layoutSignature": "7bbb4a85e57d0fa5",
+    "configSignature": "e1afc1e14d07a60b",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 20,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 20",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "👕",
+        "🍞",
+        "🧸",
+        "🍎",
+        "🧦",
+        "⚽"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "871fa3e88c27c0147f9c2d37ee34ec202ea5c41c8005a360cb91187b36a8419c",
+    "layoutSignature": "8d9c38b913312b8f",
+    "configSignature": "1eb2865545b417e6",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 21,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 21",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍞",
+        "👕",
+        "🍎",
+        "🧦"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "8387d64ce0672d07c8bb2b249681cc560359eaec13d8e5be27ae48eeddb49813",
+    "layoutSignature": "ee92258399fbe53e",
+    "configSignature": "9afcbc50d5ce8b19",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 22,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 22",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🧦",
+        "👕",
+        "🍎",
+        "🍞",
+        "🧸",
+        "⚽"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "43e2eedbb41c6037ef34e5b09961410a3246a74b57ba5096a9b4f2153d4275eb",
+    "layoutSignature": "37aacaeb99cc4165",
+    "configSignature": "4289385663f8ab18",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 23,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 23",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "👕",
+        "🧦",
+        "🍞",
+        "🍎"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "311daf2adc277a3c186ad2171001333ee323a4ce4cca6f10201e75ed4a4cbad9",
+    "layoutSignature": "765d3d777defb83d",
+    "configSignature": "25d0b1fdc5ce641f",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 24,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 24",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍎",
+        "🧦",
+        "👕",
+        "🧸",
+        "⚽",
+        "🍞"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "228df26a06aef9eac7054ba59bc1d4c6acdc379edca75f4670072cadfe0b2dbb",
+    "layoutSignature": "ef324876c1fb8d02",
+    "configSignature": "15cce5f1a1e4d1c7",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 25,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 25",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍞",
+        "👕",
+        "🧦",
+        "🍎"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "f02e654c6d20147c692378dae91bfd4328473366ba5a18b497d4e2e6beff94d5",
+    "layoutSignature": "f5dafe1b546eede9",
+    "configSignature": "d4f7a3d0920b4d08",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 26,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 26",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍎",
+        "⚽",
+        "🧦",
+        "🍞",
+        "🧸",
+        "👕"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        0,
+        2,
+        1,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "9393190c269e5e32e9da8c65c31bb3d16a57cfe946311dfda0deeeba7317f3d1",
+    "layoutSignature": "1f6fbab1b411e90c",
+    "configSignature": "2cb902d313f58e68",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 27,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 27",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🧦",
+        "🍎",
+        "🍞",
+        "👕"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "b2c60236e1dd850a319a634c2200a2e6f561df2da7c8dfa47b826020d108b8af",
+    "layoutSignature": "2035bccb32f2c2dc",
+    "configSignature": "561113b5ee3ca4ac",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 28,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 28",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍎",
+        "🧦",
+        "⚽",
+        "👕",
+        "🍞",
+        "🧸"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "639d6a3e6338ffbccb05383a8847618a5d36a6a0516b195c48b129e80c9daea3",
+    "layoutSignature": "9dc3bd083b788f8e",
+    "configSignature": "0b64cf5fea37f2ce",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 29,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Para compartir · 29",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🍎",
+        "🍞",
+        "🧦",
+        "👕"
+      ],
+      "bins": [
+        "🧺",
+        "📦"
+      ],
+      "targets": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "c896541608882e38eff856b1bd4d2ed43d9bd2121164596260e34cf10e90dc01",
+    "layoutSignature": "a26491d044057f17",
+    "configSignature": "2c7bdb7f04be201b",
+    "errors": []
+  },
+  {
+    "id": "G077",
+    "level": 30,
+    "name": "La caja de donaciones",
+    "mode": "bins",
+    "config": {
+      "title": "Ayudamos juntos · 30",
+      "prompt": "Elige algo para compartir y colócalo en su caja.",
+      "items": [
+        "🧸",
+        "👕",
+        "🍞",
+        "🧦",
+        "⚽",
+        "🍎"
+      ],
+      "bins": [
+        "🧺",
+        "📦",
+        "🎁"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🧺",
+        "text": "🧺",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "📦",
+        "text": "📦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Colocar aquí",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 👕",
+        "icon": "👕",
+        "text": "👕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍞",
+        "icon": "🍞",
+        "text": "🍞",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🧦",
+        "icon": "🧦",
+        "text": "🧦",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🍎",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🐑",
+        "x": "260",
+        "y": "43"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "90"
+      },
+      {
+        "text": "📦",
+        "x": "160",
+        "y": "90"
+      },
+      {
+        "text": "🎁",
+        "x": "255",
+        "y": "90"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige algo para compartir y colócalo en su caja.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "7b136b45a34214253e2bb43734342df011fc6a1c1bfcdef62ce84239d2524bff",
+    "layoutSignature": "888a67a398a06398",
+    "configSignature": "8aff3535ff5daff6",
+    "errors": []
+  }
+]

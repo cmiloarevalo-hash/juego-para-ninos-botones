@@ -1,0 +1,3023 @@
+[
+  {
+    "id": "G027",
+    "level": 1,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda",
+      "prompt": "Encuentra la hoja igual a la del dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        1,
+        2
+      ],
+      "voiceBase": 1
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra la hoja igual a la del dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "3f5d686c10ea2de55ec32bfffc6689303e9e52b56adb438348232f19b6e0573d",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "a2e5e9a72149f5d3",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 2,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes",
+      "prompt": "Busca la hoja que aparece arriba entre otras hojas.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        0,
+        3,
+        5
+      ],
+      "voiceBase": 2
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Busca la hoja que aparece arriba entre otras hojas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "6ff421bfa2e0b7c307d47aac72a84308fcdc251b28eb295ce12423942cc608bc",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "c2826c6f3a0b9d74",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 3,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 3",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "13845fd9ba37c4f11adc701238bfb49cb783b367be35bb8404725b41188923c6",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "5e57893d0c2c05f6",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 4,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 4",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "315dcbd666544731d55921982cda80013465ed6160c7015203053d78aa68ecf1",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "64105f6fc2ad4787",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 5,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 5",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "94da663aaa43164edb0e65f3697ac0ce318d170b68317421178a2c70b93389af",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "13efeb7c096fa3c1",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 6,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 6",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        5,
+        4,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "18e6d47c9668a671eba86f32082a6f8c6ee2c2e653853c750ec9bfb045f611f9",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "432b602fc5f0c446",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 7,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 7",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "f96c7cbc1a5606ca5e29d47326c6117cdecb00cc0fc2168ad5a4343f218ede36",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "6e42bf9a1d94c232",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 8,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 8",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        3,
+        4,
+        2,
+        5
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "666489fbd833bb5917b01310afaf2ba825d698d8533d75e02f7d9e11f795db11",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "72f5515e3de32691",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 9,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 9",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "1faa2550c8788bf5dd501da67bf8ce45063e77b3253aaa02ee81530ad3553408",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "a5382c8bc8431e42",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 10,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 10",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        4,
+        1,
+        0,
+        5
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "f8ef027c85d40e979d331b86e0bc15c42fb47cc948cda1b4878ed706d82be5ab",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "c422acb66b206a25",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 11,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 11",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        0,
+        3,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "259a4e5038d480e159480ec8fb01a326bef525d6e0fe831ebe06d16297862bec",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "fc1e011b736c1b31",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 12,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 12",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        5,
+        3,
+        1,
+        4,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "44f3ee9422f191da19daa889a7a37a0381bbb9f42305335b6c539670bc968798",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "b557f80009f037f8",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 13,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 13",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        3,
+        0,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "160b7f6e48b0df299b3b3d7c44ae7e4b3db58abf99b1ca1af6537d6f17778883",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "f9a3438c9a0fafd0",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 14,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 14",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        0,
+        4,
+        2,
+        1,
+        5
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "0ceda3754848bc18849a571714e7398580452fbc022e39e910d6610fe6c95ae0",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "c8feaaa1373482c8",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 15,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 15",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        3,
+        1,
+        0,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "17607f49a34d94e66a5830f24cd7bb943efa6e3847ae2d3d6f948d4cdd5baa43",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "6b421f8f7fe92915",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 16,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 16",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        5,
+        0,
+        2,
+        3,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "6a85a52c86ea4aaa93027883ba099afc6abc203f5a8241195033b1f4b35c7185",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "9d97e3ec51c039d7",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 17,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 17",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        2,
+        0,
+        1,
+        3,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "bddeb4ea23954d96fd0b62501529adde58d561aab2262baa54c4de9536e2ca68",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "f74f42d6693dc79a",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 18,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 18",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        2,
+        3,
+        0,
+        1,
+        4
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "ee938fdeb4d90371ca4ba6e343506c863377a7509759cd80ea01adbb4756b392",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "c2865d17be26f5ec",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 19,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 19",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        2,
+        1,
+        0,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "bf37fd0a8e6d9a0c418b538334b74dba0d04057d3e2c32c553b3bd765b99de68",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "ba01deacd63d1b83",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 20,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 20",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        3,
+        5,
+        1,
+        4,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "573805e17299874bc077d24076999f975a9ec3ffbb5aaf93d09c929995112828",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "eb7ae0367ce065e9",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 21,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 21",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        3,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "8d485fef9e90544c10d7d116fc8a58a10288440ca19f3f1a511cf5ee516d62d3",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "5617384895be7355",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 22,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 22",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        3,
+        5,
+        2,
+        4,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "bb336001c62c4be311e805bec2fc891eaf25f0678fade9bd1a23f7c484e12010",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "c1567c1c3205284a",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 23,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 23",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        1,
+        2,
+        3,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "28880a0c805d902cdf03c55e81caedbde495092c63919ebcd87413cb4cefce3d",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "8bc1f98d65e786c1",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 24,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 24",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        5,
+        3,
+        0,
+        4,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "ec203427e7fd227ebebcc88f37b1d89a99eda9608110b2f9efbca9d02023a712",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "a4934228b7f97b93",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 25,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 25",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        0,
+        3,
+        2,
+        1,
+        3,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "53b1176950562726fb79e40caa8bb94db39d872ea6eaf5507b2b1b1a9dfe5bf2",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "6d0c5f3fccf82a8d",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 26,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 26",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        5,
+        1,
+        4,
+        3,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "6b754ae7bf763f00a4dcd466eafeb7218a170824dffe221e244ea2de258f72d8",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "29e99f8207ed476f",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 27,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 27",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        3,
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "5d7fd4a2ee5a67a178842ec9b6895e08a1dddceeaabbb0c96ead1e5defd16d80",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "c7307f3ea08b6267",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 28,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 28",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        2,
+        0,
+        4,
+        1,
+        5,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "808a579a2caf188962ad214343bfcf908eb633c9de495e7f110e0558ab29fa83",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "6e9d0eb1d745dd61",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 29,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hoja redonda · 29",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🍃",
+        "🍀",
+        "🌿"
+      ],
+      "targets": [
+        3,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "7d999db0d115f019009873f29c3937cfb398a94c7cd4f1c159034857f67e9cec",
+    "layoutSignature": "c0e0e976d4fbd4a8",
+    "configSignature": "75a0306147cdd28b",
+    "errors": []
+  },
+  {
+    "id": "G027",
+    "level": 30,
+    "name": "Detective de hojas",
+    "mode": "find",
+    "config": {
+      "title": "Hojas diferentes · 30",
+      "prompt": "Encuentra el mismo dibujo.",
+      "items": [
+        "🍁",
+        "🌿",
+        "🍀",
+        "🍃",
+        "🌱",
+        "🌾"
+      ],
+      "targets": [
+        0,
+        5,
+        2,
+        3,
+        1,
+        4
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍁",
+        "text": "🍁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🌿",
+        "text": "🌿",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍀",
+        "text": "🍀",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 4",
+        "icon": "🍃",
+        "text": "🍃",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 5",
+        "icon": "🌱",
+        "text": "🌱",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 6",
+        "icon": "🌾",
+        "text": "🌾",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Encuentra el mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "faee5e7e695c83035fef4dabc2a98522543acf83fa0266463daf5d078598e8bd",
+    "layoutSignature": "171821fe4a0b62c1",
+    "configSignature": "ffede2440e5a34b6",
+    "errors": []
+  }
+]

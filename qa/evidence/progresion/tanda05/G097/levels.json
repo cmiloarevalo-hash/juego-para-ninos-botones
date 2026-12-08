@@ -1,0 +1,3291 @@
+[
+  {
+    "id": "G097",
+    "level": 1,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 1
+    },
+    "goal": 2,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "adcdeba91968a0e222010a7cc6aa25441267ee998161db5117663911237bc063",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "5be350835dc90820",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 2,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "voiceBase": 2
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "631db542b719e2d8a9e32001491b0fa86daa4c2eadf8e91c924d92fba36518bf",
+    "layoutSignature": "99d6cbdeef56fd52",
+    "configSignature": "93948876217069e9",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 3,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 3",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "78f48687a8327b99dfc6daf7be28645901b2fa9b9e8d1cbbe0109932708c5762",
+    "layoutSignature": "0bde1740faa5ee77",
+    "configSignature": "d4f2b19a1dacf390",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 4,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 4",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "af327cd7dc4817b62aababdc016b0d32e22abd6987237cf314171afd54d4ea4d",
+    "layoutSignature": "0bde1740faa5ee77",
+    "configSignature": "9630a05a57aca5fd",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 5,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 5",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "c07ec9bef548ef832b88490c17d014697a53b873d4e80d33359b046d8cc6802a",
+    "layoutSignature": "0bde1740faa5ee77",
+    "configSignature": "9f83356d519bc94c",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 6,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 6",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "959636d7007c132ace3df2072c7d1551cac7f33729251904530144d34c2300c2",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "561ef1822175ef4a",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 7,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 7",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "dca74230480499eab72582234e01488ddefd0fb89a18c419a2a139aa26b0e25f",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "fc34cdf90ce8cafb",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 8,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 8",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "90e7b9b0646db34e984fd1d53cdb9b2a02813e9d2d26b11ef8f5d8af852396dd",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "6e7a3357d7c00144",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 9,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 9",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "7c3a293c44c2b6ea07ec8d7ebca9af1b0a7461849681a1a7abf32d5593bf41d5",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "7aaa4ffbbf461699",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 10,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 10",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "ec1ef2cc047fc420c0714fb4fb8e611904b9b49461e8f97eed2c973760798104",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "4e85ee5332a44a18",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 11,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 11",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "bbb539313340a798f5ad9f76787b7cd44adf26a0d1a567fd0b40b5e09b982cfb",
+    "layoutSignature": "99d6cbdeef56fd52",
+    "configSignature": "b57003757aaf42d3",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 12,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 12",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "fc819e94b28f5213cf73f0647ec0c7fb0bf080d5e801e796dfdcb3d801deb73f",
+    "layoutSignature": "99d6cbdeef56fd52",
+    "configSignature": "c4fe090584114278",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 13,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 13",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "539dba015b1228f2b03c984ff39ba77d51037acc2822980a8299fab4e60ec08d",
+    "layoutSignature": "99d6cbdeef56fd52",
+    "configSignature": "6554b0a6233b0ac7",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 14,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 14",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "d40e47b5fba7c86185dc5bed2d85032af04cc998b38f9892793a622756089cec",
+    "layoutSignature": "99d6cbdeef56fd52",
+    "configSignature": "53059ed95d66f093",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 15,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 15",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "3f0ea824e9dba507562fa080c6ef15bda93537024d7eaa42b119e603901f943f",
+    "layoutSignature": "99d6cbdeef56fd52",
+    "configSignature": "b4e5a2f6698cdb1e",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 16,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 16",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "6a89828340fdef234e3f90d8eba4ee6952e9668ac3183d780d01f46e988d6a4c",
+    "layoutSignature": "0bde1740faa5ee77",
+    "configSignature": "3e04e4af93b43bf1",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 17,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 17",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "0ae4b01e8f65066b24a7037931532979778b764e7def310ee15c475646183a0c",
+    "layoutSignature": "0bde1740faa5ee77",
+    "configSignature": "e2c8f03a7ff4e8aa",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 18,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 18",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "3596c5fe439b05dc71d9a1e9364eb3a8b7373a33eb5dca6a288632c3f4857c48",
+    "layoutSignature": "0bde1740faa5ee77",
+    "configSignature": "e2c8f03a7ff4e8aa",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 19,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 19",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "57c85d39cb0237c9986aa6918056ad16be46dffa1619908a6ad8a1957844300c",
+    "layoutSignature": "0bde1740faa5ee77",
+    "configSignature": "440b545f7aa96022",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 20,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 20",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "736d190c60d9b5f7c18373aa56d614382fd80d4005ff9460959dec1c29fbb1bd",
+    "layoutSignature": "0bde1740faa5ee77",
+    "configSignature": "f75ad61d2df9d711",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 21,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 21",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "e62e73761204cd7f9515106bfa375db4f8c6f2195b97cad0a633db74142877e9",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "440ed402c1d59cbf",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 22,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 22",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "710c44957b6e7fcfca770d39bc91e570c191f5f8a679717421abf5e789ab2bc5",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "f3c5c6a62f546181",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 23,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 23",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "dff56f74b06c05e82646e52e24e387d4d7b70083d1f3ab27cac9730a2192ed95",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "1d098bad115cded6",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 24,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 24",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "9e40a8e9779fbaf06a0a26d89bb76f2d4407764fe37353a74542977e8d3e7dd6",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "905c1b357ae5a4b9",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 25,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 25",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧺",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "4818004e82755edcc396449207f1cbfbf13f6fc7a55a06e5ebf3b4ad285ae1d2",
+    "layoutSignature": "537808af024a8060",
+    "configSignature": "bdd3771c769f90bd",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 26,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 26",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "f739b06a5323ced768c37240453310dd3b2c458447280f3b43b27b79d5325c05",
+    "layoutSignature": "99d6cbdeef56fd52",
+    "configSignature": "0231262affeec18f",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 27,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 27",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "5b7297a8d1483cfdefa3a5b02788b8fba1ef99a6f623c258a201421eeee5eae1",
+    "layoutSignature": "99d6cbdeef56fd52",
+    "configSignature": "8f660556185a094f",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 28,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 28",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "9ff05d43302b3ce196c124d967af09198d7cfa58a73c8097e9aef454c793a268",
+    "layoutSignature": "99d6cbdeef56fd52",
+    "configSignature": "3d81a61939dbb698",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 29,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Pelota al cesto · 29",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "3f2c7c427b4d1524843933ce9fbfcb6313b9595d39b2a79d3d95f61cd458412c",
+    "layoutSignature": "99d6cbdeef56fd52",
+    "configSignature": "3891eb02c120884f",
+    "errors": []
+  },
+  {
+    "id": "G097",
+    "level": 30,
+    "name": "El tubo de pelotas",
+    "mode": "route",
+    "config": {
+      "title": "Tubos con curvas · 30",
+      "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+      "items": [
+        "⚽",
+        "🧺"
+      ],
+      "routes": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 1",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 2",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Tubo 3",
+        "icon": "⬇️",
+        "text": "⬇️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "⚽",
+        "x": "160",
+        "y": "20"
+      },
+      {
+        "text": "🧱",
+        "x": "65",
+        "y": "188"
+      },
+      {
+        "text": "🧱",
+        "x": "160",
+        "y": "188"
+      },
+      {
+        "text": "🧺",
+        "x": "255",
+        "y": "188"
+      }
+    ],
+    "caption": "",
+    "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "6d538ac4d5bc06e9377a8fa9c54988b8ffb1fecb4493023887803bbd6ca62f4d",
+    "layoutSignature": "0bde1740faa5ee77",
+    "configSignature": "f4f4daaa1a40a789",
+    "errors": []
+  }
+]

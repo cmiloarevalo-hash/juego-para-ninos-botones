@@ -1,0 +1,2726 @@
+[
+  {
+    "id": "G051",
+    "level": 1,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande",
+      "prompt": "Toca el animal que se ve más grande.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.55,
+          1.1,
+          0.75
+        ],
+        [
+          0.8,
+          0.55,
+          1.1
+        ],
+        [
+          1.1,
+          0.7,
+          0.5
+        ]
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca el animal que se ve más grande.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "02c1e72b8ab9f97c2dcb6d95b70b006e0a5fcccf3b4686c9e9e24ae3951457c2",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "5ccd0852bbf52950",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 2,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño",
+      "prompt": "Toca el objeto que se ve más pequeño.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          1.1,
+          0.5,
+          0.8
+        ],
+        [
+          0.55,
+          0.9,
+          1.1
+        ],
+        [
+          0.9,
+          1.1,
+          0.5
+        ]
+      ],
+      "voiceBase": 2
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca el objeto que se ve más pequeño.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "27f23f3c099de18d6be419f6dc6bd7353968cd547e73c508c96a1973e80d33f2",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "66051681e4d646b4",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 3,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 3",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "97ddb3ecfb7b13b284d960fe2cabd681c323fda52f37e177529df7801d14691f",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "c47b5b9288434bcf",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 4,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 4",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          1.1,
+          0.82,
+          0.55
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "ac7fbb438067fde890cd9af7325be4c8c94c8eb147c175b6b04a60431421b6bb",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "ec6f609dd55c3655",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 5,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 5",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          1.1,
+          0.82,
+          0.55
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "2543c2fb31e4b6948064359e9e3dc1206b96bd0a84ecd5f10a0da23ad457a682",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "5c57ed4e117f84eb",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 6,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 6",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "5da3764bb04594d897a223b762011101f9145e4bc9f50ba17509596647da0d78",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "2be0f2eaef2d0369",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 7,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 7",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          1.1,
+          0.82,
+          0.55
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "fc5161da77c249880d56c9e64ade214e734090da280b1a64229a31f0cae7ce4f",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "7250b240fe6104f2",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 8,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 8",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "43f7b3d5dcf6cda9d12b47570ef2ba8dfbbcab697618d88d6aa6ce245578dee0",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "98365ab246f6266c",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 9,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 9",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "a5d79b28c799fd331ab10a163924793e69378c5429c99314ff84c5c558c29b3c",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "6967f1fce833a1cc",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 10,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 10",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "2cc33397d198c313521ad7d2aaba6353b4be37ccfcf12706e1e62b350b87ba99",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "adae0168e9c8ca8d",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 11,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 11",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "8779606f1ddc1a4846659614c65ba437b78df3dff0c20dbe11057463948f9ea5",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "5756c47f6be0a0ca",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 12,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 12",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          1.1,
+          0.82,
+          0.55
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "cb20906adcd31d650964968c9410d5a8c8fd57bfcfe3186212e84bb82e5e6f54",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "5b07bf6ab20d8b27",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 13,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 13",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "de4484887675ed6a49246263c77490e294043b1a68c49b6c8eb78328442bb07f",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "d62b5c5515db66dc",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 14,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 14",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "c1baa9e5244bba7b533967145aaa6323f789eae748a82dd5906147445b79677a",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "1307dd493db3e181",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 15,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 15",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "7d050554a09b30eefba8c0b8d3e2b82202fce44870f60473a4db1cbb7d5cd193",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "c8ebaaa2c21e6bb4",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 16,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 16",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          1.1,
+          0.82,
+          0.55
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "3b3d117950ccd6d6879b26d0ab9ab48a2e1ff4c710c71951259a200d122188d3",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "d47df13a67dfc34d",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 17,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 17",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "c044f541e0560a249f8cd530fde9ddb1b3c796f52b0b615c0cb4b33332a87e5b",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "5ea149f407bdc1d3",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 18,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 18",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "315330f4d9ce6e0d45bad6ff746acc1304386cf8e6c9b73fdfe3387d6c5d1453",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "670560faa7f53ce3",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 19,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 19",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          1.1,
+          0.82,
+          0.55
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "abed85b33c6fe5618f16d4f826ccb4b32f40132f93718138d34172e7d48171f5",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "5028d2d18c408806",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 20,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 20",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          1.1,
+          0.82,
+          0.55
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "82c5c919443e6c27700fc534a55704a1da8dce6a7be9d8ed725bdd63a3707dcc",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "49f24efb925090e4",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 21,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 21",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          1.1,
+          0.82,
+          0.55
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "fcfab2a5a68f6fdad5c16701847749eb139814b7bd32d0bbf307223ad18f2dcf",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "6a2de56001d39aba",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 22,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 22",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          1.1,
+          0.82,
+          0.55
+        ],
+        [
+          1.1,
+          0.82,
+          0.55
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "a26ea47a011c9888de96d994053eff8f2aab18d0f9564093559e85fefe2569fa",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "c9ae2816da694d48",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 23,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 23",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "1fa91c9d489b1e520b66b870be731aa172441b67cb79cfea2a5daab029658288",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "efb2720ba7d57a77",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 24,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 24",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "00d32164e277caff1b5b2678376561f6b99f910c74c82b53c8ecba64b8abd421",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "a58ff49efa6cc20b",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 25,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 25",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "48319eccaae8e487f0f5ef86b1ccd403bfdcdf1c0edbc82b6b3fda89be6671e9",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "2d0b90170f05b51e",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 26,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 26",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "83fcf3ffb3a4c54e6f0238c27025152968e310c25969eeeca5d76440cd6033f8",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "8a22a2d908eee1c4",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 27,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 27",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "bc445d7f1e9767ac400292dc7e3784286da7dbb05bae27a3bd83cc41fa0ff32a",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "0ebee5a99636de13",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 28,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 28",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ],
+        [
+          1.1,
+          0.82,
+          0.55
+        ],
+        [
+          0.82,
+          0.55,
+          1.1
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "176952baddbf164a186f0dc9e87adb722ac46d9544859e888ea8aad8d08074be",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "3bc4318952206544",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 29,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más grande · 29",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🐘",
+        "🐘",
+        "🐘"
+      ],
+      "kind": "big",
+      "scales": [
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          0.82,
+          1.1,
+          0.55
+        ],
+        [
+          0.55,
+          1.1,
+          0.82
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🐘",
+        "text": "🐘",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "c2dd1cea787343fe352e0c54ea5c96b928638a7ef05fb7d221ab272d9bee053f",
+    "layoutSignature": "a351b5f6fd74b0df",
+    "configSignature": "6c0019039fbfec6e",
+    "errors": []
+  },
+  {
+    "id": "G051",
+    "level": 30,
+    "name": "Grande y pequeño",
+    "mode": "compare",
+    "config": {
+      "title": "El más pequeño · 30",
+      "prompt": "Elige el tamaño que indica el dibujo.",
+      "items": [
+        "🍎",
+        "🍎",
+        "🍎"
+      ],
+      "kind": "small",
+      "scales": [
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          1.1,
+          0.55,
+          0.82
+        ],
+        [
+          0.55,
+          0.82,
+          1.1
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 1",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 2",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Opción 3",
+        "icon": "🍎",
+        "text": "🍎",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Elige el tamaño que indica el dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "190e93c72ab3cc721d9dfb5bdca453cca477c4b2227f6b309236b6d3977d786f",
+    "layoutSignature": "81db0808528360bd",
+    "configSignature": "0be444050a72f008",
+    "errors": []
+  }
+]

@@ -1,0 +1,3896 @@
+[
+  {
+    "id": "G043",
+    "level": 1,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar",
+      "prompt": "Lleva cada auto al estacionamiento del mismo dibujo.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚕",
+          "🚕"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ]
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Lleva cada auto al estacionamiento del mismo dibujo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "c7b23eba4353dc307d57bb02b1ac2f7f4fb5fa272d6847acabc1ac1809eb4dbf",
+    "layoutSignature": "45818ccf7757a6bb",
+    "configSignature": "9856c3e329045c50",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 2,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos",
+      "prompt": "Pon cada vehículo en su plaza.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚒",
+          "🚒"
+        ]
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Pon cada vehículo en su plaza.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "9d9f11265e300416514f7820245d939e5c8259414d0bada8cfd0e0940a37e2bc",
+    "layoutSignature": "d876416fd29361be",
+    "configSignature": "75e0efb7da9252f9",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 3,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 3",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚕",
+          "🚕"
+        ],
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "f51e7b15ba8640302ee42f5802a7b011b05f0e071df559ed598dc7ffdf3fa68d",
+    "layoutSignature": "28f5faf5d93a3487",
+    "configSignature": "91446cbf5c2d9920",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 4,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 4",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "8b030c88e666a5827b1ab198f39aa7f1272ba5b0fe64b78da14b025690f35c74",
+    "layoutSignature": "0924868745526637",
+    "configSignature": "772276f1c9bd6221",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 5,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 5",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚙",
+          "🚙"
+        ],
+        [
+          "🚕",
+          "🚕"
+        ],
+        [
+          "🚗",
+          "🚗"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "3b7dcb00f03e367c538493019cdbb31ec1f09ef167c116667b0005ff8a171598",
+    "layoutSignature": "9648183bf2de8ec7",
+    "configSignature": "c8881643184c0871",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 6,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 6",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "3eaea1b06a97cdcaf0b6e217a7530f1d3dc2c247b1ff7338ebaf32ceed92e5bf",
+    "layoutSignature": "5b0139a110afd769",
+    "configSignature": "0602b096011bee43",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 7,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 7",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚕",
+          "🚕"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ],
+        [
+          "🚗",
+          "🚗"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "f7996ab967cb844efdb0643dc6ed47c208ad5b8de9f12b7b2257a62ba7e61bb7",
+    "layoutSignature": "8524bc95e141eef7",
+    "configSignature": "3867666459e48ebe",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 8,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 8",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "c7c883e77cafdf86d90476f815f8a873ff903cd6b3026fd8e6a3d74c6c3f9c94",
+    "layoutSignature": "853f004fbe2d34ed",
+    "configSignature": "40bc2aeb0be91ae3",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 9,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 9",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ],
+        [
+          "🚕",
+          "🚕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "230e24ce0be08f0a93736df4c2508a8b01b6319c56fb8855ec946dbb9d13dbef",
+    "layoutSignature": "75a613054afa0123",
+    "configSignature": "a799cf570dc6579b",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 10,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 10",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "333f96b2f1ba5eda8597077913094f1ebbf22e57ace7498d697bcd1279b4301a",
+    "layoutSignature": "06bb17895bedbe51",
+    "configSignature": "50cd55814fa34615",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 11,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 11",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚙",
+          "🚙"
+        ],
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚕",
+          "🚕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "68a4d5ea699b2f5b0d476b8e65203e8521bace34c456faf22bfefe7a5ed5e1a0",
+    "layoutSignature": "24dba751e61ecfc5",
+    "configSignature": "737848c657b169e6",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 12,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 12",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "5fe1d54c11bd24a0337d789665edc4790192ee1e25462bbc64f18457ce566f10",
+    "layoutSignature": "67fccf26d54ff719",
+    "configSignature": "99c9529753fb443c",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 13,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 13",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ],
+        [
+          "🚕",
+          "🚕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "49e81af485cb475a59593c075a0d04176288bac8c195c0b8563d29f6677a7458",
+    "layoutSignature": "75a613054afa0123",
+    "configSignature": "a799cf570dc6579b",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 14,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 14",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "3b453dcfdc52c7a844037fb0468cbc8fea7eda221088497f014e19a1e68f0ecd",
+    "layoutSignature": "8ba401fb1d3f6268",
+    "configSignature": "9158135a9bb30d6d",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 15,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 15",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚕",
+          "🚕"
+        ],
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "f3ee85db8551c7682596eaaf17261998fb620f4f65b3662df8831b10e22272d1",
+    "layoutSignature": "28f5faf5d93a3487",
+    "configSignature": "91446cbf5c2d9920",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 16,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 16",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚒",
+          "🚒"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "faab5097c8cedbec34ca313f2d5e8cef63fcf43d34ce560c2dba5c68075941a0",
+    "layoutSignature": "d876416fd29361be",
+    "configSignature": "75e0efb7da9252f9",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 17,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 17",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚕",
+          "🚕"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "436eebe46e392f4c28a9eaf7b00565a1d33006cc4fae7f6d559f76313342e542",
+    "layoutSignature": "77ae3e21382004cc",
+    "configSignature": "9856c3e329045c50",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 18,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 18",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "f0f641d06b9dbb9c0379baad4aa124d37ea942dad1736bccd333929194d45603",
+    "layoutSignature": "a2ac958889ff64c0",
+    "configSignature": "ff7088de4507499c",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 19,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 19",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚙",
+          "🚙"
+        ],
+        [
+          "🚕",
+          "🚕"
+        ],
+        [
+          "🚗",
+          "🚗"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "344416c8aacb2254a900dde2f93cff1acc2a75989ec07452872704866305154d",
+    "layoutSignature": "9648183bf2de8ec7",
+    "configSignature": "c8881643184c0871",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 20,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 20",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "867afe84f013b9e5f4d90d6e225c73e554f1bf60839623d38cc3605f23a3602d",
+    "layoutSignature": "5b0139a110afd769",
+    "configSignature": "0602b096011bee43",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 21,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 21",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚕",
+          "🚕"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ],
+        [
+          "🚗",
+          "🚗"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "d69898d569117212c2d8c5bac80b444d25caf316ffbd6157bc150223dfee8a07",
+    "layoutSignature": "8524bc95e141eef7",
+    "configSignature": "3867666459e48ebe",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 22,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 22",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "2f1894c68132ee7eb1c50339316c4af039bf60995d261bdebddcc637cd1bffc9",
+    "layoutSignature": "853f004fbe2d34ed",
+    "configSignature": "40bc2aeb0be91ae3",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 23,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 23",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ],
+        [
+          "🚕",
+          "🚕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "2a7b5e943967d119e29354efc6dd2c770661c51f973c8426afc2fd08c8f0e916",
+    "layoutSignature": "75a613054afa0123",
+    "configSignature": "a799cf570dc6579b",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 24,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 24",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "151114bc56b4f589c5ad970807266b9aa5ce3d4ba760eaac73ce5c842724b357",
+    "layoutSignature": "e651601fc0d35a44",
+    "configSignature": "e611bb991d8b7e46",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 25,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 25",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚙",
+          "🚙"
+        ],
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚕",
+          "🚕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "396d8bfe701e4063d2213d7c9dcb1c3d3d2a7e00ff8b8a1665c863270fb7ea13",
+    "layoutSignature": "24dba751e61ecfc5",
+    "configSignature": "737848c657b169e6",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 26,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 26",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "e8f86b589dbc5ad82c8842fda3d1fe09a0911bd8dc0747a48ae428b045ffd165",
+    "layoutSignature": "67fccf26d54ff719",
+    "configSignature": "99c9529753fb443c",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 27,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 27",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ],
+        [
+          "🚕",
+          "🚕"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "1eaf8fd4ebb2ee60e2ef57561cdcff2527a421e1396798bb0e433023f0d5d3c6",
+    "layoutSignature": "75a613054afa0123",
+    "configSignature": "a799cf570dc6579b",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 28,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 28",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚒",
+          "🚒"
+        ],
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "0893b6f6061690cd2a77c8e8da9e2c761a08c861a91bd416b1fa3ec438cba712",
+    "layoutSignature": "11c7946de34d1acc",
+    "configSignature": "843fb5555c173e90",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 29,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Autos en su lugar · 29",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚗"
+      ],
+      "pairs": [
+        [
+          "🚕",
+          "🚕"
+        ],
+        [
+          "🚗",
+          "🚗"
+        ],
+        [
+          "🚙",
+          "🚙"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚕",
+        "text": "🚕",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚗",
+        "text": "🚗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚙",
+        "text": "🚙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "3d1760178d3465454c2b925f860ba326d4219ce02738cb01074a26a4e3da4f41",
+    "layoutSignature": "28f5faf5d93a3487",
+    "configSignature": "91446cbf5c2d9920",
+    "errors": []
+  },
+  {
+    "id": "G043",
+    "level": 30,
+    "name": "Estacionamiento de juguetes",
+    "mode": "place",
+    "config": {
+      "title": "Garaje de vehículos · 30",
+      "prompt": "Coloca cada objeto en su lugar.",
+      "items": [
+        "🚙"
+      ],
+      "pairs": [
+        [
+          "🚓",
+          "🚓"
+        ],
+        [
+          "🚚",
+          "🚚"
+        ],
+        [
+          "🚑",
+          "🚑"
+        ],
+        [
+          "🚒",
+          "🚒"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 1",
+        "icon": "🚓",
+        "text": "🚓",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 2",
+        "icon": "🚚",
+        "text": "🚚",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 3",
+        "icon": "🚑",
+        "text": "🚑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Objeto 4",
+        "icon": "🚒",
+        "text": "🚒",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca cada objeto en su lugar.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "aebaf755331189e17a9f0d0b7ee18e74c1a9f3d55a89963e6e8c9be5ff03546b",
+    "layoutSignature": "a3ecca837622ec16",
+    "configSignature": "0cfb37611bc1eddf",
+    "errors": []
+  }
+]

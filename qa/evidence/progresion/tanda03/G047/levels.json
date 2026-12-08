@@ -1,0 +1,1645 @@
+[
+  {
+    "id": "G047",
+    "level": 1,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "ee86e2d6b61df54a2924e4e40812b6311d56e17619b7826b5c72124d772fbec7",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "315459507b384f07",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 2,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "61d9f6a4e50ba05ac88e005b33172158fc3af06d97ba153d5d88be8dc71a31e6",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "cac38efa14e715cc",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 3,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 3",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        3,
+        1,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "2c2a4132786e84c1167cbb808d73162ddff0798ab6b2945d086e099f2d16ce85",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "babae45aab3b4398",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 4,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 4",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        0,
+        3,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "af7f1764cb52da9a77ecc184656611e4b745e0a9008526a015b9eedb57faeb5d",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "a90931618c95cf26",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 5,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 5",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "ec8aec444d31d59684dfcd99386eb5bf2c73421aececa0ea936f8f5622ca1287",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "68e004c6d01a60da",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 6,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 6",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "d347f9d5beacec7298bbce43cc2e8f3886d2e366b0a4a2bc17a12babb5df0aa7",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "9e6fe9b55e27d501",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 7,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 7",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        1,
+        3,
+        2,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "7d54939a770542a339c4228a60a905744b795665a0660a4d7a136b435ce54f6d",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "78ccf905de0387d3",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 8,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 8",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "f76dd9204551a6633f5de638bce50041e5fb57ae284a529f1a335f2ce5f78dc6",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "92e1701ef529cd6c",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 9,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 9",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "71422b5cc385d2643973a17c0bd0f308fc125c61dfec5dfc7ee48f2de5243372",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "0456454321488106",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 10,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 10",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "a68948313366a99515e0387d45674c6527ee008f4bdbe2b00af2536d976413d8",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "8c352c68a654baf0",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 11,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 11",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        2,
+        3,
+        1,
+        0,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "36bf617619e5d2a73d6c223d67147597f1c327179260dc0413eb287a3c31d8dc",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "feddfa88d4a227b2",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 12,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 12",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        2,
+        0,
+        3,
+        1,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "a74bc05cc788b9469b61fe44f6f7cf96a4b873e55b3faff3639488a22392c3e2",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "27c5019fce5e1f5a",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 13,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 13",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        2,
+        1,
+        3,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "ce6734c54dd1020c0d309145ab9b9793c70299f789df6ab3ebf0d1bb878fc12f",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "2873e9bcbde4a5fe",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 14,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 14",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        3,
+        2,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "741946c29a20506f0eb14189461e4da8a2a7348e760efc56cc45b3c1d439f977",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "9497a5e0f88f31d3",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 15,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 15",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        3,
+        0,
+        1,
+        3,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "2ea0a78809414d530af8038e40f1d26b87754c0a094d114106d798159213ecf3",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "64dcff4255172877",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 16,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 16",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        3,
+        0,
+        2,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "55375b1c2d48f55a607fb8f877268aaa5cdbd1dd6ca19904c53a6071ed09939a",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "f28f78a741dfa5d8",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 17,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 17",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        3,
+        1,
+        3,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "e536c658bd54dec57d4c91a63eccb00db7f4034a89b7fc77f51c6cc34bf3ac97",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "a3d236be0043d071",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 18,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 18",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        0,
+        3,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "52b4177a6513b16930da60f5963991514d3cc8867b6869156dcf799be67d56c8",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "42ffe95e3bb196b1",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 19,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 19",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "c8ab513fb178f8d61eb5db88ebf3faebd3a62b4c3e0a2410d870f8a277962e29",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "dd923b0f23f535d9",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 20,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 20",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        0,
+        2,
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "ecfb992881bbf6b200a4211407e78263317c198d89f00b6df740dcbbbe20c65a",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "c94fe1e82df83993",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 21,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 21",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        0,
+        3,
+        1,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "6bb86b6221be3ddbd332e84b1a3ceb8cc5481b9aa6aefdfa30413c53afeba32d",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "180a765a376c7521",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 22,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 22",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        1,
+        3,
+        2,
+        3,
+        0,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "3ebbd743c8f9f3e597a6115843878eb486611f05b2b9c3c756e5fe79ec5452dc",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "98c9dfa089462a10",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 23,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 23",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        1,
+        0,
+        3,
+        2,
+        3,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "f954682ed431bd0d84d2519523011e90edd239de5ecc4b60ebd3e9a09fdb11f0",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "063fa588be720563",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 24,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 24",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        3,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "b2f38eaced740df58380c519051fd1be69c92d2848a2e5ea19d0ca34d1e90c7f",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "71f778cc984a7164",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 25,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 25",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        2,
+        3,
+        1,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "112e9d2406be329c697f0f12ee6a89ec35df7f86b93bac46f01057dd3024f3c0",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "3ad161f72e66aa6e",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 26,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 26",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        2,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "0c72550fd40cabd0d9fb91b7feb36e91b004166d949c89d6a9a1313e02863175",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "1ffeb77706eeae35",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 27,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 27",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        2,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "ca55c3bcdbb61742ee9c5cb1d459dd9696e63474e14531f2d679376ef34d7ae5",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "4d44855702463e30",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 28,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 28",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        2,
+        3,
+        2,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "58f7218be3e57b744f33fb6ed7e185e997d22f710da7ae9e59af09f1ecd45d5b",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "a7b3bf8ea7f53f98",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 29,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Rueda despacio · 29",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        3,
+        2,
+        0,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "b6b709f46afc899832adc954cf3dfa207e2153b215edda5dabfe969adedf9e99",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "5ff6a405232a521e",
+    "errors": []
+  },
+  {
+    "id": "G047",
+    "level": 30,
+    "name": "Ruedas de bicicleta",
+    "mode": "dial",
+    "config": {
+      "title": "Paseo en bicicleta · 30",
+      "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+      "items": [
+        "🚲"
+      ],
+      "states": [
+        "⬆️",
+        "➡️",
+        "⬇️",
+        "⬅️"
+      ],
+      "target": [
+        3,
+        0,
+        2,
+        3,
+        0,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Pedalear",
+        "icon": "🚲",
+        "text": "🚲",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Toca la bicicleta para pedalear y mira cómo giran las ruedas.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "1988e592931443a50168a5020e5d7a4fcb2af66014a461fee89802a12f228be6",
+    "layoutSignature": "06a0c3426a42897d",
+    "configSignature": "1a5ec7085309896c",
+    "errors": []
+  }
+]

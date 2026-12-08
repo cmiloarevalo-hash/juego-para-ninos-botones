@@ -1,0 +1,2336 @@
+[
+  {
+    "id": "G094",
+    "level": 1,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces",
+      "prompt": "Enciende las luces que aparecen encendidas en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        0,
+        0
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende las luces que aparecen encendidas en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "a9f566ab51bab8cf600ea27c2c8169e8efb46f594870860045dd5d3c7d81d880",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "d6e4d6a7b4b7f282",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 2,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces",
+      "prompt": "Copia el modelo de cuatro luces del robot.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Copia el modelo de cuatro luces del robot.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "e22f6faee3a982fde2efa1739541fe14dfe4ca697b7b38851e069ae4a5282e6e",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "5bee7268f7de6625",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 3,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 3",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "c5bfff2b89ad3d6fc4b7cb93313cdedac4cd5f7b643315af853ea9d4d2f43a84",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "95f764b5bc33b542",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 4,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 4",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "6da47cd439f318fff55cd31d60961f2b029957a0655f57bf5045c792a5e67b48",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "1699b40506e0fd43",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 5,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 5",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        0,
+        0
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "42043a01fb6103daf40f8bf35861ef8627032b03fdcf31ea5b7d2cba5c21b90a",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "d6e4d6a7b4b7f282",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 6,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 6",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "8bd3fbe9840ba2a37d95a6269322283a1fa50bdf0ad185bbed42e9633ac43149",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "f3cc4cc95409e9cd",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 7,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 7",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "target": [
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "f529e4515c2395c4a395f1820b7740c93e7d09abebcbb3975efb552f577fa791",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "4b255e5c18235881",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 8,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 8",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "09f77bacbe1c95eeda168907adc2441cd5f9c911ea95d90f702d24518517fcff",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "5f2e38e78b57e17c",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 9,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 9",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        0,
+        0
+      ],
+      "target": [
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "8d511624f90e34bffac5d9dccea70938c596ef56d3ff15f37350766e6a7a172d",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "c3d115d3bcfadf4d",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 10,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 10",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "92c77f922c2188243bd4a4421a8ba391f77df97908e3916b389d67e73ecb077c",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "7ac8e87fe766f30a",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 11,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 11",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        1,
+        1
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "dbeef44938570a6187c77f737a7064d25141f058e55d6ab8b9db4ccaeab1f3bd",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "cbeffaa6f0156acd",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 12,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 12",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "2386b9f6cdc97eea8a79f7c637c29d26a48e54090c29e4ba00303b621ce02965",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "5f80124d82892267",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 13,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 13",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "ea4ef7a241f1a2e4d1ec58ae88834e1b9c7a4d01aadf38dcf8a1f9eb8d29fee4",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "61c13e0bf1c309ed",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 14,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 14",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "84abae8bfc9541766a539e6969fd11a79764f551ec9b41399d5ee6539c902d05",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "3eb8a0eadc21e430",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 15,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 15",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "ba4caa2f8893b3e5eead315e95d2aca754b76b4454de1e0b03902b7106a1351d",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "284162c05ab43c6b",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 16,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 16",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "92964dd7b94f3c7c2dd87885d271804eef7bca94a700315966c1ebd92ecbef87",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "3368702d2d626097",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 17,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 17",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "a7f27b554dab618a5bd72ed7d513f5e5c2902e60f772a44df972f220e5c6f9a1",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "95f764b5bc33b542",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 18,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 18",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "target": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "bede79478c1db1bf6f631b72af864e89670fa2431b14b3093a004a54cc8bbf4b",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "ea072878a00d994a",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 19,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 19",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        0,
+        0
+      ],
+      "target": [
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "5640c07bf22d05c36f908856426833f4d3b70fa65ddedd28963faafa121ffa3d",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "c3d115d3bcfadf4d",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 20,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 20",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "18ac84db8e702ac1154598475e42ffae7025547a4110d3026b921628f399d559",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "99acb0605e8a77c4",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 21,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 21",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "target": [
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "79819da43e91f17a7a8dc319c3de1ecb50bc153b31b5e37fadee19022ca12c3f",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "4b255e5c18235881",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 22,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 22",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "fd1d5db1a997775de75a4fa2869afcc65022c4ee2d5ec89904491aa18434c727",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "19088c9f1e3141f1",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 23,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 23",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        0,
+        0
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "5a59bf6df323eb76ea88c03235d1d08858d379861814c43dd5a2153c3173dfd4",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "d6e4d6a7b4b7f282",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 24,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 24",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "72d7562b098dbe9d01fb0dfd1fd01dd79ea2c59fe250c9cf5052573fc5afb205",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "08bd02a007776b5c",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 25,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 25",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        1,
+        1
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "ef68528bd0559d226022b7a40f7d4cfac4ecf044ec0c68f7b59c4ad3c3d03058",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "cbeffaa6f0156acd",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 26,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 26",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "823240869bec721805c274880aa3193d1c8b51aca0b3945320ac98a0fe356832",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "a17235d5b53b92cf",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 27,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 27",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "938619c69e8ff1727969aa69d511eda3fd5e88b3a35ff99f6ac559e8dbe8764a",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "952c550270c19544",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 28,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 28",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "f033d5ced4fba5f5e33aa82bbd142b917dcf6addfb06347853bbfa49243aac34",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "3eb8ad6fc5d75347",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 29,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Dos luces · 29",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🔵"
+      ],
+      "states": [
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "8e111a7c69b1c8fc3af8ed6cf13f81712f8b2e05282431dd6a190a40b4efc0f7",
+    "layoutSignature": "3a5500c78b44f10c",
+    "configSignature": "284162c05ab43c6b",
+    "errors": []
+  },
+  {
+    "id": "G094",
+    "level": 30,
+    "name": "Luces del robot",
+    "mode": "switch",
+    "config": {
+      "title": "Panel de luces · 30",
+      "prompt": "Enciende y apaga las luces como en el modelo.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "states": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 1,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 1",
+        "icon": "🔴",
+        "text": "🔴",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 2",
+        "icon": "🟡",
+        "text": "🟡",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 3",
+        "icon": "🔵",
+        "text": "🔵",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Interruptor 4",
+        "icon": "🟢",
+        "text": "🟢",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Enciende y apaga las luces como en el modelo.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "7b8a6ecf9ce16c60cf40132ed0ac7188ae3537ac49608cd59f71ea215805c1d8",
+    "layoutSignature": "95fbe235a6ee547b",
+    "configSignature": "07e80ff8dc876afb",
+    "errors": []
+  }
+]

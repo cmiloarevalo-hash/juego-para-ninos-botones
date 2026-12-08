@@ -1,0 +1,3896 @@
+[
+  {
+    "id": "G098",
+    "level": 1,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "173fcdf9a5e4d8a183018ccdab1c8c53f73f91043cdd52600165864d82428289",
+    "layoutSignature": "22aa974e87ac21e3",
+    "configSignature": "b2c9d96519342094",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 2,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ]
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "8c287fe17882d534f186a671972c5bb20febf10f0ef931cea746d4c80e8cf645",
+    "layoutSignature": "77a41e3cb4008a95",
+    "configSignature": "77c9d906e04e6bbb",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 3,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 3",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "f248f7c879dbafd4d45cce09391e0d52028b38b6a3d33cee90ed000870a86a78",
+    "layoutSignature": "bcb02c0515db646a",
+    "configSignature": "7ccb5278b88cb787",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 4,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 4",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪑",
+          "🪑"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "808390702bdcac3a67d92eb08a99011a03d7f60279379836a0ebbaf90cb696f8",
+    "layoutSignature": "ff4872fc006fb164",
+    "configSignature": "0c0c77bb8c9e6df4",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 5,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 5",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "d2015265fb2245ff5b562febd1ac501b5b67fcfd6ea22efa31386fbc950c7bb4",
+    "layoutSignature": "e5d8dfb3fc135f78",
+    "configSignature": "277d817339715dff",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 6,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 6",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "36eea09c89ab671ee937fa562ccef3f47dfb409b70ec2552798e62dd49c59a33",
+    "layoutSignature": "b9408ef108f7e1a2",
+    "configSignature": "8c75e841ba9bcbe8",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 7,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 7",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "4e7e5dd8e3a076cbd1db6b7be11b7a329759554225a2954b82cb7f2262f64e31",
+    "layoutSignature": "22aa974e87ac21e3",
+    "configSignature": "b2c9d96519342094",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 8,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 8",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "3720b0d0f4f9f94ce00c06f65d55e4900f27a777e8a1579b909679fd75c4a61a",
+    "layoutSignature": "2c41bfed0cd7eda2",
+    "configSignature": "da597acc0d8f6165",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 9,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 9",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "87b6126c2e39a3c72bd71bc857d44e9f54c2cdb649ef52f749e9af945b9d103b",
+    "layoutSignature": "e5d8dfb3fc135f78",
+    "configSignature": "277d817339715dff",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 10,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 10",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "4b3c79bca01d92cc79c2c53a15f5e74b573ef5c20444a7dfa8cd1e2a7a594dac",
+    "layoutSignature": "7ac6ff941aec0f53",
+    "configSignature": "371738d20f5c7120",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 11,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 11",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪟",
+          "🪟"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "81fdc5b57c98a3e1d5033e2aaa8d84a6d7e77ab6600ac73eb000c9608d06e9e6",
+    "layoutSignature": "bd0d803ad0c8e6c3",
+    "configSignature": "1b3e08e2163996bb",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 12,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 12",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "59a43fda607d0e9e90b28d8a78e2413c9e70a64a51988ef49011f6e65d0e9f98",
+    "layoutSignature": "5fed4c0345e47cae",
+    "configSignature": "6d5e0a0fdd7b7a2a",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 13,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 13",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪟",
+          "🪟"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "7167e88cf62aad852337203092814e84844a1dfaa3d9d694a95d635a4b4bb1be",
+    "layoutSignature": "bd0d803ad0c8e6c3",
+    "configSignature": "1b3e08e2163996bb",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 14,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 14",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "6ee1a8dc8dc2a214836a8aa4aae4d77b63b5548e945a4ccfe02e604e4fc75888",
+    "layoutSignature": "af7f597153e540a1",
+    "configSignature": "820fecde7a509da0",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 15,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 15",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "2ea12f6edadb2f406274e917c90025fae1d30805431143a2dfaa2ddb89a4ea1e",
+    "layoutSignature": "6be2ffa46451d2c0",
+    "configSignature": "f5f0ce019df487c2",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 16,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 16",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "1419c374a9f1181df876891a3071f91eb875aa8a18c40820d94602488eaa54dc",
+    "layoutSignature": "665bbadcc33b991b",
+    "configSignature": "23cb99904a49ad1f",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 17,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 17",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "0788d58f4d989f3190ce61dd3a3c6b6dd36dc64aff7240784efaff06202b8d11",
+    "layoutSignature": "bcb02c0515db646a",
+    "configSignature": "7ccb5278b88cb787",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 18,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 18",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪑",
+          "🪑"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "cedcbbdaacb98692d7e4d8281f1d4da7feb593a266890c5eeb98cd1d292e8bd8",
+    "layoutSignature": "16d7b7cb9539818c",
+    "configSignature": "a80664109c88afa6",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 19,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 19",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "13268cfae039acbe5f53023ff9758a0edd59231c1545da1c429b042e69e2e1d9",
+    "layoutSignature": "e5d8dfb3fc135f78",
+    "configSignature": "277d817339715dff",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 20,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 20",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🪑",
+          "🪑"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "70baa00ea4e809c04b0cc7ce7a277f2203f623f463eda432e76b4e64e99713dc",
+    "layoutSignature": "bf975d40488bcb32",
+    "configSignature": "bdfe6faaa95ce057",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 21,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 21",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "7845663c8711b887ff8ecec7dfd8bd3f2c2f21e36e28487e410464e7b434089e",
+    "layoutSignature": "22aa974e87ac21e3",
+    "configSignature": "b2c9d96519342094",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 22,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 22",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "40815f0a7888d52c78342c3066e617490cd50c148b8eb067502f37d07783dc09",
+    "layoutSignature": "2c41bfed0cd7eda2",
+    "configSignature": "da597acc0d8f6165",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 23,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 23",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "f2859597f36d6fea9d97ef46d5e297bc52cd741634b88b783f311b9173c60df5",
+    "layoutSignature": "e5d8dfb3fc135f78",
+    "configSignature": "277d817339715dff",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 24,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 24",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "2aa6a8c09e47a2d731b0d18340243d8b780929b13b906f569c664fa331648202",
+    "layoutSignature": "585cae761d38d41a",
+    "configSignature": "fca535d0fe3bf687",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 25,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 25",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪟",
+          "🪟"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "2cae37a5970733eaab1158c56b9bf20226ac9c58694921a0bd56d5238d745f3b",
+    "layoutSignature": "bd0d803ad0c8e6c3",
+    "configSignature": "1b3e08e2163996bb",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 26,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 26",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "587af8bd53ccfb0688c849a8a8c1f62ef51327a7fa9ecac907e8e264df8b4fb5",
+    "layoutSignature": "5fed4c0345e47cae",
+    "configSignature": "6d5e0a0fdd7b7a2a",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 27,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 27",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🪟",
+          "🪟"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "725c4c9421a9e531008c9aa93d0b04cdb74d900b4033a5597f2665c5abf55d8f",
+    "layoutSignature": "17e7fc319fda4c2c",
+    "configSignature": "356d0c61d4b226a3",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 28,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 28",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "10f8c94f6d932220a1d34710b3a9bd3eb63a89b582cc38b54ee8d40baf998c1f",
+    "layoutSignature": "1dc194ba39f9b2ff",
+    "configSignature": "9afea9690cb6d49e",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 29,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Ventanas y puerta · 29",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏠"
+      ],
+      "pairs": [
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🪟",
+          "🪟"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ]
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 36%; top: 45%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪟",
+        "icon": "🪟",
+        "text": "🪟",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "96607cc5f5942f7797ae82858c751496e1c16f6093c03a08a5976f661a98d940",
+    "layoutSignature": "6be2ffa46451d2c0",
+    "configSignature": "f5f0ce019df487c2",
+    "errors": []
+  },
+  {
+    "id": "G098",
+    "level": 30,
+    "name": "Pequeño arquitecto",
+    "mode": "place",
+    "config": {
+      "title": "Diseña el jardín · 30",
+      "prompt": "Coloca las piezas en la casa.",
+      "items": [
+        "🏡"
+      ],
+      "pairs": [
+        [
+          "🪑",
+          "🪑"
+        ],
+        [
+          "🌳",
+          "🌳"
+        ],
+        [
+          "🚪",
+          "🚪"
+        ],
+        [
+          "🌷",
+          "🌷"
+        ]
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 1",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 84%; top: 72%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 2",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 50%; top: 70%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 3",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 20%; top: 82%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Lugar 4",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "position: absolute; left: 67%; top: 79%; transform: translate(-50%, -50%);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌳",
+        "icon": "🌳",
+        "text": "🌳",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🚪",
+        "icon": "🚪",
+        "text": "🚪",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Elegir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [],
+    "caption": "",
+    "prompt": "Coloca las piezas en la casa.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "8ce2b9c1b1c9fb0089b49ab285ace0e919eb09d5c6e84f490d12240829272d1a",
+    "layoutSignature": "665bbadcc33b991b",
+    "configSignature": "23cb99904a49ad1f",
+    "errors": []
+  }
+]

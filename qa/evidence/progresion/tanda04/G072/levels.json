@@ -1,0 +1,2966 @@
+[
+  {
+    "id": "G072",
+    "level": 1,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "💧",
+        "🤗",
+        "❤️"
+      ],
+      "pet": "😢",
+      "steps": [
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😢",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "5b12df26121d758aa6e0a8a6c97c56402bdbdc8a3832d253302283b6bb9c6c15",
+    "layoutSignature": "6aa910ca14bcc81d",
+    "configSignature": "89e5c90c57873204",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 2,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "🛏️",
+        "💧",
+        "❤️",
+        "📖"
+      ],
+      "pet": "🥱",
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 2
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🛏️",
+        "icon": "🛏️",
+        "text": "🛏️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 📖",
+        "icon": "📖",
+        "text": "📖",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🥱",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "1dca65a9776c891de032a251a13ffa07a982d4c63727ddd20d43dbe579ad3a2f",
+    "layoutSignature": "174f48823d09bd4a",
+    "configSignature": "bc081e0f64638b99",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 3,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 3",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "👂",
+        "💧",
+        "❤️"
+      ],
+      "pet": "😢",
+      "steps": [
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😢",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "53c29f0469108e6c515ca5507a4aa1ff38dff79a43df5510427891c34e24540d",
+    "layoutSignature": "ec80d1b584f7e5ae",
+    "configSignature": "d9a562b3af607b60",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 4,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 4",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "💧",
+        "🛏️",
+        "🌙"
+      ],
+      "pet": "🥱",
+      "steps": [
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🛏️",
+        "icon": "🛏️",
+        "text": "🛏️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🥱",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "def426d62c979c30e9911ff28d13cfec539406db54e1750aa8821cad52851615",
+    "layoutSignature": "c3b8574b6562f716",
+    "configSignature": "5a067f36afdb4b57",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 5,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 5",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "💬",
+        "🧸",
+        "👂"
+      ],
+      "pet": "😟",
+      "steps": [
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💬",
+        "icon": "💬",
+        "text": "💬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😟",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "975ffdd95d0642e0b6b046300b302dbd1e25d88920fd6f34e7ffe12697346066",
+    "layoutSignature": "3074c55e87a847d9",
+    "configSignature": "aae364ee111ce596",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 6,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 6",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "💧",
+        "👂",
+        "💬"
+      ],
+      "pet": "😮",
+      "steps": [
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💬",
+        "icon": "💬",
+        "text": "💬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😮",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "0679ca579f9f4b89661108931596efe30f803395d608adfdd985c7440de68429",
+    "layoutSignature": "3b42b385a964c95c",
+    "configSignature": "9e4b48758220662f",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 7,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 7",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "❤️",
+        "📖",
+        "👂"
+      ],
+      "pet": "😔",
+      "steps": [
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 📖",
+        "icon": "📖",
+        "text": "📖",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😔",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "6e26478406b45ab3dbf2a94325da4b6319d724c34fe38950939eae8d53748f69",
+    "layoutSignature": "5881073998800af7",
+    "configSignature": "ae4eadce0b14420f",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 8,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 8",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "💧",
+        "👂",
+        "🪑"
+      ],
+      "pet": "😣",
+      "steps": [
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😣",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "20f183f3fb5ecfbc30a7f56d41491f866288c375b00abf339aafddc8d78cd3ff",
+    "layoutSignature": "918f5de196324b05",
+    "configSignature": "4830120772ffe12f",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 9,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 9",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "🧸",
+        "💬",
+        "👋"
+      ],
+      "pet": "😳",
+      "steps": [
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💬",
+        "icon": "💬",
+        "text": "💬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👋",
+        "icon": "👋",
+        "text": "👋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😳",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "de6da78b046f6d7f3d2b176cfd86361afe9ea1e8c855e1ec8ac0779ba28f9490",
+    "layoutSignature": "eb52b621f297e71c",
+    "configSignature": "2458c15ed769be7b",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 10,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 10",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "🎨",
+        "👂",
+        "🖍️"
+      ],
+      "pet": "😞",
+      "steps": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🎨",
+        "icon": "🎨",
+        "text": "🎨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🖍️",
+        "icon": "🖍️",
+        "text": "🖍️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😞",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "b90627e63630e25222e851fe72b93f597196dc2a611e3a7ba8491f8176ca7519",
+    "layoutSignature": "3771a2bd0c37100b",
+    "configSignature": "72c9fa90d0ff3f6f",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 11,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 11",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "📖",
+        "🛏️",
+        "🌙"
+      ],
+      "pet": "😴",
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 📖",
+        "icon": "📖",
+        "text": "📖",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🛏️",
+        "icon": "🛏️",
+        "text": "🛏️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "58ad2d93afa959cd8106fea5d00a8d1c62cf5132584db498a0ad67ce144c682a",
+    "layoutSignature": "c7ad0b8aadff9d99",
+    "configSignature": "99630a225a141e32",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 12,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 12",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "💧",
+        "⚽",
+        "👋"
+      ],
+      "pet": "😐",
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👋",
+        "icon": "👋",
+        "text": "👋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😐",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "efa1aa7a33e5bb30416707dd216c373846f6da96f7f2559554c836e7141f0369",
+    "layoutSignature": "6f98f7201d680637",
+    "configSignature": "b8ba66da8e7f5c53",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 13,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 13",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "💬",
+        "🧩",
+        "👂"
+      ],
+      "pet": "😕",
+      "steps": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💬",
+        "icon": "💬",
+        "text": "💬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🧩",
+        "icon": "🧩",
+        "text": "🧩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😕",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "0dcafaa1629be57c70771d94eb65e9863689fd3a9af30bb6ec16621bc80d23b6",
+    "layoutSignature": "669f395c0ef85e6b",
+    "configSignature": "f6e8b43587ecf8ba",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 14,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 14",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "📖",
+        "💧",
+        "🌼"
+      ],
+      "pet": "😌",
+      "steps": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 📖",
+        "icon": "📖",
+        "text": "📖",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😌",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "b6eb2e2546ddc7033b657cf684a7b2b8957ec4aa50117e02947970aa30dd0742",
+    "layoutSignature": "19b223c48ab77d0c",
+    "configSignature": "d149fb745be63595",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 15,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 15",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "👂",
+        "🧸",
+        "💧"
+      ],
+      "pet": "🥺",
+      "steps": [
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🥺",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "82a54039c843007bed4bcca099a6583dbc9310b5e7efad0319289fab8623dd15",
+    "layoutSignature": "12b84e0842018959",
+    "configSignature": "87c7406801a4de77",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 16,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 16",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "👋",
+        "🎁",
+        "💌"
+      ],
+      "pet": "😊",
+      "steps": [
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👋",
+        "icon": "👋",
+        "text": "👋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🎁",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💌",
+        "icon": "💌",
+        "text": "💌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😊",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "06af84a3cf03d7e245fa8162e9effd1d56dad8dd4a3f56ce1c6fe9a545b9ce2b",
+    "layoutSignature": "a2cbafe5cfab2463",
+    "configSignature": "6243b084aec84968",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 17,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 17",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "👂",
+        "💧",
+        "❤️",
+        "🧸"
+      ],
+      "pet": "😢",
+      "steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😢",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "c297c83351303aa48001344353da8d2e4a4c76a9c53b48c4c6b6b16affd8ab1b",
+    "layoutSignature": "16504080f6bc85fc",
+    "configSignature": "b9a155db967970a7",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 18,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 18",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "🌙",
+        "💧",
+        "🛏️",
+        "❤️"
+      ],
+      "pet": "🥱",
+      "steps": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🛏️",
+        "icon": "🛏️",
+        "text": "🛏️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🥱",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "f458db2022eb2771814e0e590e10fdf0cecc3b5fdd51b8acd9116655cd3865ef",
+    "layoutSignature": "a25307ee23f5416c",
+    "configSignature": "f5bf35dab8edbae7",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 19,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 19",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "🧸",
+        "❤️",
+        "💬",
+        "👂"
+      ],
+      "pet": "😟",
+      "steps": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💬",
+        "icon": "💬",
+        "text": "💬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😟",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "076a88dbaf8d4bae042d7327d0576e824db1d15a27bd9ab0753f8d9b4d1b7f04",
+    "layoutSignature": "ca03d2a5263b3dc7",
+    "configSignature": "fe3781cb248906c9",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 20,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 20",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "💧",
+        "❤️",
+        "👂",
+        "💬"
+      ],
+      "pet": "😮",
+      "steps": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💬",
+        "icon": "💬",
+        "text": "💬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😮",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "2bc965de8112f8704ecd4dfda69b09047753f53cdd4bfbb473d3d12a9d23e434",
+    "layoutSignature": "635c7a18bc057a59",
+    "configSignature": "e32a8246f459c7af",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 21,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 21",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "🌷",
+        "📖",
+        "❤️",
+        "👂"
+      ],
+      "pet": "😔",
+      "steps": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 📖",
+        "icon": "📖",
+        "text": "📖",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😔",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "fb8f02b94295f7eee67f41b2d3856f7ba5d256733de54e77d243a24aff3ada46",
+    "layoutSignature": "3e0fcb30953141ca",
+    "configSignature": "5e38cdf7dfadd4db",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 22,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 22",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "👂",
+        "💧",
+        "❤️",
+        "🪑"
+      ],
+      "pet": "😣",
+      "steps": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🪑",
+        "icon": "🪑",
+        "text": "🪑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😣",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "196f51f8b696e5510d062b5f8c86c0f607138cd1b643c6bff9bd10c2d73349cb",
+    "layoutSignature": "a1512b0b707bc257",
+    "configSignature": "7fb4e9db42c19a2a",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 23,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 23",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "👋",
+        "🧸",
+        "❤️",
+        "💬"
+      ],
+      "pet": "😳",
+      "steps": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👋",
+        "icon": "👋",
+        "text": "👋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💬",
+        "icon": "💬",
+        "text": "💬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😳",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "0555be9e5a53a994a0c3fb4810971e2fdedd7e8a6064d44b5e74296d05436dd0",
+    "layoutSignature": "f126ee36c875ac3e",
+    "configSignature": "8cce159f06b90d20",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 24,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 24",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "❤️",
+        "🎨",
+        "👂",
+        "🖍️"
+      ],
+      "pet": "😞",
+      "steps": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🎨",
+        "icon": "🎨",
+        "text": "🎨",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🖍️",
+        "icon": "🖍️",
+        "text": "🖍️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😞",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "4e68912f34ebf7b4fb0187ab8a062990d59bf3fc9ea6d7ac3f509f5fe27db144",
+    "layoutSignature": "4cb897cf17ed97c5",
+    "configSignature": "a59b000f3f973581",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 25,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 25",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "❤️",
+        "📖",
+        "🛏️",
+        "🌙"
+      ],
+      "pet": "😴",
+      "steps": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 📖",
+        "icon": "📖",
+        "text": "📖",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🛏️",
+        "icon": "🛏️",
+        "text": "🛏️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😴",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "d38ec1ff92ca5999175d20a64142d4848eb852fee9b539c29a32f8ac73702ff2",
+    "layoutSignature": "20749f91ec5f4eea",
+    "configSignature": "0fd844ae5b2f1d60",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 26,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 26",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "⚽",
+        "💧",
+        "❤️",
+        "👋"
+      ],
+      "pet": "😐",
+      "steps": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ⚽",
+        "icon": "⚽",
+        "text": "⚽",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👋",
+        "icon": "👋",
+        "text": "👋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😐",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "ccccd3dff1e7c5c0a2adc41ff38efeb2b3f1fee84e6123cc073f5f9db6448b68",
+    "layoutSignature": "16bb6c09e801281f",
+    "configSignature": "b38e83e38f5850bb",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 27,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 27",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "💬",
+        "❤️",
+        "👂",
+        "🧩"
+      ],
+      "pet": "😕",
+      "steps": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💬",
+        "icon": "💬",
+        "text": "💬",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🧩",
+        "icon": "🧩",
+        "text": "🧩",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😕",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "204f51489a47dcf49d664284958401eac22cb584bd9e25da588e450b6f46851d",
+    "layoutSignature": "337723e749e81ed6",
+    "configSignature": "2bd62b5458b991ad",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 28,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 28",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "🌼",
+        "📖",
+        "❤️",
+        "💧"
+      ],
+      "pet": "😌",
+      "steps": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🌼",
+        "icon": "🌼",
+        "text": "🌼",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 📖",
+        "icon": "📖",
+        "text": "📖",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😌",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "39904073c14bb9207e98212326839a3f66cb5ecc720bc0ed689dfc92767b2e6e",
+    "layoutSignature": "38a906559a33e83f",
+    "configSignature": "1ed643c592cf3015",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 29,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Amigo triste · 29",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "👂",
+        "❤️",
+        "🧸",
+        "💧"
+      ],
+      "pet": "🥺",
+      "steps": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👂",
+        "icon": "👂",
+        "text": "👂",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🧸",
+        "icon": "🧸",
+        "text": "🧸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💧",
+        "icon": "💧",
+        "text": "💧",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🥺",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "cbfabf562fe8d6a7fe65572f19ecf9b9bc5f511bdfe355d509a56639e37e0bed",
+    "layoutSignature": "5e72778aaefb4434",
+    "configSignature": "bb107dbdf0f3e528",
+    "errors": []
+  },
+  {
+    "id": "G072",
+    "level": 30,
+    "name": "Ayuda a un amigo",
+    "mode": "care",
+    "config": {
+      "title": "Un amigo cansado · 30",
+      "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+      "items": [
+        "💌",
+        "👋",
+        "🎁",
+        "❤️"
+      ],
+      "pet": "😊",
+      "steps": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 💌",
+        "icon": "💌",
+        "text": "💌",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 👋",
+        "icon": "👋",
+        "text": "👋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer 🎁",
+        "icon": "🎁",
+        "text": "🎁",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Ofrecer ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "😊",
+        "x": "160",
+        "y": "102"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige cómo acompañar a tu amigo. Puedes ofrecer ayuda y compañía.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "60a3c1f6fd101aab4c879e56cfe33a0dcd3e657cc0439681ca56623bcf6f9795",
+    "layoutSignature": "b5db13855e66d2d2",
+    "configSignature": "887cffd422017a88",
+    "errors": []
+  }
+]

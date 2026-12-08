@@ -1,0 +1,3581 @@
+[
+  {
+    "id": "G073",
+    "level": 1,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "💛",
+        "🌸",
+        "🤗",
+        "⭐"
+      ],
+      "slots": 3,
+      "base": "💌",
+      "voiceBase": 1
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "b6f630236c6cf38b69eaf70022ebdc8ec31cc7af4c05dea81be9fd23b4090004",
+    "layoutSignature": "a8cf2993dcb4819a",
+    "configSignature": "999507fb49bb0c2d",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 2,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🏠",
+        "❤️",
+        "🌷",
+        "☀️",
+        "🐑"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 2
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "158931f83f1bf53b7eec4cf0e50550807d2f9ed24c2fb9f2e9c0fc711d2d7d57",
+    "layoutSignature": "291997521b906089",
+    "configSignature": "75cd47ad269dd531",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 3,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 3",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "💛",
+        "⭐",
+        "🌸",
+        "🤗"
+      ],
+      "slots": 3,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "58b29bf7d0169e14e88f84ed052c35836d0af47a85941e5a7f139b61b5c4e9f6",
+    "layoutSignature": "c8b04020db2d466e",
+    "configSignature": "c53ce0f4cfd218d7",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 4,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 4",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🏠",
+        "❤️",
+        "🌷",
+        "🐑",
+        "☀️"
+      ],
+      "slots": 3,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "1ad8262e8ee1c7e870b2b4897db91bbef43e58f4d47e74a5d6523b505a2b6bed",
+    "layoutSignature": "9214f51aa0ef2e89",
+    "configSignature": "57d372508187163b",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 5,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 5",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🤗",
+        "💛",
+        "⭐"
+      ],
+      "slots": 3,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "85c9f3f8f4d2c45d72a6f1a549edeb9e08a10a522ad8b31a545ef316a41d446e",
+    "layoutSignature": "99162297a3cb5abe",
+    "configSignature": "b86782ea62908b51",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 6,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 6",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🌷",
+        "🏠",
+        "☀️",
+        "❤️",
+        "🐑"
+      ],
+      "slots": 3,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "9352cbcb4888bb02b73113a52679f6d319e53a4fdb699d8853b4f98608a2f8e3",
+    "layoutSignature": "1f930786ba226935",
+    "configSignature": "728614c2c312172b",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 7,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 7",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "💛",
+        "🤗",
+        "🌸",
+        "⭐"
+      ],
+      "slots": 3,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "2b92fa1972fb5e7016dd016fda3c9a2edc26ae23c24464e0fae1e4f27e87bc91",
+    "layoutSignature": "ffed27566b03dd91",
+    "configSignature": "c5b86fb52bb2966d",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 8,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 8",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "❤️",
+        "🐑",
+        "🌷",
+        "☀️",
+        "🏠"
+      ],
+      "slots": 3,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "c5e025e6b0f278b9938c773f21ef4d9e6a6744859674948f0b2cb8b592560659",
+    "layoutSignature": "43a4c2634be01b83",
+    "configSignature": "ecc12cdbda9a906b",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 9,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 9",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🤗",
+        "⭐",
+        "💛"
+      ],
+      "slots": 3,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "487c447229e828eff6dfed892ca31259fe13e783c096aa5d130605610c6f0aae",
+    "layoutSignature": "66b4988722e09d67",
+    "configSignature": "38e09c2746276782",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 10,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 10",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🌷",
+        "☀️",
+        "🐑",
+        "❤️",
+        "🏠"
+      ],
+      "slots": 3,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "c201e43fc98db8bcb4afa4c0be82077b231253e485b7ffa2e578ffe9e013825b",
+    "layoutSignature": "3670743a75d009cd",
+    "configSignature": "2da39af5359c48c2",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 11,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 11",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "⭐",
+        "🤗",
+        "💛"
+      ],
+      "slots": 4,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "faf0da7182b6490d35dc1c8c108eaba722954c172b16b03798eb58ddc0e48342",
+    "layoutSignature": "d24403c818adb8db",
+    "configSignature": "c9327fe3459ba4d8",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 12,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 12",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌷",
+        "🐑",
+        "🏠",
+        "❤️"
+      ],
+      "slots": 4,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "285097f2eeadf1cffdad91bb19c1f36c636fd46fa6074a2cbabb44e5055f3287",
+    "layoutSignature": "937d9319271202f9",
+    "configSignature": "bfb5b7840a0a85e9",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 13,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 13",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🤗",
+        "⭐",
+        "💛",
+        "🌸"
+      ],
+      "slots": 4,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "e637fa0a53cb02be0534c1eb63c848b628a934278f6f9588f86be8ddc71a085c",
+    "layoutSignature": "9047170fe7f26381",
+    "configSignature": "dc3bbbf311c0afa5",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 14,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 14",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "❤️",
+        "☀️",
+        "🏠",
+        "🐑",
+        "🌷"
+      ],
+      "slots": 4,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "7a0f18c3a25ab40ce967ecb3342ca801e5a9dcbb8c20005d19c32f522c18e3de",
+    "layoutSignature": "f3e512792d4dd369",
+    "configSignature": "1cf184b72ef48812",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 15,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 15",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "💛",
+        "🤗",
+        "🌸"
+      ],
+      "slots": 4,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "8f3d1a467a9ff26160e49f1fada9b7d9a6bc3cd03a53affbdaf49618c82cc1f6",
+    "layoutSignature": "f74079b6957afc09",
+    "configSignature": "f8debea07a67732c",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 16,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 16",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🐑",
+        "☀️",
+        "❤️",
+        "🏠",
+        "🌷"
+      ],
+      "slots": 4,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "cc1294043cb63c3317e1ba819fc0377cbdef9c454affbfbc564fd2570bb793c1",
+    "layoutSignature": "73e336f7fc8d303e",
+    "configSignature": "c2e9f8ab49eec200",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 17,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 17",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "💛",
+        "⭐",
+        "🌸",
+        "🤗"
+      ],
+      "slots": 4,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "8007a14b037fd4d2f6966806b3fea07c6a64b5bb4686f2ca15d75876611c6527",
+    "layoutSignature": "c8b04020db2d466e",
+    "configSignature": "1249f2984115eb5c",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 18,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 18",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🏠",
+        "❤️",
+        "🐑",
+        "🌷",
+        "☀️"
+      ],
+      "slots": 4,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "c232cd593a8aa430d10ba48d8db39b4f41aed53875aa09d6bf6d48a3bc58adaf",
+    "layoutSignature": "e7c87a02f7ccc53d",
+    "configSignature": "aa3d376e7692de2b",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 19,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 19",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🤗",
+        "💛",
+        "⭐"
+      ],
+      "slots": 4,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "a4839bf6bb6349af3daf520b88f688ff006383bcba1ee0d828c97ef977acb27e",
+    "layoutSignature": "99162297a3cb5abe",
+    "configSignature": "ef125f0babedf72c",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 20,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 20",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🌷",
+        "☀️",
+        "🏠",
+        "❤️",
+        "🐑"
+      ],
+      "slots": 4,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "b15bba00665fa723e583bd40bd877f0294081584b0502e6758fa296b2d9093fe",
+    "layoutSignature": "3e1edefd5433aeae",
+    "configSignature": "b4951db0cb85c369",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 21,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 21",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🤗",
+        "💛",
+        "🌸",
+        "⭐"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "d9c0040bb4a2ce501fdc2a5bc3bbac88ccc33b33e85beef4851793c9aa0fe372",
+    "layoutSignature": "778531c45859c471",
+    "configSignature": "62d7ccc631203beb",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 22,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 22",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🌷",
+        "🏠",
+        "❤️",
+        "☀️",
+        "🐑"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "35609b287ac2c27633f76f2ceb428f0d565190c391ddc82b9303a37fd0b00d34",
+    "layoutSignature": "15b9fff9f067da1d",
+    "configSignature": "33713b6729437fbf",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 23,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 23",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🤗",
+        "🌸",
+        "⭐",
+        "💛"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "152b66ea6a2af7d9ee173a0aad2f44bb393fe0a0a9729b6594af771114003ac4",
+    "layoutSignature": "8579e3181fd99cca",
+    "configSignature": "7810e4a512a4e1e4",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 24,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 24",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "☀️",
+        "🌷",
+        "🐑",
+        "❤️",
+        "🏠"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "2729bfd367ccb9c5e907fe124930d29c0d83f988258d739bbf562f3fdfab7dfe",
+    "layoutSignature": "e3405943eba696dd",
+    "configSignature": "7cefaecf6b5540fc",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 25,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 25",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "⭐",
+        "🤗",
+        "💛"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "b74455cc2258967b85a3ea76c2803f64c4674b5aa523fec9965ecd08efc916ca",
+    "layoutSignature": "d24403c818adb8db",
+    "configSignature": "aacaccd558cd842f",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 26,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 26",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🏠",
+        "🌷",
+        "🐑",
+        "☀️",
+        "❤️"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "7a7729122c789f6e741a149d23579d9eeb2159fcbd1de93e09e4f0eacc7e1471",
+    "layoutSignature": "f967575663928a3a",
+    "configSignature": "8ebc0622e798049a",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 27,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 27",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🤗",
+        "⭐",
+        "💛",
+        "🌸"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "7503f946f6c5c4f66cbcc0c5d5060315205885808ad46238f2f15a73641bc0e9",
+    "layoutSignature": "9047170fe7f26381",
+    "configSignature": "641e72dfb82d6717",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 28,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 28",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "🏠",
+        "🐑",
+        "☀️",
+        "🌷",
+        "❤️"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "d6a194cb968d8149922a527eeabe680e02bd3f5472f7ca0dfc4034b67ad7b608",
+    "layoutSignature": "20dd11468a0df15a",
+    "configSignature": "ce5cf1f861b382a3",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 29,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta de cariño · 29",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "💛",
+        "🤗",
+        "🌸"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🤗",
+        "icon": "🤗",
+        "text": "🤗",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "c457d07057b1ada5470dcffce8be66903e62abea08f17244bd2d70074f50007d",
+    "layoutSignature": "f74079b6957afc09",
+    "configSignature": "4fe9b74b2dc802f2",
+    "errors": []
+  },
+  {
+    "id": "G073",
+    "level": 30,
+    "name": "Un abrazo para ti",
+    "mode": "compose",
+    "config": {
+      "title": "Tarjeta para la familia · 30",
+      "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+      "items": [
+        "❤️",
+        "🐑",
+        "☀️",
+        "🏠",
+        "🌷"
+      ],
+      "slots": 5,
+      "base": "💌",
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☀️",
+        "icon": "☀️",
+        "text": "☀️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🏠",
+        "icon": "🏠",
+        "text": "🏠",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌷",
+        "icon": "🌷",
+        "text": "🌷",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Decora la tarjeta para un amigo. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "ee84fcd6d2d5d993268f572f4b62977fb073c193dff829b86e660df87d287df1",
+    "layoutSignature": "d88e5d57ff12235c",
+    "configSignature": "8b847faf3cac60f3",
+    "errors": []
+  }
+]
