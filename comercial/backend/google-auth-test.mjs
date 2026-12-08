@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import fs from 'node:fs';
+import {generateKeyPair,SignJWT,exportJWK,createLocalJWKSet} from 'jose';
+import {googleRoute,verifyIdentity} from './google-auth.mjs';
+import worker from './worker.mjs';
+const db=new DatabaseSync(':memory:');db.exec(fs.readFileSync(new URL('./schema.sql',import.meta.url),'utf8'));
+const origin='https://copito-test.example.invalid',clientId='fixture-client.apps.googleusercontent.com';
+const env={MODE:'flow-sandbox',PUBLIC_ORIGIN:origin,GOOGLE_CLIENT_ID:clientId,FLOW_TEST_ACCESS:'fixture-operator-only-123456789',FLOW_API_KEY:'fixture-key',FLOW_SECRET_KEY:'fixture-signing',FLOW_TEST_EMAIL:'fixture@example.invalid',DB:{prepare(q){return {bind(...args){return {first:async()=>db.prepare(q).get(...args)||null,run:async()=>db.prepare(q).run(...args)}}}}},ASSETS:{fetch:async()=>new Response('full catalogue fixture')}};
+const {publicKey,privateKey}=await generateKeyPair('RS256');const jwk=await exportJWK(publicKey);jwk.kid='fixture';const keys=createLocalJWKSet({keys:[jwk]});
+const token=(nonce,sub='subject-a',extra={})=>new SignJWT({sub,nonce,email:'fixture@example.invalid',email_verified:true,...extra}).setProtectedHeader({alg:'RS256',kid:'fixture'}).setIssuer('https://accounts.google.com').setAudience(clientId).setIssuedAt().setExpirationTime('5m').sign(privateKey);
+const make=(p,b,h={})=>new Request(origin+p,b===undefined?{headers:h}:{method:'POST',headers:{origin,'content-type':'application/json',...h},body:JSON.stringify(b)});
+const ar=(p,b,h={})=>googleRoute(make('/api/auth/'+p,b,h),env,keys);
+const wr=(p,b,h={})=>worker.fetch(make(p,b,h),env);
+const cookie=r=>r.headers.get('set-cookie').split(';')[0];
+async function start(){const r=await ar('challenge',{});assert.equal(r.status,200);return {nonce:(await r.json()).nonce,browser:cookie(r)}}
+async function login(sub){const c=await start();const r=await ar('login',{nonce:c.nonce,credential:await token(c.nonce,sub)},{cookie:c.browser});assert.equal(r.status,200);return {cookie:cookie(r),state:await r.json()}}
+let paid=0,provider,calls=0;const save=globalThis.fetch;let tests=[];
+const check=async(name,fn)=>{await fn();tests.push(name);console.log('PASS '+name)};
+try{
+ globalThis.fetch=async(url,opts={})=>{const u=new URL(url);assert.equal(u.hostname,'sandbox.flow.cl');calls++;if(u.pathname.endsWith('/create')){const p=new URLSearchParams(opts.body);provider={commerceOrder:p.get('commerceOrder'),flowOrder:7,currency:'CLP',amount:4990,status:1,paymentData:{currency:'CLP',amount:4990}};return Response.json({url:'https://sandbox.flow.cl/app/pay',token:'fixture-token',flowOrder:7})}return Response.json(provider)};
+ await check('Google disabled without configured ID',async()=>assert.equal((await googleRoute(make('/api/auth/state'),{...env,GOOGLE_CLIENT_ID:''},keys)).status,503));
+ await check('untrusted origin and challenge replay denied',async()=>{assert.equal((await ar('challenge',{},{origin:'https://other.invalid'})).status,403);const c=await start(),b={nonce:c.nonce,credential:await token(c.nonce)};assert.equal((await ar('login',b)).status,403);assert.equal((await ar('login',b,{cookie:c.browser})).status,200);assert.equal((await ar('login',b,{cookie:c.browser})).status,403)});
+ await check('JWT audience, nonce, expiry and verified email enforced',async()=>{const n='a'.repeat(64);const good=await token(n);assert.match(await verifyIdentity(good,clientId,n,keys),/^[a-f0-9]{64}$/);await assert.rejects(verifyIdentity(good,'wrong.apps.googleusercontent.com',n,keys));await assert.rejects(verifyIdentity(good,clientId,'b'.repeat(64),keys));await assert.rejects(verifyIdentity(await token(n,'subject-a',{email_verified:false}),clientId,n,keys));const old=await new SignJWT({sub:'subject-a',nonce:n,email:'fixture@example.invalid',email_verified:true}).setProtectedHeader({alg:'RS256',kid:'fixture'}).setIssuer('https://accounts.google.com').setAudience(clientId).setIssuedAt(Math.floor(Date.now()/1000)-600).setExpirationTime(Math.floor(Date.now()/1000)-60).sign(privateKey);await assert.rejects(verifyIdentity(old,clientId,n,keys))});
+ let a,b,c,order;
+ const operator={'x-copito-test-access':env.FLOW_TEST_ACCESS};
+ await check('adult identity required in addition to sandbox authorization',async()=>{a=await login('subject-a');b=await login('subject-b');assert.equal(a.state.licensed,false);assert.equal((await wr('/api/order',{},operator)).status,401);assert.equal((await wr('/api/order',{},{cookie:a.cookie})).status,403);assert.equal(calls,0)});
+ await check('order bound to authenticated account, not browser supplied identity',async()=>{const r=await wr('/api/order',{subject:'subject-b'},{...operator,cookie:a.cookie});assert.equal(r.status,201);order=await r.json();assert.equal((await wr('/api/status',{code:order.code},{...operator,cookie:b.cookie})).status,403);assert.equal((await wr('/full/',undefined,{cookie:a.cookie})).status,403)});
+ await check('only verified provider payment unlocks account',async()=>{provider.status=2;provider.paymentData.amount=1;const cb=()=>worker.fetch(new Request(origin+'/api/flow-confirm',{method:'POST',body:new URLSearchParams({token:'fixture-token'})}),env);assert.equal((await cb()).status,200);assert.equal((await wr('/full/',undefined,{cookie:a.cookie})).status,403);provider.paymentData.amount=4990;assert.equal((await cb()).status,200);assert.equal((await wr('/full/',undefined,{cookie:a.cookie})).status,200);assert.equal((await wr('/full/',undefined,{cookie:b.cookie})).status,403);assert.equal((await wr('/full/')).status,403)});
+ await check('same Google account recovers purchase on another device',async()=>{c=await login('subject-a');assert.equal(c.state.licensed,true);assert.equal((await wr('/full/',undefined,{cookie:c.cookie})).status,200);assert.equal((await wr('/api/order',{},{...operator,cookie:c.cookie})).status,409)});
+ await check('logout and verified revocation close access',async()=>{assert.equal((await ar('logout',{},{cookie:c.cookie})).status,200);assert.equal((await wr('/full/',undefined,{cookie:c.cookie})).status,403);provider.status=4;await worker.fetch(new Request(origin+'/api/flow-confirm',{method:'POST',body:new URLSearchParams({token:'fixture-token'})}),env);assert.equal((await wr('/full/',undefined,{cookie:a.cookie})).status,403)});
+ fs.writeFileSync(process.argv[2],JSON.stringify({tests,passed:tests.length,mode:'signed identity and provider fixtures, no live Google or Flow calls'},null,2));
+}finally{globalThis.fetch=save;db.close()}

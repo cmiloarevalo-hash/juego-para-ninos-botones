@@ -1,3 +1,4 @@
+import {googleEnabled,accountFor,paidFor,bindOrder,orderOwner,googleRoute} from './google-auth.mjs';
 const PRICE=4990, CUR='CLP', enc=new TextEncoder();
 const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,'0')).join('');
 const secret=()=>hex(crypto.getRandomValues(new Uint8Array(24)));
@@ -57,13 +58,14 @@ async function validOrderSession(e,r,code){
  return await hash(sig)===await hash(await orderSessionSignature(e,code,expires))
 }
 async function orderByCode(e,c){if(!codeOK(c))return null;return sql(e,'SELECT * FROM orders WHERE code_hash=?',await hash(c)).first()}
-async function access(e,r){let c=(r.headers.get('cookie')||'').match(/(?:^|;\s*)copito_session=([a-f0-9]{48})(?:;|$)/)?.[1];if(!c)return false;return !!await sql(e,"SELECT s.order_id FROM sessions s JOIN orders o ON s.order_id=o.id WHERE s.token_hash=? AND s.expires>? AND o.state='paid'",await hash(c),Date.now()).first()}
+async function access(e,r){if(googleEnabled(e))return paidFor(e,await accountFor(e,r));let c=(r.headers.get('cookie')||'').match(/(?:^|;\s*)copito_session=([a-f0-9]{48})(?:;|$)/)?.[1];if(!c)return false;return !!await sql(e,"SELECT s.order_id FROM sessions s JOIN orders o ON s.order_id=o.id WHERE s.token_hash=? AND s.expires>? AND o.state='paid'",await hash(c),Date.now()).first()}
 async function body(r){if(Number(r.headers.get('content-length')||0)>4096)throw Error('body');let t=await r.text();if(t.length>4096)throw Error('body');return JSON.parse(t)}
 export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.method,mode=e.MODE||'disabled',mock=mode==='mock'&&loopback(u),sandbox=mode==='flow-sandbox'&&e.PUBLIC_ORIGIN&&u.origin===e.PUBLIC_ORIGIN&&u.protocol==='https:';
  let operatorAuthorized=false;
  try{
  if(p.includes('%'))return fail('Ruta inválida',400);
- if(p==='/api/config'&&method==='GET')return json({mode:mock?'mock':sandbox&&e.FLOW_TEST_ACCESS?.length>=24&&e.FLOW_API_KEY&&e.FLOW_SECRET_KEY&&e.FLOW_TEST_EMAIL?'flow-sandbox':'disabled',amount:PRICE,currency:CUR,licensed:await access(e,r)});
+ if(p==='/api/config'&&method==='GET')return json({mode:mock?'mock':sandbox&&e.FLOW_TEST_ACCESS?.length>=24&&e.FLOW_API_KEY&&e.FLOW_SECRET_KEY&&e.FLOW_TEST_EMAIL?'flow-sandbox':'disabled',amount:PRICE,currency:CUR,googleSignIn:sandbox&&googleEnabled(e),licensed:await access(e,r)});
+ if(p.startsWith('/api/auth/'))return await googleRoute(r,e);
  if(p.startsWith('/api/')){
   if(p==='/api/flow-confirm'||p==='/api/flow-return'){
    if(!sandbox||method!=='POST')return fail('No disponible',404);
@@ -88,9 +90,13 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
   }
   if(!b)b=await body(r);
   if(p==='/api/order'){
+   const subject=googleEnabled(e)?await accountFor(e,r):null;
+   if(googleEnabled(e)&&!subject)return fail('Inicia sesión con Google primero',401);
+   if(subject&&await paidFor(e,subject))return fail('Ya tienes Copito Completo',409);
    let id=crypto.randomUUID(),code=secret();
    if(sandbox&&(!e.FLOW_TEST_EMAIL||!e.FLOW_API_KEY||!e.FLOW_SECRET_KEY))return fail('Faltan credenciales de prueba',503);
    await sql(e,'INSERT INTO orders(id,code_hash,amount,currency,state,created) VALUES(?,?,?,?,?,?)',id,await hash(code),PRICE,CUR,'pending',Date.now()).run();
+   if(subject)await bindOrder(e,id,subject);
    if(mock)return json({code,amount:PRICE,currency:CUR,state:'pending',simulation:true},201);
    let a=await flow(e,'create',{commerceOrder:id,subject:'Copito Completo (PRUEBA)',currency:CUR,amount:PRICE,timeout:1800,email:e.FLOW_TEST_EMAIL,urlConfirmation:e.PUBLIC_ORIGIN+'/api/flow-confirm',urlReturn:e.PUBLIC_ORIGIN+'/api/flow-return'},true);
    let checkout=checkoutResponse(a);
@@ -98,6 +104,7 @@ export default {async fetch(r,e){let u=new URL(r.url),p=u.pathname,method=r.meth
    return json({code,amount:PRICE,currency:CUR,state:'pending',checkout,simulation:true},201,{'set-cookie':await orderSessionCookie(e,code)})
   }
   let o=await orderByCode(e,b.code);if(!o)return fail('Código no encontrado',404);
+  if(googleEnabled(e)){const subject=await accountFor(e,r),owner=await orderOwner(e,o.id);if(!subject||!owner||subject!==owner)return fail('Orden no asociada a esta cuenta',403)}
   if(p==='/api/mock-result'){
    if(!mock)return fail('No disponible',404);
    if(!['paid','rejected','revoked'].includes(b.result))return fail('Resultado inválido');

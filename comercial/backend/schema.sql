@@ -1,3 +1,10 @@
 CREATE TABLE IF NOT EXISTS orders(id TEXT PRIMARY KEY, code_hash TEXT UNIQUE NOT NULL, amount INTEGER NOT NULL, currency TEXT NOT NULL, state TEXT NOT NULL, provider_token TEXT UNIQUE, flow_order TEXT, created INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS sessions(token_hash TEXT PRIMARY KEY, order_id TEXT NOT NULL REFERENCES orders(id), expires INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS sessions_order ON sessions(order_id);
+
+CREATE TABLE IF NOT EXISTS google_challenges(browser_hash TEXT PRIMARY KEY, nonce_hash TEXT NOT NULL, expires INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS adult_sessions(token_hash TEXT PRIMARY KEY, subject_hash TEXT NOT NULL, expires INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS account_orders(order_id TEXT PRIMARY KEY REFERENCES orders(id), subject_hash TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS account_orders_subject ON account_orders(subject_hash);
+CREATE INDEX IF NOT EXISTS google_challenges_expiry ON google_challenges(expires);
+CREATE INDEX IF NOT EXISTS adult_sessions_expiry ON adult_sessions(expires);

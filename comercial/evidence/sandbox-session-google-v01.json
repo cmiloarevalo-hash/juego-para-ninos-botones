@@ -1,0 +1,16 @@
+{
+  "mode": "in-memory provider fixture",
+  "tests": [
+    "unauthenticated order and recovery denied",
+    "authorized order issues scoped secure session",
+    "session survives new request, pending does not unlock",
+    "session cannot create another order or invoke mock approval",
+    "session is isolated to one order and same origin",
+    "tampered, expired and rotated sessions denied",
+    "provider confirmation and return, paid order redeemed without re-entering operator key",
+    "previous order recovery still requires operator key",
+    "checkout preserves original browser tab"
+  ],
+  "passed": 9,
+  "realProviderCalls": 0
+}
