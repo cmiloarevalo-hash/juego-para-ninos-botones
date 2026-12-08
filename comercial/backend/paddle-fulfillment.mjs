@@ -8,7 +8,7 @@ const validTxn=v=>typeof v==='string'&&/^txn_[a-z0-9]{26}$/.test(v);
 const validOrder=v=>typeof v==='string'&&/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(v);
 const sha=async v=>hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v)));
 const config=e=>({mode:e.MODE==='paddle-live'?'live':'sandbox',apiKey:e.PADDLE_API_KEY,priceId:e.PADDLE_PRICE_ID});
-function enabled(e,u){return ['paddle-sandbox','paddle-live'].includes(e.MODE)&&e.PADDLE_SALES_ENABLED==='true'&&u.protocol==='https:'&&u.origin===e.PUBLIC_ORIGIN&&!!e.PADDLE_WEBHOOK_SECRET&&!!e.PADDLE_API_KEY&&/^pri_[a-z0-9]{26}$/.test(e.PADDLE_PRICE_ID||'')&&!!e.DB}
+function enabled(e,u){return ['paddle-sandbox','paddle-live'].includes(e.MODE)&&u.protocol==='https:'&&u.origin===e.PUBLIC_ORIGIN&&!!e.PADDLE_WEBHOOK_SECRET&&!!e.PADDLE_API_KEY&&/^pri_[a-z0-9]{26}$/.test(e.PADDLE_PRICE_ID||'')&&!!e.DB}
 async function localOrder(e,txn){return sql(e,'SELECT p.order_id AS id,p.transaction_id AS transactionId,p.subject_hash,o.state,o.amount,o.currency FROM paddle_orders p JOIN orders o ON o.id=p.order_id WHERE p.transaction_id=?',txn).first()}
 async function reconcile(e,order,transport){
  const d=await readPaddleTransaction(config(e),order.transactionId,transport,true);
@@ -49,6 +49,7 @@ export async function paddleRoute(r,e,transport=fetch){
  if(!subject)return json({error:'Inicia sesión con Google'},401);
  if(u.pathname==='/api/paddle/state')return json({licensed:await paidFor(e,subject)});
  if(u.pathname!=='/api/paddle/order')return json({error:'No disponible'},404);
+ if(e.PADDLE_SALES_ENABLED!=='true'||(e.MODE==='paddle-live'&&e.PADDLE_LIVE_APPROVED!=='true'))return json({error:'Ventas deshabilitadas'},503);
  if(await paidFor(e,subject))return json({error:'Ya tienes Copito Completo'},409);
  let request;try{const raw=await r.text();if(raw.length>1024)throw Error();request=JSON.parse(raw)}catch{return json({error:'Solicitud inválida'},400)}
  if(request?.acceptedTerms!==true)return json({error:'Acepta las condiciones y política de reembolso'},400);

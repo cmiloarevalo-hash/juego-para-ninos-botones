@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-08",
+  "base": "ea11529e5005cd6022211d4892f409f61e21a1c0",
+  "worker": {
+    "name": "copito-paddle-sandbox",
+    "version": "51745216-641b-41ab-870d-083d23a5a16c",
+    "url": "https://copito-paddle-sandbox.asesoresdeingenieria-cl.workers.dev/",
+    "database": "copito-paddle-sandbox",
+    "mode": "paddle-sandbox",
+    "salesEnabled": false,
+    "googleSignIn": false,
+    "credentialConfigured": false,
+    "dbSchemaQueries": 22
+  },
+  "http": {
+    "home": 200,
+    "checkout": 200,
+    "checkoutJs": 200,
+    "free": 200,
+    "full": 403,
+    "fullIndex": 403,
+    "androidPack": 404,
+    "apk": 404,
+    "auth": 503,
+    "config": 200,
+    "order": 503
+  },
+  "tests": {
+    "adapter": 15,
+    "fulfillmentFixture": true,
+    "isolatedWorkerFixture": true,
+    "googleRegression": 8,
+    "portalRegression": 9
+  },
+  "flowPilotUnchanged": true,
+  "apkUnchanged": true,
+  "externalPaymentTest": false,
+  "realCharges": false
+}

@@ -30,7 +30,7 @@ export async function bindOrder(e,id,subject){await sql(e,'INSERT INTO account_o
 export async function orderOwner(e,id){return (await sql(e,'SELECT subject_hash FROM account_orders WHERE order_id=?',id).first())?.subject_hash||null}
 export async function googleRoute(r,e,keyset=keys){
  const u=new URL(r.url),path=u.pathname;
- if(!googleEnabled(e)||u.origin!==e.PUBLIC_ORIGIN||u.protocol!=='https:'||e.MODE!=='flow-sandbox')return fail('Identificación no habilitada',503);
+ if(!googleEnabled(e)||u.origin!==e.PUBLIC_ORIGIN||u.protocol!=='https:'||!['flow-sandbox','paddle-sandbox','paddle-live'].includes(e.MODE))return fail('Identificación no habilitada',503);
  if(path==='/api/auth/state'&&r.method==='GET'){
   const sub=await accountFor(e,r);return reply({signedIn:!!sub,licensed:await paidFor(e,sub),clientId:e.GOOGLE_CLIENT_ID})
  }
