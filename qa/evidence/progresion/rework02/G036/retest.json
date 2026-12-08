@@ -1,0 +1,1334 @@
+[
+  {
+    "id": "G036",
+    "level": 1,
+    "steps": [
+      "Elegir 🍅",
+      "Juego libre",
+      "Elegir 🥦",
+      "Volver a los retos",
+      "Elegir 🥦",
+      "Elegir 🌽",
+      "Siguiente"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🥦",
+        "🍅",
+        "🌽"
+      ],
+      "slots": 2,
+      "base": "🍕",
+      "voiceBase": 1,
+      "qaBand": 1,
+      "theme": 0,
+      "variant": 0,
+      "model": [
+        "🥦",
+        "🌽"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "b01e25099be59315aedd7f744c269cd741467611982621e49fbf0b48479392a0",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 2,
+    "steps": [
+      "Elegir 🫑",
+      "Elegir 🥦",
+      "Elegir 🫑"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🥦",
+        "🫑",
+        "🥒"
+      ],
+      "slots": 2,
+      "base": "🥗",
+      "voiceBase": 2,
+      "qaBand": 1,
+      "theme": 1,
+      "variant": 0,
+      "model": [
+        "🥦",
+        "🫑"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "ebdb2f63d42d86caa7c39a973c54826518befa59b2f9c622612a30720de05f67",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 3,
+    "steps": [
+      "Elegir 🧀",
+      "Elegir 🍅",
+      "Elegir 🫒"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 3",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🧀",
+        "🫒",
+        "🍅"
+      ],
+      "slots": 2,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 2,
+      "model": [
+        "🍅",
+        "🫒"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "1f569bec685abf23d94dde7152e4d95ab62d3a4a15dd55a026444b027d5c7367",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 4,
+    "steps": [
+      "Elegir 🥬",
+      "Elegir 🥒",
+      "Elegir 🌽"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 4",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🥒",
+        "🥬",
+        "🌽"
+      ],
+      "slots": 2,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 3,
+      "model": [
+        "🥒",
+        "🌽"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "6ec31a842531e7a41294e07827cd349456a3399373c3a91c928f8587a449d150",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 5,
+    "steps": [
+      "Elegir 🫑",
+      "Elegir 🧀",
+      "Elegir 🍄"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 5",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫑",
+        "🍄",
+        "🧀"
+      ],
+      "slots": 2,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 4,
+      "model": [
+        "🧀",
+        "🍄"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "658152ed46a26b551e944b54d9081fb2f54bdb57c4d92a6dfd593ccd4f4d0c71",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 6,
+    "steps": [
+      "Elegir 🍅",
+      "Elegir 🌽",
+      "Elegir 🥒",
+      "Elegir 🥕"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 6",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🌽",
+        "🍅",
+        "🥕",
+        "🥒"
+      ],
+      "slots": 3,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 2,
+      "theme": 5,
+      "model": [
+        "🌽",
+        "🥒",
+        "🥕"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "9a948c186f69d13d803a49048f3eff8df8df373be1faf8fb80b27b1438be8fc8",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 7,
+    "steps": [
+      "Elegir 🌽",
+      "Elegir 🫒",
+      "Elegir 🌽",
+      "Elegir 🍅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 7",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🌽",
+        "🫒",
+        "🍅",
+        "🧀"
+      ],
+      "slots": 3,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 0,
+      "model": [
+        "🫒",
+        "🌽",
+        "🍅"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "d35d58afe44f83171219145d830917ffe15d0c2c14198557bb69698ffaa30561",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 8,
+    "steps": [
+      "Elegir 🍅",
+      "Elegir 🥬",
+      "Elegir 🥒",
+      "Elegir 🌽"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 8",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🍅",
+        "🥒",
+        "🌽",
+        "🥬"
+      ],
+      "slots": 3,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 1,
+      "model": [
+        "🥬",
+        "🥒",
+        "🌽"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "466ed01b06f775c8c696f7b0ff452aa62607ec51d13acb059e072987ae9ffce8",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 9,
+    "steps": [
+      "Elegir 🫑",
+      "Elegir 🫒",
+      "Elegir 🫑",
+      "Elegir 🍄"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 9",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫑",
+        "🫒",
+        "🧀",
+        "🍄"
+      ],
+      "slots": 3,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 2,
+      "model": [
+        "🫒",
+        "🫑",
+        "🍄"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "bb03b4c858214ca0f5b2f0727b491d2423d8c8e940720fa3f597c43a17bbe704",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 10,
+    "steps": [
+      "Elegir 🥬",
+      "Elegir 🍅",
+      "Elegir 🥕",
+      "Elegir 🥬",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 10",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🥬",
+        "🥕",
+        "🍅",
+        "🥦"
+      ],
+      "slots": 3,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 3,
+      "model": [
+        "🍅",
+        "🥕",
+        "🥬"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "926d06d226206bdf1a0ec02f9d7e946e15871abbe59575ecd5de86686edb746d",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 11,
+    "steps": [
+      "Elegir 🫒",
+      "Elegir 🫑",
+      "Elegir 🍅",
+      "Elegir 🥦",
+      "Elegir 🫒"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 11",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫒",
+        "🍄",
+        "🍅",
+        "🫑",
+        "🥦"
+      ],
+      "slots": 4,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 4,
+      "model": [
+        "🫑",
+        "🍅",
+        "🥦",
+        "🫒"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "eb1f55c92a168175b0a6f0d2b130456ff7215305daec272542ce67a0144d1623",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 12,
+    "steps": [
+      "Elegir 🥦",
+      "Elegir 🌽",
+      "Elegir 🫑",
+      "Elegir 🍅",
+      "Elegir 🥦"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 12",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🥦",
+        "🫑",
+        "🍅",
+        "🥕",
+        "🌽"
+      ],
+      "slots": 4,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 5,
+      "model": [
+        "🌽",
+        "🫑",
+        "🍅",
+        "🥦"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "3c7c0c3356f00090c0ce0543c0b7e474f53b2ff6043807aa435672e556fb50da",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 13,
+    "steps": [
+      "Elegir 🌽",
+      "Elegir 🍅",
+      "Elegir 🫒",
+      "Elegir 🥦",
+      "Elegir 🫑"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 13",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🌽",
+        "🥦",
+        "🫒",
+        "🍅",
+        "🫑"
+      ],
+      "slots": 4,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 0,
+      "model": [
+        "🍅",
+        "🫒",
+        "🥦",
+        "🫑"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "a144cdb15dbcf407a750e1a6a0bafe12f47bada45d561b61918a87bb25ae73a6",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 14,
+    "steps": [
+      "Elegir 🫑",
+      "Elegir 🥬",
+      "Elegir 🥦",
+      "Elegir 🍅",
+      "Elegir 🫑"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 14",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫑",
+        "🥦",
+        "🥒",
+        "🥬",
+        "🍅"
+      ],
+      "slots": 4,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 1,
+      "model": [
+        "🥬",
+        "🥦",
+        "🍅",
+        "🫑"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "01c8c6bd62d1a884ff69a914b90d1e79d5d9df379c1755fbc290bfd6d318e9de",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 15,
+    "steps": [
+      "Elegir 🌽",
+      "Juego libre",
+      "Elegir 🌽",
+      "Volver a los retos",
+      "Elegir 🍄",
+      "Elegir 🧀",
+      "Elegir 🥦",
+      "Elegir 🌽",
+      "Siguiente"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 15",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🌽",
+        "🥦",
+        "🍄",
+        "🧀",
+        "🍅"
+      ],
+      "slots": 4,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 2,
+      "model": [
+        "🍄",
+        "🧀",
+        "🥦",
+        "🌽"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "6dc9d1e057a28747151425ea0e61067be4c428e082eb6f2d0d5aea53ebe87177",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 16,
+    "steps": [
+      "Elegir 🥦",
+      "Elegir 🫑",
+      "Elegir 🥬",
+      "Elegir 🥒",
+      "Elegir 🌽",
+      "Elegir 🥦"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 16",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🥦",
+        "🍅",
+        "🫑",
+        "🌽",
+        "🥬",
+        "🥒"
+      ],
+      "slots": 5,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 3,
+      "model": [
+        "🫑",
+        "🥬",
+        "🥒",
+        "🌽",
+        "🥦"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "6767b2c70d308661fdc21cd70c431df40511a92360c9e359306c494747cd8736",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 17,
+    "steps": [
+      "Elegir 🫑",
+      "Elegir 🍄",
+      "Elegir 🧀",
+      "Elegir 🫒",
+      "Elegir 🍅",
+      "Elegir 🫑"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 17",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫑",
+        "🍅",
+        "🧀",
+        "🥦",
+        "🫒",
+        "🍄"
+      ],
+      "slots": 5,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 4,
+      "model": [
+        "🍄",
+        "🧀",
+        "🫒",
+        "🍅",
+        "🫑"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "b721ff5c86d9cdf081eb268a5d961fcfc8b2f3959a45a9db604ab17a34f051a4",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 18,
+    "steps": [
+      "Elegir 🥬",
+      "Elegir 🌽",
+      "Elegir 🥒",
+      "Elegir 🥕",
+      "Elegir 🥦",
+      "Elegir 🫑"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 18",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🥬",
+        "🌽",
+        "🥒",
+        "🥦",
+        "🥕",
+        "🫑"
+      ],
+      "slots": 5,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 5,
+      "model": [
+        "🌽",
+        "🥒",
+        "🥕",
+        "🥦",
+        "🫑"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "b9519356bb1a40b61cc0c58113efca16862d3384886d5b2685fc6f6d7f76a35b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 19,
+    "steps": [
+      "Elegir 🧀",
+      "Elegir 🫑",
+      "Elegir 🥦",
+      "Elegir 🌽",
+      "Elegir 🍅",
+      "Elegir 🧀"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 19",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🧀",
+        "🍅",
+        "🍄",
+        "🫑",
+        "🌽",
+        "🥦"
+      ],
+      "slots": 5,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 0,
+      "model": [
+        "🫑",
+        "🥦",
+        "🌽",
+        "🍅",
+        "🧀"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "2ac2893845e3c42eaa1d49512ae67e2d716361cd0a18348ff372a5c5eaf0192c",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 20,
+    "steps": [
+      "Elegir 🫑",
+      "Elegir 🥕",
+      "Elegir 🌽",
+      "Elegir 🥬",
+      "Elegir 🍅",
+      "Elegir 🫑"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 20",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫑",
+        "🥕",
+        "🌽",
+        "🍅",
+        "🥒",
+        "🥬"
+      ],
+      "slots": 5,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 1,
+      "model": [
+        "🥕",
+        "🌽",
+        "🥬",
+        "🍅",
+        "🫑"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "9df356313b684d955145392262f60cd3d0a8ca801978c24c75b002b653394ef1",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 21,
+    "steps": [
+      "Elegir 🥦",
+      "Elegir 🫑",
+      "Elegir 🧀",
+      "Elegir 🍅",
+      "Elegir 🥦",
+      "Elegir 🌽",
+      "Elegir 🫒"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 21",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🥦",
+        "🍄",
+        "🌽",
+        "🍅",
+        "🧀",
+        "🫑",
+        "🫒"
+      ],
+      "slots": 6,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 2,
+      "model": [
+        "🫑",
+        "🧀",
+        "🍅",
+        "🥦",
+        "🌽",
+        "🫒"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "132bb7eac14fd889a81bf4d01d042c07056fef0ed2541fdd5eeca7e79fdabdf7",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 22,
+    "steps": [
+      "Elegir 🍅",
+      "Elegir 🥒",
+      "Elegir 🌽",
+      "Elegir 🥦",
+      "Elegir 🫑",
+      "Elegir 🍅",
+      "Elegir 🥕"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 22",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🍅",
+        "🥕",
+        "🥒",
+        "🥬",
+        "🌽",
+        "🥦",
+        "🫑"
+      ],
+      "slots": 6,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 3,
+      "model": [
+        "🥒",
+        "🌽",
+        "🥦",
+        "🫑",
+        "🍅",
+        "🥕"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "94b328f0ec244940b093297749e7bc65cceb0cf5a5ec3bf6380a3ae2e320966b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 23,
+    "steps": [
+      "Elegir 🫒",
+      "Elegir 🫑",
+      "Elegir 🫒",
+      "Elegir 🍅",
+      "Elegir 🧀",
+      "Elegir 🍄",
+      "Elegir 🌽"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 23",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫒",
+        "🌽",
+        "🍄",
+        "🧀",
+        "🫑",
+        "🍅",
+        "🥦"
+      ],
+      "slots": 6,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 4,
+      "model": [
+        "🫑",
+        "🫒",
+        "🍅",
+        "🧀",
+        "🍄",
+        "🌽"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "9eaaf5a7ebfd0cc15dd96cd118a18deec28c0607e9d822f97501cda1f7d5b5da",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 24,
+    "steps": [
+      "Elegir 🫑",
+      "Elegir 🥒",
+      "Elegir 🍅",
+      "Elegir 🌽",
+      "Elegir 🥦",
+      "Elegir 🫑",
+      "Elegir 🥬"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 24",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫑",
+        "🥬",
+        "🥕",
+        "🥦",
+        "🍅",
+        "🌽",
+        "🥒"
+      ],
+      "slots": 6,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 5,
+      "model": [
+        "🥒",
+        "🍅",
+        "🌽",
+        "🥦",
+        "🫑",
+        "🥬"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "cf3e306711d86721082d3fe17ca0e614b6e2faf65b0cd3d8d8767240f9cea3d5",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 25,
+    "steps": [
+      "Elegir 🫑",
+      "Elegir 🍅",
+      "Elegir 🫑",
+      "Elegir 🌽",
+      "Elegir 🍄",
+      "Elegir 🧀",
+      "Elegir 🫒"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 25",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫑",
+        "🫒",
+        "🧀",
+        "🍄",
+        "🥦",
+        "🌽",
+        "🍅"
+      ],
+      "slots": 6,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 5,
+      "theme": 0,
+      "model": [
+        "🍅",
+        "🫑",
+        "🌽",
+        "🍄",
+        "🧀",
+        "🫒"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "b281ad56340a8237e7b986e7d281195391e35961cf24afddaec4120e39589cbb",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 26,
+    "steps": [
+      "Elegir 🫑",
+      "Elegir 🥕",
+      "Elegir 🌽",
+      "Elegir 🥦",
+      "Elegir 🥒",
+      "Elegir 🥬",
+      "Elegir 🍅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 26",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫑",
+        "🍅",
+        "🥒",
+        "🥕",
+        "🌽",
+        "🥦",
+        "🥬"
+      ],
+      "slots": 6,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 1,
+      "model": [
+        "🥕",
+        "🌽",
+        "🥦",
+        "🥒",
+        "🥬",
+        "🍅"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "9bac645ae26c0b8f0172a76b82ee27e66969763ea9665425fd050dc7648b31ac",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 27,
+    "steps": [
+      "Elegir 🫒",
+      "Elegir 🧀",
+      "Elegir 🫒",
+      "Elegir 🥦",
+      "Elegir 🫑",
+      "Elegir 🍄",
+      "Elegir 🍅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 27",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫒",
+        "🍅",
+        "🍄",
+        "🌽",
+        "🫑",
+        "🥦",
+        "🧀"
+      ],
+      "slots": 6,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 2,
+      "model": [
+        "🧀",
+        "🫒",
+        "🥦",
+        "🫑",
+        "🍄",
+        "🍅"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "e43b69e3f63f00f56e4a2bacf9b527c970b67c9005d805d0e7059ffa98132458",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 28,
+    "steps": [
+      "Elegir 🥬",
+      "Elegir 🌽",
+      "Elegir 🍅",
+      "Elegir 🥒",
+      "Elegir 🫑",
+      "Elegir 🥬",
+      "Elegir 🥦"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 28",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🥬",
+        "🥦",
+        "🫑",
+        "🥒",
+        "🍅",
+        "🥕",
+        "🌽"
+      ],
+      "slots": 6,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 3,
+      "model": [
+        "🌽",
+        "🍅",
+        "🥒",
+        "🫑",
+        "🥬",
+        "🥦"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "7d3a582412efebe61546844bf6115732ca1d6211b272819231b4bef43382fc63",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 29,
+    "steps": [
+      "Elegir 🥦",
+      "Elegir 🫑",
+      "Elegir 🌽",
+      "Elegir 🍅",
+      "Elegir 🧀",
+      "Elegir 🫒",
+      "Elegir 🍄",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Pizza de colores · 29",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🫑",
+        "🥦",
+        "🧀",
+        "🫒",
+        "🍅",
+        "🌽",
+        "🍄"
+      ],
+      "slots": 6,
+      "base": "🍕",
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 4,
+      "model": [
+        "🫑",
+        "🌽",
+        "🍅",
+        "🧀",
+        "🫒",
+        "🍄"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "37b4461d01ff7d19471fba13f4a8947b6dd77c2472b68db1b13c509b709261ed",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G036",
+    "level": 30,
+    "steps": [
+      "Elegir 🌽",
+      "Juego libre",
+      "Elegir 🌽",
+      "Volver a los retos",
+      "Elegir 🥕",
+      "Elegir 🍅",
+      "Elegir 🥦",
+      "Elegir 🥒",
+      "Elegir 🌽",
+      "Elegir 🫑"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Ensalada alegre · 30",
+      "prompt": "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.",
+      "items": [
+        "🌽",
+        "🫑",
+        "🥦",
+        "🍅",
+        "🥬",
+        "🥒",
+        "🥕"
+      ],
+      "slots": 6,
+      "base": "🥗",
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 5,
+      "model": [
+        "🥕",
+        "🍅",
+        "🥦",
+        "🥒",
+        "🌽",
+        "🫑"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "5bf457feadfc91acd16328b3a2699bb7dff3aa65b5f248ce8edd4f18cd476ee6",
+    "status": "CONFORME"
+  }
+]

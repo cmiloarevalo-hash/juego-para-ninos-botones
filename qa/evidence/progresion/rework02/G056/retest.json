@@ -1,0 +1,1648 @@
+[
+  {
+    "id": "G056",
+    "level": 1,
+    "steps": [
+      "Elegir ☀️",
+      "Juego libre",
+      "Elegir 🌅",
+      "Volver a los retos",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Siguiente"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        20,
+        50,
+        80
+      ],
+      "voiceBase": 1,
+      "qaBand": 1,
+      "theme": 0,
+      "variant": 0,
+      "target": [
+        0,
+        2
+      ],
+      "model": [
+        "🌅",
+        "🌇"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "5fc6f7ab040ad04acfb7c4c912d2745aec10f29982eb39a1f7a13da1dead286f",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 2,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        15,
+        85,
+        35,
+        65
+      ],
+      "voiceBase": 2,
+      "qaBand": 1,
+      "theme": 1,
+      "variant": 0,
+      "target": [
+        1,
+        0
+      ],
+      "model": [
+        "☀️",
+        "🌅"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "4886b40c5b7fc826fc2cd398d01b31aab83b2a8cca070bfa0a24c44fb827025c",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 3,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 3",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        75,
+        25,
+        75,
+        50
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 2,
+      "target": [
+        1,
+        2
+      ],
+      "model": [
+        "☀️",
+        "🌇"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "8551d96c7b58a1d43179f40282f36d43d6402eec27d7a9e5efd8176941394bbe",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 4,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 4",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        75,
+        50,
+        75,
+        25
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 3,
+      "target": [
+        2,
+        0
+      ],
+      "model": [
+        "🌇",
+        "🌅"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "a042d38eaeec314d0f49b72a2e73406960983a259b70f0f1ea775316f06226a7",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 5,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 5",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        75,
+        25,
+        50,
+        25
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 4,
+      "target": [
+        2,
+        1
+      ],
+      "model": [
+        "🌇",
+        "☀️"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "d7818deadfe275218fd2fa5d81acde4ec52591891f794e9c800ab8a7727efe61",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 6,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 6",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        25,
+        50,
+        25,
+        50
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 2,
+      "theme": 5,
+      "target": [
+        1,
+        2,
+        0
+      ],
+      "model": [
+        "☀️",
+        "🌇",
+        "🌅"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "36e5f338226a33acd86fc471517a9283a1ac8129f8a47916d74a6eef88e71ccf",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 7,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 7",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        25,
+        75,
+        50,
+        25
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 0,
+      "target": [
+        2,
+        0,
+        1
+      ],
+      "model": [
+        "🌇",
+        "🌅",
+        "☀️"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "90fcb76fda8661f5bb7caae8e8fe638706fc7eefb6d7d1a44cca76c43187410b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 8,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 8",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        25,
+        75,
+        50,
+        75
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 1,
+      "target": [
+        2,
+        0,
+        2
+      ],
+      "model": [
+        "🌇",
+        "🌅",
+        "🌇"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "faa14b754a826e3762a55deba0fd1f26687ccbbbe401efb660434681f934c53b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 9,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 9",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        25,
+        50,
+        25,
+        75
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 2,
+      "target": [
+        2,
+        1,
+        0
+      ],
+      "model": [
+        "🌇",
+        "☀️",
+        "🌅"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "581e689c64bdd66c37174986f0530f1cee313aa3b52510165c4481f510d4ed0f",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 10,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 10",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        25,
+        50,
+        25,
+        75
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 3,
+      "target": [
+        2,
+        1,
+        2
+      ],
+      "model": [
+        "🌇",
+        "☀️",
+        "🌇"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "4e46bce0ea259800d4f404a70fe482d38dce1214254fdac52c0a556490eb6f35",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 11,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 11",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        50,
+        75,
+        25,
+        75,
+        50
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 4,
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "9eb8924c19bd8651f44cd67784e02c052323abeb23e57b4189cedf278187125f",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 12,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 12",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        50,
+        75,
+        50,
+        25,
+        50
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 5,
+      "target": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅",
+        "🌇"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "36dbe1eb2cf88c2033ba6eb1b6efeec6d3d6bb77e2b7467198e63ebd9f4ae881",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 13,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 13",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        50,
+        25,
+        75,
+        25,
+        50
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 0,
+      "target": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "model": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌅"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "cb325f720b2e1f45128464788a47b14cf444a804bc0175cf185ccea253411323",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 14,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 14",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        50,
+        75,
+        25,
+        50,
+        75
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 1,
+      "target": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "model": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "☀️"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "dbe351df2f69b0eb4d45c6e27007acf9a9fb48c83081c446bcb92aceaf8983a1",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 15,
+    "steps": [
+      "Elegir ☀️",
+      "Juego libre",
+      "Elegir 🌅",
+      "Volver a los retos",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Siguiente"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 15",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        50,
+        75,
+        25,
+        75,
+        50
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 2,
+      "target": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "model": [
+        "🌅",
+        "🌇",
+        "🌅",
+        "☀️"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "a6f35013670762bf680f36bd73528eaca5dfff7432208b1ee1eebc5e78e6ac83",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 16,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 16",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        75,
+        25,
+        50,
+        75,
+        25
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 3,
+      "target": [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "model": [
+        "🌅",
+        "🌇",
+        "☀️",
+        "🌅",
+        "☀️"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "e2c84de7563e9fb44991f686df776731cd6db29cf411314a34b73f752c825f01",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 17,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 17",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        75,
+        25,
+        75,
+        50,
+        25
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 4,
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "model": [
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "d73dc3019e27367d5a30970dbc6b31a6826c588aa572c0772d7fde8c2f1a58ab",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 18,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 18",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        75,
+        50,
+        75,
+        50,
+        75
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 5,
+      "target": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "model": [
+        "☀️",
+        "🌅",
+        "🌇",
+        "🌅",
+        "☀️"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "c8977df8d1ad014a9c4696ad2e4e3266a2cb75d67b944a2365c1ad31de601c4a",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 19,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 19",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        75,
+        50,
+        25,
+        50,
+        75
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 0,
+      "target": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "model": [
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "aab0b8a6e473bf0fa876e523e1695c78ee3f6ddd75f44224814b9cb84736bb3a",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 20,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 20",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        75,
+        25,
+        50,
+        25,
+        50
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 1,
+      "target": [
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "model": [
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "ac18f45b2468cf356a841d4cbf7232f318b8927f9609f0c97eba9c78ec06e7f3",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 21,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 21",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        25,
+        75,
+        25,
+        50,
+        25,
+        75
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 2,
+      "target": [
+        1,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "model": [
+        "☀️",
+        "🌇",
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "f2db198e894c60c97db0d286389866aa94535f40d375fba9ebdda1827ce14d1d",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 22,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 22",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        25,
+        75,
+        50,
+        25,
+        75,
+        50
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 3,
+      "target": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "model": [
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "8f06360c4207d8ce42a41ffb5e56c6a8e56c67d368faeee0b3bb6d43c3557e44",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 23,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 23",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        25,
+        50,
+        75,
+        50,
+        75,
+        50
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 4,
+      "target": [
+        2,
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "model": [
+        "🌇",
+        "🌅",
+        "🌇",
+        "🌅",
+        "🌇",
+        "☀️"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "3f68de83a3e7d9354f136c8305139b3487620aaa71a9bc85e8e62c7e549b19f8",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 24,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 24",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        25,
+        50,
+        25,
+        75,
+        25,
+        50
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 5,
+      "target": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "model": [
+        "🌇",
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "db8463e431cf4378f5466f9deaeb131974b45f05ff1653010ba32e9eff4dc878",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 25,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 25",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        25,
+        75,
+        25,
+        75,
+        25,
+        50
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 5,
+      "theme": 0,
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "05bc28207f7f46f9e043eb0f349c0b6d1d395b857c191102c6d3158c606d88db",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 26,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 26",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        50,
+        75,
+        50,
+        75,
+        50,
+        25
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 1,
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "7421e07e8529567deb63ad150a3a3fbc743db0c762f81850554bc3dde89a9ba0",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 27,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 27",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        50,
+        25,
+        75,
+        25,
+        75,
+        25
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 2,
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "7f2681ecacda03bae7e595b2c19e015273a3ab978895db9fead3eea35ff3df47",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 28,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 28",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        50,
+        75,
+        50,
+        25,
+        50,
+        75
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 3,
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "🌇",
+        "🌅"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "d0237146cdb0b7fec474a8c0549f77f8f8cb215ce4c780a0f7d5da087bda48db",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 29,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de mañana · 29",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        50,
+        75,
+        25,
+        50,
+        25,
+        75
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 4,
+      "target": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "model": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ],
+      "shadowObject": "🌳"
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "ff0089c3339e86fb20ad7fab6d2f9e880e5c3f2dd9f6827f658b403c098ecc1d",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G056",
+    "level": 30,
+    "steps": [
+      "Elegir ☀️",
+      "Juego libre",
+      "Elegir 🌅",
+      "Volver a los retos",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol de tarde · 30",
+      "prompt": "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "marks": [
+        50,
+        25,
+        50,
+        75,
+        50,
+        75
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 5,
+      "target": [
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "model": [
+        "🌅",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅"
+      ],
+      "shadowObject": "🏠"
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "8308c635fda7fb38786212130d71d6a72746a45d85c7e0156578ec67d500e938",
+    "status": "CONFORME"
+  }
+]

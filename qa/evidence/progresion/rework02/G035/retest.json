@@ -1,0 +1,1284 @@
+[
+  {
+    "id": "G035",
+    "level": 1,
+    "steps": [
+      "Elegir 🍫",
+      "Juego libre",
+      "Elegir 🍫",
+      "Volver a los retos",
+      "Elegir 🍓",
+      "Elegir 🍫",
+      "Siguiente"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍫",
+        "🍦",
+        "🍓"
+      ],
+      "slots": 2,
+      "base": "🍦",
+      "voiceBase": 1,
+      "qaBand": 1,
+      "theme": 0,
+      "variant": 0,
+      "model": [
+        "🍓",
+        "🍫"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "31fbe07be670f2ae24700baec42081140c416d7ece2926b7a0d0ed9ef4ce5029",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 2,
+    "steps": [
+      "Elegir 🥝",
+      "Elegir 🍇",
+      "Elegir 🥝"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🥝",
+        "🍇",
+        "🍒"
+      ],
+      "slots": 2,
+      "base": "🍦",
+      "voiceBase": 2,
+      "qaBand": 1,
+      "theme": 1,
+      "variant": 0,
+      "model": [
+        "🍇",
+        "🥝"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "a8289216682a96d4a7c27f64b4b67bf0751cb13fc6e01ea483fccec92da26904",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 3,
+    "steps": [
+      "Elegir 🍫",
+      "Elegir 🫐",
+      "Elegir 🍌"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 3",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍫",
+        "🫐",
+        "🍌"
+      ],
+      "slots": 2,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 2,
+      "model": [
+        "🫐",
+        "🍌"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "f5a4c2d2fe01afb0e32e251bc62a4957f340406f863bddf0364940c36b096d00",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 4,
+    "steps": [
+      "Elegir 🍓",
+      "Elegir 🥝",
+      "Elegir 🍓"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 4",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍓",
+        "🍋",
+        "🥝"
+      ],
+      "slots": 2,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 3,
+      "model": [
+        "🥝",
+        "🍓"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "df2c1f71a48c9a8bebc81656814e85908dbea44b0ddebf554c944d79c6532a4c",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 5,
+    "steps": [
+      "Elegir 🍌",
+      "Elegir 🫐",
+      "Elegir 🍌"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 5",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍌",
+        "🫐",
+        "🍓"
+      ],
+      "slots": 2,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 4,
+      "model": [
+        "🫐",
+        "🍌"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "b772bc9739bdc2e365b85264dbc2c9f19c6a06f85457116c800c3723c742d91b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 6,
+    "steps": [
+      "Elegir 🍇",
+      "Elegir 🍓",
+      "Elegir 🍌",
+      "Elegir 🍇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 6",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍇",
+        "🍫",
+        "🍓",
+        "🍌"
+      ],
+      "slots": 3,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 2,
+      "theme": 5,
+      "model": [
+        "🍓",
+        "🍌",
+        "🍇"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "93a348996d822947ec3a47425daf63dcb1c67de03250a7cd53dc18b1f8b41cff",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 7,
+    "steps": [
+      "Elegir 🍓",
+      "Elegir 🍋",
+      "Elegir 🍊",
+      "Elegir 🍓"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 7",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍓",
+        "🍋",
+        "🍦",
+        "🍊"
+      ],
+      "slots": 3,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 0,
+      "model": [
+        "🍋",
+        "🍊",
+        "🍓"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "f44e708fe72e6aed24f366fe475ec7c7936f00b6f027f87fd5cf7ce5b7350fd4",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 8,
+    "steps": [
+      "Elegir 🍇",
+      "Elegir 🥝",
+      "Elegir 🍫",
+      "Elegir 🍋"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 8",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍇",
+        "🍫",
+        "🥝",
+        "🍋"
+      ],
+      "slots": 3,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 1,
+      "model": [
+        "🥝",
+        "🍫",
+        "🍋"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "f1d15a37baf43ac40ed734fa78ebef76cfea529df532017393ab1bb69f471120",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 9,
+    "steps": [
+      "Elegir 🍫",
+      "Elegir 🍊",
+      "Elegir 🍦",
+      "Elegir 🍫"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 9",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍫",
+        "🍌",
+        "🍦",
+        "🍊"
+      ],
+      "slots": 3,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 2,
+      "model": [
+        "🍊",
+        "🍦",
+        "🍫"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "e22d4708e283e0e36a0a7f2a92bff6baf3fe944f7b4d58d0471f139191ebf09b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 10,
+    "steps": [
+      "Elegir 🍌",
+      "Elegir 🍒",
+      "Elegir 🍫",
+      "Elegir 🍌",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 10",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍌",
+        "🍫",
+        "🍒",
+        "🍋"
+      ],
+      "slots": 3,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 3,
+      "model": [
+        "🍒",
+        "🍫",
+        "🍌"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "421b6fb42428b6bc01af04ff7af42c31588d25929fea576f6a2d3f54861bff77",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 11,
+    "steps": [
+      "Elegir 🍊",
+      "Elegir 🍋",
+      "Elegir 🍫",
+      "Elegir 🍓",
+      "Elegir 🍊"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 11",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍊",
+        "🫐",
+        "🍫",
+        "🍓",
+        "🍋"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 4,
+      "model": [
+        "🍋",
+        "🍫",
+        "🍓",
+        "🍊"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "d6f5f76eb058776d2a83fd85881746988379f316abba1599d0c7d9bf9da0a5e6",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 12,
+    "steps": [
+      "Elegir 🍒",
+      "Elegir 🍋",
+      "Elegir 🍓",
+      "Elegir 🍇",
+      "Elegir 🍒"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 12",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍒",
+        "🍇",
+        "🍋",
+        "🥝",
+        "🍓"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 5,
+      "model": [
+        "🍋",
+        "🍓",
+        "🍇",
+        "🍒"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "9eec429a9ff71a96d52f1f1ce6d11a6d197068904248a9104c798e1c272f8427",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 13,
+    "steps": [
+      "Elegir 🍌",
+      "Elegir 🍫",
+      "Elegir 🍓",
+      "Elegir 🍊",
+      "Elegir 🫐"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 13",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍌",
+        "🫐",
+        "🍓",
+        "🍫",
+        "🍊"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 0,
+      "model": [
+        "🍫",
+        "🍓",
+        "🍊",
+        "🫐"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "b51bcc34f1af0809fe4fbd660de047cbb93173ecc86da204c4c71685530b6603",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 14,
+    "steps": [
+      "Elegir 🍫",
+      "Elegir 🍌",
+      "Elegir 🍒",
+      "Elegir 🍇",
+      "Elegir 🍫"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 14",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍌",
+        "🍫",
+        "🍓",
+        "🍒",
+        "🍇"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 1,
+      "model": [
+        "🍌",
+        "🍒",
+        "🍇",
+        "🍫"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "66d33c4fb88dc19d4c8fb3b8f1ca96066587ac7c25a52a23d4cd3fc122fa0db6",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 15,
+    "steps": [
+      "Elegir 🍓",
+      "Juego libre",
+      "Elegir 🍓",
+      "Volver a los retos",
+      "Elegir 🍦",
+      "Elegir 🍫",
+      "Elegir 🍓",
+      "Elegir 🍊",
+      "Siguiente"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 15",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍓",
+        "🍊",
+        "🍦",
+        "🍌",
+        "🍫"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 2,
+      "model": [
+        "🍦",
+        "🍫",
+        "🍓",
+        "🍊"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "d941d6725e101f510ecef5097634caff7733721a912cc3ee2a70f3af82a3ee46",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 16,
+    "steps": [
+      "Elegir 🍋",
+      "Elegir 🍇",
+      "Elegir 🍒",
+      "Elegir 🍓",
+      "Elegir 🥝"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 16",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍇",
+        "🍋",
+        "🥝",
+        "🍓",
+        "🍒",
+        "🍌"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 3,
+      "model": [
+        "🍇",
+        "🍒",
+        "🍓",
+        "🥝"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "eb5816219cf2850794c5500dd3979dd811acb0b78e7099124f60171a1d898341",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 17,
+    "steps": [
+      "Elegir 🍫",
+      "Elegir 🍓",
+      "Elegir 🫐",
+      "Elegir 🍋",
+      "Elegir 🍫"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 17",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍫",
+        "🍌",
+        "🍋",
+        "🍦",
+        "🫐",
+        "🍓"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 4,
+      "model": [
+        "🍓",
+        "🫐",
+        "🍋",
+        "🍫"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "af1aeaa385083553dcd75a2a7f4cd4250efacaac510164f761c13b53b9559f18",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 18,
+    "steps": [
+      "Elegir 🍓",
+      "Elegir 🥝",
+      "Elegir 🍌",
+      "Elegir 🍫",
+      "Elegir 🍋"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 18",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🥝",
+        "🍓",
+        "🍋",
+        "🍫",
+        "🍌",
+        "🍒"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 5,
+      "model": [
+        "🥝",
+        "🍌",
+        "🍫",
+        "🍋"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "51d6265f1d10d31545a96d1cfff83222d7d69ab7bea2f805cc81c6c0a454f253",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 19,
+    "steps": [
+      "Elegir 🍌",
+      "Elegir 🍋",
+      "Elegir 🍫",
+      "Elegir 🍊",
+      "Elegir 🍌"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 19",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍌",
+        "🫐",
+        "🍫",
+        "🍋",
+        "🍊",
+        "🍦"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 0,
+      "model": [
+        "🍋",
+        "🍫",
+        "🍊",
+        "🍌"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "6d9d8662097d84ba5ba0d90a39bbcfc38c8833f7cb8bd69cd5d21de4080fda79",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 20,
+    "steps": [
+      "Elegir 🍒",
+      "Elegir 🍓",
+      "Elegir 🍒",
+      "Elegir 🍋",
+      "Elegir 🍌"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 20",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍒",
+        "🍇",
+        "🍓",
+        "🍌",
+        "🍫",
+        "🍋"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 1,
+      "model": [
+        "🍓",
+        "🍒",
+        "🍋",
+        "🍌"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "9fb5684c3417ec43478176a721b17332debd4c6753cfc811e85c0607377e3684",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 21,
+    "steps": [
+      "Elegir 🍦",
+      "Elegir 🍋",
+      "Elegir 🍌",
+      "Elegir 🍫",
+      "Elegir 🍊"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 21",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍦",
+        "🫐",
+        "🍓",
+        "🍋",
+        "🍌",
+        "🍊",
+        "🍫"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 2,
+      "model": [
+        "🍋",
+        "🍌",
+        "🍫",
+        "🍊"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "b94ccd6d9747d4830921a0f458e93293432277a25e6c5ab3998069758dfc81a2",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 22,
+    "steps": [
+      "Elegir 🍇",
+      "Elegir 🍓",
+      "Elegir 🍋",
+      "Elegir 🍇",
+      "Elegir 🥝"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 22",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍇",
+        "🥝",
+        "🍌",
+        "🍫",
+        "🍋",
+        "🍓",
+        "🍒"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 3,
+      "model": [
+        "🍓",
+        "🍋",
+        "🍇",
+        "🥝"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "7393dde6922631e56c4e077ca0a115adec056bd88129fd533f0cb886454b7a9a",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 23,
+    "steps": [
+      "Elegir 🍓",
+      "Elegir 🍌",
+      "Elegir 🫐",
+      "Elegir 🍓",
+      "Elegir 🍋"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 23",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍓",
+        "🍊",
+        "🍫",
+        "🫐",
+        "🍋",
+        "🍦",
+        "🍌"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 4,
+      "model": [
+        "🍌",
+        "🫐",
+        "🍓",
+        "🍋"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "97cdbfe4a4f069d4f3ad1b416ff34098fb6716ef77d29e3b8753277f0e1b83e2",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 24,
+    "steps": [
+      "Elegir 🍌",
+      "Elegir 🍇",
+      "Elegir 🍫",
+      "Elegir 🍌",
+      "Elegir 🍓"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 24",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍌",
+        "🍒",
+        "🥝",
+        "🍫",
+        "🍋",
+        "🍇",
+        "🍓"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 5,
+      "model": [
+        "🍇",
+        "🍫",
+        "🍌",
+        "🍓"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "109e2d721ef3d03e73c86b4c11a70bba745b0b9638489c633228d21a28297f43",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 25,
+    "steps": [
+      "Elegir 🍦",
+      "Elegir 🍌",
+      "Elegir 🍓",
+      "Elegir 🍦",
+      "Elegir 🫐"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 25",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍦",
+        "🍋",
+        "🍊",
+        "🍓",
+        "🍫",
+        "🍌",
+        "🫐"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 5,
+      "theme": 0,
+      "model": [
+        "🍌",
+        "🍓",
+        "🍦",
+        "🫐"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "aa33b1a3142993a82cb6c81b02f31f6ca0f0552e8e1f147896c53eb771e98597",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 26,
+    "steps": [
+      "Elegir 🥝",
+      "Elegir 🍇",
+      "Elegir 🍓",
+      "Elegir 🍋",
+      "Elegir 🥝"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 26",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🥝",
+        "🍋",
+        "🍫",
+        "🍇",
+        "🍒",
+        "🍓",
+        "🍌"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 1,
+      "model": [
+        "🍇",
+        "🍓",
+        "🍋",
+        "🥝"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "ed77633665beeb7d3395775353102e296b94e84ce81e697c976ae25d9d0aa9a1",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 27,
+    "steps": [
+      "Elegir 🍌",
+      "Elegir 🍫",
+      "Elegir 🍋",
+      "Elegir 🫐",
+      "Elegir 🍌"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 27",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍌",
+        "🍓",
+        "🍊",
+        "🍫",
+        "🫐",
+        "🍋",
+        "🍦"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 2,
+      "model": [
+        "🍫",
+        "🍋",
+        "🫐",
+        "🍌"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "ab2f5a2125df9de2f75af5fb498d9c8551dff1c4279721595d1b83d2b40aed96",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 28,
+    "steps": [
+      "Elegir 🍒",
+      "Elegir 🍫",
+      "Elegir 🍋",
+      "Elegir 🍇",
+      "Elegir 🍒"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 28",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍒",
+        "🍇",
+        "🍓",
+        "🍫",
+        "🍌",
+        "🥝",
+        "🍋"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 3,
+      "model": [
+        "🍫",
+        "🍋",
+        "🍇",
+        "🍒"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "3b6992d1e4e23d15166ad7277a66dcce4109235638f3923a62e6b32b28a1b868",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 29,
+    "steps": [
+      "Elegir 🍊",
+      "Elegir 🫐",
+      "Elegir 🍓",
+      "Elegir 🍫",
+      "Elegir 🍋",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de dos bolas · 29",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍊",
+        "🍦",
+        "🍓",
+        "🍌",
+        "🍫",
+        "🫐",
+        "🍋"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 4,
+      "model": [
+        "🫐",
+        "🍓",
+        "🍫",
+        "🍋"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "c5772e6749c249f52407e1fa3154447bda5eb210bdf719c8dbe420c2fb15a54b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G035",
+    "level": 30,
+    "steps": [
+      "Elegir 🥝",
+      "Juego libre",
+      "Elegir 🍇",
+      "Volver a los retos",
+      "Elegir 🍇",
+      "Elegir 🍓",
+      "Elegir 🥝",
+      "Elegir 🍌"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Helado de fiesta · 30",
+      "prompt": "Prepara el helado con los sabores del modelo. También puedes inventar tu helado.",
+      "items": [
+        "🍇",
+        "🥝",
+        "🍓",
+        "🍋",
+        "🍒",
+        "🍌",
+        "🍫"
+      ],
+      "slots": 4,
+      "base": "🍦",
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 5,
+      "model": [
+        "🍇",
+        "🍓",
+        "🥝",
+        "🍌"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "85e6a9eebfb624ee3b1249789aa2ec5f0de55f3c6d67c2dc5838cf0f2f64f7a7",
+    "status": "CONFORME"
+  }
+]

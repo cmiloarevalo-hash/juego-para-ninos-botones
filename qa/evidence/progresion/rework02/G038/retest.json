@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "G038",
+    "level": 1,
+    "steps": [
+      "Interruptor 1",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐"
+      ],
+      "states": [
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "qaBand": 1,
+      "theme": 0,
+      "variant": 0
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "6b4a01cddea2c0e21e65b1d34d86b1c2d997c5ef813e901fdf90edc6bce6224e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 2,
+    "steps": [
+      "Interruptor 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐"
+      ],
+      "states": [
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "qaBand": 1,
+      "theme": 1,
+      "variant": 0
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "6092d2de5e620374b94473254b711eea82d9cc9114204c8a8f3b551ac4a4a97d",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 3,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 3",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐"
+      ],
+      "states": [
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 2
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "92989555e53a3e76ea226e4f0fbd3511347aedbbd960f365b65736313f91e222",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 4,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 4",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 3
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "93a5a965c21d46259c0db70235f19e724bfc9f84d16ca5c8e5fedb4c5f63f23d",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 5,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 5",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 4
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "def97158816cfdf66909b983c70cf661f41b0c20ef6a690a0d6a83dc02993449",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 6,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 2",
+      "Interruptor 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 6",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 2,
+      "theme": 5
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "1f6833a930ceda83d9ca389121108bb4230ef0a47c5c2324ace91e25cc5d1e8a",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 7,
+    "steps": [
+      "Interruptor 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 7",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 0
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "c3a251ccb918e4febbc8d90e0e7f0a519c6b730fab3c1a12aa913c26faebf8d0",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 8,
+    "steps": [
+      "Interruptor 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 8",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 1
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "213e2f148929f713205c6886bbc759b1fca2ab70ee2cd89b6abe7943af7fbfaf",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 9,
+    "steps": [
+      "Interruptor 2",
+      "Interruptor 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 9",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 2
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "a4352952e6b71d820926af5fe9fc1fb047175062b43f735508e4821861f896a1",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 10,
+    "steps": [
+      "Interruptor 1",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 10",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 3
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "aacb32afaf80f39d72e7b6fa6059c3eb543f5b30d8341bd5992a983ecd26bab5",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 11,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 11",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 4
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "3c03e0163e519e11ba15cae04dc78cf804bdebfd5e2bb07b4bc42abc6493e6e9",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 12,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 12",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 5
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "7133beeea0b93ee764e1118d5f636095c5cd284b2c4da96f7a4b237758b8c84a",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 13,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 2",
+      "Interruptor 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 13",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 0
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "b61a7fb59afc08a59f3ae0d96783f11bbfb8d99eb929657373c01012d1f15667",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 14,
+    "steps": [
+      "Interruptor 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 14",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 1
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "359992d809fa1fca365f95e8c09bf3f780e05811c1854ab86adff3ca311f0e51",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 15,
+    "steps": [
+      "Interruptor 3",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 15",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 2
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "c88338f9b7fa1408bbfc334028d69e2d89a15e0c3abca7176008ebd4ed5f6638",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 16,
+    "steps": [
+      "Interruptor 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 16",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 3
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "1af0c06904b81d30e06fae4ad0238e9cc55e358768f499d45137b2b86b737b80",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 17,
+    "steps": [
+      "Interruptor 1"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 17",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 4
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "c4e8cde01b37bc03f25d936ed002f155a5fb2ba31629e4488c7aa4957a8e00bd",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 18,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 18",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 5
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "bac251c735d0c329a6578d9f1d49d946bbb2cef0bfb8b14b23aae7f42a044801",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 19,
+    "steps": [
+      "Interruptor 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 19",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 0
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "fbef3a6e8e205a5d356ae72a79e305f8cd998236b76708dd93ad5b8d7009b28e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 20,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 2",
+      "Interruptor 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 20",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 1
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "080ecaa29b7392e64d1cfcccd77d75301b5818e05cd68afb5739c0f82fcbd78a",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 21,
+    "steps": [
+      "Interruptor 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 21",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 2
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "e1bf605498ebb047b7c0bd0bd9ecfe1d74fa773e55ad1d442199c6df87cac9d5",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 22,
+    "steps": [
+      "Interruptor 3",
+      "Interruptor 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 22",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 3
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "e8895523dcd84e26563f9a605dd06ca13b8a1fd1433354fe573f7bd0f2bb5631",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 23,
+    "steps": [
+      "Interruptor 2",
+      "Interruptor 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 23",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 4
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "4b95fc0b292d2a8e1703627a36936e81ddb01bd61f3d549725cfdb90e042713e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 24,
+    "steps": [
+      "Interruptor 2",
+      "Interruptor 3",
+      "Interruptor 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 24",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 5
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "8ea9eb56b61d8b7c6404501f4763f4c425adb0864d1216e6015ee6b71e79364f",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 25,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 2",
+      "Interruptor 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 25",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 5,
+      "theme": 0
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "e31f41d6e6d3955f048cbb0ebf49d2db59680c710e1bdc4ad9ba74dee219ee0c",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 26,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 2",
+      "Interruptor 3",
+      "Interruptor 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 26",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 1
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "3be975eee0fc1bc6eef885015bc2701572e0b08d9fefbddb7d7d1f216e3145bf",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 27,
+    "steps": [
+      "Interruptor 1",
+      "Interruptor 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 27",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 2
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "00d714f120e5350ef8b2598af772444868396b82086d019a1476f2e43c4a4ad6",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 28,
+    "steps": [
+      "Interruptor 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 28",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 3
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "25e41a7f8af631604095c055c6b1ea4eabba0a26562e282ece3b6a84b323523b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 29,
+    "steps": [
+      "Interruptor 2",
+      "Interruptor 4",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Apaga la lámpara · 29",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 4
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "bea43924fd910d371842c7cbbfee6f1fa437cd5737e8645d45078e3e46091bd4",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 30,
+    "steps": [
+      "Interruptor 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Noche tranquila · 30",
+      "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 5
+    },
+    "goal": 1,
+    "previousCompletion": true,
+    "sha256": "6f0b1ef97c1c750a815c8d4cd8d631e71da848cf13b1dbbb0864f2f74c55f739",
+    "status": "CONFORME"
+  }
+]

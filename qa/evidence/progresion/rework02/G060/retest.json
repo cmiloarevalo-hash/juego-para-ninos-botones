@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "G060",
+    "level": 1,
+    "steps": [
+      "Elegir 🌅",
+      "Juego libre",
+      "Elegir 🌅",
+      "Volver a los retos",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Siguiente"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️"
+      ],
+      "states": [
+        "🌅",
+        "☀️"
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "qaBand": 1,
+      "theme": 0,
+      "variant": 0,
+      "initialState": "🌅",
+      "model": [
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "78a01bd3e0cbfc25a980469b991242cdddfddb132057797d237f90077db2f137",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 2,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️"
+      ],
+      "states": [
+        "🌅",
+        "☀️"
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "qaBand": 1,
+      "theme": 1,
+      "variant": 0,
+      "initialState": "☀️",
+      "model": [
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "045b21fd811efc6c9cf36e35cc11b397a9601aeef1d0985b2b1aaac782722aec",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 3,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 3",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 2,
+      "initialState": "☀️",
+      "model": [
+        "🌇",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "e84ccdd59aef640affe047991b32cc09c584b606c9e70ec413e811a8bbbfe7e5",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 4,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 4",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 3,
+      "initialState": "🌅",
+      "model": [
+        "🌇",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "97d58ca0f7f38362510ea180f453ffb67ab2d579229968aca94a8ca5e5926f63",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 5,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir ☀️",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 5",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 4,
+      "initialState": "☀️",
+      "model": [
+        "🌇",
+        "☀️",
+        "🌇"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "0df9a8269b46a4257311cb022e8f52681fe8febfe4940fe3afd486adc9d0b127",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 6,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 6",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 2,
+      "theme": 5,
+      "initialState": "☀️",
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "dd2934df43d9053c6c079a4c15259daaed2d4a8e540b82236720dae6e475e979",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 7,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 7",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 0,
+      "initialState": "🌇",
+      "model": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "122de266a058d5176ed8871eafdca8e1b543f185ff44f912f2f9df717ab0e0f3",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 8,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 8",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 1,
+      "initialState": "☀️",
+      "model": [
+        "🌅",
+        "🌇",
+        "🌅"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "feddc6de4b5824f3f873c33bfce8ac057862af88a96a7d5fdc55e0d3fe0c90df",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 9,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 9",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 2,
+      "initialState": "🌇",
+      "model": [
+        "🌅",
+        "🌇",
+        "☀️"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "b651b0abda5d9b0ded5343859939bc90685f9ed854473a0789658deb67a6ef64",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 10,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 10",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 3,
+      "initialState": "🌇",
+      "model": [
+        "☀️",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "c874f0135013b691698472027ac594c3eaa044eaa0a5ed33ab4238fa50fefd8c",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 11,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 11",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 4,
+      "initialState": "🌙",
+      "model": [
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌇"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "7710bf4a86b7c73c7d4fd50b8b8c239bcdfa68051fd99fcd016bc0083218a6e3",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 12,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 12",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 5,
+      "initialState": "🌇",
+      "model": [
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "52c2f6f7bc9bdf161045c3b24bd49446804fb660194378d87915771b8b29b676",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 13,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌙",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 13",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 0,
+      "initialState": "🌙",
+      "model": [
+        "☀️",
+        "🌇",
+        "🌙",
+        "🌅"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "08ce42817f3755d27c0f2045c91365f1c664dda5c2a0ff13d9508ae14f0560c4",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 14,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌙",
+      "Elegir 🌇",
+      "Elegir 🌙"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 14",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        3,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 1,
+      "initialState": "🌇",
+      "model": [
+        "☀️",
+        "🌙",
+        "🌇",
+        "🌙"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "7eb6452572e11f8a35d470b6558b60b772f99d2d420a9e2ec61f9e9e38cccd0e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 15,
+    "steps": [
+      "Elegir 🌅",
+      "Juego libre",
+      "Elegir 🌅",
+      "Volver a los retos",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir 🌙",
+      "Elegir 🌅",
+      "Siguiente"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 15",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 2,
+      "initialState": "🌅",
+      "model": [
+        "🌇",
+        "🌅",
+        "🌙",
+        "🌅"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "bfef8e147fcae3261afa999a9fd5aad3ad85574dea99689c132a7e1311bea74c",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 16,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir ☀️",
+      "Elegir 🌙",
+      "Elegir 🌇",
+      "Elegir 🌙"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 16",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        1,
+        3,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 3,
+      "initialState": "🌙",
+      "model": [
+        "🌇",
+        "☀️",
+        "🌙",
+        "🌇",
+        "🌙"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "2f197d711202f85f57ebc5dca62070b0f0b5108af838510261f62d47cd37fc6f",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 17,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌙",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 17",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 4,
+      "initialState": "🌅",
+      "model": [
+        "🌇",
+        "🌙",
+        "🌅",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "19e782eda6139cd3e94f3eec50c4d6cb5981b0462265829e5d9ea57ccb5dd66e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 18,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌙",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 18",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        3,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 5,
+      "initialState": "🌅",
+      "model": [
+        "🌙",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "e594d9c45bd99ae691734c6b8b5e29bc145c08381576fdbe1d3b0108f3279f7b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 19,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌙",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir 🌙",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 19",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        3,
+        1,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 0,
+      "initialState": "☀️",
+      "model": [
+        "🌙",
+        "☀️",
+        "🌅",
+        "🌙",
+        "🌇"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "939236bd764566169548e361853972e47ec44f159cf91eb5e5176c5a26063528",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 20,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌙",
+      "Elegir 🌇",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 20",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        3,
+        2,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 1,
+      "initialState": "🌅",
+      "model": [
+        "🌙",
+        "🌇",
+        "☀️",
+        "🌇",
+        "🌅"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "dfbe115cd8c302dd19e4f1b07128d35734c05bcb039aff45b01bf7de803b1cb1",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 21,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 21",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 2,
+      "initialState": "🌇",
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "3d16b1cf11fd02e191141693b80f07ce01d949979e80addfc8acfdc90b4cb976",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 22,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 22",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 3,
+      "initialState": "☀️",
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "🌇"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "45648cdf21d04ad9375214e7cd27a3ca90fae7bf12cf748e567c1500507f69fa",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 23,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌙",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 23",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 4,
+      "initialState": "🌇",
+      "model": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "b8b53b6d354afae6546510c0819405690bc2d171a145c8bf77e64e5f759c95b2",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 24,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌙",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 24",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 5,
+      "initialState": "☀️",
+      "model": [
+        "🌅",
+        "🌇",
+        "🌙",
+        "🌅",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "333c92b03aaa0d96e72c49475d24bacd01e3a0bec9dbeed6e85d4b592ff1456b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 25,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 25",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 5,
+      "theme": 0,
+      "initialState": "🌙",
+      "model": [
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "71e59a460e955d15000bbc19f405969961d6ed253371b4472101750f217e54d3",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 26,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 26",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 1,
+      "initialState": "🌇",
+      "model": [
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "1040abcac3bd95c08e388720e120d653ae36c309424ff182a166ec8dce68ef18",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 27,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 27",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 2,
+      "initialState": "🌙",
+      "model": [
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌇"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "ba571a206047e3ee1b2f2bd6486640ede95d3c5106fc48b26e248a7cfd684399",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 28,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌙",
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌙",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 28",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        3,
+        0,
+        2,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 3,
+      "initialState": "🌇",
+      "model": [
+        "☀️",
+        "🌙",
+        "🌅",
+        "🌇",
+        "🌙",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "9c249f80de20c5e4bfbfca1d1e2a8eef9733227882423e5a4e38ba494c482b6c",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 29,
+    "steps": [
+      "Elegir 🌅",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Sol y luna · 29",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 4,
+      "initialState": "🌅",
+      "model": [
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "a03a4875f774f877dae7a66dcb7d6b7c9e0869fe9e46eb962d5b6286d7826be0",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 30,
+    "steps": [
+      "Elegir 🌅",
+      "Juego libre",
+      "Elegir 🌅",
+      "Volver a los retos",
+      "Elegir 🌇",
+      "Elegir ☀️",
+      "Elegir 🌇",
+      "Elegir 🌅",
+      "Elegir ☀️",
+      "Elegir 🌅",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "El cielo cambia · 30",
+      "prompt": "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 5,
+      "initialState": "🌙",
+      "model": [
+        "🌇",
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "f53be1b7be1e1732d939e2a2a50e49600e2bc26c97b228bcbfee227d8b577380",
+    "status": "CONFORME"
+  }
+]

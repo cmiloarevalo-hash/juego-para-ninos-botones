@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "G025",
+    "level": 1,
+    "steps": [
+      "Elegir ☀️",
+      "Juego libre",
+      "Elegir 🌸",
+      "Volver a los retos",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Siguiente"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️"
+      ],
+      "states": [
+        "🌸",
+        "☀️"
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "qaBand": 1,
+      "theme": 0,
+      "variant": 0,
+      "initialState": "☀️",
+      "model": [
+        "🌸",
+        "☀️"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "931c36f91e3cafcdad669de3f1832d62a9239e8b30e809cf32c2b6b46195e136",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 2,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️"
+      ],
+      "states": [
+        "🌸",
+        "☀️"
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "qaBand": 1,
+      "theme": 1,
+      "variant": 0,
+      "initialState": "🌸",
+      "model": [
+        "☀️",
+        "🌸"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "e6ba51b6388a686a89ec943b3d228174841bb16e66b3e216f0796470908de28b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 3,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 3",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 2,
+      "initialState": "🍂",
+      "model": [
+        "🌸",
+        "☀️",
+        "🌸"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "3a4ffab9916d4f783085cbacb7a8d02b030a5b45e63d5d1db3a19b4b4cda3e7c",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 4,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🍂"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 4",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "target": [
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 3,
+      "initialState": "☀️",
+      "model": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "cff59714e62cf72153f9c154fffd9989f78cf2a4dcf221e68ea4ffecd0227ec7",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 5,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir 🍂",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 5",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "target": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 4,
+      "initialState": "🍂",
+      "model": [
+        "🌸",
+        "🍂",
+        "☀️"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "07100b4a7373927298301db4a23b1bcd5e2e1f95517558e07b620abcb2044c0b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 6,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 6",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 2,
+      "theme": 5,
+      "initialState": "🍂",
+      "model": [
+        "☀️",
+        "🌸",
+        "☀️"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "552f841b947870e3087d499b3810d4f4bd94127d980b05d79f157022fbeaebec",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 7,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir 🍂"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 7",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "target": [
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 0,
+      "initialState": "🌸",
+      "model": [
+        "☀️",
+        "🌸",
+        "🍂"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "1eae93250359fc4ed9e9d9a2d21dc65d6a335e0f767097b1012b68ed560ae0c4",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 8,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🍂",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 8",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "target": [
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 1,
+      "initialState": "🍂",
+      "model": [
+        "☀️",
+        "🍂",
+        "🌸"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "e37d5adb6324aff3dd8b62790f057b006dac4f702529ac21ed339672a5cf38aa",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 9,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🍂",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 9",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "target": [
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 2,
+      "initialState": "🌸",
+      "model": [
+        "☀️",
+        "🍂",
+        "☀️"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "e2fdee72a48961200e71d834ff72e7f2087c5efb5d0157aafa32250d698e05d2",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 10,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir 🍂",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 10",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂"
+      ],
+      "target": [
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 3,
+      "initialState": "🌸",
+      "model": [
+        "🍂",
+        "🌸",
+        "☀️"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "a506e23f6829605a8ea354d063181c571fdd8bb07972278d195f9ecc41db1582",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 11,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir 🍂",
+      "Elegir ❄️",
+      "Elegir 🌸",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 11",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 4,
+      "initialState": "🌸",
+      "model": [
+        "🍂",
+        "❄️",
+        "🌸",
+        "☀️"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "3d9c116c01e76d9969f08dd004d4dadbfd2a5a250eecf337220bdaa33062372e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 12,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ❄️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 12",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 5,
+      "initialState": "🌸",
+      "model": [
+        "❄️",
+        "🌸",
+        "☀️",
+        "🌸"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "a69857ff0fd041c25b603a48dd327d255a830b9dbc12c87789f65d955d15e832",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 13,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ❄️",
+      "Elegir ☀️",
+      "Elegir 🍂",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 13",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 0,
+      "initialState": "☀️",
+      "model": [
+        "❄️",
+        "☀️",
+        "🍂",
+        "🌸"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "e924349a0f13a5850d4c31cf383804bcc6bba8e6694d66f3a09c20a1640272b2",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 14,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ❄️",
+      "Elegir 🍂",
+      "Elegir ☀️",
+      "Elegir 🍂"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 14",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 1,
+      "initialState": "🌸",
+      "model": [
+        "❄️",
+        "🍂",
+        "☀️",
+        "🍂"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "5b68ab4f3221b3feb1b7554bb1603f9805b307a607c39fd8e9b596f1a80ef894",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 15,
+    "steps": [
+      "Elegir ☀️",
+      "Juego libre",
+      "Elegir 🌸",
+      "Volver a los retos",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Siguiente"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 15",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 2,
+      "initialState": "🍂",
+      "model": [
+        "🌸",
+        "☀️",
+        "🌸",
+        "☀️"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "6a3a661afc0cdc10e16fa7ca652318fd7350d99ec3ec29e61a656d04dca22d44",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 16,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 16",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 3,
+      "initialState": "☀️",
+      "model": [
+        "🌸",
+        "☀️",
+        "🌸",
+        "☀️",
+        "🌸"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "256e914b4aa662e5045b620cf5d25c4e9952b3a5eecc1d606b23441ff2c55831",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 17,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir ❄️",
+      "Elegir 🌸",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 17",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        0,
+        1,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 4,
+      "initialState": "🍂",
+      "model": [
+        "🌸",
+        "☀️",
+        "❄️",
+        "🌸",
+        "☀️"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "e8d3d73a0173789b27615a567b739d4946fed6353e854d466e0841fff73cc13d",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 18,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir 🍂",
+      "Elegir ❄️",
+      "Elegir ☀️",
+      "Elegir 🍂"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 18",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        0,
+        2,
+        3,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 5,
+      "initialState": "☀️",
+      "model": [
+        "🌸",
+        "🍂",
+        "❄️",
+        "☀️",
+        "🍂"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "3aeb691e232208b09f67ef0a8f7c85cf295669b7baaf3cfed639eb6c2fefcf41",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 19,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 19",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 0,
+      "initialState": "❄️",
+      "model": [
+        "☀️",
+        "🌸",
+        "☀️",
+        "🌸",
+        "☀️"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "0fada91db76eb083a1aa32e01c2fd4543668e2aa3fdd7ffb793582ebe09dba0e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 20,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🍂",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 20",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 1,
+      "initialState": "🍂",
+      "model": [
+        "☀️",
+        "🍂",
+        "🌸",
+        "☀️",
+        "🌸"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "9e4e5f4ca0dd2a6dd469143bce94fefbbb60c7ff28017779aa3f15fb2a2db6f1",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 21,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🍂",
+      "Elegir 🌸",
+      "Elegir 🍂",
+      "Elegir ❄️",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 21",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        2,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 2,
+      "initialState": "❄️",
+      "model": [
+        "☀️",
+        "🍂",
+        "🌸",
+        "🍂",
+        "❄️",
+        "🌸"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "cf4dae8efcec43d91a5d75d5b3af01ac2449f92848d189712d7c7e95618f46a1",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 22,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir ❄️",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 22",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        1,
+        3,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 3,
+      "initialState": "🍂",
+      "model": [
+        "☀️",
+        "❄️",
+        "☀️",
+        "🌸",
+        "☀️",
+        "🌸"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "54df620aa06b2e4d6e96eb9332183cb6fdd979a4f243c07c28f81cef7c55ae1d",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 23,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir 🍂",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🍂",
+      "Elegir 🌸",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 23",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 4,
+      "initialState": "🌸",
+      "model": [
+        "🍂",
+        "🌸",
+        "☀️",
+        "🍂",
+        "🌸",
+        "☀️"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "39bc0430f96c59c5025e5c19bc7543a6350eba49b585382b06722388b33a466e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 24,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir 🍂",
+      "Elegir ☀️",
+      "Elegir 🍂",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 24",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 5,
+      "initialState": "❄️",
+      "model": [
+        "🍂",
+        "☀️",
+        "🍂",
+        "🌸",
+        "☀️",
+        "🌸"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "f0e98cea6fdb9f295e67324f170fd658ea77914fb97318ccd6fdec66a04c6d78",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 25,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir 🍂",
+      "Elegir ❄️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 25",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        2,
+        3,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 5,
+      "theme": 0,
+      "initialState": "🌸",
+      "model": [
+        "🍂",
+        "❄️",
+        "🌸",
+        "☀️",
+        "🌸",
+        "☀️"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "c9271f8bc4fe439038fed6c2226fb88e97789767e2631708004bea246d689258",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 26,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir 🍂",
+      "Elegir ❄️",
+      "Elegir 🍂",
+      "Elegir ❄️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 26",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        2,
+        3,
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 1,
+      "initialState": "❄️",
+      "model": [
+        "🍂",
+        "❄️",
+        "🍂",
+        "❄️",
+        "🌸",
+        "☀️",
+        "🌸"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "0d140425f2fb4d079d3e926c30d2e067bdd2d6d2758d9357b0a571a144de3da5",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 27,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ❄️",
+      "Elegir 🌸",
+      "Elegir ❄️",
+      "Elegir 🌸",
+      "Elegir 🍂",
+      "Elegir ☀️",
+      "Elegir ❄️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 27",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        3,
+        0,
+        3,
+        0,
+        2,
+        1,
+        3
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 2,
+      "initialState": "☀️",
+      "model": [
+        "❄️",
+        "🌸",
+        "❄️",
+        "🌸",
+        "🍂",
+        "☀️",
+        "❄️"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "15fe702c2ce3f950caca3226ea0d6d679f468b132b75a4a044f8b50fb60f251b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 28,
+    "steps": [
+      "Elegir 🌸",
+      "Elegir ❄️",
+      "Elegir ☀️",
+      "Elegir ❄️",
+      "Elegir 🍂",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir 🍂"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 28",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        3,
+        1,
+        3,
+        2,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 3,
+      "initialState": "🌸",
+      "model": [
+        "❄️",
+        "☀️",
+        "❄️",
+        "🍂",
+        "☀️",
+        "🌸",
+        "🍂"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "7e46b4e2a174e610b5076397618d2524dff0b79fd244daedfad00d9ecda540b5",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 29,
+    "steps": [
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Siguiente"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Primavera y otoño · 29",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 4,
+      "initialState": "🍂",
+      "model": [
+        "🌸",
+        "☀️",
+        "🌸",
+        "☀️",
+        "🌸",
+        "☀️",
+        "🌸"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "514e174d3f875ae0638b5f6d90835db58f7bed1b00dd377168d26a189c38ffce",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G025",
+    "level": 30,
+    "steps": [
+      "Elegir ☀️",
+      "Juego libre",
+      "Elegir 🌸",
+      "Volver a los retos",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🌸",
+      "Elegir ☀️",
+      "Elegir 🍂"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "config": {
+      "title": "Las cuatro estaciones · 30",
+      "prompt": "Mira el modelo y cambia el árbol a cada estación. Puedes explorar libremente.",
+      "items": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "states": [
+        "🌸",
+        "☀️",
+        "🍂",
+        "❄️"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 5,
+      "initialState": "☀️",
+      "model": [
+        "🌸",
+        "☀️",
+        "🌸",
+        "☀️",
+        "🌸",
+        "☀️",
+        "🍂"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "0e0b41cedc89a0054dbb9691124aece7877bad437cdad1001d2a0a816f411b92",
+    "status": "CONFORME"
+  }
+]

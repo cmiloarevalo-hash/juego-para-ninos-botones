@@ -1,0 +1,37 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const base='http://127.0.0.1:58943/',cdp='http://127.0.0.1:9241',root=path.resolve('qa/evidence/progresion/rework02'),ids=process.argv.slice(2),sleep=t=>new Promise(r=>setTimeout(r,t)),q=JSON.stringify;
+(async()=>{const tab=await(await fetch(cdp+'/json/new?'+encodeURIComponent(base),{method:'PUT'})).json(),ws=new WebSocket(tab.webSocketDebuggerUrl);await new Promise((ok,no)=>{ws.onopen=ok;ws.onerror=no});let n=0,pend=new Map(),errs=[];ws.onmessage=({data})=>{let m=JSON.parse(data);if(m.method==='Runtime.exceptionThrown')errs.push(m.params.exceptionDetails.exception?.description||m.params.exceptionDetails.text);if(m.id&&pend.has(m.id)){let [ok,no]=pend.get(m.id);pend.delete(m.id);m.error?no(Error(m.error.message)):ok(m.result)}};const call=(method,params={})=>new Promise((ok,no)=>{let id=++n;pend.set(id,[ok,no]);ws.send(JSON.stringify({id,method,params}))});const ev=async expression=>{let r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value};
+await call('Runtime.enable');await call('Page.enable');await call('Network.enable');await call('Network.setCacheDisabled',{cacheDisabled:true});await call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});await call('Page.navigate',{url:base+'?rework02='+Date.now()});await sleep(600);
+await ev(`fsSuppressed=true;prefs.voice=false;prefs.sfx=true;prefs.difficulty='normal';prefs.guideVoice='recorded';prefs.reducedMotion=true;window.__qaNoteLog=[];const qaOldParam=AudioParam.prototype.setValueAtTime;AudioParam.prototype.setValueAtTime=function(v,t){if(v>50)window.__qaNoteLog.push(v);return qaOldParam.call(this,v,t)};`);
+async function click(sel){let p=await ev(`(()=>{let e=[...document.querySelectorAll(${q(sel)})].find(e=>!e.disabled&&e.getClientRects().length);if(!e)return null;e.scrollIntoView({block:'center',inline:'center'});let r=e.getBoundingClientRect();for(let a of [.5,.35,.65,.2,.8])for(let b of [.5,.35,.65,.2,.8]){let x=r.x+r.width*a,y=r.y+r.height*b,h=document.elementFromPoint(x,y);if(h&&(e===h||e.contains(h)))return {x,y,label:e.getAttribute('aria-label')}}return null})()`);if(!p)throw Error('Not clickable '+sel);await call('Input.dispatchMouseEvent',{type:'mousePressed',x:p.x,y:p.y,button:'left',buttons:1,clickCount:1});await call('Input.dispatchMouseEvent',{type:'mouseReleased',x:p.x,y:p.y,button:'left',buttons:0,clickCount:1});await sleep(70);return p.label}
+const count=()=>ev('exState.count'),completed=()=>ev('exProgress.completed.includes(exId(exState.g,exState.n))'),won=()=>ev('!!document.querySelector(".kid-reward")'),start=(id,l)=>ev(`exStart(EX_GAMES.find(g=>g.id==='${id}'),${l})`),assert=(v,m)=>{if(!v)throw Error(m)};
+async function snap(dir,f){let x=await call('Page.captureScreenshot',{format:'jpeg',quality:83,captureBeyondViewport:false}),b=Buffer.from(x.data,'base64');fs.writeFileSync(path.join(dir,f+'.jpg'),b);return crypto.createHash('sha256').update(b).digest('hex')}
+for(let id of ids){let dir=path.join(root,id),rows=[];fs.mkdirSync(dir,{recursive:true});
+for(let l=1;l<=30;l++){let rec={id,level:l,steps:[],checks:[]},begin=errs.length;try{
+ await start(id,l);await sleep(50);let c=rec.config=await ev('JSON.parse(JSON.stringify(exState.l))');rec.goal=await ev('exState.goal');rec.previousCompletion=await completed();
+ const name='L'+String(l).padStart(2,'0');rec.sha256=await snap(dir,name);
+ assert(!(await won()),'Premature reward');assert(await count()===0,'Nonzero initial score');assert(await ev('!document.querySelector("[data-ex-action=finish]")'),'Guided bypass exists');
+ const label=x=>'[aria-label='+q((id==='G100'?'Tocar ':id==='G053'?'Mezclar ':'Elegir ')+x)+']';
+ if(id==='G038'){
+  let diff=c.states.map((v,i)=>v!==c.target[i]?i:-1).filter(i=>i>=0);assert(diff.length>0,'already solved');for(let i=0;i<diff.length;i++){rec.steps.push(await click('[aria-label='+q('Interruptor '+(diff[i]+1))+']'));assert(await count()===(i===diff.length-1?1:0),'switch state score');let val=await ev('document.querySelector('+q('[aria-label='+q('Interruptor '+(diff[i]+1))+']')+').getAttribute("aria-pressed")');assert(val===String(!!c.target[diff[i]]),'switch did not reflect actual state')}
+ }else if(id==='G053'){
+  for(let j=0;j<c.model.length;j++){let recipe=c.model[j],wrong=c.items.find(x=>!recipe.slice(0,2).includes(x));if(wrong){rec.steps.push(await click(label(wrong)));assert(await count()===j,'wrong color incremented')}
+  rec.steps.push(await click(label(recipe[0])));assert(await count()===j,'single color incremented');rec.steps.push(await click(label(recipe[1])));assert(await count()===j+1,'recipe not credited');assert(await ev('Array.from(exState.body.querySelectorAll("svg ellipse")).some(e=>e.getAttribute("fill")==='+q(recipe[2])+')'),'rendered mix color mismatch');if(j+1<c.model.length)await sleep(660)}
+ }else{
+  let seq=c.pattern?c.pattern.map(i=>c.items[i]):c.model;assert(seq.length===rec.goal,'model/goal mismatch');
+  let wrong=c.items.find(x=>x!==seq[0]);rec.steps.push(await click(label(wrong)));assert(await count()===0,'wrong input credited');
+  if([1,15,30].includes(l)&&await ev('!!document.querySelector(".qa-free")')){let pre=await completed();rec.steps.push(await click('.qa-free'));await sleep(120);rec.steps.push(await click(label(c.items[0])));assert(!(await won()),'free reward');rec.steps.push(await click('[data-ex-action="free-exit"]'));assert(await ev('view==="ex-map"'),'free exit');assert(await ev(`exProgress.completed.includes(exId(EX_GAMES.find(g=>g.id==='${id}'),${l}))`)===pre,'free credited');rec.checks.push('free did not credit');await start(id,l);await sleep(40)}
+  await ev('window.__qaNoteLog=[]');
+  for(let j=0;j<seq.length;j++){rec.steps.push(await click(label(seq[j])));assert(await count()===j+1,'wrong counter '+j);if(j+1<seq.length)assert(!(await won()),'premature completion')}
+  if(id==='G100'){let notes=await ev('window.__qaNoteLog');assert(seq.every(x=>notes.includes(c.notes[c.items.indexOf(x)])),'note mismatch');rec.notes=notes}
+  if(id==='G036'){let shape=await ev('exState.body.querySelector("svg").innerHTML');assert(c.base==='🥗'?shape.includes('#bfdde2'):shape.includes('#dfae6e'),'wrong dish')}
+  if(id==='G089'&&seq.includes('🥕'))assert(await ev('Array.from(exState.body.querySelectorAll("svg text")).some(e=>e.textContent==="🥕"&&e.getAttribute("x")==="160"&&e.getAttribute("y")==="62")'),'snow nose placement');
+ }
+ if([1,3,10,15,21,30].includes(l))await snap(dir,name+'-resuelto');
+ await sleep(710);assert(await won(),'reward absent');assert(await completed(),'not persisted');
+ if([1,10,15,29].includes(l)){rec.steps.push(await click('[data-ex-action="next"]'));assert(await ev('exState.n')===l+1,'next mismatch')}
+ if(errs.length!==begin)throw Error(errs.slice(begin).join(';'));rec.status='CONFORME';rec.checks.push('complete via real clicks');
+ }catch(e){rec.status='OBSERVACION';rec.error=e.message;console.log(id+' L'+l+' '+e.message)}rows.push(rec);fs.writeFileSync(path.join(dir,'retest.json'),JSON.stringify(rows,null,2));}
+console.log(JSON.stringify({id,levels:rows.length,conforme:rows.filter(x=>x.status==='CONFORME').length,actions:rows.reduce((n,r)=>n+r.steps.length,0),errors:rows.filter(x=>x.error).map(x=>[x.level,x.error])}));}
+ws.close();await fetch(cdp+'/json/close/'+tab.id);
+})().catch(e=>{console.error(e);process.exit(1)});
