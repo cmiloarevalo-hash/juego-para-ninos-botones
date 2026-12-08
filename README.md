@@ -4,6 +4,11 @@
 
 Paddle Live es el único motor de pago autorizado. Flow y todos los entornos Sandbox quedan suspendidos como líneas de trabajo comercial; sus respaldos históricos se conservan. El alcance está congelado: Copito Gratis (20 juegos y 600 actividades), Copito Completo (100 juegos y 3.000 actividades), dos cuadernos, acceso web y Android, identificación Google, pago único de $4.990 CLP con impuestos incluidos, sin suscripción ni anuncios.
 
+
+
+### Cambio de precio autorizado — 8 diciembre 2026
+El titular fija el precio comercial futuro de Copito en **US$5 (USD 5.00, pago único)**, tanto para la edición inglesa como para la española. La edición inglesa debe prepararse directamente con USD 5. La edición española mantiene por ahora el importe publicado de $4.990 CLP; su migración a USD 5 queda pendiente dentro de la actividad existente de conectar el pago real Paddle Live. No habilitar cobros ni modificar el precio CLP actual hasta implementar ese cambio de forma coordinada. No se agrega una cuarta actividad de cierre. Paddle Live sigue siendo el único motor de pago autorizado.
+
 ## Únicas tres actividades pendientes de cierre
 
 1. [ ] **Recibir la respuesta y aprobación de Paddle.** Confirmar el registro del vendedor como persona natural chilena y completar la aprobación comercial y del dominio. La consulta ya fue enviada a soporte; el producto y precio están registrados en Paddle Live.
