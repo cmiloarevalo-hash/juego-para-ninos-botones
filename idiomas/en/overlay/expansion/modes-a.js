@@ -149,7 +149,7 @@ EX_MODES.elevator=s=>{
 };
 EX_MODES.inflate=s=>{
  let r=0,steps=0,l=s.l;exGoal(l.steps.length);let p=s.body,stage=exEl('ex-inflate-stage',p),bubble=exEl('ex-bubble',stage,'✧');
- let b=exBtn(p,'🫧',"Blow",()=>{steps++;bubble.style.transform='scale('+(0.4+steps/l.steps[r]*.65)+')';if(steps===l.steps[r]){if(!exStep()){r++;steps=0;bubble.style.transform='scale(.4)';bubble.style.background=['#a7d9ec','#d0b4e8','#bce2cc'][r%3]}}},'ex-large ex-next');exGood(b);
+ let b=exBtn(p,'🫧',"Blow bubbles",()=>{steps++;bubble.style.transform='scale('+(0.4+steps/l.steps[r]*.65)+')';if(steps===l.steps[r]){if(!exStep()){r++;steps=0;bubble.style.transform='scale(.4)';bubble.style.background=['#a7d9ec','#d0b4e8','#bce2cc'][r%3]}}},'ex-large ex-next');exGood(b);
 };
 EX_MODES.signal=s=>{
  let p=s.body,l=s.l,green=false;exGoal(l.goal);
