@@ -1,0 +1,3751 @@
+[
+  {
+    "id": "G016",
+    "level": 1,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "💛",
+        "🌙",
+        "☁️"
+      ],
+      "slots": 4,
+      "voiceBase": 1
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      },
+      {
+        "text": "⭐",
+        "x": "55",
+        "y": "48"
+      },
+      {
+        "text": "💛",
+        "x": "128",
+        "y": "91"
+      },
+      {
+        "text": "🌙",
+        "x": "201",
+        "y": "134"
+      },
+      {
+        "text": "☁️",
+        "x": "64",
+        "y": "62"
+      },
+      {
+        "text": "⭐",
+        "x": "137",
+        "y": "105"
+      },
+      {
+        "text": "💛",
+        "x": "210",
+        "y": "148"
+      },
+      {
+        "text": "🌙",
+        "x": "73",
+        "y": "76"
+      },
+      {
+        "text": "☁️",
+        "x": "146",
+        "y": "119"
+      },
+      {
+        "text": "⭐",
+        "x": "219",
+        "y": "162"
+      },
+      {
+        "text": "💛",
+        "x": "82",
+        "y": "90"
+      },
+      {
+        "text": "🌙",
+        "x": "155",
+        "y": "133"
+      },
+      {
+        "text": "☁️",
+        "x": "228",
+        "y": "61"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "0c4ee1b84455e2bcba3b0bd7c30dd3e04b669a69d169eb0e44e7991b34590b3d",
+    "layoutSignature": "637f10e24156d588",
+    "configSignature": "b5596af096bb6d80",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 2,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🐇",
+        "🐑",
+        "🌸",
+        "🦋",
+        "❤️"
+      ],
+      "slots": 6,
+      "voiceBase": 2
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      },
+      {
+        "text": "🐇",
+        "x": "55",
+        "y": "48"
+      },
+      {
+        "text": "🐑",
+        "x": "128",
+        "y": "91"
+      },
+      {
+        "text": "🌸",
+        "x": "201",
+        "y": "134"
+      },
+      {
+        "text": "🦋",
+        "x": "64",
+        "y": "62"
+      },
+      {
+        "text": "❤️",
+        "x": "137",
+        "y": "105"
+      },
+      {
+        "text": "🐇",
+        "x": "210",
+        "y": "148"
+      },
+      {
+        "text": "🐑",
+        "x": "73",
+        "y": "76"
+      },
+      {
+        "text": "🌸",
+        "x": "146",
+        "y": "119"
+      },
+      {
+        "text": "🦋",
+        "x": "219",
+        "y": "162"
+      },
+      {
+        "text": "❤️",
+        "x": "82",
+        "y": "90"
+      },
+      {
+        "text": "🐇",
+        "x": "155",
+        "y": "133"
+      },
+      {
+        "text": "🐑",
+        "x": "228",
+        "y": "61"
+      },
+      {
+        "text": "🌸",
+        "x": "91",
+        "y": "104"
+      },
+      {
+        "text": "🦋",
+        "x": "164",
+        "y": "147"
+      },
+      {
+        "text": "❤️",
+        "x": "237",
+        "y": "75"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "20e154011fbc1e19123b67968567412928213861fd16b8472d8342397af7cac3",
+    "layoutSignature": "a9098796468cdd78",
+    "configSignature": "dc0ec7c77005574a",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 3,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 3",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "☁️",
+        "💛",
+        "🌙"
+      ],
+      "slots": 3,
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "76d3028602faf5da8ba9eb562217c702d33113ec80979e32e5c5742ef1441c1a",
+    "layoutSignature": "b1198d7904ab1752",
+    "configSignature": "e593681a6ae4bc37",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 4,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 4",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🐑",
+        "🐇",
+        "🌸",
+        "❤️",
+        "🦋"
+      ],
+      "slots": 3,
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "7cb2ad7845b51feba26ed1765b98f3cf46cc0ce223ac2179fa5186098bb5f930",
+    "layoutSignature": "c4f323231ba9dd95",
+    "configSignature": "fcb9d1b5fce50f88",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 5,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 5",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "☁️",
+        "💛",
+        "⭐",
+        "🌙"
+      ],
+      "slots": 3,
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "4f005b415db35d03b635a99d17781de04de75edbb92af91298b138db4c554f86",
+    "layoutSignature": "8a18a9679b3421f4",
+    "configSignature": "e67fcb3aa1aade12",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 6,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 6",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "❤️",
+        "🌸",
+        "🐇",
+        "🐑",
+        "🦋"
+      ],
+      "slots": 3,
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "4b6314405ea2b758f65a0bd670ddb953c721754e5f7ded354c4ffb1d2fea02a3",
+    "layoutSignature": "024fa38e4bee4425",
+    "configSignature": "764a3ee4b816dead",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 7,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 7",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🌙",
+        "⭐",
+        "💛",
+        "☁️"
+      ],
+      "slots": 3,
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "131c45451522c73ec95c4be171138ac44d8352ae6b633375394400bfc13dba74",
+    "layoutSignature": "d41b60cffe7b4f87",
+    "configSignature": "42b6866134455f45",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 8,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 8",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🐇",
+        "🌸",
+        "🐑",
+        "🦋",
+        "❤️"
+      ],
+      "slots": 3,
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "4f275a470b820c6e233eca09f9a6c9f6736f817be852d55fd475cdb718ae14a9",
+    "layoutSignature": "15345385b606c066",
+    "configSignature": "b9df2faae895824a",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 9,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 9",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🌙",
+        "💛",
+        "⭐",
+        "☁️"
+      ],
+      "slots": 3,
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "7c636d621cf0fac4a1b6911390fcf7b83f0c8365b10dba5dfe672bb9865ea7ef",
+    "layoutSignature": "21a1e85062838a25",
+    "configSignature": "8da3af7a4ef06759",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 10,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 10",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "❤️",
+        "🦋",
+        "🌸",
+        "🐑",
+        "🐇"
+      ],
+      "slots": 3,
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 3,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "8a8c4fcc90f54e4b2eb38cc06778b758f92dfa93a9be71758c60802e0c0fc5f4",
+    "layoutSignature": "0086c279484826a2",
+    "configSignature": "12e98a1057294959",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 11,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 11",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "💛",
+        "☁️",
+        "🌙",
+        "⭐"
+      ],
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      },
+      {
+        "text": "💛",
+        "x": "55",
+        "y": "48"
+      },
+      {
+        "text": "☁️",
+        "x": "128",
+        "y": "91"
+      },
+      {
+        "text": "🌙",
+        "x": "201",
+        "y": "134"
+      },
+      {
+        "text": "⭐",
+        "x": "64",
+        "y": "62"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "0c503e40f0d594f8b6b769ddbeb6d98de04135a071f47310b0924f370b7aa5e2",
+    "layoutSignature": "7a2afa4b959845d3",
+    "configSignature": "6f3fc68d20c09269",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 12,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 12",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🌸",
+        "🦋",
+        "🐑",
+        "❤️",
+        "🐇"
+      ],
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "d31dc673b8fa566470210f330ca6c9b8f69e347fbfcbc69bb4f6d0954ee393c1",
+    "layoutSignature": "a7c0c74dadab0445",
+    "configSignature": "741bb402e3a009ad",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 13,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 13",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "☁️",
+        "🌙",
+        "💛",
+        "⭐"
+      ],
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "eafef2ad810a27670beab9e517154b994e6fb06249384cb9b8ec4aaf94d52410",
+    "layoutSignature": "c8faff6cb3c51ccd",
+    "configSignature": "8194663420d26acc",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 14,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 14",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "❤️",
+        "🐇",
+        "🦋",
+        "🌸",
+        "🐑"
+      ],
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "7c1066c8d3b4e07a7851432857d59770b38e10fed3b81418b494089bc70a1e92",
+    "layoutSignature": "fa6600faeb45a90d",
+    "configSignature": "0e80a3bc1600f3af",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 15,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 15",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "☁️",
+        "🌙",
+        "💛"
+      ],
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "79c1a5deec40a3a2fa9a57af3c02b72fa0b37384a5d6120f9fc548896861a239",
+    "layoutSignature": "81c3841c59e31540",
+    "configSignature": "4ffa780f2c917f68",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 16,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 16",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "❤️",
+        "🐑",
+        "🦋",
+        "🐇",
+        "🌸"
+      ],
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "8cfb8fa5beda2f5de92ac27fd05c2621e3b43688a514d55a665cf53f0e48a69c",
+    "layoutSignature": "6e3f12436d759e45",
+    "configSignature": "c2b3dff674a4b16f",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 17,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 17",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "☁️",
+        "⭐",
+        "💛",
+        "🌙"
+      ],
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "5fb840f428f442f6963db8bef31f00dda35da54b894f27687e8fc7dd2d659b4e",
+    "layoutSignature": "94e88717009d2231",
+    "configSignature": "742950f7333dabab",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 18,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 18",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "❤️",
+        "🐇",
+        "🐑",
+        "🦋",
+        "🌸"
+      ],
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "f2b1916689bbfe5b21600be12690f65d79f179f1d056c467082f7cccb96ae9ca",
+    "layoutSignature": "e43fe29c1f707a22",
+    "configSignature": "bdf37fd79a879093",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 19,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 19",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "☁️",
+        "💛",
+        "⭐",
+        "🌙"
+      ],
+      "slots": 4,
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "06d5a3748d0435626a6e18efa69a15ee1f8bd5a9561c58dff422714b5722149b",
+    "layoutSignature": "8a18a9679b3421f4",
+    "configSignature": "74b9973e4dcef8f3",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 20,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 20",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "❤️",
+        "🌸",
+        "🐇",
+        "🐑",
+        "🦋"
+      ],
+      "slots": 4,
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 4,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "c3ba7fc9cfefadedcf71c148160573dadd653b3fcf39f45aad6b6c46ff95641f",
+    "layoutSignature": "024fa38e4bee4425",
+    "configSignature": "277a5e6ac012badb",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 21,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 21",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🌙",
+        "⭐",
+        "💛",
+        "☁️"
+      ],
+      "slots": 5,
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      },
+      {
+        "text": "🌙",
+        "x": "55",
+        "y": "48"
+      },
+      {
+        "text": "⭐",
+        "x": "128",
+        "y": "91"
+      },
+      {
+        "text": "💛",
+        "x": "201",
+        "y": "134"
+      },
+      {
+        "text": "☁️",
+        "x": "64",
+        "y": "62"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "df9977a0120a5f360b10f9ca0689d6f4b628d5a53bc784d0751a98e1d39637d7",
+    "layoutSignature": "e1764e26e135fb8f",
+    "configSignature": "4cd5f6a9a5f63430",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 22,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 22",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🐇",
+        "🌸",
+        "🐑",
+        "🦋",
+        "❤️"
+      ],
+      "slots": 5,
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "0ee22a45a9eaf1adfea69cd1cd0006cd18ec029980335d2af99845fb6698bfef",
+    "layoutSignature": "15345385b606c066",
+    "configSignature": "c70aca99fdd0947b",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 23,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 23",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🌙",
+        "💛",
+        "⭐",
+        "☁️"
+      ],
+      "slots": 5,
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "8336c7507502f1ed465cfdada7af56c725689e79cb56670e54ad6f5495d55054",
+    "layoutSignature": "21a1e85062838a25",
+    "configSignature": "52cd0cb47ec2897e",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 24,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 24",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🐇",
+        "🦋",
+        "🌸",
+        "🐑",
+        "❤️"
+      ],
+      "slots": 5,
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "65273a20f61436af0dd54364918388e26292dc99b496a4525336a8c88a29304a",
+    "layoutSignature": "d348f4b9b9918a90",
+    "configSignature": "1882073bf9ddebf8",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 25,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 25",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "💛",
+        "☁️",
+        "🌙",
+        "⭐"
+      ],
+      "slots": 5,
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "5057017a40d644dd9ad970f4164fc432ba63b219ff8d49a9f6f7c67352cd2584",
+    "layoutSignature": "18f75aca5010f608",
+    "configSignature": "cf876d33e190afae",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 26,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 26",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🐑",
+        "🌸",
+        "🦋",
+        "❤️",
+        "🐇"
+      ],
+      "slots": 5,
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "33d611ea37316592a628f24543268297828cd0b6aebb373d8066b0f7df5458cb",
+    "layoutSignature": "f9b0b69a2693f4e1",
+    "configSignature": "9099f1a13a658d15",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 27,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 27",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "💛",
+        "🌙",
+        "☁️",
+        "⭐"
+      ],
+      "slots": 5,
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "cbe3a8211b8ba2cabef1937dc954b30678a9853dfc8af4d548e46e22faf38ee8",
+    "layoutSignature": "19aadf27cafeba88",
+    "configSignature": "1779a78f8f88fe31",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 28,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 28",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "🦋",
+        "🐇",
+        "❤️",
+        "🌸",
+        "🐑"
+      ],
+      "slots": 5,
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "f2e97b870d54fdd829065a13e8ae07ab58045d121064cb0fa6fd4d6222a1d680",
+    "layoutSignature": "173134f2433fbea6",
+    "configSignature": "07acd218cf406040",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 29,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de estrellas · 29",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "⭐",
+        "☁️",
+        "🌙",
+        "💛"
+      ],
+      "slots": 5,
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ⭐",
+        "icon": "⭐",
+        "text": "⭐",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ☁️",
+        "icon": "☁️",
+        "text": "☁️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌙",
+        "icon": "🌙",
+        "text": "🌙",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 💛",
+        "icon": "💛",
+        "text": "💛",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "674cdf64ba0c4a9f64d06daf9385c090bd1ec4259536cd651c56f854e17c60b9",
+    "layoutSignature": "81c3841c59e31540",
+    "configSignature": "bb068436e5fbdb0c",
+    "errors": []
+  },
+  {
+    "id": "G016",
+    "level": 30,
+    "name": "Sellos mágicos",
+    "mode": "compose",
+    "config": {
+      "title": "Postal de amigos · 30",
+      "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+      "items": [
+        "❤️",
+        "🐑",
+        "🦋",
+        "🐇",
+        "🌸"
+      ],
+      "slots": 5,
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir ❤️",
+        "icon": "❤️",
+        "text": "❤️",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐑",
+        "icon": "🐑",
+        "text": "🐑",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🦋",
+        "icon": "🦋",
+        "text": "🦋",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🐇",
+        "icon": "🐇",
+        "text": "🐇",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Añadir 🌸",
+        "icon": "🌸",
+        "text": "🌸",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Quitar último",
+        "icon": "↶",
+        "text": "↶Quitar último",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "💌",
+        "x": "160",
+        "y": "106"
+      },
+      {
+        "text": "❤️",
+        "x": "55",
+        "y": "48"
+      },
+      {
+        "text": "🐑",
+        "x": "128",
+        "y": "91"
+      },
+      {
+        "text": "🦋",
+        "x": "201",
+        "y": "134"
+      },
+      {
+        "text": "🐇",
+        "x": "64",
+        "y": "62"
+      },
+      {
+        "text": "🌸",
+        "x": "137",
+        "y": "105"
+      }
+    ],
+    "caption": "",
+    "prompt": "Elige sellos y decora tu postal. Toca la estrella cuando termines.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "1218e0b300203d658b744ad3555d28b9831fd362d7a4f79652221ca8e1d69d94",
+    "layoutSignature": "9488c2384a4f44ed",
+    "configSignature": "079af514e5f4fcbc",
+    "errors": []
+  }
+]

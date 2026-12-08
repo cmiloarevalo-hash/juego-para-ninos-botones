@@ -1,0 +1,4044 @@
+[
+  {
+    "id": "G013",
+    "level": 1,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        261,
+        294,
+        330,
+        349,
+        392
+      ],
+      "goal": 5,
+      "voiceBase": 1
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L01.jpg",
+    "sha256": "bd3be6ba6fa1acb4162b1efbc913d8cce5f51e15e56dcfd83b17a62026e9f9b4",
+    "layoutSignature": "ff3bd7589e856ad9",
+    "configSignature": "2e6b74b3aa40e07e",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 2,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        261,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 7,
+      "voiceBase": 2
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L02.jpg",
+    "sha256": "a0efe48590c5674ee2b7c30c893da91e4ed7ce2d00d06ba33630603f54391308",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "f4e99124a56b6770",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 3,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 3",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        220,
+        247,
+        262,
+        294,
+        330
+      ],
+      "goal": 5,
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L03.jpg",
+    "sha256": "ecaa09412806afa0ec5922c08b9d14a0f8202f3105b3e7c4fc45667e9ba71384",
+    "layoutSignature": "ff3bd7589e856ad9",
+    "configSignature": "256d3b9c81198647",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 4,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 4",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        247,
+        262,
+        294,
+        330,
+        349
+      ],
+      "goal": 5,
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L04.jpg",
+    "sha256": "2ceb86d7a48e1be534c344eefa28254853694e70b1876468c18d2d9107020766",
+    "layoutSignature": "ff3bd7589e856ad9",
+    "configSignature": "3d4aa65f2c06aee4",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 5,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 5",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392
+      ],
+      "goal": 5,
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L05.jpg",
+    "sha256": "d2b94bd66ecd88e55f6568f4369f28ff4091de8b22b43932c99e03431acd23f5",
+    "layoutSignature": "ff3bd7589e856ad9",
+    "configSignature": "7f8345b4c88b9343",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 6,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 6",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        294,
+        330,
+        349,
+        392,
+        440
+      ],
+      "goal": 5,
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L06.jpg",
+    "sha256": "cb92547cb164f2ca404621a2e5555b22fbeacce364d1eb1e5a55934e3d782c07",
+    "layoutSignature": "ff3bd7589e856ad9",
+    "configSignature": "91faf3d3abf33472",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 7,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 7",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 5,
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L07.jpg",
+    "sha256": "39d855f4149728037b24bc3e27575b4810a9cddfd4c29b4d0fce33f06ee84de2",
+    "layoutSignature": "ff3bd7589e856ad9",
+    "configSignature": "5af9ee12e85bb207",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 8,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 8",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        349,
+        392,
+        440,
+        494,
+        523
+      ],
+      "goal": 5,
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L08.jpg",
+    "sha256": "3bddf7d48369cb701fd0299bc336dceff1299260546e519e8319c0eabafe0a34",
+    "layoutSignature": "ff3bd7589e856ad9",
+    "configSignature": "ae307a73f89db4bb",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 9,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 9",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        392,
+        440,
+        494,
+        523,
+        587
+      ],
+      "goal": 5,
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L09.jpg",
+    "sha256": "3d046df81e0ca827ca035268b2ba816b2122d18cb7ad867b6f4529726b9358a0",
+    "layoutSignature": "ff3bd7589e856ad9",
+    "configSignature": "0cd1bda9ecdfb438",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 10,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 10",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        440,
+        494,
+        523,
+        587,
+        659
+      ],
+      "goal": 5,
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10
+    },
+    "goal": 5,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L10.jpg",
+    "sha256": "6b02f974cf61c1b87102781cfb42aad8f45612aca7fecb5668ec05864ebff136",
+    "layoutSignature": "ff3bd7589e856ad9",
+    "configSignature": "58f6796762634753",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 11,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 11",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        494,
+        523,
+        587,
+        659,
+        698,
+        784
+      ],
+      "goal": 6,
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L11.jpg",
+    "sha256": "aad7689216bc45ab2434814a3f8e19f777cdd0fee515849f45b316b8c21332a1",
+    "layoutSignature": "3bb77792f3a7954e",
+    "configSignature": "1ea9869c0a4a487a",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 12,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 12",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        220,
+        247,
+        262,
+        294,
+        330,
+        349
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L12.jpg",
+    "sha256": "e9b9fd913793f22bf61fbd397cfc31b731f74c2649f540afa7816b3415dff6cd",
+    "layoutSignature": "3bb77792f3a7954e",
+    "configSignature": "b97d1f81b980668b",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 13,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 13",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        247,
+        262,
+        294,
+        330,
+        349,
+        392
+      ],
+      "goal": 6,
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L13.jpg",
+    "sha256": "65628c3e362accb3301d446898ba86b0c1f68a95deb21ce9a9576535a27f5fbf",
+    "layoutSignature": "3bb77792f3a7954e",
+    "configSignature": "5e845558eb629e8e",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 14,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 14",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L14.jpg",
+    "sha256": "4a61da42c20d8fa82497582da3aad4956c2d541e785e4a663babe7c1c5d732e1",
+    "layoutSignature": "3bb77792f3a7954e",
+    "configSignature": "68c6d4c4961c4e0e",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 15,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 15",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 6,
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L15.jpg",
+    "sha256": "3f01eb91c4915d75b2374c8c4c3fade68796f2da7a787e8a97795d4713e80cbe",
+    "layoutSignature": "3bb77792f3a7954e",
+    "configSignature": "d044311cdc44a6a3",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 16,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 16",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        330,
+        349,
+        392,
+        440,
+        494,
+        523
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L16.jpg",
+    "sha256": "8aefacc414374b7ad383cd1983cef9b0b89f2918e31618b2c93a3b802e929dda",
+    "layoutSignature": "3bb77792f3a7954e",
+    "configSignature": "9de27e1e1f3057b4",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 17,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 17",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        698,
+        784,
+        880,
+        988,
+        1046,
+        1174
+      ],
+      "goal": 6,
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L17.jpg",
+    "sha256": "85036df6e1b44b4b7299a6f959c8ea450d3877a461e69c2923d1916490f5c21d",
+    "layoutSignature": "3bb77792f3a7954e",
+    "configSignature": "548ab1f3173d25d8",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 18,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 18",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        784,
+        880,
+        988,
+        1046,
+        1174,
+        1318
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L18.jpg",
+    "sha256": "52f91c3455ee223d2d8cae1a76edbc1a41946bb7f71147dfa6e3f3643cf93bd4",
+    "layoutSignature": "3bb77792f3a7954e",
+    "configSignature": "ee288f7a36ca63c0",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 19,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 19",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        880,
+        988,
+        1046,
+        1174,
+        1318,
+        1396
+      ],
+      "goal": 6,
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L19.jpg",
+    "sha256": "1a06ca624cb5195fb4219e53c71adbdb0d7c00c09b707893375e54ae1ccf2f94",
+    "layoutSignature": "3bb77792f3a7954e",
+    "configSignature": "f48aee87674cadae",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 20,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 20",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        988,
+        1046,
+        1174,
+        1318,
+        1396,
+        1568
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20
+    },
+    "goal": 6,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L20.jpg",
+    "sha256": "c45aff95ce3adaf20e057c77890c1739166fcc7d1ecd07a1e3fa105eba152e7a",
+    "layoutSignature": "3bb77792f3a7954e",
+    "configSignature": "a6fa989b89a090f5",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 21,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 21",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        524,
+        588,
+        660,
+        698,
+        784,
+        880,
+        988
+      ],
+      "goal": 7,
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L21.jpg",
+    "sha256": "3e108f9f873dc35f8ac47a2f3ded71b2967c1e057e7464e38936181f2f42b225",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "f4472eb896f8aa46",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 22,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 22",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        588,
+        660,
+        698,
+        784,
+        880,
+        988,
+        1046
+      ],
+      "goal": 7,
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L22.jpg",
+    "sha256": "f03365a51c7022349fcc3fbc3e3bfbeaf022362dadb3e1ce20a231c7938ab385",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "906d3e0c597c0899",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 23,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 23",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        660,
+        698,
+        784,
+        880,
+        988,
+        1046,
+        1174
+      ],
+      "goal": 7,
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L23.jpg",
+    "sha256": "c60a87ad09f91981addd9fdded7d28e56db94e4a9cbba574c391138b56405ebb",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "e1ea473d7cde9526",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 24,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 24",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        698,
+        784,
+        880,
+        988,
+        1046,
+        1174,
+        1318
+      ],
+      "goal": 7,
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L24.jpg",
+    "sha256": "0e7b514ee53a89411b686de6d94f924c1c73bf43df193b4e2576229224b0e277",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "2c932a19e88c0849",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 25,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 25",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        784,
+        880,
+        988,
+        1046,
+        1174,
+        1318,
+        1396
+      ],
+      "goal": 7,
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L25.jpg",
+    "sha256": "3cf729a002ff5160eb7f89ad69997762a2b0921a35796409fe8f67874bb2b8bf",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "ce6a9c4c198321d8",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 26,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 26",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        880,
+        988,
+        1046,
+        1174,
+        1318,
+        1396,
+        1568
+      ],
+      "goal": 7,
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L26.jpg",
+    "sha256": "6ad4d20909f2378d182dc388fbc0b1499a7163a0667488ec6ea60a1c5529671a",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "d8fddca67a2f6d7b",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 27,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 27",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        440,
+        494,
+        524,
+        588,
+        660,
+        698,
+        784
+      ],
+      "goal": 7,
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L27.jpg",
+    "sha256": "8d19544741d63c52fca61175e9e25eac563f623dcf396a1690ddce0085881297",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "31c8d2749f5a39cd",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 28,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 28",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        494,
+        524,
+        588,
+        660,
+        698,
+        784,
+        880
+      ],
+      "goal": 7,
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L28.jpg",
+    "sha256": "07367c5d9403f97c12a29948f0822a95d4bfad3914c1c9cd4010f46a5f967bfa",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "986f846aed849745",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 29,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Cinco teclas · 29",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        524,
+        588,
+        660,
+        698,
+        784,
+        880,
+        988
+      ],
+      "goal": 7,
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L29.jpg",
+    "sha256": "cdcbf0f9d7cab450058d717f550861f5e88b389cfb20d0b0bdc3f52dc9cf5a7b",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "f4472eb896f8aa46",
+    "errors": []
+  },
+  {
+    "id": "G013",
+    "level": 30,
+    "name": "Piano de colores",
+    "mode": "instrument",
+    "config": {
+      "title": "Melodías de colores · 30",
+      "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+      "items": [
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹",
+        "🎹"
+      ],
+      "notes": [
+        588,
+        660,
+        698,
+        784,
+        880,
+        988,
+        1046
+      ],
+      "goal": 7,
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30
+    },
+    "goal": 7,
+    "visible": [
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 1",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(233, 158, 175);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 2",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(244, 204, 112);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 3",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(168, 208, 155);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 4",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(145, 201, 229);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 5",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(187, 168, 223);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 6",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(239, 177, 217);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Nota 7",
+        "icon": "♪",
+        "text": "♪",
+        "disabled": false,
+        "transform": "",
+        "style": "background: rgb(240, 173, 121);",
+        "idx": "",
+        "face": ""
+      },
+      {
+        "kind": "BUTTON",
+        "match": "",
+        "label": "Terminé",
+        "icon": "🌟",
+        "text": "🌟Terminé",
+        "disabled": false,
+        "transform": "",
+        "style": "",
+        "idx": "",
+        "face": ""
+      }
+    ],
+    "sceneText": [
+      {
+        "text": "🎹",
+        "x": "160",
+        "y": "100"
+      }
+    ],
+    "caption": "",
+    "prompt": "Toca las teclas. Inventa una melodía y termina con la estrella.",
+    "view": "ex-play",
+    "ready": "",
+    "screenshot": "L30.jpg",
+    "sha256": "90cd96116af3514fb31714cca7d2af5eb7aef8a24afda79270416db608d0daa7",
+    "layoutSignature": "b14b60fa3b85b5bb",
+    "configSignature": "906d3e0c597c0899",
+    "errors": []
+  }
+]
