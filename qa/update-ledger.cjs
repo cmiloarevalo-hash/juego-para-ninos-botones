@@ -1,7 +1,7 @@
 const fs=require('fs'),path=require('path');const base=__dirname,e=path.join(base,'evidence');
 const catalogue=JSON.parse(fs.readFileSync(path.join(e,'tanda01-antes','catalog.json'),'utf8'));
 if(catalogue.length!==100||new Set(catalogue.map(x=>x.id)).size!==100)throw Error('Inventario inválido');
-const order=['tanda01-antes','tanda01-despues','tanda01-retest','tanda01-retest-base','tanda01-variantes','tanda01-fill-retest'];
+const order=['tanda01-antes','tanda01-despues','tanda01-retest','tanda01-retest-base','tanda01-variantes','tanda01-fill-retest','tanda01-base-variantes'];
 const runs=order.flatMap(d=>fs.existsSync(path.join(e,d,'run.json'))?JSON.parse(fs.readFileSync(path.join(e,d,'run.json'),'utf8')).map(x=>({...x,evidence:d})):[]);
 const esc=s=>String(s||'—').replaceAll('|','\\|').replace(/\n/g,' ');
 const notes={
