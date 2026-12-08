@@ -9,6 +9,7 @@ fs.mkdirSync(path.join(out,'presentacion'),{recursive:true});
 for(const f of ['privacidad.html','condiciones.html','instituciones.html'])fs.copyFileSync(path.join(here,f),path.join(out,f));
 fs.copyFileSync(path.join(here,'landing.html'),path.join(out,'index.html'));
 fs.copyFileSync(path.join(here,'site.css'),path.join(out,'presentacion','site.css'));
+fs.copyFileSync(path.join(here,'portal.js'),path.join(out,'presentacion','portal.js'));
 for(const [a,b] of [['G019.png','animales.png'],['pipes-flow.png','tuberias.png'],['G034.png','dientes.png']])fs.copyFileSync(path.join(root,'v080/evidence',a),path.join(out,'presentacion',b));
 const free=path.join(out,'free');
 for(const f of fs.readdirSync(path.join(free,'audio/extra'))){if(f.endsWith('.wav')&&!ids.has(f.split('-')[0]))fs.unlinkSync(path.join(free,'audio/extra',f))}
