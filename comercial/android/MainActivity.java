@@ -16,11 +16,11 @@ public class MainActivity extends Activity {
  private static final String HOST="appassets.androidplatform.net";
  private static final String START="https://"+HOST+"/assets/index.html";
  private static final int SAVE=490;
- private WebView web; private byte[] pendingPng;
+ private WebView web; private byte[] pendingPng; private Commercial commercial;
  private void immersive(){getWindow().getDecorView().setSystemUiVisibility(5894);}
  @Override public void onCreate(Bundle b){
-  super.onCreate(b);immersive();web=new WebView(this);web.setBackgroundColor(0xffbce8fa);
-  WebSettings s=web.getSettings();s.setJavaScriptEnabled(true);s.setDomStorageEnabled(true);s.setAllowFileAccess(false);s.setAllowContentAccess(false);
+  super.onCreate(b);commercial=new Commercial(this);immersive();web=new WebView(this);web.setBackgroundColor(0xffbce8fa);
+  WebSettings s=web.getSettings();s.setJavaScriptEnabled(true);s.setBlockNetworkLoads(true);s.setDomStorageEnabled(true);s.setAllowFileAccess(false);s.setAllowContentAccess(false);
   s.setAllowFileAccessFromFileURLs(false);s.setAllowUniversalAccessFromFileURLs(false);s.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
   s.setMediaPlaybackRequiresUserGesture(true);s.setSupportMultipleWindows(false);s.setJavaScriptCanOpenWindowsAutomatically(false);
   if(android.os.Build.VERSION.SDK_INT>=26)s.setSafeBrowsingEnabled(true);
@@ -45,7 +45,7 @@ public class MainActivity extends Activity {
   if(f.contains("..")||f.contains("\\")||!f.matches("[A-Za-z0-9_./-]+"))return error(403,"Forbidden");
   String mime=f.endsWith(".html")?"text/html":f.endsWith(".js")?"application/javascript":f.endsWith(".css")?"text/css":f.endsWith(".png")?"image/png":f.endsWith(".wav")?"audio/wav":f.endsWith(".json")||f.endsWith(".webmanifest")?"application/json":f.endsWith(".md")?"text/plain":null;
   if(mime==null)return error(404,"Not Found");
-  try(InputStream in=getAssets().open(f)){ByteArrayOutputStream out=new ByteArrayOutputStream();byte[] buf=new byte[16384];int n;while((n=in.read(buf))!=-1)out.write(buf,0,n);byte[] bytes=out.toByteArray();
+  try{byte[] bytes=commercial.licensed()?commercial.asset(f):null;if(bytes==null){if(commercial.licensed())return error(404,"Not Found");bytes=Commercial.read(getAssets().open(f),4000000);}
     Map<String,String> headers=new HashMap<>();headers.put("Cache-Control","no-store");headers.put("X-Content-Type-Options","nosniff");headers.put("Accept-Ranges","bytes");
     String range=null;for(Map.Entry<String,String> e:req.getRequestHeaders().entrySet())if("range".equalsIgnoreCase(e.getKey()))range=e.getValue();
     int start=0,end=bytes.length-1,status=200;String reason="OK";
@@ -54,7 +54,10 @@ public class MainActivity extends Activity {
   }catch(IOException ex){return error(404,"Not Found");}
  }
  private void toast(String text){Toast.makeText(this,text,Toast.LENGTH_SHORT).show();}
+ void reloadEdition(){web.loadUrl(START);}
+ void showMessage(String title,String message){runOnUiThread(()->{if(!isFinishing())new AlertDialog.Builder(this).setTitle(title).setMessage(message).setPositiveButton("Aceptar",null).show();});}
  public final class DrawingBridge{
+  @JavascriptInterface public void openCommercial(){runOnUiThread(()->{if(web!=null&&web.getUrl()!=null&&local(Uri.parse(web.getUrl())))commercial.show();});}
   @JavascriptInterface public void exportPng(String data,String name){
    if(data==null||data.length()>6000000||!data.startsWith("data:image/png;base64,"))return;
    try{byte[] png=Base64.decode(data.substring(22),Base64.DEFAULT);if(png.length<8||png.length>4000000||png[0]!=(byte)137||png[1]!=80||png[2]!=78||png[3]!=71)return;
