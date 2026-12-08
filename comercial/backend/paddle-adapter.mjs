@@ -15,7 +15,7 @@ export async function createPaddleTransaction(cfg,orderId,transport=fetch){
  if(!id(d?.id,'txn'))throw Error('Invalid transaction response');
  return d.id;
 }
-export async function readPaddleTransaction(cfg,txn,transport=fetch){if(!id(txn,'txn'))throw Error('Invalid transaction');return call(cfg,'/transactions/'+txn,undefined,transport)}
+export async function readPaddleTransaction(cfg,txn,transport=fetch,includeAdjustments=false){if(!id(txn,'txn'))throw Error('Invalid transaction');return call(cfg,'/transactions/'+txn+(includeAdjustments?'?include=adjustments':''),undefined,transport)}
 export function isCompletedCopito(cfg,order,d){
  return !!(id(order?.transactionId,'txn')&&d?.id===order.transactionId&&d.status==='completed'&&d.currency_code==='CLP'&&d.custom_data?.copito_order===order.id&&d.items?.length===1&&d.items[0].price?.id===cfg.priceId&&d.items[0].quantity===1&&d.items[0].price?.billing_cycle===null&&d.details?.totals?.grand_total==='4990'&&d.details?.totals?.currency_code==='CLP'&&d.details?.totals?.balance==='0'&&!d.subscription_id);
 }

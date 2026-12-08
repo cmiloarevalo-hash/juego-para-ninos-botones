@@ -6,7 +6,7 @@ const put=(f,s)=>fs.writeFileSync(path.join(out,f),s);
 const edit=(f,fn)=>put(f,fn(fs.readFileSync(path.join(out,f),'utf8')));
 const ids=new Set(['G011','G012','G013','G019','G021','G031','G034','G054','G061','G091']);
 fs.mkdirSync(path.join(out,'presentacion'),{recursive:true});
-for(const f of ['privacidad.html','condiciones.html','instituciones.html'])fs.copyFileSync(path.join(here,f),path.join(out,f));
+for(const f of ['privacidad.html','condiciones.html','instituciones.html','reembolsos.html'])fs.copyFileSync(path.join(here,f),path.join(out,f));
 fs.copyFileSync(path.join(here,'landing.html'),path.join(out,'index.html'));
 fs.copyFileSync(path.join(here,'site.css'),path.join(out,'presentacion','site.css'));
 fs.copyFileSync(path.join(here,'portal.js'),path.join(out,'presentacion','portal.js'));
