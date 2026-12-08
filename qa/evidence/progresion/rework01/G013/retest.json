@@ -1,0 +1,1761 @@
+[
+  {
+    "id": "G013",
+    "level": 1,
+    "steps": [
+      "Tocar 🔴",
+      "Juego libre",
+      "Tocar 🔴",
+      "Volver a los retos",
+      "Tocar 🟡",
+      "Tocar 🔵",
+      "Siguiente"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "free mode does not credit completion",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Cinco teclas",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "notes": [
+        262,
+        294,
+        330
+      ],
+      "goal": 2,
+      "voiceBase": 1,
+      "pattern": [
+        1,
+        2
+      ],
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "950851eb8d74bab3cd9f1a752ae90a3a42043ab90a676b4de4e3a7bab19ed115",
+    "audio": [],
+    "notes": [
+      294,
+      330
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 2,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🔵",
+      "Tocar 🔴"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "notes": [
+        262,
+        294,
+        330
+      ],
+      "goal": 2,
+      "voiceBase": 2,
+      "pattern": [
+        2,
+        0
+      ],
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "ee5a47b189a10a77a03a0416c7f54413d2db99adea00ea105209a4788645a109",
+    "audio": [],
+    "notes": [
+      330,
+      262
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 3,
+    "steps": [
+      "Tocar 🟡",
+      "Tocar 🔴",
+      "Tocar 🟡"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 3",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "notes": [
+        262,
+        294,
+        330
+      ],
+      "goal": 2,
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3,
+      "pattern": [
+        0,
+        1
+      ],
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "52d2b2362afd97c8612ffbef97b7e63bb3e217d2582b874b80d99f5f0fe8094a",
+    "audio": [],
+    "notes": [
+      262,
+      294
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 4,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🔵",
+      "Tocar 🟡"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 4",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "notes": [
+        262,
+        294,
+        330
+      ],
+      "goal": 2,
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4,
+      "pattern": [
+        2,
+        1
+      ],
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "8ba56e1e295a1b4a9ecaa8599e3f429e930e7c4c72fe787250b88f301e2c5ab0",
+    "audio": [],
+    "notes": [
+      330,
+      294
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 5,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🔵",
+      "Tocar 🔵"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 5",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "notes": [
+        262,
+        294,
+        330
+      ],
+      "goal": 2,
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5,
+      "pattern": [
+        2,
+        2
+      ],
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "07c0c81de73b046dc3a68039ce9cd47f73949b42d3d15b02e68f2ba8b7ff80a7",
+    "audio": [],
+    "notes": [
+      330,
+      330
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 6,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟡",
+      "Tocar 🔴",
+      "Tocar 🔵"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 6",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349
+      ],
+      "goal": 3,
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6,
+      "pattern": [
+        1,
+        0,
+        2
+      ],
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "e58a5d0224f0b03e3a28382e890d577049e52f994ab9f82b3546b13a29326362",
+    "audio": [],
+    "notes": [
+      294,
+      262,
+      330
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 7,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟡",
+      "Tocar 🟡",
+      "Tocar 🟢"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 7",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349
+      ],
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7,
+      "pattern": [
+        1,
+        1,
+        3
+      ],
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "e4debb30eefc9d4c7ddf9c3a22bb039b6b6b06764847ac2bbebc5370a4c8a265",
+    "audio": [],
+    "notes": [
+      294,
+      294,
+      349
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 8,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟡",
+      "Tocar 🔵",
+      "Tocar 🔴"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 8",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349
+      ],
+      "goal": 3,
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8,
+      "pattern": [
+        1,
+        2,
+        0
+      ],
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "07fcbd8f273c6aaf336abc776c45da5f8bc0fc3afbea747be339ebdd3b4903c4",
+    "audio": [],
+    "notes": [
+      294,
+      330,
+      262
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 9,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🔵",
+      "Tocar 🟢",
+      "Tocar 🔴"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 9",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349
+      ],
+      "goal": 3,
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9,
+      "pattern": [
+        2,
+        3,
+        0
+      ],
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "7329c9180539cde4f0190957b71016f4cf5874b3d39ed000f55d2f31532453f6",
+    "audio": [],
+    "notes": [
+      330,
+      349,
+      262
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 10,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🔵",
+      "Tocar 🔴",
+      "Tocar 🟡",
+      "Siguiente"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Melodías de colores · 10",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349
+      ],
+      "goal": 3,
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10,
+      "pattern": [
+        2,
+        0,
+        1
+      ],
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "a74a062eaf1434cbd2ba917a889618e7dc6dddaec0ea31ac6f1250cf2f984569",
+    "audio": [],
+    "notes": [
+      330,
+      262,
+      294
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 11,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟢",
+      "Tocar 🔵",
+      "Tocar 🟢",
+      "Tocar 🔴"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 11",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11,
+      "pattern": [
+        3,
+        2,
+        3,
+        0
+      ],
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "9a73f0ca6a4022b028bc13fcd50c3f7ed573f29bd83c947d4dc6a5557a2c19b6",
+    "audio": [],
+    "notes": [
+      349,
+      330,
+      349,
+      262
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 12,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟢",
+      "Tocar 🟢",
+      "Tocar 🟣",
+      "Tocar 🔴"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 12",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392
+      ],
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12,
+      "pattern": [
+        3,
+        3,
+        4,
+        0
+      ],
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "33e74540d603ca2d52fc1dc0acfe7edad6bf064bb0943feec5e7a2920b2f857d",
+    "audio": [],
+    "notes": [
+      349,
+      349,
+      392,
+      262
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 13,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟢",
+      "Tocar 🔴",
+      "Tocar 🔴",
+      "Tocar 🟡"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 13",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13,
+      "pattern": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "13369461ac163545be417768db79fcf02e8373fa1b04d4947af72ba4f67c7440",
+    "audio": [],
+    "notes": [
+      349,
+      262,
+      262,
+      294
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 14,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟣",
+      "Tocar 🟡",
+      "Tocar 🟡",
+      "Tocar 🔵"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 14",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392
+      ],
+      "goal": 4,
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14,
+      "pattern": [
+        4,
+        1,
+        1,
+        2
+      ],
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "c7af6bb20ac94e5b8a1c341b893d069bd231c31246736b02e72cfd7487c5f659",
+    "audio": [],
+    "notes": [
+      392,
+      294,
+      294,
+      330
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 15,
+    "steps": [
+      "Tocar 🔴",
+      "Juego libre",
+      "Tocar 🔴",
+      "Volver a los retos",
+      "Tocar 🟣",
+      "Tocar 🟢",
+      "Tocar 🔵",
+      "Tocar 🔵",
+      "Siguiente"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "free mode does not credit completion",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Cinco teclas · 15",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392
+      ],
+      "goal": 4,
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15,
+      "pattern": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "3c18ed426de0c27fc99b0fc2a073a60051decc67dd6ea33ebf18aa3ab9a638e8",
+    "audio": [],
+    "notes": [
+      392,
+      349,
+      330,
+      330
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 16,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟠",
+      "Tocar 🟠",
+      "Tocar 🟢",
+      "Tocar 🟣",
+      "Tocar 🟣"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 16",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440
+      ],
+      "goal": 5,
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16,
+      "pattern": [
+        5,
+        5,
+        3,
+        4,
+        4
+      ],
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "6cc3c01265521d18ddd727600312fb4b04178b60dd4a3e8450cfd5a8790518e7",
+    "audio": [],
+    "notes": [
+      440,
+      440,
+      349,
+      392,
+      392
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 17,
+    "steps": [
+      "Tocar 🟡",
+      "Tocar 🔴",
+      "Tocar 🟡",
+      "Tocar 🟠",
+      "Tocar 🟠",
+      "Tocar 🟢"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 17",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440
+      ],
+      "goal": 5,
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17,
+      "pattern": [
+        0,
+        1,
+        5,
+        5,
+        3
+      ],
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "213e50cb2463f8db31ba47948e9280e319bffcd76379f30d655f490be3fba38c",
+    "audio": [],
+    "notes": [
+      262,
+      294,
+      440,
+      440,
+      349
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 18,
+    "steps": [
+      "Tocar 🟡",
+      "Tocar 🔴",
+      "Tocar 🔵",
+      "Tocar 🔴",
+      "Tocar 🟠",
+      "Tocar 🟡"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 18",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440
+      ],
+      "goal": 5,
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18,
+      "pattern": [
+        0,
+        2,
+        0,
+        5,
+        1
+      ],
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "ce9421c3bb38a631f72742f6c56e6c824cd8e51dd847f06d8108ab5b82de88ad",
+    "audio": [],
+    "notes": [
+      262,
+      330,
+      262,
+      440,
+      294
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 19,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟡",
+      "Tocar 🟣",
+      "Tocar 🟡",
+      "Tocar 🔴",
+      "Tocar 🔴"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 19",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440
+      ],
+      "goal": 5,
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19,
+      "pattern": [
+        1,
+        4,
+        1,
+        0,
+        0
+      ],
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "0c300171e312b5995a1819e384968b2e9a0ba696abebeb708762a8b0c3ea16d1",
+    "audio": [],
+    "notes": [
+      294,
+      392,
+      294,
+      262,
+      262
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 20,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟡",
+      "Tocar 🔴",
+      "Tocar 🔵",
+      "Tocar 🟡",
+      "Tocar 🟣"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 20",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440
+      ],
+      "goal": 5,
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20,
+      "pattern": [
+        1,
+        0,
+        2,
+        1,
+        4
+      ],
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "d54a054069b23e627137ac0445dd3daf66b9a42c88b5c80895e3c1a1e7caed85",
+    "audio": [],
+    "notes": [
+      294,
+      262,
+      330,
+      294,
+      392
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 21,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🔵",
+      "Tocar 🔵",
+      "Tocar 🟣",
+      "Tocar 🔵",
+      "Tocar 🟢",
+      "Tocar 🔵"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 21",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠",
+        "🩷"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 6,
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21,
+      "pattern": [
+        2,
+        2,
+        4,
+        2,
+        3,
+        2
+      ],
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "07fe00bd7e00116e56e5ab85614ba7a0fa285f151e95e669d79325437f83726a",
+    "audio": [],
+    "notes": [
+      330,
+      330,
+      392,
+      330,
+      349,
+      330
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 22,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🔵",
+      "Tocar 🟣",
+      "Tocar 🩷",
+      "Tocar 🟢",
+      "Tocar 🟡",
+      "Tocar 🟢"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 22",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠",
+        "🩷"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22,
+      "pattern": [
+        2,
+        4,
+        6,
+        3,
+        1,
+        3
+      ],
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "a4259549d9ed6f584fdfe0b20db4746e2df513d01b9e46fbf2a4cdc319a73662",
+    "audio": [],
+    "notes": [
+      330,
+      392,
+      494,
+      349,
+      294,
+      349
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 23,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟢",
+      "Tocar 🩷",
+      "Tocar 🔴",
+      "Tocar 🟣",
+      "Tocar 🔴",
+      "Tocar 🟣"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 23",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠",
+        "🩷"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 6,
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23,
+      "pattern": [
+        3,
+        6,
+        0,
+        4,
+        0,
+        4
+      ],
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "97017ed8954463fa005f894ff864a3258abb438da63d27f453178756418ca160",
+    "audio": [],
+    "notes": [
+      349,
+      494,
+      262,
+      392,
+      262,
+      392
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 24,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟢",
+      "Tocar 🟡",
+      "Tocar 🔵",
+      "Tocar 🟠",
+      "Tocar 🟠",
+      "Tocar 🟣"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 24",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠",
+        "🩷"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 6,
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24,
+      "pattern": [
+        3,
+        1,
+        2,
+        5,
+        5,
+        4
+      ],
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "4676867f1cfce24681c863d407d3e51285ec7f11762ce120f7e0974220e9c1c4",
+    "audio": [],
+    "notes": [
+      349,
+      294,
+      330,
+      440,
+      440,
+      392
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 25,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟣",
+      "Tocar 🟢",
+      "Tocar 🟢",
+      "Tocar 🩷",
+      "Tocar 🟢",
+      "Tocar 🟠"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 25",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠",
+        "🩷"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 6,
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25,
+      "pattern": [
+        4,
+        3,
+        3,
+        6,
+        3,
+        5
+      ],
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "08ceef11a69fadac8ccf479feae9662ee55f3982da3363d9507ebeed6b164ea0",
+    "audio": [],
+    "notes": [
+      392,
+      349,
+      349,
+      494,
+      349,
+      440
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 26,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟣",
+      "Tocar 🟠",
+      "Tocar 🟣",
+      "Tocar 🔴",
+      "Tocar 🟡",
+      "Tocar 🩷",
+      "Tocar 🔵"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 26",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠",
+        "🩷"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 7,
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26,
+      "pattern": [
+        4,
+        5,
+        4,
+        0,
+        1,
+        6,
+        2
+      ],
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "26491b53e145b3b70becefaa34f99f91357dceb6e9ffa48883851867b8374683",
+    "audio": [],
+    "notes": [
+      392,
+      440,
+      392,
+      262,
+      294,
+      494,
+      330
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 27,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟠",
+      "Tocar 🔴",
+      "Tocar 🩷",
+      "Tocar 🟡",
+      "Tocar 🔴",
+      "Tocar 🔴",
+      "Tocar 🟣"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Cinco teclas · 27",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠",
+        "🩷"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 7,
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27,
+      "pattern": [
+        5,
+        0,
+        6,
+        1,
+        0,
+        0,
+        4
+      ],
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "e339b37192b229a87e423c3c06f6aebde419b6d38d933264e11bdf8254d2f389",
+    "audio": [],
+    "notes": [
+      440,
+      262,
+      494,
+      294,
+      262,
+      262,
+      392
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 28,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🟠",
+      "Tocar 🔵",
+      "Tocar 🔴",
+      "Tocar 🔵",
+      "Tocar 🟠",
+      "Tocar 🟡",
+      "Tocar 🔴"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 28",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠",
+        "🩷"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 7,
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28,
+      "pattern": [
+        5,
+        2,
+        0,
+        2,
+        5,
+        1,
+        0
+      ],
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "d54d1722f1f0deaef65e3dfc25dd074c89389dea939abc79d1d8acad1f7fa85e",
+    "audio": [],
+    "notes": [
+      440,
+      330,
+      262,
+      330,
+      440,
+      294,
+      262
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 29,
+    "steps": [
+      "Tocar 🔴",
+      "Tocar 🩷",
+      "Tocar 🟣",
+      "Tocar 🔵",
+      "Tocar 🟢",
+      "Tocar 🟢",
+      "Tocar 🔵",
+      "Tocar 🟢",
+      "Siguiente"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Cinco teclas · 29",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠",
+        "🩷"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 7,
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29,
+      "pattern": [
+        6,
+        4,
+        2,
+        3,
+        3,
+        2,
+        3
+      ],
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "2916aea58f96a7b31fccebb3f9d4e81dd49196e6b68d4d43c4c913c9f7c525f9",
+    "audio": [],
+    "notes": [
+      494,
+      392,
+      330,
+      349,
+      349,
+      330,
+      349
+    ],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G013",
+    "level": 30,
+    "steps": [
+      "Tocar 🔴",
+      "Juego libre",
+      "Tocar 🔴",
+      "Volver a los retos",
+      "Tocar 🩷",
+      "Tocar 🩷",
+      "Tocar 🟢",
+      "Tocar 🟣",
+      "Tocar 🟡",
+      "Tocar 🟢",
+      "Tocar 🟠"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "free mode does not credit completion",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Melodías de colores · 30",
+      "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵",
+        "🟢",
+        "🟣",
+        "🟠",
+        "🩷"
+      ],
+      "notes": [
+        262,
+        294,
+        330,
+        349,
+        392,
+        440,
+        494
+      ],
+      "goal": 7,
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30,
+      "pattern": [
+        6,
+        6,
+        3,
+        4,
+        1,
+        3,
+        5
+      ],
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "09413e7ae081af77e5ab116a3eeb4a901bb73537a6dd51e179bf266f66bdfcdb",
+    "audio": [],
+    "notes": [
+      494,
+      494,
+      349,
+      392,
+      294,
+      349,
+      440
+    ],
+    "status": "CONFORME"
+  }
+]

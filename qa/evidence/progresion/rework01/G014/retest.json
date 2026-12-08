@@ -1,0 +1,1883 @@
+[
+  {
+    "id": "G014",
+    "level": 1,
+    "steps": [
+      "Tocar 🥁",
+      "Juego libre",
+      "Tocar 🥁",
+      "Volver a los retos",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Siguiente"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "free mode does not credit completion",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Lluvia suave",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️"
+      ],
+      "pattern": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "goal": 2,
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "5abddd36282ccfdce0e5ed09e9596817afebcdc06f9628db36a1b42fe5291fb1",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 2,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️"
+      ],
+      "pattern": [
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "goal": 2,
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "5cbdfa6a93577a363c237f9f9ba2440005013bcf28a698e98c6efc9f28425254",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 3,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 3",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️"
+      ],
+      "pattern": [
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3,
+      "goal": 2,
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "c1ad37a88b7bd161005397811aac5fdf810da6cd4a9331bae663120ade3b1791",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 4,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 4",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️"
+      ],
+      "pattern": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4,
+      "goal": 3,
+      "qaBand": 1
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "53e5f474096696eb0a8070b72de476224efd40f81330adda5647e694d9b5e5bf",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 5,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 5",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️"
+      ],
+      "pattern": [
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5,
+      "goal": 3,
+      "qaBand": 1
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "219006b60411d568f123ac8b1069a9b397b72d7000d551e7362d70c962189d86",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 6,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🌧️",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 6",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6,
+      "goal": 3,
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "5c50dca546aac1cb087011976c71815f36f8c09e877c1cf25b3fab5f89e33101",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 7,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🌧️",
+      "Tocar 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 7",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7,
+      "goal": 3,
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "9998d59ce09e9199824c647ab476426dc56038f4a923f4c73f22fdec3338719d",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 8,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 8",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        2,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8,
+      "goal": 3,
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "62a02ef20a286ea0bfd3c7845cd2e8ef604c86445aad6e43ee9c31250d5baa73",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 9,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🥁",
+      "Tocar 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 9",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9,
+      "goal": 3,
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "a5ab393e4332df0524d67453267721c4527c6db37f2268cd497398cc8ffb5ea5",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 10,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Siguiente"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 10",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10,
+      "goal": 3,
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "e1d47e494121517e5a99d0dc252635b85935954e6f2e69d1540301787161d41c",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 11,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🌧️",
+      "Tocar 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 11",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11,
+      "goal": 4,
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "f35fbe23bfcc268f8ba971d7adfd4d61ccf7fd6d3948df8e8503ff9f1696aa90",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 12,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 12",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12,
+      "goal": 4,
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "70d5a4526c6a686348c0aa22e4bf25913eafdfc79597f9e0bc6679aee0fbdc58",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 13,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🌧️",
+      "Tocar 🪇",
+      "Tocar 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 13",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13,
+      "goal": 4,
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "3e4a65de7b8439b02d8640156664f53fc0cece95e9885553c635c7fdc24fbd0e",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 14,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 14",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14,
+      "goal": 4,
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "ec4b8df87cc8ab2d29938d96cca327a2889cf4e90f397a0bed8acbd4e63f2a05",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 15,
+    "steps": [
+      "Tocar 🥁",
+      "Juego libre",
+      "Tocar 🥁",
+      "Volver a los retos",
+      "Tocar 🌧️",
+      "Tocar 🪇",
+      "Tocar 🥁",
+      "Tocar 🥁",
+      "Siguiente"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "free mode does not credit completion",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Lluvia suave · 15",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15,
+      "goal": 4,
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "fe5b703dc391c3e479de8d09360b9f92d3e0b3daa07a2a51588d1fa4a8333abc",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 16,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🌧️",
+      "Tocar 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 16",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16,
+      "goal": 5,
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "bd86acaeeccf8d8a0408110908608b36a35df04db69a7274e3091f946e5f4ed3",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 17,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🌧️",
+      "Tocar 🪇",
+      "Tocar 🌧️",
+      "Tocar 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 17",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17,
+      "goal": 5,
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "1acd3e12551b93a7f957f4afee82534e59ef4e7a6959dcd7e6d2dcf041163ff8",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 18,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🪇",
+      "Tocar 🪇",
+      "Tocar 🪇",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 18",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18,
+      "goal": 5,
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "59ffb82363d6aad7889b1f24e036807bb66c3719a5367a69dafbc0d3c34502ff",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 19,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🥁",
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 19",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19,
+      "goal": 5,
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "f44748fa9995ba1b638537129ac13ee6a04581a288522eaa2313bd54d7ea8880",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 20,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 20",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20,
+      "goal": 5,
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "6d6c44d6fc0dd7bbb89d466c728d13339814f069f080cba7e9f2faab0d352901",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 21,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🌧️",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 21",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21,
+      "goal": 6,
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "dd2c901c7562fcdd0224e588eecee428dc399818ace267530a605f332f56e23c",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 22,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🪇",
+      "Tocar 🪇",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 22",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22,
+      "goal": 6,
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "708374c43d63a723e412a1be1be716f18c90ed87fd558502f646dfc71a07a98d",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 23,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🌧️",
+      "Tocar 🌧️",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 23",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23,
+      "goal": 6,
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "5192adc9dd5392035a68d89d67e30ac430ee115b51b4498a50861692d2d7247c",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 24,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 24",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24,
+      "goal": 6,
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "db02e99b92a0ecd301654468addbd81d52e1eda5733b596e64f142cd153c11bd",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 25,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🪇",
+      "Tocar 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 25",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25,
+      "goal": 6,
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "695bdff649be919891a7c8c04d9e846563f169924fac8ca0fd9aff75411d55c4",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 26,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🪇",
+      "Tocar 🌧️",
+      "Tocar 🪇",
+      "Tocar 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 26",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26,
+      "goal": 7,
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "d9a2414d58761f17a1b49e60431194ce580b1550108fa0f905e9b8d35c8a8793",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 27,
+    "steps": [
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🪇",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Lluvia suave · 27",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        0,
+        2,
+        2,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27,
+      "goal": 7,
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "fa7436e369352f2a34aed2391b4f3c725300fb416fca47ad67962e491eaf1302",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 28,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🌧️",
+      "Tocar 🪇",
+      "Tocar 🪇",
+      "Tocar 🥁",
+      "Tocar 🥁",
+      "Tocar 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 28",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28,
+      "goal": 7,
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "68b23ee0f8297bab081548264b03d8ce39345b984aae84cdfd1d67b15753dc48",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 29,
+    "steps": [
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🪇",
+      "Tocar 🥁",
+      "Tocar 🥁",
+      "Tocar 🪇",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Siguiente"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Lluvia suave · 29",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29,
+      "goal": 7,
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "1e8bb21bbbcbc3aa7ae373b1354bfb0c4cd27782a9ed84d6f24076e2d4bcaedf",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 30,
+    "steps": [
+      "Tocar 🥁",
+      "Juego libre",
+      "Tocar 🥁",
+      "Volver a los retos",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🥁",
+      "Tocar 🌧️",
+      "Tocar 🌧️",
+      "Tocar 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "free mode does not credit completion",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Fiesta de gotas · 30",
+      "prompt": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30,
+      "goal": 7,
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "70ea2d40abff1ee9972c1063c45974de206de3ef0f725354ec72bb23d470e03c",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58943/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  }
+]

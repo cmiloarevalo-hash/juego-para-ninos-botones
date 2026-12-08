@@ -23,3 +23,5 @@ Textos del proyecto Copito, sintetizados localmente con Piper 1.9.0 y el modelo 
 Los pictogramas Unicode se renderizan con las fuentes disponibles del dispositivo; no se distribuyen archivos de fuentes de Apple, Microsoft o Google. El código, los textos y el arte vectorial propios del proyecto se distinguen de los recursos de terceros. 
 
 rain.wav y shaker.wav: efectos originales sintetizados mediante ruido filtrado y transitorios (qa/synthesize-effects.py); no contienen muestras externas.
+
+Las ocho instrucciones de audio/qa se sintetizan con el mismo modelo Piper Sharvard, hablante F, y las mismas atribuciones. Generación reproducible en qa/generate-progression-voice.py.
