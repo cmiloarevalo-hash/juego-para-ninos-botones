@@ -51,3 +51,5 @@ Consultar el [registro común del proyecto](REGISTRO_PROYECTO.md) antes de desar
 
 ## English commercial price update
 English: US$5.00 one-time, new Paddle Live price configured. Public website: https://copito-en.asesoresdeingenieria-cl.workers.dev/ . Spanish migration to USD 5 remains pending in comercial-copito-v01. No real payments yet.
+## SEO y marketing internacional — 08-12-2026
+Precio único comercial definitivo US$5 (USD 500 centavos) para español e inglés. Sin activación de pagos. [Estrategia SEO y marketing](comercial/lanzamiento/SEO_MARKETING.md). La rama de jugabilidad QA permanece independiente.

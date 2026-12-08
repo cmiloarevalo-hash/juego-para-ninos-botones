@@ -32,4 +32,5 @@ for(const f of ['privacy','terms','refunds','institutions']){
  fs.writeFileSync(path.join(out,f+'.html'),'<!doctype html><html lang="en-US"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Copito · '+f+'</title><link rel="stylesheet" href="/presentacion/site.css"><body><main><a href="/">← Back to Copito</a>'+body+'</main><footer><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/refunds.html">Refunds</a><a href="/credits.html">Credits</a></footer></body></html>');
 }
 fs.writeFileSync(path.join(out,'credits.html'),fs.readFileSync(path.join(out,'free','credits.html'),'utf8').replaceAll('href="audio/','href="/free/audio/').replace('href="index.html"','href="/"'));
+cp.execFileSync(process.execPath,[path.join(root,'comercial/lanzamiento/seo.cjs'),out,'en'],{stdio:'inherit'});
 console.log('English public site built: free 20/600; full 100/3000; Paddle Live only, no real sales enabled.');
