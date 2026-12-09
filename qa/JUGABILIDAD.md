@@ -205,3 +205,7 @@ Ver [informe de adecuación actualizado](preescolar/INFORME.md#continuación-aud
 ## REWORK visual G039 / G078 — 08-12-2026
 
 120 configuraciones iniciales (30 niveles por juego e idioma), 16 resoluciones completas dirigidas (L1/11/21/30), 26 rutas de sonido animal–especie y 16 comprobaciones negativas (bandeja o adulto incorrecto) conformes. Evidencias y capturas en [rework-visual](evidence/preescolar/rework-visual/results.json). EN: 267e540c4319d6a726f98987559ece7e5af1e7da. Observación integral vigente; no se publica ni se cambia APK/pago.
+
+## Propuesta Copito Visual V2 — revisión física del titular
+
+[Dirección artística y matriz de trazabilidad](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/6fa4888c3b5313aa96eb55d554cf2e44c7c9d87f/qa/visual-v2/README.md) — propuesta separada, 9 SVG de composición, 3 láminas artísticas de alta calidad en Drive y evidencia de 18 capturas del Samsung A36. Estado PROPUESTO, no implementado ni aprobado; mantiene Issue #2 abierto. No implica cambio de APK, pagos ni publicación.
