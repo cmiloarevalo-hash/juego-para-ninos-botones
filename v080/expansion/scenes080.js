@@ -3,7 +3,7 @@
 const R80={},P80={};
 const C80={'🔴':'#e96275','🟡':'#f1c744','🔵':'#4d95dc','🟢':'#68b780','🟣':'#a17bd2','🟠':'#ec9a4e','⭐':'#e8b64c','💛':'#f3cb55','🔺':'#d86876'};
 function sc80(s,m,cls=''){let p=exEl('r80-scene '+cls,s.body),v=document.createElementNS('http://www.w3.org/2000/svg','svg');v.setAttribute('viewBox',s.g.id==='G036'?'0 -45 320 300':'0 0 320 210');if(s.root.dataset.v2)v.setAttribute('preserveAspectRatio','none');v.setAttribute('aria-hidden','true');v.innerHTML=m;p.append(v);return {p,v}}
-function t80(x,y,t,z=40){let asset=v2Asset(t);if(asset)return v2Pic(asset,x,y,z*1.18,z*(['G036','G026'].includes(exState?.g?.id)?1.12:.78));return '<text x="'+x+'" y="'+y+'" text-anchor="middle" dominant-baseline="central" font-size="'+z+'">'+t+'</text>'}
+function t80(x,y,t,z=40){let asset=v2Asset(t);if(asset){let animal=asset.startsWith('animal-')||asset==='copito';return v2Pic(asset,x,y,z*(animal?1.38:1.18),z*(animal?1.02:['G036','G026'].includes(exState?.g?.id)?1.12:.78))}return '<text x="'+x+'" y="'+y+'" text-anchor="middle" dominant-baseline="central" font-size="'+z+'">'+t+'</text>'}
 function land80(sky='#c4e6f5',grass='#a7d39a'){return '<rect width="320" height="210" fill="'+sky+'"/><path d="M0 145Q85 125 160 146T320 140V210H0Z" fill="'+grass+'"/>'}
 function row80(s){return exEl('r80-row',s.body)}
 function b80(p,x,label,fn,cls='r80-choice'){let b=exBtn(p,x,label,fn,cls,{label:false,sound:false});exGood(b);return b}
@@ -90,7 +90,7 @@ const STORY80={"G017":[[["🐑","🐇","Copito encontró a un conejito. Hola, am
 const EXTRA_STORY80={"G017":[[["🐶","💧","El perrito tenía sed y Copito le llevó agua."],["🐶","🍖","Después preparó su comida."],["🐶","🛏️","El perrito descansó contento."]],[["🐱","🧶","Un gatito encontró una madeja de lana."],["🐱","🧸","Jugó con su juguete."],["🐱","😴","Luego se durmió en un lugar tranquilo."]],[["🌱","💧","Copito cuidó una semilla en el jardín."],["🌻","☀️","Una flor creció con la luz del sol."],["🐑","🦋","Una mariposa llegó a visitarla."]],[["🎈","🎁","Copito preparó una sorpresa para su amigo."],["🐇","🎂","Su amigo llegó a la fiesta."],["🐑","🎉","Todos celebraron juntos."]],[["🐑","🚂","Copito subió al tren con su familia."],["🚂","🛤️","El tren recorrió el paisaje."],["🏠","👋","Llegaron y saludaron a sus amigos."]],[["🐑","🛶","Copito paseó en un bote con un adulto."],["🌊","🏝️","Vieron una isla en el lago."],["🐑","🐚","En la orilla encontraron una concha."]],[["🖍️","📄","Copito eligió una hoja y sus lápices."],["🐑","🎨","Pintó un dibujo de colores."],["🐑","💌","Se lo regaló a alguien que quería."]],[["🐦","🌾","Un pajarito encontró alimento."],["🐦","🪺","Volvió a su nido."],["🐣","🐦","Allí estaba su polluelo."]],[["🐑","🌙","Llegó la noche en casa."],["📖","🐑","Copito escuchó un cuento."],["🛏️","😴","Después se preparó para dormir."]],[["🐑","🥕","Copito cosechó una zanahoria."],["🧺","🐇","La llevó en una canasta al conejo."],["🐑","😊","El conejo recibió el regalo."]],[["❄️","🐑","Copito vio caer la nieve."],["⛄","🧣","Hizo un muñeco con bufanda."],["🐑","⭐","Se divirtió mirando su creación."]],[["🐑","🎹","Copito descubrió un piano."],["🐇","♫","Su amigo escuchó las notas."],["🐑","❤️","Inventaron una melodía juntos."]],[["🐑","🦋","Copito vio una mariposa en el camino."],["🦋","🌼","La mariposa voló hacia una flor."],["🐑","😊","Copito sonrió al verla."]]],"G066":[[["🥚","🐣","El pollito salió del huevo."],["🐥","🌾","Creció comiendo y descansando."],["🐔","☀️","Con el tiempo se convirtió en gallina."]],[["🍎","🌱","Una semilla de manzana empezó a brotar."],["🌳","☀️","Con los años creció un árbol."],["🌳","🍎","El manzano dio nuevas manzanas."]],[["🧱","🧱","Ponemos bloques uno sobre otro."],["🧱","🏠","Las paredes sostienen el techo."],["🏠","🪴","La casa tiene un pequeño jardín."]],[["🪵","🪚","Un adulto trabaja la madera."],["🪵","🪑","Las piezas forman una silla."],["🪑","🎨","La silla queda lista para usar."]],[["🥛","🍓","Tenemos leche y frutillas."],["🥣","🍓","Un adulto mezcla los ingredientes."],["🍨","😊","Después de enfriarlos tenemos helado."]],[["🧼","💧","Mojamos las manos y usamos jabón."],["🫧","🧼","Lavamos bien todas las partes de las manos con jabón."],["💧","✨","Enjuagamos las manos y quedan limpias."]],[["📄","🖍️","Una hoja está en blanco."],["🎨","📄","Los colores se convierten en un dibujo."],["💌","❤️","Podemos compartir nuestro dibujo."]],[["☀️","🌇","El día termina y el cielo cambia de color."],["🌙","⭐","Llega la noche."],["🌅","☀️","A la mañana siguiente vuelve la luz."]],[["🍂","❄️","En otoño caen hojas y llega el frío."],["🌱","☀️","En primavera aparecen nuevos brotes."],["🌷","🌼","Muchas flores se abren."]],[["🥣","🧁","Un adulto prepara la mezcla de un pastel."],["🧁","🎂","El pastel se hornea y se enfría."],["🎂","🍽️","Está listo para compartir."]],[["☁️","❄️","Cuando hace frío puede nevar."],["❄️","⛄","Con la nieve hacemos un muñeco."],["☀️","💧","Al calentarse, la nieve se derrite."]],[["🧊","☀️","Un cubito de hielo recibe calor."],["🧊","💧","El hielo empieza a derretirse."],["💧","🥛","Ahora tenemos agua líquida."]],[["🌱","🌿","Una planta pequeña crece."],["🌿","🍓","Aparecen flores y después frutos."],["🍓","🧺","Cuando maduran podemos recogerlos."]]],"G076":[[["🏠","👨‍👩‍👧","Copito está en casa con su familia."],["🍲","🏠","Prepararon una comida juntos."],["🐑","❤️","Copito agradece estar acompañado."]],[["🐦","🌾","Copito encontró un pajarito."],["🐦","🪺","Lo vio regresar a su nido."],["🐑","😊","Disfrutó mirando la naturaleza."]],[["🌧️","☂️","Comenzó a llover."],["☂️","🏡","Copito pudo refugiarse en casa."],["🐑","💛","Dio gracias por un lugar calentito."]],[["📚","🖍️","Copito encontró sus lápices y libros."],["🎨","🐑","Pudo dibujar un mundo de colores."],["🐑","😊","Agradeció ese momento de juego."]],[["🍎","🧺","Copito tenía una canasta de manzanas."],["🐇","🤝","Compartió algunas con un amigo."],["🐑","💛","Agradeció tener algo para compartir."]],[["🌳","🌼","Copito salió a caminar por el jardín."],["🦋","🌼","Vio flores y mariposas."],["🐑","🙏","Dio gracias por la naturaleza."]],[["🧸","🎁","Copito recibió un juguete."],["👋","🐇","Invitó a un amigo a jugar."],["🐑","❤️","Agradeció el cariño de sus amigos."]],[["🛏️","☀️","Copito despertó descansado."],["🧦","🐑","Se vistió para empezar el día."],["🌸","😊","Disfrutó de un nuevo día."]],[["🥛","🍞","Copito preparó la mesa."],["🍓","🐑","Compartió su desayuno."],["🐑","🙏","Dio gracias por los alimentos."]],[["💧","🪴","Copito regó su maceta."],["🌷","🐑","La vio florecer."],["🐑","😊","Agradeció poder cuidarla."]],[["📖","🌙","Al anochecer Copito escuchó un cuento."],["⭐","🐑","Miró las estrellas."],["😴","❤️","Se durmió agradecido."]],[["🧹","🏠","Copito ayudó a ordenar la casa."],["🤝","🐇","Su amigo también colaboró."],["🐑","😊","Agradecieron poder ayudarse."]],[["🐑","🎵","Copito escuchó una canción."],["🐇","🎹","Compartió un momento de música."],["🐑","❤️","Agradeció disfrutar con su amigo."]]],"G080":[[["🧸","🐇","Un amigo tenía un juguete."],["🐑","👋","Copito le preguntó si quería jugar."],["🤝","😊","Decidieron compartirlo."]],[["🍎","🧺","Copito tenía algunas manzanas."],["🐇","🍎","Ofreció una a su amigo."],["🤝","💛","Comieron juntos."]],[["📄","🖍️","Copito y su amigo hicieron un dibujo."],["💌","🐇","Prepararon una tarjeta."],["😊","❤️","Se la regalaron con cariño."]],[["🌧️","🐇","La lluvia sorprendió a los amigos."],["☂️","🤝","Compartieron el paraguas."],["🌈","😊","Se alegraron al ver el arcoíris."]],[["🧱","🐑","Copito empezó a construir."],["🐇","🤝","Su amigo quiso ayudar."],["🏠","😊","Construyeron juntos."]],[["😟","🐑","Un amigo estaba preocupado."],["👂","💬","Copito escuchó lo que quería decir."],["😌","❤️","Le ofreció compañía sin obligarlo a hablar."]],[["🎈","🐇","Un amigo celebraba su cumpleaños."],["👋","🎁","Copito lo saludó y le llevó un regalo."],["😊","❤️","Compartieron la alegría."]],[["⚽","🐑","Dos amigos querían jugar a la pelota."],["👣","🤝","Se organizaron por turnos."],["⭐","😊","Los dos pudieron jugar."]],[["🪴","💧","Copito cuidaba una planta."],["🐇","🤝","Su amigo le ayudó con el agua."],["🌻","😊","Vieron crecer la flor."]],[["📚","🐑","Copito eligió un libro."],["👂","📖","Su amigo escuchó el cuento."],["😊","❤️","Disfrutaron una historia juntos."]],[["🧸","🐇","Los amigos discutieron por un juguete."],["💬","🤝","Se escucharon y buscaron una solución."],["❤️","😊","Pudieron volver a jugar."]],[["🌸","🐑","Copito recogió una flor."],["💌","👋","Hizo una tarjeta y saludó a su amigo."],["😊","❤️","Compartieron un momento amable."]],[["🐑","😮","Copito vio que su amigo necesitaba ayuda."],["🐇","💬","Le preguntó qué necesitaba."],["🤝","❤️","Lo acompañó respetando su decisión."]]]};
 for(const id of Object.keys(EXTRA_STORY80))STORY80[id].push(...EXTRA_STORY80[id]);
 function story80(s){let pool=STORY80[s.g.id],idx=(s.n-1)%pool.length,story=pool[idx],i=0;exGoal(story.length);let st=sc80(s,''),caption=exEl('r80-story-text',s.body),row=row80(s);
- function render(){let f=story[i];st.v.innerHTML=land80('#e1eef5','#c9dfb0')+t80(85,110,f[0],78)+t80(230,110,f[1],72);caption.textContent=f[2]}
+ function render(){let f=story[i];st.v.innerHTML=(s.g.id==='G017'?v3StoryGarden():land80('#e1eef5','#c9dfb0'))+t80(85,113,f[0],s.g.id==='G017'?105:78)+t80(230,113,f[1],s.g.id==='G017'?99:72);caption.textContent=f[2]}
  function read(force=false){exSpeak('audio/guide/r80-story-'+s.g.id+'-'+idx+'-'+i+'.wav',force)}s.r80StoryRead=read;
  render();let listen=b80(row,'🔊','Escuchar escena',()=>read(true));exGood(listen,false);
  b80(row,'🌟','Continuar cuento',()=>{prog80(s);if(s.count>=s.goal){end80(s);return}i++;render();read()},'ex-large r80-choice');
@@ -343,7 +343,7 @@ function qaSequencePlay(s,free=false){
  exGoal(seq.length);s.progress.hidden=free;let st=sc80(s,''),row=exEl(id==='G015'?'r80-row':'r80-keys qa-music-keys',s.body);
  function render(){
   let m='<rect width="320" height="210" fill="'+(id==='G015'?'#fce8f1':'#ece4fa')+'"/>';
-  if(id==='G015'){m+='<path d="M35 28Q32 190 160 191Q288 190 285 28" stroke="#bf8b8d" stroke-width="5" fill="none"/>';let n=free?Math.max(6,chosen.length):seq.length;for(let i=0;i<n;i++){let a=(i+1)/(n+1)*Math.PI,x=160-120*Math.cos(a),y=25+145*Math.sin(a);m+=i<chosen.length?t80(x,y,l.items[chosen[i]],30):'<circle cx="'+x+'" cy="'+y+'" r="8" fill="#fff" stroke="#cdaab1" stroke-dasharray="3 3"/>'}}
+  if(id==='G015'){m+='<path d="M35 28Q32 190 160 191Q288 190 285 28" stroke="#bf8b8d" stroke-width="5" fill="none"/>';let n=free?Math.max(6,chosen.length):seq.length;for(let i=0;i<n;i++){let a=(i+1)/(n+1)*Math.PI,x=160-120*Math.cos(a),y=25+145*Math.sin(a);m+=i<chosen.length?t80(x,y,l.items[chosen[i]],38):'<circle cx="'+x+'" cy="'+y+'" r="8" fill="#fff" stroke="#cdaab1" stroke-dasharray="3 3"/>'}}
   else{m+=t80(160,64,id==='G013'?'🎹':id==='G100'?'🔔':'🥁',75);let a=chosen.slice(-7);a.forEach((x,i)=>m+=t80(160-(a.length-1)*20+i*40,156,l.items[x],32));}
   st.v.innerHTML=m;
  }
@@ -449,7 +449,18 @@ function qaDressScene(s,a){let snow=s.g.id==='G089',m=land80(snow?'#d9eaf4':'#cc
  else m+='<g stroke="#ac9486" stroke-width="2"><ellipse cx="160" cy="129" rx="61" ry="42" fill="#fff8ed"/><rect x="126" y="151" width="18" height="34" rx="8" fill="#b38c70"/><rect x="176" y="151" width="18" height="34" rx="8" fill="#b38c70"/><ellipse cx="111" cy="77" rx="22" ry="13" transform="rotate(-26 111 77)" fill="#ead1ba"/><ellipse cx="209" cy="77" rx="22" ry="13" transform="rotate(26 209 77)" fill="#ead1ba"/><ellipse cx="160" cy="78" rx="42" ry="42" fill="#f4d8ba"/><path d="M120 64Q108 42 130 39Q140 21 158 35Q179 22 191 40Q213 47 200 64Z" fill="#fff8ed"/><circle cx="145" cy="78" r="5" fill="#4d4546" stroke="none"/><circle cx="175" cy="78" r="5" fill="#4d4546" stroke="none"/><path d="M151 91Q160 98 169 91" fill="none" stroke="#82615c" stroke-width="3"/></g>';
  let pos=snow?{head:[160,19,48],eyes:[160,51,43],nose:[160,62,27],neck:[160,91,49],hands:[109,128,36],decoration:[209,126,36]}:{head:[160,38,47],eyes:[160,80,45],neck:[160,104,44],feet:[160,174,36],pants:[160,143,46],umbrella:[259,59,64],hands:[105,133,35],body:[160,124,52],decoration:[230,85,34]};
  for(let [zone,x] of Object.entries(picked)){let p=pos[zone]||[228,145,38];m+=t80(p[0],p[1],x,p[2])}return m}
-function qaCareScene(s,a){let l=s.l,m=land80('#fae5cf','#bad5a1')+t80(160,97,l.pet,82);a.slice(-4).forEach((x,i)=>m+=t80(62+i*65,170,x,40));if(a.length)m+=t80(264,36,'❤️',27);return m}
+function qaCareScene(s,a){
+ if(s.g.id!=='G031'){let l=s.l,m=land80('#fae5cf','#bad5a1')+t80(160,97,l.pet,82);a.slice(-4).forEach((x,i)=>m+=t80(62+i*65,170,x,40));if(a.length)m+=t80(264,36,'❤️',27);return m}
+ let l=s.l,pet=V3_ANIMALS[l.pet],m=v3StoryGarden(),last=a.at(-1);
+ m+=pet?v2Pic(l.pet==='🐑'?'copito':pet,163,107,155,112):t80(163,107,l.pet,112);
+ if(a.includes('💧')){m+='<ellipse cx="56" cy="170" rx="38" ry="16" fill="#89cae3" stroke="#447d9b" stroke-width="3"/><ellipse cx="56" cy="164" rx="31" ry="10" fill="#d4f5f9"/><path d="M56 137q-13 13 0 20q13-7 0-20Z" fill="#75bfef"/>'}
+ let food=a.find(x=>['🍖','🐟','🥬','🌾','🌿'].includes(x));
+ if(food)m+='<ellipse cx="263" cy="174" rx="37" ry="13" fill="#fdf2d4" stroke="#ba9868" stroke-width="2"/>'+t80(263,149,food,55);
+ if(a.includes('❤️'))m+=t80(266,48,'❤️',49);
+ let other=a.filter(x=>!['💧','❤️','🍖','🐟','🥬','🌾','🌿'].includes(x));other.slice(0,2).forEach((x,i)=>m+=t80(51+i*45,67,x,37));
+ // Preserve the order as a visible history, even when all visual outcomes remain on stage.
+ a.slice(-4).forEach((x,i)=>m+=t80(101+i*39,196,x,22));return m
+}
 function qaExperimentScene(s,x){let l=s.l,water=s.g.id==='G054',i=l.items.indexOf(x),effect=l.results[i],m=water?'<rect width="320" height="210" fill="#e4f3f9"/><rect y="94" width="320" height="116" fill="#80c6df"/><path d="M0 95Q20 88 40 95T320 95" stroke="#e1faff" stroke-width="4" fill="none"/><rect y="189" width="320" height="21" fill="#c8b68f"/>':'<rect width="320" height="210" fill="#e6edf2"/><path d="M208 49V127Q208 165 246 165T284 127V49" stroke="#d6767b" stroke-width="31" fill="none"/><path d="M208 49V76M284 49V76" stroke="#afbdc7" stroke-width="31"/>';
  if(x)m+=t80(water?160:effect==='near'?168:58,water?(effect==='up'?88:168):106,x,56);return m}
 function qaMorePlay(s,free=false){let l=s.l,id=s.g.id,items=[],model=null,bs=[],st=sc80(s,''),row=row80(s),seq=l.model,selected=null,coords=[],persistId=['G073','G084'].includes(id),ready=!free||!persistId;
@@ -507,12 +518,14 @@ const qaRevealBase=qaRevealPlay;
 for(let id of ['G021','G082']){QA6.push(id);QA_PROMPTS[id]=id==='G021'?'Descubre los huevos. Si aparece un modelo, busca su dibujo.':'Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.';P80[id]=QA_PROMPTS[id];R80[id]=qaRevealBase}
 
 // Visual V2 pilot: original image assets, live scene and existing game state remain separate.
-const V2_GAMES=new Set(['G026','G030','G032','G036','G040','G041','G082','G086']);
+const V2_GAMES=new Set(['G017','G019','G020','G026','G030','G031','G032','G036','G040','G041','G082','G086']);
+const V3_ANIMALS={'🐦':'animal-bird','🐄':'animal-cow','🐮':'animal-cow','🐱':'animal-cat','🐈':'animal-cat','🐶':'animal-dog','🐕':'animal-dog','🐑':'animal-lamb','🐔':'animal-hen','🐸':'animal-frog','🐇':'animal-rabbit','🐰':'animal-rabbit','🦆':'animal-duck','🐢':'animal-turtle','🦋':'animal-butterfly','🐝':'animal-bee','🐟':'animal-goldfish','🐠':'animal-goldfish','🐿️':'animal-squirrel','🐴':'animal-horse','🐎':'animal-horse','🐷':'animal-pig','🐖':'animal-pig'};
 const V2_SPRITES={'🦖':'trex','🦕':'sauropod','🪨':'rock','💎':'gem','🐘':'elephant','🦒':'giraffe','🦓':'zebra','🦁':'lion','🧼':'soap','🟤':'mud','🫧':'foam','📷':'camera','🍄':'mushroom','🐑':'copito'};
 const V2_TRAIN={'🚃':'wagon-green','🚋':'wagon-orange','🚄':'wagon-blue','🚞':'wagon-yellow','🚂':'engine'};
 const V2_FISH=Object.fromEntries((document.documentElement.lang.startsWith('en')?['Orange fish','Red fish','Golden fish','White fish','Dark fish']:['Pez naranja','Pez rojo','Pez dorado','Pez blanco','Pez oscuro']).map((x,i)=>[x,['fish-orange','fish-red','fish-gold','fish-white','fish-dark'][i]]));
 const V2_BINS={'🧺':'toy-box','📦':'toy-box','📚':'shelf'};
 function v2Asset(value,id=exState?.g?.id){
+ if(['G017','G019','G020'].includes(id)&&V3_ANIMALS[value])return id==='G017'&&value==='🐑'?'copito':V3_ANIMALS[value];
  const allowed={G026:Object.keys(V2_FISH),G040:['🧺','📦','📚'],G041:['🚃','🚋','🚄','🚞','🚂'],G030:['🐘','🦒','🦓','🦁','📷'],G032:['🧼','🟤','🫧'],G036:['🍄'],G082:['🦖','🦕','🪨'],G086:['💎']};
  return allowed[id]?.includes(value)?(id==='G026'?V2_FISH[value]:id==='G041'?V2_TRAIN[value]:id==='G040'?V2_BINS[value]:V2_SPRITES[value]):null
 }
@@ -550,7 +563,7 @@ function v2Decorate(s){
    let timer=setInterval(()=>{if(exState===s&&exActive()&&Date.now()-last>=5000)hint()},600);
    s.cleanups.push(()=>{clearInterval(timer);s.body.removeEventListener('pointerdown',onPointer,true)});
  }
- const mascot=exEl('v2-mascot',s.body);let img=document.createElement('img');img.src='art/visual-v2/copito.png';img.alt='Copito';mascot.append(img);let text=document.createElement('span');text.textContent=document.documentElement.lang.startsWith('en')?'You can do it!':'¡Tú puedes!';mascot.append(text);
+ if(['G017','G019','G031'].includes(id))return;const mascot=exEl('v2-mascot',s.body);let img=document.createElement('img');img.src='art/visual-v2/copito.png';img.alt='Copito';mascot.append(img);let text=document.createElement('span');text.textContent=document.documentElement.lang.startsWith('en')?'You can do it!':'¡Tú puedes!';mascot.append(text);
 }
 function v2Pond(){return '<defs><linearGradient id="v2Water" x2="0" y2="1"><stop stop-color="#84e1ee"/><stop offset="1" stop-color="#3398c2"/></linearGradient></defs><rect width="320" height="210" fill="url(#v2Water)"/><path d="M0 24Q40 13 80 24T160 24T240 24T320 24" fill="none" stroke="#dffcff" stroke-width="4" opacity=".9"/><g fill="#d5bc87"><path d="M0 191Q75 170 142 190T320 181V210H0Z"/></g><g fill="#4caa80" stroke="#338e6d" stroke-width="1.2"><path d="M22 207Q-2 143 8 126Q29 141 30 184Q41 135 57 128Q63 153 34 207Z"/><path d="M290 207Q270 149 278 133Q294 143 298 184Q314 142 320 147Q326 166 306 207Z"/></g><g fill="#efffff" opacity=".5"><circle cx="51" cy="52" r="5"/><circle cx="58" cy="38" r="3"/><circle cx="277" cy="85" r="6"/><circle cx="284" cy="70" r="3"/><circle cx="109" cy="150" r="3"/></g><g fill="#b5a180"><ellipse cx="65" cy="194" rx="18" ry="8"/><ellipse cx="245" cy="197" rx="23" ry="8"/></g>'}
 R80.G040=s=>{
@@ -568,3 +581,101 @@ R80.G040=s=>{
  exDropSources(s,sources,targets,(i,j)=>l.targets[i]===j,(i,j,src,b)=>{exIcon(b.querySelector('.ex-bin-sample'),l.items[i],'ex-history-icon');exStep()},{auto:false,reuse:true})
 };
 for(const id of V2_GAMES){const old=R80[id];R80[id]=s=>{s.root.dataset.v2=id;old(s);v2Decorate(s)}}
+
+// Preschool V3: large readable models, explicit demonstration, and real musical timing.
+function v3StoryGarden(){return '<defs><linearGradient id="v3GardenSky" x2="0" y2="1"><stop stop-color="#85d0ee"/><stop offset="1" stop-color="#e4f5ee"/></linearGradient></defs><rect width="320" height="210" fill="url(#v3GardenSky)"/><circle cx="271" cy="32" r="24" fill="#ffe19b"/><g fill="#fffdf0"><ellipse cx="61" cy="35" rx="30" ry="9"/><circle cx="53" cy="25" r="12"/><ellipse cx="195" cy="21" rx="26" ry="7"/></g><path d="M0 135Q63 78 138 131T320 115V210H0Z" fill="#a9d692"/><path d="M0 167Q88 130 162 160T320 149V210H0Z" fill="#7fc183"/><g fill="#f1d377"><circle cx="18" cy="174" r="4"/><circle cx="28" cy="185" r="4"/><circle cx="302" cy="179" r="4"/><circle cx="289" cy="190" r="4"/></g>'}
+const V3_EN=document.documentElement.lang.startsWith('en');
+const V3_MUSIC=new Set(['G013','G014','G100']);
+const V3_NOTE_ES=['Do','Re','Mi','Fa','Sol','La','Si'],V3_NOTE_EN=['C','D','E','F','G','A','B'];
+const v3ModelOriginal=qaModel;
+qaModel=function(s,values){
+ const m=v3ModelOriginal(s,values);
+ s.root.dataset.v3Model='true';s.root.dataset.v3Reduced=String(!!prefs.reducedMotion);m.p.dataset.length=values.length<=4?'short':'long';m.p.classList.add('v3-model');m.p.querySelector('.qa-model-label').textContent=V3_EN?'Look, then copy':'Mira y repite';
+ m.slots.forEach((el,i)=>{let n=exEl('v3-step-number',el,String(i+1));n.setAttribute('aria-hidden','true')});
+ // Keep reference above the action row; no hidden second reference.
+ let row=s.body.querySelector('.r80-row,.r80-keys');
+ if(!V3_MUSIC.has(s.g.id)&&!['G020','G021','G082'].includes(s.g.id)){let scene=s.body.querySelector('.r80-scene');if(scene)s.body.insertBefore(m.p,scene);else if(row&&row.parentNode===s.body)s.body.insertBefore(m.p,row)}else if(row&&row!==m.p&&row.parentNode===s.body)s.body.insertBefore(m.p,row);
+ if(!V3_MUSIC.has(s.g.id)){
+  let hint=exBtn(m.p,'💡',V3_EN?'Show me':'Muéstrame',()=>v3ModelHint(s,m.p),'v3-model-help',{sound:false});exGood(hint,false);
+  s.v3Model=m.p;
+  if(!s.v3ModelTimer){let last=Date.now(),on=()=>{last=Date.now();s.root.querySelectorAll('.v3-choice-cue').forEach(x=>x.classList.remove('v3-choice-cue'))};
+   s.body.addEventListener('pointerdown',on,true);
+   s.v3ModelTimer=setInterval(()=>{if(exState===s&&exActive()&&!s.qaFree&&Date.now()-last>=5000)v3ModelHint(s,s.v3Model)},700);
+   s.cleanups.push(()=>{clearInterval(s.v3ModelTimer);s.body.removeEventListener('pointerdown',on,true)})
+  }
+ }
+ return m
+};
+function v3ModelHint(s,p){
+ if(exState!==s||!exActive()||s.qaFree||s.r80Busy||!p?.isConnected||p.hidden||!p.querySelector('.qa-current'))return;
+ let bs=[...s.body.querySelectorAll('button.r80-choice[data-correct="yes"],button.r80-key[data-correct="yes"],button.r80-reveal[data-correct="yes"]')].filter(b=>!b.disabled&&b.getClientRects().length);
+ if(bs.length!==1)return;
+ s.body.querySelectorAll('.v3-choice-cue').forEach(b=>b.classList.remove('v3-choice-cue'));bs[0].classList.add('v3-choice-cue')
+}
+function v3InstrumentArt(id){
+ return '<defs><linearGradient id="v3Wall" x2="0" y2="1"><stop stop-color="#e3d6ff"/><stop offset="1" stop-color="#b8dff0"/></linearGradient></defs><rect width="320" height="210" fill="url(#v3Wall)"/><g fill="#fff6cf" opacity=".86"><path d="M40 33l4 9 10 2-7 7 1 10-8-5-9 5 2-10-7-7 10-2Z"/><path d="M282 35l3 6 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1Z"/></g>'+v2Pic('copito',42,47,60,60)+'<g fill="#826aaf"><path d="M260 24v21q-18-6-18 7q0 9 9 8q12-2 12-12V30l15-5V16Z"/><path d="M301 71v15q-12-3-12 6q0 8 8 6q7-1 7-9V77l9-4v-6Z"/></g>'
+}
+function v3KeyArt(id,i,color){
+ const x=id==='G014'?[
+ '<ellipse cx="50" cy="31" rx="32" ry="15" fill="#ffe3b4" stroke="#aa7457" stroke-width="3"/><path d="M18 31L24 66Q50 82 76 66L82 31" fill="#e18d7d" stroke="#99574f" stroke-width="3"/><ellipse cx="50" cy="31" rx="32" ry="15" fill="#fff0c7" stroke="#aa7457" stroke-width="3"/><path d="M31 47L36 68M62 47L59 68M11 9L45 35M87 9L55 35" stroke="#aa7457" stroke-width="5" stroke-linecap="round"/>',
+ '<g fill="#7dc6ec" stroke="#397eab" stroke-width="2"><path d="M29 11Q9 33 29 42Q49 33 29 11Z"/><path d="M67 7Q46 30 67 40Q88 30 67 7Z"/><path d="M49 44Q28 68 49 78Q70 68 49 44Z"/></g><path d="M25 24q-7 8-1 12M45 60q-7 7-1 11" fill="none" stroke="#e9f8ff" stroke-width="4" stroke-linecap="round"/>',
+ '<g transform="rotate(-28 50 45)"><rect x="43" y="48" width="14" height="42" rx="7" fill="#b38259" stroke="#8e644b" stroke-width="2"/><ellipse cx="50" cy="30" rx="26" ry="28" fill="#f4cb64" stroke="#c18d42" stroke-width="3"/><path d="M25 27H75M28 38H72" stroke="#d87f7d" stroke-width="8"/><ellipse cx="40" cy="13" rx="10" ry="6" fill="#fff0be"/></g>'
+ ][i]:'<path d="M17 66Q31 47 31 30Q31 11 50 11Q69 11 69 30Q69 47 83 66Q50 78 17 66Z" fill="'+color+'" stroke="#937655" stroke-width="3"/><ellipse cx="50" cy="66" rx="33" ry="8" fill="#c28f55"/><circle cx="50" cy="78" r="7" fill="#b88850"/><path d="M39 23Q34 33 36 43" fill="none" stroke="#fff3ce" stroke-width="5" stroke-linecap="round"/>';
+ return '<svg viewBox="0 0 100 96" aria-hidden="true">'+x+'</svg>'
+}
+function v3Sound(s,i,when,duration=.55){
+ if(!prefs.sfx)return;let ctx=ac;if(!ctx||ctx.state!=='running')return;
+ let id=s.g.id,master=ctx.createGain();master.connect(ctx.destination);master.gain.setValueAtTime(.001,when);
+ master.gain.exponentialRampToValueAtTime(id==='G014'?.19:.12,when+.012);
+ master.gain.exponentialRampToValueAtTime(.001,when+duration);
+ let pending=0;const track=n=>{pending++;s.v3Nodes.add(n);n.onended=()=>{s.v3Nodes.delete(n);try{n.disconnect()}catch(_){}if(--pending===0)try{master.disconnect()}catch(_){}}};
+ if(id==='G014'&&i!==0){
+  let len=Math.floor(ctx.sampleRate*duration),buf=ctx.createBuffer(1,len,ctx.sampleRate),arr=buf.getChannelData(0);for(let k=0;k<len;k++)arr[k]=(Math.random()*2-1)*(i===1?Math.sin(k/ctx.sampleRate*37)**2:.8);
+  let src=ctx.createBufferSource(),f=ctx.createBiquadFilter();src.buffer=buf;f.type=i===1?'lowpass':'highpass';f.frequency.value=i===1?1450:3800;src.connect(f);f.connect(master);track(src);src.start(when);src.stop(when+duration);return
+ }
+ let hz=id==='G014'?150:s.l.notes[i],harm=id==='G014'?[1]:id==='G100'?[1,2.01,3.96]:[1,2,3];
+ harm.forEach((h,j)=>{let o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(hz*h,when);if(id==='G014')o.frequency.exponentialRampToValueAtTime(48,when+.19);g.gain.setValueAtTime([1,.24,.09][j],when);o.connect(g);g.connect(master);track(o);o.start(when);o.stop(when+duration+.02)})
+}
+async function v3AudioReady(){if(!prefs.sfx)return false;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')await ac.resume();return ac.state==='running'}catch(_){return false}}
+function v3Music(s,free=false){
+ const id=s.g.id,l=s.l,seq=l.pattern,noteNames=id==='G014'?(V3_EN?['Drum','Rain','Shaker']:['Tambor','Lluvia','Sonajero']):(V3_EN?V3_NOTE_EN:V3_NOTE_ES),names=l.items.map((x,i)=>noteNames[i]);
+ let played=[],bs=[],ready=free,preview=false,listen=null,model=null,timers=[],generation=0;s.qaFree=free;s.v3Nodes=new Set();s.r80Busy=false;exGoal(seq.length);s.progress.hidden=free;s.root.dataset.v3Music=id;
+ const st=sc80(s,v3InstrumentArt(id),'v3-music-scene');
+ const result=exEl('v3-music-result',s.body);result.setAttribute('aria-live','polite');
+ const row=exEl('r80-keys v3-music-keys',st.p);
+ if(!free){model=qaModel(s,seq.map(i=>names[i]));model.p.classList.add('v3-note-model');s.body.insertBefore(model.p,st.p);model.update(0)}
+ const colors=['#f6a3ae','#ffdc83','#a9dca6','#a5d9f5','#cbb6ec','#f6b4d8','#f5bb80'];
+ function showResult(){result.replaceChildren();if(!played.length){exEl('v3-result-label',result,V3_EN?'Your music goes here':'Aquí va tu música');return}played.slice(-9).forEach(i=>{let a=exEl('v3-played-note',result,names[i]);a.style.background=colors[i%colors.length]})}
+ function refresh(){if(model)model.update(s.count);bs.forEach((b,i)=>{b.disabled=preview||!ready||s.finished;exGood(b,!free&&ready&&i===seq[s.count]);b.classList.toggle('v3-key-next',!free&&ready&&!preview&&i===seq[s.count])});if(listen)listen.disabled=preview||s.finished}
+ function glow(i,on){bs[i]?.classList.toggle('v3-key-playing',on)}
+ function stop(resetReady=false){generation++;timers.forEach(clearTimeout);timers=[];s.v3Nodes.forEach(o=>{try{o.stop()}catch(_){}});s.v3Nodes.clear();bs.forEach((_,i)=>glow(i,false));model?.slots.forEach(x=>x.classList.remove('qa-preview'));preview=false;s.r80Busy=false;if(resetReady&&!free)ready=false;refresh()}
+ s.v3StopMusic=()=>stop(preview);s.cleanups.push(()=>stop(false));
+ const beat=id==='G014'?780:540,hold=id==='G014'?.60:.43;const lengthFor=j=>l.v3Tune&&j===seq.length-1?1.00:hold;
+ l.items.forEach((x,i)=>{let b=b80(row,id==='G014'?x:'♪',names[i],async()=>{if(preview||!ready||!exActive())return;let gen=generation;let yes=await v3AudioReady();if(exState!==s||generation!==gen||!exActive()||preview)return;
+  let duration=free?hold:lengthFor(s.count);if(yes)v3Sound(s,i,ac.currentTime+.015,duration);glow(i,true);let tm=setTimeout(()=>glow(i,false),Math.round(duration*1000));timers.push(tm);
+  if(!free&&i!==seq[s.count]){exNudge(b);return}played.push(i);if(free&&played.length>64)played.shift();showResult();if(!free){prog80(s);refresh();if(s.count===s.goal)qaFinish(s)}
+ },'r80-key v3-note-key');b.style.background=colors[i];if(id!=='G013'){b.querySelector('.ex-icon').hidden=true;let a=exEl('v3-key-art',b);a.innerHTML=v3KeyArt(id,i,colors[i])}exEl('v3-key-name',b,names[i]);bs.push(b)});
+ if(!free){listen=exBtn(s.body,'🔊',V3_EN?'Listen to the melody':'Escuchar modelo',async()=>{
+  if(preview||!exActive())return;preview=true;s.r80Busy=true;ready=false;refresh();let gen=++generation;let yes=await v3AudioReady();
+  if(exState!==s||generation!==gen||!exActive())return;let start=yes?ac.currentTime+.10:0;
+  seq.forEach((i,j)=>{let ms=100+j*beat,duration=lengthFor(j);if(yes)v3Sound(s,i,start+j*beat/1000,duration);
+   timers.push(setTimeout(()=>{if(exState!==s||generation!==gen||!exActive())return;glow(i,true);model.slots[j].classList.add('qa-preview')},ms));
+   timers.push(setTimeout(()=>{if(exState!==s||generation!==gen)return;glow(i,false);model.slots[j].classList.remove('qa-preview')},ms+duration*1000))
+  });timers.push(setTimeout(()=>{if(exState!==s||generation!==gen||!exActive())return;preview=false;s.r80Busy=false;ready=true;refresh()},100+(seq.length+(l.v3Tune?1:0))*beat));
+ },'ex-large v3-listen-model',{sound:false});listen.dataset.exAction='music-preview';exGood(listen,false);
+ let freeBtn=exBtn(s.body,'🎨',V3_EN?'Free play':'Juego libre',()=>{stop();s.body.replaceChildren();s.count=0;exProgressView();qaInstruction(s,V3_EN?'Play any notes. Tap Done when you finish.':'Toca las notas que quieras. Pulsa Terminé al acabar.');v3Music(s,true)},'r80-help qa-free',{sound:false});exGood(freeBtn,false);
+ qaInstruction(s,V3_EN?'Listen to the model, then play the lit keys.':'Escucha el modelo y después toca las teclas iluminadas.');
+ }else{let undo=exBtn(s.body,'↶',V3_EN?'Undo':'Quitar último',()=>{played.pop();showResult()},'r80-help',{sound:false});exGood(undo,false);
+ let finish=exBtn(s.body,'✓',V3_EN?'Done':'Terminé',()=>{if(!played.length){exNudge(finish);return}end80(s)},'ex-large v3-done',{sound:false});finish.dataset.exAction='finish';exGood(finish,false)}
+ showResult();refresh()
+}
+for(let g of EX_GAMES)if(g.id==='G013'||g.id==='G100'){for(let x of g.levels)x.notes=[261.626,293.665,329.628,349.228,391.995,440,493.883].slice(0,x.items.length);
+ // Traditional public-domain tune: Mary Had a Little Lamb, opening phrase E D C D E E E.
+ let l=g.levels[0];l.pattern=[2,1,0,1,2,2,2];l.goal=l.pattern.length;l.v3Tune='Mary Had a Little Lamb (traditional, opening phrase)';
+}
+for(const id of V3_MUSIC)R80[id]=s=>v3Music(s);
+const v3Pause=exPause;exPause=function(){if(exState?.v3StopMusic)exState.v3StopMusic();v3Pause()};
+
+
+const v3OldFreeExit=qaFreeExit;
+qaFreeExit=function(s){let b=fin80(s,V3_EN?'Done':'Terminé');b.classList.add('v3-done');v3OldFreeExit(s)};

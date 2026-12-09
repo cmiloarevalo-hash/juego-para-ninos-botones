@@ -171,15 +171,7 @@ EX_MODES.fill=s=>{
  return artSave(rec).then(ok=>{if(exState===s&&version===saveVersion)status.textContent=ok?'✓ Guardado en Mis dibujos':'No se pudo guardar. Descarga la imagen.';return ok})}
  function apply(){shapes.forEach(e=>e.setAttribute('fill',colors[e.dataset.fill]||'#fffefa'));update()}
  function cancelAuto(){if(autoTimer)clearTimeout(autoTimer);autoTimer=null}
- function checkCompletion(){
-  cancelAuto();if(autoUsed||!required.length||missing().length||finishing)return;
-  // Give the child time to see the final color and optionally continue painting.
-  autoTimer=setTimeout(async()=>{
-   if(!exActive()||exState!==s||missing().length||autoUsed||finishing)return;
-   finishing=true;autoUsed=true;clearHint();try{s.artSaveFailed=(await save())===false}catch(_){s.artSaveFailed=true}
-   if(exState===s&&exActive()){s.count=s.goal;exProgressView();exFinish()}
-  },850)
- }
+ function checkCompletion(){cancelAuto();/* A coloring page is a free creation: only the Done button finishes. */}
  function fill(e){if(!ready||!exActive()||finishing)return;let i=e.dataset.fill;
   if(colors[i]!==selected){history.push({...colors});if(history.length>16)history.shift();colors[i]=selected;apply();exTone();save()}
   scheduleHint();checkCompletion()

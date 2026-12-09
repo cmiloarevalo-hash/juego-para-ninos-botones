@@ -1,0 +1,316 @@
+{
+  "lang": "es",
+  "subset": "music",
+  "configs": [
+    {
+      "id": "G013",
+      "l": 1,
+      "name": "Piano de colores",
+      "goal": 7,
+      "modelW": 24.609375,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G013",
+      "l": 2,
+      "name": "Piano de colores",
+      "goal": 2,
+      "modelW": 24.609375,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G013",
+      "l": 11,
+      "name": "Piano de colores",
+      "goal": 4,
+      "modelW": 20.953125,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G013",
+      "l": 21,
+      "name": "Piano de colores",
+      "goal": 6,
+      "modelW": 24.609375,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G013",
+      "l": 30,
+      "name": "Piano de colores",
+      "goal": 7,
+      "modelW": 16.71875,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G014",
+      "l": 1,
+      "name": "Tambor de lluvia",
+      "goal": 2,
+      "modelW": 55.71875,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G014",
+      "l": 2,
+      "name": "Tambor de lluvia",
+      "goal": 2,
+      "modelW": 73.328125,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G014",
+      "l": 11,
+      "name": "Tambor de lluvia",
+      "goal": 4,
+      "modelW": 73.328125,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G014",
+      "l": 21,
+      "name": "Tambor de lluvia",
+      "goal": 6,
+      "modelW": 82.28125,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G014",
+      "l": 30,
+      "name": "Tambor de lluvia",
+      "goal": 7,
+      "modelW": 55.71875,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G100",
+      "l": 1,
+      "name": "Invento musical",
+      "goal": 7,
+      "modelW": 24.609375,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G100",
+      "l": 2,
+      "name": "Invento musical",
+      "goal": 2,
+      "modelW": 26.46875,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G100",
+      "l": 11,
+      "name": "Invento musical",
+      "goal": 4,
+      "modelW": 28.765625,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G100",
+      "l": 21,
+      "name": "Invento musical",
+      "goal": 6,
+      "modelW": 20.953125,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G100",
+      "l": 30,
+      "name": "Invento musical",
+      "goal": 7,
+      "modelW": 26.46875,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    }
+  ],
+  "records": [
+    {
+      "id": "G013",
+      "l": 1,
+      "goal": 7,
+      "checks": [
+        "model no score, scheduled audio and illuminated keys",
+        "free beyond goal, explicit Done, next available"
+      ],
+      "initial": {
+        "file": "es-G013-L1-play-initial.jpg",
+        "sha256": "c2caaeb4cd2f6e5fed8d34a945669432b933cae319ca2081ff91151491deef7b"
+      },
+      "preview": {
+        "file": "es-G013-L1-preview.jpg",
+        "sha256": "7731100d7f4a101055a5608898549b48d2d9d96eefec094f82eddd747740ef02"
+      },
+      "audio": {
+        "context": "running",
+        "scheduledBeats": 7,
+        "intervals": [
+          540,
+          540,
+          540,
+          540,
+          540,
+          540
+        ],
+        "noteNames": [
+          "Do",
+          "Re",
+          "Mi"
+        ],
+        "oscillators": 21
+      },
+      "result": {
+        "file": "es-G013-L1-result-hold.jpg",
+        "sha256": "51831c3ef5f32b4f8520efcb114b679f811d3fac4c43d7564ef0ba0c3096669c"
+      },
+      "reward": {
+        "file": "es-G013-L1-reward.jpg",
+        "sha256": "74989aa145395a8fa629bcf5bb1c708cd2455c972978f1b7900290af6b148dd3"
+      },
+      "holdWaitAfter900": 1334,
+      "free": {
+        "file": "es-G013-L1-free-beyond-goal.jpg",
+        "sha256": "5995964372ea1ba35376b80a1d11fb60bbd7245bd43286f169ebef1313696be5"
+      }
+    },
+    {
+      "id": "G014",
+      "l": 1,
+      "goal": 2,
+      "checks": [
+        "model no score, scheduled audio and illuminated keys",
+        "free beyond goal, explicit Done, next available"
+      ],
+      "initial": {
+        "file": "es-G014-L1-play-initial.jpg",
+        "sha256": "8337a763e92f63303f63e319158e22be178795df12a1e4c8ec4df166bf594349"
+      },
+      "preview": {
+        "file": "es-G014-L1-preview.jpg",
+        "sha256": "6b9170eda0f4b8fb98e7c0ff77e62d963b03b7d4915f447a041a2f8423878017"
+      },
+      "audio": {
+        "context": "running",
+        "scheduledBeats": 2,
+        "intervals": [
+          780
+        ],
+        "noteNames": [
+          "Tambor",
+          "Lluvia"
+        ],
+        "oscillators": 2
+      },
+      "result": {
+        "file": "es-G014-L1-result-hold.jpg",
+        "sha256": "cf3fbd105c915877922dda6bec9a201a72d5b1d533a8bd5f7cffc0a90d127000"
+      },
+      "reward": {
+        "file": "es-G014-L1-reward.jpg",
+        "sha256": "796d033759ce9cb390ff8237d511db39c50a03df23bb66a99d8ef0aa9c39faac"
+      },
+      "holdWaitAfter900": 1330,
+      "free": {
+        "file": "es-G014-L1-free-beyond-goal.jpg",
+        "sha256": "43aa301cd2988e1ffd0b21fbe86eca081e08c826c7adb17e244cdccd9168ed00"
+      }
+    },
+    {
+      "id": "G100",
+      "l": 1,
+      "goal": 7,
+      "checks": [
+        "model no score, scheduled audio and illuminated keys",
+        "free beyond goal, explicit Done, next available"
+      ],
+      "initial": {
+        "file": "es-G100-L1-play-initial.jpg",
+        "sha256": "7026d67f29b78d150d89b8fbdb8a5baf6e9ccc281e874b74e43c73f006e6a1a0"
+      },
+      "preview": {
+        "file": "es-G100-L1-preview.jpg",
+        "sha256": "6195521dd94e621126a8e2a49d74cbac2a505b1aad426edfbdde99876a81fdd5"
+      },
+      "audio": {
+        "context": "running",
+        "scheduledBeats": 7,
+        "intervals": [
+          540,
+          540,
+          540,
+          540,
+          540,
+          540
+        ],
+        "noteNames": [
+          "Do",
+          "Re",
+          "Mi"
+        ],
+        "oscillators": 21
+      },
+      "result": {
+        "file": "es-G100-L1-result-hold.jpg",
+        "sha256": "1bf5cdeae7e3ddb25556b5ea00d3cfcbfe1985c89d1c6b8eea12b3972f362915"
+      },
+      "reward": {
+        "file": "es-G100-L1-reward.jpg",
+        "sha256": "5f567f8cdf92661bf5ede4414d6546a33c3ea0a801df8fcfb16e92cd4799a9be"
+      },
+      "holdWaitAfter900": 1421,
+      "free": {
+        "file": "es-G100-L1-free-beyond-goal.jpg",
+        "sha256": "2d056ebc2441de3dee0a80d5905929bb2319a574fcb51feba79cc2acbe90f1da"
+      }
+    }
+  ],
+  "loaded": [
+    "copito.png"
+  ],
+  "errors": [],
+  "httpErrors": []
+}

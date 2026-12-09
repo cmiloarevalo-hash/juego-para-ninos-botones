@@ -1,0 +1,316 @@
+{
+  "lang": "en",
+  "subset": "music",
+  "configs": [
+    {
+      "id": "G013",
+      "l": 1,
+      "name": "Colorful Piano",
+      "goal": 7,
+      "modelW": 10.484375,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G013",
+      "l": 2,
+      "name": "Colorful Piano",
+      "goal": 2,
+      "modelW": 10.484375,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G013",
+      "l": 11,
+      "name": "Colorful Piano",
+      "goal": 4,
+      "modelW": 10.28125,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G013",
+      "l": 21,
+      "name": "Colorful Piano",
+      "goal": 6,
+      "modelW": 10.484375,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G013",
+      "l": 30,
+      "name": "Colorful Piano",
+      "goal": 7,
+      "modelW": 13.140625,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G014",
+      "l": 1,
+      "name": "Rain Drum",
+      "goal": 2,
+      "modelW": 41.375,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G014",
+      "l": 2,
+      "name": "Rain Drum",
+      "goal": 2,
+      "modelW": 52.65625,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G014",
+      "l": 11,
+      "name": "Rain Drum",
+      "goal": 4,
+      "modelW": 52.65625,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G014",
+      "l": 21,
+      "name": "Rain Drum",
+      "goal": 6,
+      "modelW": 63.453125,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G014",
+      "l": 30,
+      "name": "Rain Drum",
+      "goal": 7,
+      "modelW": 41.375,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G100",
+      "l": 1,
+      "name": "Musical Invention",
+      "goal": 7,
+      "modelW": 10.484375,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G100",
+      "l": 2,
+      "name": "Musical Invention",
+      "goal": 2,
+      "modelW": 11.96875,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G100",
+      "l": 11,
+      "name": "Musical Invention",
+      "goal": 4,
+      "modelW": 13.828125,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G100",
+      "l": 21,
+      "name": "Musical Invention",
+      "goal": 6,
+      "modelW": 10.28125,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    },
+    {
+      "id": "G100",
+      "l": 30,
+      "name": "Musical Invention",
+      "goal": 7,
+      "modelW": 11.96875,
+      "modelFont": "19px",
+      "viewport": 844,
+      "bodyScroll": 668,
+      "assets": 1
+    }
+  ],
+  "records": [
+    {
+      "id": "G013",
+      "l": 1,
+      "goal": 7,
+      "checks": [
+        "model no score, scheduled audio and illuminated keys",
+        "free beyond goal, explicit Done, next available"
+      ],
+      "initial": {
+        "file": "en-G013-L1-play-initial.jpg",
+        "sha256": "625a23ea2b23593855def89a8b04c7e6100ec20fe1b06ef8436772438b89f5a9"
+      },
+      "preview": {
+        "file": "en-G013-L1-preview.jpg",
+        "sha256": "6a821e1de26e9c4f206ba39a4fafb844473b4da3f399cfbcbe2e4b264bd95cf2"
+      },
+      "audio": {
+        "context": "running",
+        "scheduledBeats": 7,
+        "intervals": [
+          540,
+          540,
+          540,
+          540,
+          540,
+          540
+        ],
+        "noteNames": [
+          "C",
+          "D",
+          "E"
+        ],
+        "oscillators": 21
+      },
+      "result": {
+        "file": "en-G013-L1-result-hold.jpg",
+        "sha256": "eae367e9778694c7beb309dd67393a43d9e25dfa4224f57df3470f19168a3b7e"
+      },
+      "reward": {
+        "file": "en-G013-L1-reward.jpg",
+        "sha256": "68d128c0deab0e427a4dbc14a96b6717ee6013e96d7423c9944fc1d858fadace"
+      },
+      "holdWaitAfter900": 1418,
+      "free": {
+        "file": "en-G013-L1-free-beyond-goal.jpg",
+        "sha256": "68dd43283021fc5999c009ec622e131acde621975ac458001368cbcd8e55bf69"
+      }
+    },
+    {
+      "id": "G014",
+      "l": 1,
+      "goal": 2,
+      "checks": [
+        "model no score, scheduled audio and illuminated keys",
+        "free beyond goal, explicit Done, next available"
+      ],
+      "initial": {
+        "file": "en-G014-L1-play-initial.jpg",
+        "sha256": "f63235a8ddf45d57676987286c7f95f4ea53afafc62e86982641820fd850b7f2"
+      },
+      "preview": {
+        "file": "en-G014-L1-preview.jpg",
+        "sha256": "e1c8cdbb01a40514a869693444185d556cd62cc8c999c0728476109fad3bc117"
+      },
+      "audio": {
+        "context": "running",
+        "scheduledBeats": 2,
+        "intervals": [
+          780
+        ],
+        "noteNames": [
+          "Drum",
+          "Rain"
+        ],
+        "oscillators": 2
+      },
+      "result": {
+        "file": "en-G014-L1-result-hold.jpg",
+        "sha256": "0f8912aedac329fe8621b6d8e9130524bd3556d99738362fdb15804cc2979d08"
+      },
+      "reward": {
+        "file": "en-G014-L1-reward.jpg",
+        "sha256": "9c98d6dc581c48125e4ac38b6bb82de2b8cdf015f9ed4c1a73b7a4359d699441"
+      },
+      "holdWaitAfter900": 1353,
+      "free": {
+        "file": "en-G014-L1-free-beyond-goal.jpg",
+        "sha256": "bdf1dd545108f2c02be9a6d4cc6665f0e65fe1e9500a1f7dc9197f7766039555"
+      }
+    },
+    {
+      "id": "G100",
+      "l": 1,
+      "goal": 7,
+      "checks": [
+        "model no score, scheduled audio and illuminated keys",
+        "free beyond goal, explicit Done, next available"
+      ],
+      "initial": {
+        "file": "en-G100-L1-play-initial.jpg",
+        "sha256": "807aa74b3d567c6d00cacca5cbd4ffa38f890c9c4442d3466f0c16c54c400716"
+      },
+      "preview": {
+        "file": "en-G100-L1-preview.jpg",
+        "sha256": "d5df9557b8e743f5cfb84f53ade425bd0752e30ab59e79a7f6caed9eb8d506e6"
+      },
+      "audio": {
+        "context": "running",
+        "scheduledBeats": 7,
+        "intervals": [
+          540,
+          540,
+          540,
+          540,
+          540,
+          540
+        ],
+        "noteNames": [
+          "C",
+          "D",
+          "E"
+        ],
+        "oscillators": 21
+      },
+      "result": {
+        "file": "en-G100-L1-result-hold.jpg",
+        "sha256": "8d20a52f73bed057858a12813acaf33da6da73d4cb4ef521e17eae6628d7b268"
+      },
+      "reward": {
+        "file": "en-G100-L1-reward.jpg",
+        "sha256": "ad06146b67513f73520a50f29ba0b71f9712d88db40f04c1e90014e0aaae86d7"
+      },
+      "holdWaitAfter900": 1419,
+      "free": {
+        "file": "en-G100-L1-free-beyond-goal.jpg",
+        "sha256": "4c19dfad4da0383602f248e4961328697f49389c314f5e20bbe4553646770a3c"
+      }
+    }
+  ],
+  "loaded": [
+    "copito.png"
+  ],
+  "errors": [],
+  "httpErrors": []
+}

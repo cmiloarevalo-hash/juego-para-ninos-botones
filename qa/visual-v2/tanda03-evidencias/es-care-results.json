@@ -1,0 +1,96 @@
+{
+  "lang": "es",
+  "subset": "care",
+  "configs": [
+    {
+      "id": "G031",
+      "l": 1,
+      "name": "Cuida tu mascota",
+      "goal": 2,
+      "modelW": 59.046875,
+      "modelFont": "43px",
+      "viewport": 844,
+      "bodyScroll": 641,
+      "assets": 1
+    },
+    {
+      "id": "G031",
+      "l": 2,
+      "name": "Cuida tu mascota",
+      "goal": 2,
+      "modelW": 59.046875,
+      "modelFont": "43px",
+      "viewport": 844,
+      "bodyScroll": 641,
+      "assets": 1
+    },
+    {
+      "id": "G031",
+      "l": 11,
+      "name": "Cuida tu mascota",
+      "goal": 3,
+      "modelW": 59.046875,
+      "modelFont": "43px",
+      "viewport": 844,
+      "bodyScroll": 641,
+      "assets": 1
+    },
+    {
+      "id": "G031",
+      "l": 21,
+      "name": "Cuida tu mascota",
+      "goal": 4,
+      "modelW": 59.046875,
+      "modelFont": "43px",
+      "viewport": 844,
+      "bodyScroll": 641,
+      "assets": 1
+    },
+    {
+      "id": "G031",
+      "l": 30,
+      "name": "Cuida tu mascota",
+      "goal": 4,
+      "modelW": 59.046875,
+      "modelFont": "43px",
+      "viewport": 844,
+      "bodyScroll": 641,
+      "assets": 1
+    }
+  ],
+  "records": [
+    {
+      "id": "G031",
+      "l": 1,
+      "goal": 2,
+      "checks": [
+        "free creation Done"
+      ],
+      "initial": {
+        "file": "es-G031-L1-play-initial.jpg",
+        "sha256": "10b552094b24a66b7f0216490b3fcd413b8d06dc2278c695d2cfc8439516d0a5"
+      },
+      "hint": {
+        "file": "es-G031-L1-hint.jpg",
+        "sha256": "ad31fc735b1d9715410d51ebacba6945993c25b4f8fe31d220a9af062bcb3f8a"
+      },
+      "result": {
+        "file": "es-G031-L1-result-hold.jpg",
+        "sha256": "61baa41d99ce2f82447ff407dab563973e7ecc135ec25399ff73ea41c9d3275c"
+      },
+      "reward": {
+        "file": "es-G031-L1-reward.jpg",
+        "sha256": "fad6f98e95e16d54170683b3989edf5cd9bcca961d901db2892dc79378669c93"
+      },
+      "holdWaitAfter900": 1343
+    }
+  ],
+  "loaded": [
+    "animal-dog.png",
+    "animal-cat.png",
+    "animal-hen.png",
+    "animal-horse.png"
+  ],
+  "errors": [],
+  "httpErrors": []
+}

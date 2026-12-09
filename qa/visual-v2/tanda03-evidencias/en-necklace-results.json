@@ -1,0 +1,91 @@
+{
+  "lang": "en",
+  "subset": "necklace",
+  "configs": [
+    {
+      "id": "G015",
+      "l": 1,
+      "name": "Bead Necklace",
+      "goal": 3,
+      "modelW": 59.046875,
+      "modelFont": "43px",
+      "viewport": 844,
+      "bodyScroll": 652,
+      "assets": 0
+    },
+    {
+      "id": "G015",
+      "l": 2,
+      "name": "Bead Necklace",
+      "goal": 3,
+      "modelW": 59.046875,
+      "modelFont": "43px",
+      "viewport": 844,
+      "bodyScroll": 652,
+      "assets": 0
+    },
+    {
+      "id": "G015",
+      "l": 11,
+      "name": "Bead Necklace",
+      "goal": 5,
+      "modelW": 46.6875,
+      "modelFont": "34px",
+      "viewport": 844,
+      "bodyScroll": 652,
+      "assets": 0
+    },
+    {
+      "id": "G015",
+      "l": 21,
+      "name": "Bead Necklace",
+      "goal": 7,
+      "modelW": 46.6875,
+      "modelFont": "34px",
+      "viewport": 844,
+      "bodyScroll": 713,
+      "assets": 0
+    },
+    {
+      "id": "G015",
+      "l": 30,
+      "name": "Bead Necklace",
+      "goal": 8,
+      "modelW": 46.6875,
+      "modelFont": "34px",
+      "viewport": 844,
+      "bodyScroll": 713,
+      "assets": 0
+    }
+  ],
+  "records": [
+    {
+      "id": "G015",
+      "l": 1,
+      "goal": 3,
+      "checks": [
+        "free creation Done"
+      ],
+      "initial": {
+        "file": "en-G015-L1-play-initial.jpg",
+        "sha256": "dc3a8ff02b04f9f85cac276b54f19cc5aad177fd9acd3dc7c6cce61affe28566"
+      },
+      "hint": {
+        "file": "en-G015-L1-hint.jpg",
+        "sha256": "a34c7d5da772ce084d937ad27dd01db9b07ddbc780677aeb5160cf153531c190"
+      },
+      "result": {
+        "file": "en-G015-L1-result-hold.jpg",
+        "sha256": "9a9316ccd2cd35186644b609968214f9bd9b69d75be195afd9320f137576a655"
+      },
+      "reward": {
+        "file": "en-G015-L1-reward.jpg",
+        "sha256": "cbe97a6b1ab406f288deef131309e9ae92e57d6e1439d5aa4511437e7172fbc4"
+      },
+      "holdWaitAfter900": 1349
+    }
+  ],
+  "loaded": [],
+  "errors": [],
+  "httpErrors": []
+}
