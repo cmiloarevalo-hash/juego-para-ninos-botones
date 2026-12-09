@@ -29,7 +29,7 @@ if(key==='trace'){for(let i=0;i<4;i++)U(p,'tree',20+i*112,295,.6);for(let i=0;i<
 if(key==='grow'){for(let i=0;i<7;i++)R(p,i*58-8,305,12,86,'#e4c79a',5);R(p,0,325,360,13,'#f1dfbb',5);R(p,0,367,360,13,'#f1dfbb',5);for(let i=0;i<3;i++)house(p,48+i*132,304,.65,'#e9c6ad')}
 if(key==='deliver'){house(p,50,310,.9);house(p,310,300,1,'#f7d8b2');U(p,'tree',180,290,.7);P(p,'M170 350Q125 450 82 640H280Q218 442 190 350Z','#f5dda6')}
 if(key==='memory'){P(p,'M0 332Q180 352 360 326V640H0Z','#83c7d8');for(let i=0;i<12;i++)P(p,'M'+(i*31)+' '+(389+i%3*22)+'q12-5 24 0','none','#d9f0ed',2);let g=G(p,180,250,1.05);P(g,'M-110 8H110L80 63H-80Z','#a9754b','#765539',3);R(g,-70,-39,140,48,'#e7bb80',6,'#ae7b51',2);P(g,'M-82-39L0-76 82-39Z','#bc875b','#986843',2);for(let i=-52;i<60;i+=35)R(g,i,-28,23,25,'#fff1c7',6,'#ad7e56',2);rainbow(p,180,198,.9)}
-if(key==='stack'){for(let i=0;i<3;i++)house(p,45+135*i,285,.75,C[i]);R(p,0,418,360,222,'#d8bf96');for(let i=0;i<9;i++)P(p,'M'+i*43+' 430L'+i*43+' 640','none','#c5a883',1);P(p,'M0 460H360M0 520H360M0 580H360','none','#c5a883',1)}
+if(key==='stack'){house(p,32,175,.43,C[0]);house(p,328,175,.43,C[1]);R(p,0,418,360,222,'#d8bf96');for(let i=0;i<9;i++)P(p,'M'+i*43+' 430L'+i*43+' 640','none','#c5a883',1);P(p,'M0 460H360M0 520H360M0 580H360','none','#c5a883',1)}
 if(key!=='memory'&&key!=='stack'){for(let i=0;i<32;i++){let x=(i*67+13)%360,y=390+(i*43)%240;if(x>65&&x<295&&y<570)continue;flower(p,x,y,.25+(y-390)/500,C[(i+variant)%6])}}
 }
 const keys=['catch','pop','find','puzzle','trace','grow','deliver','memory','sort','stack'];

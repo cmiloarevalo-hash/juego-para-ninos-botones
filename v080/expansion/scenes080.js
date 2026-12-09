@@ -3,7 +3,7 @@
 const R80={},P80={};
 const C80={'🔴':'#e96275','🟡':'#f1c744','🔵':'#4d95dc','🟢':'#68b780','🟣':'#a17bd2','🟠':'#ec9a4e','⭐':'#e8b64c','💛':'#f3cb55','🔺':'#d86876'};
 function sc80(s,m,cls=''){let p=exEl('r80-scene '+cls,s.body),v=document.createElementNS('http://www.w3.org/2000/svg','svg');v.setAttribute('viewBox',s.g.id==='G036'?'0 -45 320 300':'0 0 320 210');if(s.root.dataset.v2)v.setAttribute('preserveAspectRatio','none');v.setAttribute('aria-hidden','true');v.innerHTML=m;p.append(v);return {p,v}}
-function t80(x,y,t,z=40){let asset=v2Asset(t);if(asset)return v2Pic(asset,x,y,z*1.18,z*(exState?.g?.id==='G036'?1.12:.78));return '<text x="'+x+'" y="'+y+'" text-anchor="middle" dominant-baseline="central" font-size="'+z+'">'+t+'</text>'}
+function t80(x,y,t,z=40){let asset=v2Asset(t);if(asset)return v2Pic(asset,x,y,z*1.18,z*(['G036','G026'].includes(exState?.g?.id)?1.12:.78));return '<text x="'+x+'" y="'+y+'" text-anchor="middle" dominant-baseline="central" font-size="'+z+'">'+t+'</text>'}
 function land80(sky='#c4e6f5',grass='#a7d39a'){return '<rect width="320" height="210" fill="'+sky+'"/><path d="M0 145Q85 125 160 146T320 140V210H0Z" fill="'+grass+'"/>'}
 function row80(s){return exEl('r80-row',s.body)}
 function b80(p,x,label,fn,cls='r80-choice'){let b=exBtn(p,x,label,fn,cls,{label:false,sound:false});exGood(b);return b}
@@ -142,12 +142,12 @@ R80.G097=tubeBall80;P80.G097='Prueba por dónde cae la pelota. Busca el tubo que
 
 
 function pattern80(s){let l=s.l,id=s.g.id,seq=l.pattern,chosen=[],r=0,free=false;exGoal(seq.length);let st=sc80(s,''),row=row80(s),model=exEl('r80-row',s.body);
- seq.forEach(x=>exIcon(model,l.items[x],'r80-mini'));function render(){let m=land80('#f5e8de','#d8e4c2');
+ seq.forEach(x=>exIcon(model,l.items[x],'r80-mini'));if(id==='G041'){model.classList.add('v2-train-model');s.body.insertBefore(model,st.p);model.children[0]?.classList.add('v2-model-current')}function render(){let m=land80('#f5e8de','#d8e4c2');
  if(id==='G015'){m='<rect width="320" height="210" fill="#fce8f1"/><path d="M35 28Q32 190 160 191Q288 190 285 28" stroke="#bf8b8d" stroke-width="5" fill="none"/>';let a=chosen;let n=Math.max(seq.length,a.length);for(let i=0;i<n;i++){let t=(i+1)/(n+1)*Math.PI,x=160-120*Math.cos(t),y=25+145*Math.sin(t);m+=i<a.length?t80(x,y,l.items[a[i]],34):'<circle cx="'+x+'" cy="'+y+'" r="8" fill="#fff" stroke="#cdaab1" stroke-dasharray="3 3"/>'}}
- else if(id==='G041'){m=land80('#dcebf5','#d9d8b8')+'<path d="M0 152H320M0 171H320" stroke="#7e7c75" stroke-width="5"/>'+t80(39,125,'🚂',62);chosen.forEach((x,i)=>{let xx=82+(i%5)*44,yy=125-Math.floor(i/5)*52;m+='<path d="M'+(xx-25)+' '+yy+'h16" stroke="#6d7880" stroke-width="5"/>'+t80(xx,yy,l.items[x],42)})}
+ else if(id==='G041'){m=v2Landscape('safari');let step=seq.length<=4?288/(seq.length+1):62,offset=Math.max(0,chosen.length-3)*step,left=16+step/2-offset,y=164-step*.73*(478/576-.5); m+='<path d="M8 164H312M8 177H312" stroke="#6f7982" stroke-width="4"/>';for(let x=10;x<320;x+=18)m+='<path d="M'+x+' 161v19" stroke="#a17d59" stroke-width="3"/>';m+=v2Pic('engine',left,y,step,step*.73);chosen.forEach((x,i)=>{let xx=left+(i+1)*step;m+=v2Pic(V2_TRAIN[l.items[x]],xx,y,step,step*.73)});for(let i=chosen.length;i<seq.length;i++){let xx=left+(i+1)*step;m+='<rect x="'+(xx-step*.45)+'" y="'+(y-step*.18)+'" width="'+step*.90+'" height="'+step*.36+'" rx="4" fill="#fff5df" fill-opacity=".45" stroke="#997e63" stroke-dasharray="4 3"/>'}}
  else if(id==='G092'){m='<rect width="320" height="210" fill="#e0eef0"/>';for(let x=0;x<5;x++)for(let y=0;y<4;y++)m+='<rect x="'+(35+x*51)+'" y="'+(5+y*50)+'" width="48" height="47" rx="8" fill="#f9f6e4" stroke="#c1d4d5"/>';let dx=[0,1,0,-1],dy=[-1,0,1,0],x=2,y=2;for(let k of chosen){x=Math.max(0,Math.min(4,x+dx[k]));y=Math.max(0,Math.min(3,y+dy[k]))}m+=t80(59+x*51,29+y*50,'🤖',40)}
  else{m='<rect width="320" height="210" fill="#f7e4f0"/><path d="M153 105Q34 -16 22 66Q-5 155 153 154Q55 221 153 186M167 105Q286 -16 298 66Q325 155 167 154Q265 221 167 186" fill="#f9ccdf" stroke="#b88cba" stroke-width="4"/><ellipse cx="160" cy="121" rx="10" ry="65" fill="#a68bc7"/>';seq.forEach((x,i)=>{let xx=60+i%2*42,yy=50+Math.floor(i/2)*42;m+=t80(xx,yy,l.items[x],27)+ (i<chosen.length?t80(320-xx,yy,l.items[chosen[i]],27):'<circle cx="'+(320-xx)+'" cy="'+yy+'" r="11" fill="#fff" stroke="#b88cba" stroke-dasharray="3 3"/>')})}st.v.innerHTML=m}
- let bs=l.items.map((x,i)=>b80(row,x,'Añadir '+x,()=>{if(s.r80Busy)return;if(!free&&i!==seq[r]){exNudge(bs[i]);return}chosen.push(i);render();exTone();if(free){prog80(s);return}prog80(s);if(s.count>=s.goal){delay80(s,()=>end80(s),850);return}r++;refresh()}));function refresh(){bs.forEach((b,i)=>exGood(b,free||i===seq[r]))}render();refresh();
+ let bs=l.items.map((x,i)=>b80(row,x,'Añadir '+x,()=>{if(s.r80Busy)return;if(!free&&i!==seq[r]){exNudge(bs[i]);return}chosen.push(i);render();exTone();if(free){prog80(s);return}prog80(s);if(s.count>=s.goal){delay80(s,()=>end80(s),850);return}r++;refresh()}));function refresh(){bs.forEach((b,i)=>exGood(b,free||i===seq[r]));if(id==='G041')Array.from(model.children).forEach((e,i)=>{e.classList.toggle('v2-model-current',i===r);e.classList.toggle('v2-model-done',i<r)})}render();refresh();
  if(['G015','G096'].includes(id)){let b=exBtn(s.body,'🎨','Crear libremente',()=>{free=true;chosen=[];s.count=0;exProgressView();render();refresh();model.hidden=true},'r80-help',{sound:false});exGood(b,false);let f=fin80(s);exGood(f,false)}
 }
 ['G015','G041','G092','G096'].forEach(id=>R80[id]=pattern80);Object.assign(P80,{G015:'Copia el collar de colores o crea el tuyo.',G041:'Engancha los vagones en el orden del modelo.',G092:'Toca las flechas del modelo y mira cómo se mueve el robot.',G096:'Copia los colores de un ala de la mariposa o crea tu diseño.'});
@@ -230,10 +230,10 @@ function matchScene80(s){let id=s.g.id,l=s.l,pairs=l.pairs,n=pairs.length,order=
 }
 ['G024','G037','G078','G095'].forEach(id=>R80[id]=matchScene80);Object.assign(P80,{G024:'Une cada señal con el animal. Algunas son huellas, plumas o alimentos.',G037:'Coloca el plato, el vaso y los cubiertos sobre la mesa.',G078:'Busca al animal adulto que se parece a cada cría.',G095:'Une cada herramienta con el objeto que puede ayudar a trabajar.'});
 function cargo80(s){let id=s.g.id,l=s.l,n=l.items.length,st=sc80(s,''),row=row80(s),chosen=-1,used=new Set();exGoal(n);let bs=[],targets=[];
- function render(){let m=id==='G026'?'<rect width="320" height="210" fill="#e3f1f9"/><rect x="28" y="25" width="264" height="161" rx="24" fill="#82c9e5" stroke="#83a9be" stroke-width="5"/><path d="M30 58Q80 45 130 58T230 58T290 58" fill="none" stroke="#d8f7fa" stroke-width="4"/>'+t80(47,167,'🌿',38)+t80(271,165,'🌿',38):land80('#fae8d1','#c8d5ae');
+ function render(){let m=id==='G026'?v2Pond():land80('#fae8d1','#c8d5ae');
  if(id==='G077'){m+=t80(260,43,'🐑',57);l.bins.forEach((b,i)=>m+=t80(65+i*95,90,b,75))}
  else if(id!=='G026')m+=t80(160,100,l.dest||'🛒',105);
- [...used].forEach((i,j)=>{let x=id==='G026'?85+(j%3)*70:55+(j%4)*65,y=id==='G026'?80+Math.floor(j/3)*48:130+Math.floor(j/4)*32;m+='<g class="'+(id==='G026'?'r80-swim':'')+'">'+t80(x,y,l.items[i],34)+'</g>'});st.v.innerHTML=m}
+ [...used].forEach((i,j)=>{let x=id==='G026'?85+(j%3)*70:55+(j%4)*65,y=id==='G026'?80+Math.floor(j/3)*48:130+Math.floor(j/4)*32;m+='<g class="'+(id==='G026'?'r80-swim':'')+'">'+t80(x,y,l.items[i],id==='G026'?67:34)+'</g>'});st.v.innerHTML=m}
  render();l.items.forEach((x,i)=>bs.push(b80(row,x,'Elegir '+x,()=>{chosen=i;bs.forEach((b,k)=>{exGood(b,false);exMark(b,k===i)});targets.forEach((b,j)=>exGood(b,id==='G077'?l.targets[i]===j:true))})));
  let dest=id==='G077'?l.bins:[id==='G026'?'🌊':l.dest||'🛒'];
  let tr=exEl('r80-cargo-targets',st.p);dest.forEach((x,j)=>{let b=b80(tr,x,'Colocar aquí',()=>{if(chosen<0)return;if(id==='G077'&&l.targets[chosen]!==j){exNudge(b);return}used.add(chosen);bs[chosen].disabled=true;chosen=-1;bs.forEach(e=>exGood(e,!e.disabled));targets.forEach(e=>exGood(e,false));render();exTone();prog80(s);if(used.size===n)delay80(s,()=>end80(s),850)},'r80-cargo');targets.push(b);exGood(b,false)})
@@ -493,7 +493,7 @@ const QA_PAIR_POOLS={
  G095:[['🔨','🪵'],['🖌️','🎨'],['🪛','🔩'],['✂️','📄'],['🪡','🧵'],['🔧','⚙️']],
  G099:[['🔴','🔴'],['🔵','🔵'],['🟢','🟢'],['🟣','🟣'],['🔺','🔺'],['⭐','⭐']]
 };
-const QA_CARGO_POOLS={G026:['🐠','🐟','🐡','🐬','🐙','🦀'],G049:['🌷','🌻','🌸','🪴','🌱','🌼']};
+const QA_CARGO_POOLS={G026:['Pez naranja','Pez rojo','Pez dorado','Pez blanco','Pez oscuro'],G049:['🌷','🌻','🌸','🪴','🌱','🌼']};
 for(let g of EX_GAMES)for(let n=1;n<=30;n++){let l=g.levels[n-1],id=g.id,b=Math.floor((n-1)/5),r=qaRand(n,Number(id.slice(1)));
  if(QA_PAIR_POOLS[id]){let pool=QA_PAIR_POOLS[id]; // four large buttons per row; avoid overcrowding
  let count=Math.min(4,2+Math.floor(b/2));l.pairs=exShuffle(pool,r).slice(0,count);l.qaOrder=n%count;}
@@ -507,11 +507,14 @@ const qaRevealBase=qaRevealPlay;
 for(let id of ['G021','G082']){QA6.push(id);QA_PROMPTS[id]=id==='G021'?'Descubre los huevos. Si aparece un modelo, busca su dibujo.':'Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.';P80[id]=QA_PROMPTS[id];R80[id]=qaRevealBase}
 
 // Visual V2 pilot: original image assets, live scene and existing game state remain separate.
-const V2_GAMES=new Set(['G030','G032','G036','G082','G086']);
+const V2_GAMES=new Set(['G026','G030','G032','G036','G040','G041','G082','G086']);
 const V2_SPRITES={'🦖':'trex','🦕':'sauropod','🪨':'rock','💎':'gem','🐘':'elephant','🦒':'giraffe','🦓':'zebra','🦁':'lion','🧼':'soap','🟤':'mud','🫧':'foam','📷':'camera','🍄':'mushroom','🐑':'copito'};
+const V2_TRAIN={'🚃':'wagon-green','🚋':'wagon-orange','🚄':'wagon-blue','🚞':'wagon-yellow','🚂':'engine'};
+const V2_FISH=Object.fromEntries((document.documentElement.lang.startsWith('en')?['Orange fish','Red fish','Golden fish','White fish','Dark fish']:['Pez naranja','Pez rojo','Pez dorado','Pez blanco','Pez oscuro']).map((x,i)=>[x,['fish-orange','fish-red','fish-gold','fish-white','fish-dark'][i]]));
+const V2_BINS={'🧺':'toy-box','📦':'toy-box','📚':'shelf'};
 function v2Asset(value,id=exState?.g?.id){
- const allowed={G030:['🐘','🦒','🦓','🦁','📷'],G032:['🧼','🟤','🫧'],G036:['🍄'],G082:['🦖','🦕','🪨'],G086:['💎']};
- return allowed[id]?.includes(value)?V2_SPRITES[value]:null
+ const allowed={G026:Object.keys(V2_FISH),G040:['🧺','📦','📚'],G041:['🚃','🚋','🚄','🚞','🚂'],G030:['🐘','🦒','🦓','🦁','📷'],G032:['🧼','🟤','🫧'],G036:['🍄'],G082:['🦖','🦕','🪨'],G086:['💎']};
+ return allowed[id]?.includes(value)?(id==='G026'?V2_FISH[value]:id==='G041'?V2_TRAIN[value]:id==='G040'?V2_BINS[value]:V2_SPRITES[value]):null
 }
 function v2Pic(name,x,y,w,h=w){return '<image href="art/visual-v2/'+name+'.png" x="'+(x-w/2)+'" y="'+(y-h/2)+'" width="'+w+'" height="'+h+'" preserveAspectRatio="none"/>'}
 function v2Landscape(kind){
@@ -532,7 +535,7 @@ function v2Decorate(s){
  const root=s.root,id=s.g.id;
  function refresh(){
    root.querySelectorAll('.ex-icon,.ex-prompt-icon,.r80-mini,.r80-photo,.r80-tool').forEach(el=>{
-     const asset=v2Asset(el.textContent,id);
+     if(el.dataset.v2Bin||id==='G040')return;const asset=v2Asset(el.textContent,id);
      if(asset){if(el.dataset.v2Sprite!==asset){el.dataset.v2Sprite=asset;el.style.backgroundImage='url("art/visual-v2/'+asset+'.png")'}}
      else if(el.dataset.v2Sprite){delete el.dataset.v2Sprite;el.style.removeProperty('background-image');el.style.removeProperty('--v2-img')}
    })
@@ -549,5 +552,19 @@ function v2Decorate(s){
  }
  const mascot=exEl('v2-mascot',s.body);let img=document.createElement('img');img.src='art/visual-v2/copito.png';img.alt='Copito';mascot.append(img);let text=document.createElement('span');text.textContent=document.documentElement.lang.startsWith('en')?'You can do it!':'¡Tú puedes!';mascot.append(text);
 }
+function v2Pond(){return '<defs><linearGradient id="v2Water" x2="0" y2="1"><stop stop-color="#84e1ee"/><stop offset="1" stop-color="#3398c2"/></linearGradient></defs><rect width="320" height="210" fill="url(#v2Water)"/><path d="M0 24Q40 13 80 24T160 24T240 24T320 24" fill="none" stroke="#dffcff" stroke-width="4" opacity=".9"/><g fill="#d5bc87"><path d="M0 191Q75 170 142 190T320 181V210H0Z"/></g><g fill="#4caa80" stroke="#338e6d" stroke-width="1.2"><path d="M22 207Q-2 143 8 126Q29 141 30 184Q41 135 57 128Q63 153 34 207Z"/><path d="M290 207Q270 149 278 133Q294 143 298 184Q314 142 320 147Q326 166 306 207Z"/></g><g fill="#efffff" opacity=".5"><circle cx="51" cy="52" r="5"/><circle cx="58" cy="38" r="3"/><circle cx="277" cy="85" r="6"/><circle cx="284" cy="70" r="3"/><circle cx="109" cy="150" r="3"/></g><g fill="#b5a180"><ellipse cx="65" cy="194" rx="18" ry="8"/><ellipse cx="245" cy="197" rx="23" ry="8"/></g>'}
+R80.G040=s=>{
+ let l=s.l,p=s.body,en=document.documentElement.lang.startsWith('en');exGoal(l.items.length);
+ let row=exEl('ex-matching-targets ex-bins v2-bin-row',p);
+ row.style.gridTemplateColumns='repeat('+l.bins.length+',minmax(0,1fr))';
+ let targets=l.bins.map((x,i)=>{
+  let book=x==='📚',clothes=l.bins.length===3&&x==='🧺';
+  let name=book?(en?'Bookshelf':'Estante de libros'):clothes?(en?'Laundry basket':'Cesta de ropa'):(en?'Toy box':'Caja de juguetes');
+  let b=exBtn(row,x,name,()=>{},'ex-drop v2-storage',{label:false});
+  let icon=b.querySelector('.ex-icon');icon.classList.add('v2-bin-art');icon.style.backgroundImage='url("art/visual-v2/'+(book?'shelf':clothes?'clothes-basket':'toy-box')+'.png")';icon.dataset.v2Bin='true';
+  exEl('v2-bin-title',b,name);exEl('ex-bin-sample',b);return b
+ });
+ let tray=exEl('ex-matching-sources v2-bin-sources',p),sources=l.items.map((x,i)=>exBtn(tray,x,(en?'Put away item ':'Guardar objeto ')+(i+1),()=>{},'ex-source',{label:false}));
+ exDropSources(s,sources,targets,(i,j)=>l.targets[i]===j,(i,j,src,b)=>{exIcon(b.querySelector('.ex-bin-sample'),l.items[i],'ex-history-icon');exStep()},{auto:false,reuse:true})
+};
 for(const id of V2_GAMES){const old=R80[id];R80[id]=s=>{s.root.dataset.v2=id;old(s);v2Decorate(s)}}
-
