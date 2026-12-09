@@ -35,8 +35,11 @@ function kidReward(root,actions,base=false){
  kidGuide("Great job!",'joy073');
 }
 exFinish=function(){
- if(!exActive())return;let s=exState;s.finished=true;exCompleteId();exTone(undefined,true);
- kidReward(s.root,{art:['draw','fill'].includes(s.g.mode),saveFailed:s.artSaveFailed,next:s.n<30?()=>exStart(s.g,s.n+1):null,repeat:()=>exStart(s.g,s.n),back:()=>exMap(s.g),home:()=>catalog()});
+ if(!exActive())return;let s=exState;s.finished=true;exCompleteId();s.root.dataset.resultHold='true';
+ // Preserve the completed scene before showing the celebration. Cancel on navigation.
+ let timer=setTimeout(()=>{if(exState!==s||view!=='ex-play')return;delete s.root.dataset.resultHold;exTone(undefined,true);
+ kidReward(s.root,{art:['draw','fill'].includes(s.g.mode),saveFailed:s.artSaveFailed,next:s.n<30?()=>exStart(s.g,s.n+1):null,repeat:()=>exStart(s.g,s.n),back:()=>exMap(s.g),home:()=>catalog()});},2400);
+ s.cleanups.push(()=>clearTimeout(timer));
 };
 complete=function(){
  let l=level,g=game;reset('complete',g.key,l.number);actors.replaceChildren();
