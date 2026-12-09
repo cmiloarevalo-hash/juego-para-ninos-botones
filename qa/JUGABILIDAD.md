@@ -213,3 +213,7 @@ Ver [informe de adecuación actualizado](preescolar/INFORME.md#continuación-aud
 ### Visual V2 — piloto 0.9.3
 
 [Registro del piloto y APK de prueba ES/EN](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/3616d57acd0b7ab7bf9419fb39438d322b98d411/qa/visual-v2/PILOTO.md). G030/G032/G036/G082/G086 implementados en ramas independientes, 22 resoluciones dirigidas conformes, 16 recursos gráficos nuevos; falta validación física y estética. EN fdb5bb9599376eae35b8b35a5ea55cb6d20e3648. No integrado en rama QA canónica ni producción; G010/G041/G026/G040 y AV-EN-01 pendientes.
+
+### Visual V2 — REWORK 02 / 0.9.4
+
+Autorización directa del titular: continuar REWORK. [Informe y evidencias](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/qa/visual-v2/REWORK02.md). G010/G026/G040/G041 modificados en ambas ramas piloto, 240 configuraciones y 42 niveles resueltos en navegador móvil, 42 comprobaciones negativas; 9 juegos con intervención acumulada. ES 8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d; EN 37fee23ecc496837bbf9becb267a0eb6706eeda9. AV-EN-01: 450 configuraciones de rutas sin archivo faltante, reproducción física pendiente. APK QA firmadas y hashes cotejados con Drive: [ES 0.9.4](https://drive.google.com/file/d/1oWnYBe63zclAHUe8oNcozM0aq8ECM1tZ/view?usp=drivesdk), [EN 0.9.4](https://drive.google.com/file/d/18Hu_7lxGllv7RcCDk3JQagxJR4kH-xMZ/view?usp=drivesdk). No merge, producción ni aprobación estética definitiva. REWORK abierto, supervisión directa autorizada, sin revisión independiente.
