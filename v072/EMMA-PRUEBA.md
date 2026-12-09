@@ -1,0 +1,3 @@
+# Personalización web de prueba — Emma
+
+09-12-2026. Orden del titular: menú de diez mundos con explicación pedagógica y acceso directo a cada grupo, saludo «Hola Emma, ¿cómo estás? ¿Qué vamos a jugar hoy?». Solo /v072/. Usa síntesis de voz del navegador (sin nuevo WAV); intenta al abrir y reintenta por toque si el navegador bloquea reproducción. No garantiza voz Piper ni reproducción automática. Solo nombre de pila, no se almacena edad u otros datos. La personalización es visible a visitantes del enlace público de prueba. Menú del catálogo con acceso a ajustes existentes. No cambia niveles, audios previos, progreso, licencias, APK ni versión comercial. WEB-AV-094 continúa pendiente. Descripciones inferidas de las mecánicas del catálogo, no certificación pedagógica.

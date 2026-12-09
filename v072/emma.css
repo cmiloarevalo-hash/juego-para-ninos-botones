@@ -1,0 +1,25 @@
+/* Test web: menu and personalized welcome; no gameplay layout changes. */
+.emma-header .emma-menu{width:48px;height:48px;min-height:48px;flex:0 0 48px;border-radius:15px;padding:0;font-size:26px;background:#fff3ce;color:#35574d;line-height:1}
+.emma-header .p-small{width:48px;height:48px;min-height:48px;padding:7px}.emma-header .p-title{min-width:0;font-size:clamp(12px,3.5vw,16px);padding:6px 4px}
+.emma-name{color:#326649;font-size:20px;font-weight:900;margin-bottom:4px}
+.emma-dialog{font:700 16px system-ui,sans-serif;color:#304b50;border:2px solid #fff8e8;border-radius:24px;background:#fffaf0;width:min(calc(100% - 24px),420px);max-height:86dvh;padding:16px;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;box-shadow:0 12px 50px #263d4966}
+.emma-dialog::backdrop{background:#233f4ab3}
+.emma-dialog h2{font-size:22px;line-height:1.2;margin:0;color:#325a4a}
+.emma-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.emma-close{width:48px;min-height:48px;flex:none;border-radius:16px;padding:0;font-size:23px}
+.emma-intro,.emma-foot{font-size:13px;font-weight:600;margin:10px 0;color:#50666a}
+.emma-worlds{display:grid;gap:8px}
+.emma-world{width:100%;display:flex;align-items:center;gap:12px;text-align:left;background:#f1f5df;border:1px solid #cbdcc5;border-radius:16px;min-height:76px;padding:9px;box-shadow:none}
+.emma-world:nth-child(3n+2){background:#fce8d6}.emma-world:nth-child(3n){background:#e6eafa}
+.emma-world-icon{font-size:30px;flex:none;width:40px;text-align:center}
+.emma-world-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.emma-world-copy strong{font-size:15px;line-height:1.2}
+.emma-world-copy small{font-size:12px;line-height:1.35;font-weight:600}
+.emma-world-count{color:#56756a}
+.emma-secondary{width:100%;min-height:48px;margin-top:10px;font-size:14px;box-shadow:none}
+.emma-welcome{text-align:center;background:linear-gradient(155deg,#fff6d9,#dfefd9);padding:20px}
+.emma-copito{display:block;width:min(65%,190px);max-height:30dvh;object-fit:contain;margin:0 auto 12px}
+.emma-welcome h2{font-size:clamp(26px,8vw,36px)}
+.emma-greeting{font-size:19px;line-height:1.4;margin:10px 0 20px}
+.emma-play{background:linear-gradient(#53a976,#26734c);color:white;font-size:20px;width:100%;min-height:60px}
+.emma-skip{background:transparent;border:0;box-shadow:none;font-size:14px;margin-top:8px;width:100%}
