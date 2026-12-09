@@ -209,3 +209,7 @@ Ver [informe de adecuación actualizado](preescolar/INFORME.md#continuación-aud
 ## Propuesta Copito Visual V2 — revisión física del titular
 
 [Dirección artística y matriz de trazabilidad](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/6fa4888c3b5313aa96eb55d554cf2e44c7c9d87f/qa/visual-v2/README.md) — propuesta separada, 9 SVG de composición, 3 láminas artísticas de alta calidad en Drive y evidencia de 18 capturas del Samsung A36. Estado PROPUESTO, no implementado ni aprobado; mantiene Issue #2 abierto. No implica cambio de APK, pagos ni publicación.
+
+### Visual V2 — piloto 0.9.3
+
+[Registro del piloto y APK de prueba ES/EN](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/3616d57acd0b7ab7bf9419fb39438d322b98d411/qa/visual-v2/PILOTO.md). G030/G032/G036/G082/G086 implementados en ramas independientes, 22 resoluciones dirigidas conformes, 16 recursos gráficos nuevos; falta validación física y estética. EN fdb5bb9599376eae35b8b35a5ea55cb6d20e3648. No integrado en rama QA canónica ni producción; G010/G041/G026/G040 y AV-EN-01 pendientes.
