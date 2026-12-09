@@ -3,7 +3,7 @@ const root=process.cwd(),en=path.join(root,'idiomas/en'),overlay=path.join(en,'o
 const read=p=>fs.readFileSync(p,'utf8'),write=(p,s)=>fs.writeFileSync(p,s),replace=(s,a,b)=>{let n=s.split(a).length-1;if(n!==1)throw Error('Expected one: '+a+' got '+n);return s.replace(a,b)};
 const tr={
 "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.":"Look at the color pattern. Tap the keys in that order. You can also play freely.",
-"Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.":"Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+"Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.":"Look at the sound pattern. Play the sounds in that order. You can also play freely.",
 "Copia el collar del modelo, una cuenta a la vez. También puedes crear tu propio collar.":"Copy the necklace, one bead at a time. You can also make your own.",
 "Decora la postal con los sellos del modelo. También puedes crear libremente.":"Copy the stamps on the postcard. You can also make your own.",
 "Coloca los accesorios del modelo en la cara. También puedes crear libremente.":"Copy the accessories on the picture of the face. You can also create freely.",
@@ -16,8 +16,8 @@ const tr={
 "Prepara el plato con los ingredientes del modelo. También puedes cocinar libremente.":"Make the dish with the ingredients in the model. You can also create your own.",
 "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.":"Look at the lights in the model. Tap the switches to match them.",
 "Mezcla los dos colores del modelo y observa el resultado.":"Mix the two colors in the model. See what color you make.",
-"Prueba los objetos del modelo en el agua, uno a la vez. Observa el resultado.":"Try the objects in water, one at a time. See what happens.",
-"Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.":"Try the objects near the magnet, one at a time. See what happens.",
+"Prueba los objetos del modelo en el agua, uno a la vez. Observa el resultado.":"Try the objects in the model, one at a time, in the water. See what happens.",
+"Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.":"Try the objects in the model, one at a time, near the magnet. See what happens.",
 "Mueve el sol a las posiciones del modelo y observa cómo cambia la sombra.":"Move the sun to match the model. Watch the shadow change.",
 "Mira el modelo y cambia el paisaje a cada momento del día. Puedes explorar libremente.":"Match the model to change the time of day. You can also explore freely.",
 "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.":"Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
