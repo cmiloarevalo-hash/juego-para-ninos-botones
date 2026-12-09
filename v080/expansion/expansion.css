@@ -266,3 +266,45 @@ body[data-view="settings"] .settings{max-height:85%;overflow:auto;touch-action:p
 
 /* Stable hitboxes during feedback on positioned controls. */
 .ex-steer-spot.ex-wiggle,.ex-planet.ex-wiggle,.r80-room-item.ex-wiggle,.r80-pipe-end.ex-wiggle,.r80-build-slot.ex-wiggle,.r80-discover-spot.ex-wiggle,.r80-reveal.ex-wiggle{animation:qaStableFeedback .3s ease-out}@keyframes qaStableFeedback{50%{filter:brightness(1.12);outline:3px solid #e9b968}}
+/* Visual V2 pilot. Keep all original controls, heart progress, and accessible names. */
+.ex-root[data-v2]{gap:6px;background:linear-gradient(160deg,#bde9f6,#e8f3e1 65%,#fff0c9)}
+.ex-root[data-v2] .ex-navbtn{min-height:57px;border-radius:15px;box-shadow:0 3px #7798b740;background:#fffdf6}
+.ex-root[data-v2] .ex-playtitle{font-size:clamp(18px,5vw,22px);color:#28485c;text-shadow:none}
+.ex-root[data-v2] .ex-instruction{font-size:clamp(13px,3.7vw,16px);padding:9px 10px;border:1px solid #fff;background:#fffdf4}
+.ex-root[data-v2] .ex-board{gap:9px;padding:4px 1px 10px}
+.ex-root[data-v2] .r80-scene{height:clamp(245px,43dvh,370px);aspect-ratio:auto;max-height:none;border:3px solid #fffdf5;border-radius:24px;box-shadow:0 5px 15px #376e8940}
+.ex-root[data-v2="G032"] .r80-scene,.ex-root[data-v2="G082"] .r80-scene,.ex-root[data-v2="G086"] .r80-scene{height:clamp(260px,49dvh,430px)}
+.ex-root[data-v2] .r80-choice{min-height:74px;min-width:74px;border-radius:18px;background:linear-gradient(#fffdf5,#ffebc2);box-shadow:0 4px #b09b724c}
+.ex-root[data-v2] .r80-choice .ex-icon{font-size:clamp(38px,12vw,54px)}
+.ex-root[data-v2] [data-v2-sprite]{display:inline-block;font-size:0!important;color:transparent!important;width:60px;height:60px;background-repeat:no-repeat;background-size:contain;background-position:center;flex-shrink:0}
+.ex-root[data-v2] .ex-prompt{min-height:70px;width:100%;padding:5px 12px;border-radius:17px}
+.ex-root[data-v2] .ex-prompt-icon[data-v2-sprite]{width:64px;height:64px}
+.ex-root[data-v2] .r80-photo[data-v2-sprite]{width:54px;height:54px;background-size:contain;background-color:white}
+.ex-root[data-v2] .qa-model-item [data-v2-sprite]{width:36px;height:36px}
+.ex-root[data-v2="G032"] .r80-spot{width:64px;height:64px;min-width:64px;min-height:64px}
+.ex-root[data-v2="G032"] .r80-spot [data-v2-sprite]{width:46px;height:46px}
+.ex-root[data-v2="G032"] .r80-cleaned [data-v2-sprite]{width:59px;height:59px}
+.ex-root[data-v2="G032"] .r80-tool[data-v2-sprite]{width:92px;height:92px;transform:translate(-10%,-75%)}
+.ex-root[data-v2="G082"] .r80-reveal{width:clamp(70px,24vw,92px);height:clamp(70px,24vw,92px)}
+.ex-root[data-v2="G082"] .r80-reveal [data-v2-sprite]{width:100%;height:100%}
+.ex-root[data-v2="G082"] .r80-reveal .ex-icon:not([data-v2-sprite]){font-size:58px}
+.ex-root[data-v2="G086"] .r80-discover-spot{width:70px;height:70px;min-width:70px;min-height:70px}
+.ex-root[data-v2="G086"] .r80-discover-spot:not(.r80-found){border:2px dashed #c5b6e580;background:#a59fdb22}
+.ex-root[data-v2="G086"] .r80-cave:after{background:radial-gradient(circle 100px at var(--lx,50%) var(--ly,60%),#fff0b51a 0%,transparent 70%,#11172977 100%)}
+.ex-root[data-v2="G086"] .r80-discover-spot{z-index:4}.ex-root[data-v2="G086"] .r80-tool{font-size:63px}
+.ex-root[data-v2="G030"] .r80-row:last-of-type .r80-choice{background:linear-gradient(#fdf5cf,#ffd17c)}
+.ex-root[data-v2] .v2-hint{outline:4px solid #ffe083!important;box-shadow:0 0 0 6px #fff0a450,0 0 21px #ffdf62!important;border-radius:50%;z-index:5;animation:v2Pulse 1.2s ease-in-out infinite}
+@keyframes v2Pulse{50%{box-shadow:0 0 0 10px #fff0a440,0 0 25px #ffe47a}}
+.ex-root[data-v2] .v2-help{width:100%;min-height:60px;background:linear-gradient(#fff4c9,#ffd978);font-weight:800}
+.v2-mascot{width:100%;min-height:66px;display:flex;align-items:center;justify-content:center;gap:7px;border:2px solid #fff;background:#fffdf0;border-radius:18px;color:#31546a;font-weight:800;font-size:15px}
+.v2-mascot img{width:64px;height:64px;object-fit:contain}
+@media(max-height:620px){.ex-root[data-v2] .r80-scene{height:240px}.ex-root[data-v2="G032"] .r80-scene,.ex-root[data-v2="G082"] .r80-scene,.ex-root[data-v2="G086"] .r80-scene{height:260px}.ex-root[data-v2] .v2-mascot{min-height:52px}.v2-mascot img{width:48px;height:48px}}
+@media(prefers-reduced-motion:reduce){.ex-root[data-v2] .v2-hint{animation:none}}
+.ex-root[data-v2="G082"] .r80-reveal{padding:0;width:clamp(78px,25vw,100px);height:clamp(78px,25vw,100px)}
+.ex-root[data-v2="G082"] .r80-reveal [data-v2-sprite]{width:100%!important;height:100%!important;max-width:none;max-height:none}
+.ex-root[data-v2="G086"] .r80-discover-spot:not(.r80-found) .ex-icon{font-family:system-ui,sans-serif;font-size:34px;font-weight:800;color:#f6e3a6;text-shadow:0 2px 4px #152138}
+.ex-root[data-v2="G086"] .r80-discover-spot:not(.r80-found){background:#6f739c80;border-color:#d9d0f1;box-shadow:inset 0 0 14px #c8bdec35}
+.ex-root[data-v2="G030"] .r80-row .r80-choice{min-width:100px;min-height:80px;background:linear-gradient(#fffce8,#ffda87)}
+.ex-root[data-v2="G030"] .r80-row .r80-choice:has([data-v2-sprite="camera"]){min-width:150px;background:linear-gradient(#ffdc78,#ffae5e)}
+.ex-root[data-v2="G032"] .r80-scene,.ex-root[data-v2="G082"] .r80-scene,.ex-root[data-v2="G086"] .r80-scene{height:clamp(260px,53dvh,450px)}
+@media(max-height:620px){.ex-root[data-v2="G032"] .r80-scene,.ex-root[data-v2="G082"] .r80-scene,.ex-root[data-v2="G086"] .r80-scene{height:260px}}
