@@ -29,3 +29,8 @@ ID estable, descripción semántica y rol, juegos asociados, referencia de estil
 4. Solo integrar lotes validados, preservando lógica preescolar y peso/offline. El rechazo de 0.9.5 es antecedente; no se recupera su código.
 
 Estados: REQUERIDO → CANDIDATO → REVISADO → APROBADO → INTEGRADO → VALIDADO_EN_DISPOSITIVO. Rechazado se conserva como historial, no como asset activo.
+
+
+## Muestras visuales en chat — 09-12-2026
+
+[Índice de diez originales Drive y fichas descriptivas](biblioteca/visual/referencias/chat-20261209/README.md). [Plan conceptual para los 100 juegos](biblioteca/visual/referencias/chat-20261209/PLAN_VISUAL_100.csv). Candidatos no aprobados ni integrados. No sustituir el catálogo o los prototipos originales por etiquetas generadas.

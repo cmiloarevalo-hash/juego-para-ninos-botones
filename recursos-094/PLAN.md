@@ -18,3 +18,8 @@ Música y escucha/rimas (piano, tambor, campanas y G069); creación y stickers/c
 
 ## Control de avance
 Fuente única: este directorio, matrices y Issue #2. Mantener estados por componente y juego; no confundir inventariado, diseñado, aprobado, integrado, probado. Registrar evidencia de defectos y resultados. Las observaciones físicas del titular prevalecen frente a una prueba automatizada. Audio y arte tienen sus propias puertas, además de pruebas funcionales.
+
+
+## Muestras visuales en chat — 09-12-2026
+
+[Índice de diez originales Drive y fichas descriptivas](biblioteca/visual/referencias/chat-20261209/README.md). [Plan conceptual para los 100 juegos](biblioteca/visual/referencias/chat-20261209/PLAN_VISUAL_100.csv). Candidatos no aprobados ni integrados. No sustituir el catálogo o los prototipos originales por etiquetas generadas.
