@@ -1,0 +1,1664 @@
+[
+  {
+    "id": "G060",
+    "level": 1,
+    "steps": [
+      "Choose 🌅",
+      "Free play",
+      "Choose 🌅",
+      "Back to challenges",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Next"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️"
+      ],
+      "states": [
+        "🌅",
+        "☀️"
+      ],
+      "target": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "qaBand": 1,
+      "theme": 0,
+      "variant": 0,
+      "initialState": "🌅",
+      "model": [
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "eee35a9095507adb6602a6e30135545e9eda586117834cd43e53de3cde2d46db",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 2,
+    "steps": [
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️"
+      ],
+      "states": [
+        "🌅",
+        "☀️"
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "qaBand": 1,
+      "theme": 1,
+      "variant": 0,
+      "initialState": "☀️",
+      "model": [
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 2,
+    "previousCompletion": false,
+    "sha256": "4b24c6d599d07a777f7a4ab700573ccda7deaba78da27fc0db83e8124eec86bd",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 3,
+    "steps": [
+      "Choose 🌅",
+      "Choose 🌇",
+      "Choose 🌅",
+      "Choose ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 3",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 2,
+      "initialState": "☀️",
+      "model": [
+        "🌇",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "961171ffa000079dd46afc766f1ecc247c8df2537767030d19d4bef29abd2b93",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 4,
+    "steps": [
+      "Choose 🌅",
+      "Choose 🌇",
+      "Choose ☀️",
+      "Choose 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 4",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        2,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 3,
+      "initialState": "🌅",
+      "model": [
+        "🌇",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "8e31c3e696323ff8b34cfc34c625132e8f14f5f7b0790ddf0a41e632fb306dc3",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 5,
+    "steps": [
+      "Choose 🌅",
+      "Choose 🌇",
+      "Choose ☀️",
+      "Choose 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 5",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 4,
+      "initialState": "☀️",
+      "model": [
+        "🌇",
+        "☀️",
+        "🌇"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "d56c3ebfe6e3afca0419c6b49848c698ccb0cde212fc03f8495c2726548aad47",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 6,
+    "steps": [
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 6",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 2,
+      "theme": 5,
+      "initialState": "☀️",
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "aadd5a24a4e3ef695697e509c16a46b488ca51a9161dd7149318ae5474d6ecf4",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 7,
+    "steps": [
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 7",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 0,
+      "initialState": "🌇",
+      "model": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "e38cae85e76a9e9a18bbeddf4f54d2f5e430679093882ad702d8439752d3b164",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 8,
+    "steps": [
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose 🌇",
+      "Choose 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 8",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 1,
+      "initialState": "☀️",
+      "model": [
+        "🌅",
+        "🌇",
+        "🌅"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "1633451a11cd8425db3d30ba8e5c01bab940fd7d29a558aab31254494828c0ce",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 9,
+    "steps": [
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose 🌇",
+      "Choose ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 9",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 2,
+      "initialState": "🌇",
+      "model": [
+        "🌅",
+        "🌇",
+        "☀️"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "c44c1058b4501420252c06b90cee2e18534fe8a484ca5ce771653254f358698d",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 10,
+    "steps": [
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Next"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 10",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇"
+      ],
+      "target": [
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 3,
+      "initialState": "🌇",
+      "model": [
+        "☀️",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 3,
+    "previousCompletion": false,
+    "sha256": "4892b22efb3ce9d193be87fb75ca89ae55ab6f74923bd4eaddf859eee7589973",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 11,
+    "steps": [
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 11",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 4,
+      "initialState": "🌙",
+      "model": [
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌇"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "692e34747414a20357a471b5950aeb5e896cb5c871789a5cb244a108d255cba1",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 12,
+    "steps": [
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌇",
+      "Choose 🌅",
+      "Choose ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 12",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 5,
+      "initialState": "🌇",
+      "model": [
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "0b41331df52e9a0eb2c450af9b87077bcf2e197931d686d9738ba4ce36671d7e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 13,
+    "steps": [
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌇",
+      "Choose 🌙",
+      "Choose 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 13",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 0,
+      "initialState": "🌙",
+      "model": [
+        "☀️",
+        "🌇",
+        "🌙",
+        "🌅"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "028736438f8aa4bad67f189333c797503b0f292a02f04db77adddfa081cf5a08",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 14,
+    "steps": [
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌙",
+      "Choose 🌇",
+      "Choose 🌙"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 14",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        3,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 1,
+      "initialState": "🌇",
+      "model": [
+        "☀️",
+        "🌙",
+        "🌇",
+        "🌙"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "5d2148313065dfbda36654b1c3598d46a854b096fea49249355ad30ac8301f98",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 15,
+    "steps": [
+      "Choose 🌅",
+      "Free play",
+      "Choose 🌅",
+      "Back to challenges",
+      "Choose 🌇",
+      "Choose 🌅",
+      "Choose 🌙",
+      "Choose 🌅",
+      "Next"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 15",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 2,
+      "initialState": "🌅",
+      "model": [
+        "🌇",
+        "🌅",
+        "🌙",
+        "🌅"
+      ]
+    },
+    "goal": 4,
+    "previousCompletion": false,
+    "sha256": "d42e5e4f3dab53583f6e52c330c0382aeb8b0999cd92fe84939f22e8b98aa187",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 16,
+    "steps": [
+      "Choose 🌅",
+      "Choose 🌇",
+      "Choose ☀️",
+      "Choose 🌙",
+      "Choose 🌇",
+      "Choose 🌙"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 16",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        1,
+        3,
+        2,
+        3
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 3,
+      "initialState": "🌙",
+      "model": [
+        "🌇",
+        "☀️",
+        "🌙",
+        "🌇",
+        "🌙"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "0cbc1d17e35154e969ab15f9e6cda69f733cb8dfd512efd39074a1c8d642188f",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 17,
+    "steps": [
+      "Choose 🌅",
+      "Choose 🌇",
+      "Choose 🌙",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 17",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 4,
+      "initialState": "🌅",
+      "model": [
+        "🌇",
+        "🌙",
+        "🌅",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "764ac84686dd29157680ee0dcdb05c92ba6790c4050029cc73dea4903b327f64",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 18,
+    "steps": [
+      "Choose 🌅",
+      "Choose 🌙",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 18",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        3,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 5,
+      "initialState": "🌅",
+      "model": [
+        "🌙",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "9227445c687469c59ed985652a1b1fad0d5b03b2d8c5983d9e1e626e67a3a20b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 19,
+    "steps": [
+      "Choose 🌅",
+      "Choose 🌙",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose 🌙",
+      "Choose 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 19",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        3,
+        1,
+        0,
+        3,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 0,
+      "initialState": "☀️",
+      "model": [
+        "🌙",
+        "☀️",
+        "🌅",
+        "🌙",
+        "🌇"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "bb57027183fe5dba871714b215f9e6e2b7285944f47c5857f5de1973132918db",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 20,
+    "steps": [
+      "Choose 🌅",
+      "Choose 🌙",
+      "Choose 🌇",
+      "Choose ☀️",
+      "Choose 🌇",
+      "Choose 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 20",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        3,
+        2,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 1,
+      "initialState": "🌅",
+      "model": [
+        "🌙",
+        "🌇",
+        "☀️",
+        "🌇",
+        "🌅"
+      ]
+    },
+    "goal": 5,
+    "previousCompletion": false,
+    "sha256": "3fe350558ad418437e14777ca61321628f3247cd2c23b53a009064d89aba8bb9",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 21,
+    "steps": [
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 21",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 2,
+      "initialState": "🌇",
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "14435233b433286cf58167dd2e4f592bdf5d6e6c20494d3d4d08251ef5dcca36",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 22,
+    "steps": [
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 22",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 3,
+      "initialState": "☀️",
+      "model": [
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "🌇"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "3b26c50875605fa8f6ec1a20a52d3bedb8e62b88a6261cf131c34fccfdcd4b8e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 23,
+    "steps": [
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌇",
+      "Choose 🌙",
+      "Choose 🌅",
+      "Choose ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 23",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 4,
+      "initialState": "🌇",
+      "model": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "1c486a6ed5bf02e80f8043cd840075d1a5255534070d63382451d7f3a7e2a30a",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 24,
+    "steps": [
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose 🌇",
+      "Choose 🌙",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 24",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        0,
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 5,
+      "initialState": "☀️",
+      "model": [
+        "🌅",
+        "🌇",
+        "🌙",
+        "🌅",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "7199c0df819ad7ff83c52f7fcabddda81c20d92bb53e716f3e804530248bb0c0",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 25,
+    "steps": [
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 25",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 5,
+      "theme": 0,
+      "initialState": "🌙",
+      "model": [
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 6,
+    "previousCompletion": false,
+    "sha256": "18128d5e4d679189ffab66f2d381e67c6c40d2181e30484de03ef1975d1130d5",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 26,
+    "steps": [
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌇",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 26",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 1,
+      "initialState": "🌇",
+      "model": [
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "23bd24af428b865c43b3c6492de18513e95038a11c5c2523b424e347ba3494b0",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 27,
+    "steps": [
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌇",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌇"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 27",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 2,
+      "initialState": "🌙",
+      "model": [
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌇"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "8fde439fec77f77d44a0b85a02b041c5cf9812ae9a10548d5f4609a4cca34810",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 28,
+    "steps": [
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌙",
+      "Choose 🌅",
+      "Choose 🌇",
+      "Choose 🌙",
+      "Choose 🌅",
+      "Choose ☀️"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 28",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        1,
+        3,
+        0,
+        2,
+        3,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 3,
+      "initialState": "🌇",
+      "model": [
+        "☀️",
+        "🌙",
+        "🌅",
+        "🌇",
+        "🌙",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "1a4b39b3a806a129659ef0616d93999c7b0dd0ccac7e0d9b03feec1fd12348b2",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 29,
+    "steps": [
+      "Choose 🌅",
+      "Choose 🌇",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Next"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Sun and moon · 29",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 4,
+      "initialState": "🌅",
+      "model": [
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "c28d3c0121f625eb0c25cc888b22169d3ee2c3b68019f575d54557858e4c4571",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G060",
+    "level": 30,
+    "steps": [
+      "Choose 🌅",
+      "Free play",
+      "Choose 🌅",
+      "Back to challenges",
+      "Choose 🌇",
+      "Choose ☀️",
+      "Choose 🌇",
+      "Choose 🌅",
+      "Choose ☀️",
+      "Choose 🌅",
+      "Choose ☀️"
+    ],
+    "checks": [
+      "free did not credit",
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "The sky changes · 30",
+      "prompt": "Match the model to change the time of day. You can also explore freely.",
+      "items": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "states": [
+        "🌅",
+        "☀️",
+        "🌇",
+        "🌙"
+      ],
+      "target": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 5,
+      "initialState": "🌙",
+      "model": [
+        "🌇",
+        "☀️",
+        "🌇",
+        "🌅",
+        "☀️",
+        "🌅",
+        "☀️"
+      ]
+    },
+    "goal": 7,
+    "previousCompletion": false,
+    "sha256": "7726377b128793b99bd4754e60d4630223ce7e3acc672ef8425c01e3d42cc2b3",
+    "status": "CONFORME"
+  }
+]

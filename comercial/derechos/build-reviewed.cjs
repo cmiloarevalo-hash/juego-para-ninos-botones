@@ -8,6 +8,7 @@ const original=['es','extra','guide'].flatMap(d=>fs.readdirSync(path.join(source
 if(expected.length!==565||actual.length!==565||JSON.stringify(expected.map(x=>x.file).sort())!==JSON.stringify(original)||JSON.stringify(actual.map(x=>x.file).sort())!==JSON.stringify(original))throw Error('Voice inventory incomplete');
 const old=new Map(expected.map(r=>[r.file,r.previousSha256]));
 for(let r of actual){let f=path.join(voices,r.file);if(r.seconds<.12||hash(f)!==r.sha256||r.sha256===old.get(r.file)||hash(path.join(source,'audio',r.file))!==old.get(r.file))throw Error('Voice verification failed '+r.file)}
+const preschoolDir=path.join(here,'preschool-es'),preschool=JSON.parse(fs.readFileSync(path.join(preschoolDir,'manifest.json'),'utf8'));for(let r of preschool){if(!original.includes(r.file)||r.seconds<.12||hash(path.join(preschoolDir,r.file))!==r.sha256)throw Error('Preschool ES voice verification failed '+r.file)}
 const effects=JSON.parse(fs.readFileSync(path.join(here,'animal-sources.json'),'utf8'));
 const verifiedCredits=fs.readFileSync(path.join(here,'CREDITS.md'),'utf8');
 execFileSync(process.execPath,[path.join(commercial,'backend','prepare.cjs'),out],{stdio:'inherit'});
@@ -28,6 +29,7 @@ for(let edition of ['free','full']){
  // Correct store metadata without changing storage keys.
  p=path.join(dir,'manifest.webmanifest');let m=JSON.parse(fs.readFileSync(p,'utf8'));m.name=edition==='free'?'Copito Gratis — 20 juegos':'Copito Completo — 100 juegos';m.short_name=edition==='free'?'Copito Gratis':'Copito Completo';fs.writeFileSync(p,JSON.stringify(m));
  for(let r of actual)if(hash(path.join(dir,'audio',r.file))!==r.sha256)throw Error('Voice copy failed '+r.file);
+ for(let r of preschool){fs.copyFileSync(path.join(preschoolDir,r.file),path.join(dir,'audio',r.file));if(hash(path.join(dir,'audio',r.file))!==r.sha256)throw Error('Preschool ES voice copy failed '+r.file)}
 }
 fs.writeFileSync(path.join(out,'credits.html'),page('/adult.html','/free/'));
 let p=path.join(out,'adult.html'),s=fs.readFileSync(p,'utf8').replace('</main>','<a href="/credits.html">Créditos y licencias</a></main>');fs.writeFileSync(p,s);

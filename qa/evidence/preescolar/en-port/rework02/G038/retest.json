@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "G038",
+    "level": 1,
+    "steps": [
+      "Switch 1",
+      "Next"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐"
+      ],
+      "states": [
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "qaBand": 1,
+      "theme": 0,
+      "variant": 0
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "68e57e7cae9b2ad2d1b11da8f3bd7e4f15d7c3936eb733e98bea7f6e14f00537",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 2,
+    "steps": [
+      "Switch 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐"
+      ],
+      "states": [
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "qaBand": 1,
+      "theme": 1,
+      "variant": 0
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "d1c9ff2115322aa3a09c9e29a1e0990e5f446c1007b67a96a0494981c905af15",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 3,
+    "steps": [
+      "Switch 1",
+      "Switch 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 3",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐"
+      ],
+      "states": [
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 2
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "371e54bde0b9743b0c2bb9b94e5fcf2d2ee8e57afd8be45b95312ab7e269fe99",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 4,
+    "steps": [
+      "Switch 1",
+      "Switch 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 4",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 3
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "c646cae8116c8010a9e3c8986bd11d5a17a282badcb7b7a34b717a8b97455973",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 5,
+    "steps": [
+      "Switch 1",
+      "Switch 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 5",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 1,
+      "theme": 4
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "2d91e32150cc7639088ba5c89c5424f1e880dd59b01dee34f3c15cbbfe915c23",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 6,
+    "steps": [
+      "Switch 1",
+      "Switch 2",
+      "Switch 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 6",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 0,
+      "qaBand": 2,
+      "theme": 5
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "cc21b76950524f247a629ccfaf712b4f50d91804d56673b3d8bfd7c6832db87a",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 7,
+    "steps": [
+      "Switch 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 7",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 0
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "7f9a8718b3bd97ca96d1ccddc8cb239a281dcfd0ab59b2e7a41541cdd317cc33",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 8,
+    "steps": [
+      "Switch 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 8",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 1
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "98b1d45a4be8553a5d4321df9a6f3ecd75a0ffc7915f6e8b35263f81494edabc",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 9,
+    "steps": [
+      "Switch 2",
+      "Switch 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 9",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 2
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "c4e804a84d48e4836d2484af12516a8e683ce9ef3b49144611faa2db38bacb03",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 10,
+    "steps": [
+      "Switch 1",
+      "Next"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 10",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 1,
+      "qaBand": 2,
+      "theme": 3
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "466aee24cccc9d5e37b5bd59941a4a171d88ea51e9705dd2f783b0e6917022e0",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 11,
+    "steps": [
+      "Switch 1",
+      "Switch 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 11",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 4
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "f726d3e79efa6629d6eca19cddef9d2479161dd22b33e75e40a1a7c171774df1",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 12,
+    "steps": [
+      "Switch 1",
+      "Switch 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 12",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 1,
+      "qaBand": 3,
+      "theme": 5
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "22fb461c09b6c96c53b917d1cbe32a603272e2473e74d9f870b94b226df881d4",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 13,
+    "steps": [
+      "Switch 1",
+      "Switch 2",
+      "Switch 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 13",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        1,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 0
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "9a35df348f802eb5c47ab55b55ddfe5d9a70ff2a27d36e58e6787e82f9671fa1",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 14,
+    "steps": [
+      "Switch 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 14",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 1
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "c52f882c7433dc65ea8728c6155eacab2bd1bcf7c3ee7c6d5fbe0a2c128173c2",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 15,
+    "steps": [
+      "Switch 3",
+      "Next"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 15",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙"
+      ],
+      "states": [
+        0,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 3,
+      "theme": 2
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "35a72149f87d7e0a0fb32069dea47afe3bd3eb4c86884c779301abb9f19b547e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 16,
+    "steps": [
+      "Switch 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 16",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 3
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "ae829e9bbda28899b9ec8299dde0bf02e94695551b38e5d7ddc09d5613a7845e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 17,
+    "steps": [
+      "Switch 1"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 17",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 4
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "ea8dca04759f9e80c8cddd2e3711eb91ac683e741f3adc833fa79ceb73d1eaaa",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 18,
+    "steps": [
+      "Switch 1",
+      "Switch 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 18",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 2,
+      "qaBand": 4,
+      "theme": 5
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "9926477b0d40bef77fba375825fe6b0c78f4244889526bd8e31e61935a925e7d",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 19,
+    "steps": [
+      "Switch 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 19",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 0
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "ea0fd3cd98b4f6b191865f198a736d9f681fcca2e396ba19270c4141ec1babfd",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 20,
+    "steps": [
+      "Switch 1",
+      "Switch 2",
+      "Switch 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 20",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 3,
+      "qaBand": 4,
+      "theme": 1
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "6e3836c238b4ac7116fad6b6aa22928bb315ac741acf1ee5833423f0ec096a99",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 21,
+    "steps": [
+      "Switch 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 21",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 2
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "e4e4a99817128ec8335f859b1086bef04bbdbf68600bcfeadb9edd5f40d51332",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 22,
+    "steps": [
+      "Switch 3",
+      "Switch 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 22",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 3
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "ae90b9a09fa92ac2bab5dd86733eca8d9ccc35e46fbb9c8ee52c7e6fa8d63936",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 23,
+    "steps": [
+      "Switch 2",
+      "Switch 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 23",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 4
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "88c7d2952035db90a100ac156b604943449216503d45f8f911867b2004a7d969",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 24,
+    "steps": [
+      "Switch 2",
+      "Switch 3",
+      "Switch 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 24",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 3,
+      "qaBand": 5,
+      "theme": 5
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "4875adfd3ba44d7dcd6eae45dc113fc46ab151a5988c6a4596ca585c28c0b894",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 25,
+    "steps": [
+      "Switch 1",
+      "Switch 2",
+      "Switch 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 25",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 5,
+      "theme": 0
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "e165752d2f4f956273a15d69df6c411ca3317ab3888c008c8c6fd1ada396f33a",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 26,
+    "steps": [
+      "Switch 1",
+      "Switch 2",
+      "Switch 3",
+      "Switch 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 26",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 1
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "42aa70e2439fe2b795961d34cfdce8f233222064370d5096dd9926b7558cd09b",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 27,
+    "steps": [
+      "Switch 1",
+      "Switch 4"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 27",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 2
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "94252e0a6b9cd189e07c8c7720dd57ba6cf0315082514ad4c06ac9f53bbfbf0e",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 28,
+    "steps": [
+      "Switch 2"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 28",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 3
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "2d4988af6dd35df079025caaffa68dd4fa941cb3067b6b004d67ed2bfcfe6c80",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 29,
+    "steps": [
+      "Switch 2",
+      "Switch 4",
+      "Next"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Turn off the lamp · 29",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 4
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "9f6bc4dc1fa558a776c93fa3e096604c7d7948dfb48fd032927136e8c716f0be",
+    "status": "CONFORME"
+  },
+  {
+    "id": "G038",
+    "level": 30,
+    "steps": [
+      "Switch 3"
+    ],
+    "checks": [
+      "complete via real clicks"
+    ],
+    "method": "English real-pointer directed retest; exTimer delays compressed to 8 percent, no direct completion",
+    "config": {
+      "title": "Quiet night · 30",
+      "prompt": "Look at the lights in the model. Tap the switches to match them.",
+      "items": [
+        "💡",
+        "⭐",
+        "🌙",
+        "🕯️"
+      ],
+      "states": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 4,
+      "qaBand": 6,
+      "theme": 5
+    },
+    "goal": 1,
+    "previousCompletion": false,
+    "sha256": "95ef6732a946ca2f1b8184263205cc431ce7d4822da0c97ef6e2ca30ed67ba54",
+    "status": "CONFORME"
+  }
+]

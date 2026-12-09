@@ -1,0 +1,1883 @@
+[
+  {
+    "id": "G014",
+    "level": 1,
+    "steps": [
+      "Play 🥁",
+      "Free play",
+      "Play 🥁",
+      "Back to challenges",
+      "Play 🌧️",
+      "Play 🥁",
+      "Next"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "free mode does not credit completion",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Soft rain",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️"
+      ],
+      "pattern": [
+        1,
+        0
+      ],
+      "voiceBase": 1,
+      "goal": 2,
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "55b3a754785ba80308786b8afce1a4b328951658eafc7b5d1547fbc23c295896",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 2,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️"
+      ],
+      "pattern": [
+        0,
+        1
+      ],
+      "voiceBase": 2,
+      "goal": 2,
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "a985606749fa9e0d87904cf013dcddb06cc4a2322884bd2de7eca647eea0604b",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 3,
+    "steps": [
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 3",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️"
+      ],
+      "pattern": [
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 3,
+      "chapter": 1,
+      "variant": 3,
+      "goal": 2,
+      "qaBand": 1
+    },
+    "goal": 2,
+    "previousCompletion": true,
+    "sha256": "3fd2fac7e3592fb9f615f397e3446be8ceb7a13a7ce27f01087462d2eb5f0f54",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 4,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 4",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️"
+      ],
+      "pattern": [
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 4,
+      "chapter": 1,
+      "variant": 4,
+      "goal": 3,
+      "qaBand": 1
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "9bee535c9db41bd7e04922e6817a2ed577e40d347aec743646d087ff0457aede",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 5,
+    "steps": [
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 5",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️"
+      ],
+      "pattern": [
+        1,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 5,
+      "chapter": 1,
+      "variant": 5,
+      "goal": 3,
+      "qaBand": 1
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "646f4d4c63b915eff2208da4729f9a3d0fe775648076c9bb7a3ec9c0fa30b23b",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 6,
+    "steps": [
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🌧️",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 6",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 6,
+      "chapter": 1,
+      "variant": 6,
+      "goal": 3,
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "ad4d12f6d71c3d6fa92513f0c8bc339caf23ca4df46289d54d5977bafc72c74c",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 7,
+    "steps": [
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🌧️",
+      "Play 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 7",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 7,
+      "chapter": 1,
+      "variant": 7,
+      "goal": 3,
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "f0ac91b8c401c6ccce3bcb7374126b6250a0d5c2ed4676c214396028b9c4b45f",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 8,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 8",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        2,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 8,
+      "chapter": 1,
+      "variant": 8,
+      "goal": 3,
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "f7da7d9d8863b20a5d20942ea9123919f32d123d24bb10e392e2fb2f4c52c631",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 9,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🥁",
+      "Play 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 9",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 9,
+      "chapter": 1,
+      "variant": 9,
+      "goal": 3,
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "a70cfbc204d99b747e373a8df37b96a8c8c8c7697f1293e8ab38524c35b502da",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 10,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🥁",
+      "Next"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Drop party · 10",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 10,
+      "chapter": 1,
+      "variant": 10,
+      "goal": 3,
+      "qaBand": 2
+    },
+    "goal": 3,
+    "previousCompletion": true,
+    "sha256": "9970c848a27a2f5697d2ea8820de2ed61994cd86607667095c414672d5287bdf",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 11,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🌧️",
+      "Play 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 11",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 11,
+      "chapter": 2,
+      "variant": 11,
+      "goal": 4,
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "2eeac323a8f3d126f2bfc4948440c6580613b6dcdf2f2d1e6334e127dc48875b",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 12,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 12",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 12,
+      "chapter": 2,
+      "variant": 12,
+      "goal": 4,
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "12bf7f27086e93fd53789bb52c84c4700eb0e1739355c760375184efdacc0312",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 13,
+    "steps": [
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🌧️",
+      "Play 🪇",
+      "Play 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 13",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 13,
+      "chapter": 2,
+      "variant": 13,
+      "goal": 4,
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "afb03b86f87afdb5b618902d67048636eb5a3b99362f951d41d353555bab2386",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 14,
+    "steps": [
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 14",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 14,
+      "chapter": 2,
+      "variant": 14,
+      "goal": 4,
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "93e74af90d2353af2aad0fb41d75bfa07a1e1ff7779a7c968dba4c71584b5cb0",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 15,
+    "steps": [
+      "Play 🥁",
+      "Free play",
+      "Play 🥁",
+      "Back to challenges",
+      "Play 🌧️",
+      "Play 🪇",
+      "Play 🥁",
+      "Play 🥁",
+      "Next"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "free mode does not credit completion",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Soft rain · 15",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "voiceBase": 1,
+      "number": 15,
+      "chapter": 2,
+      "variant": 15,
+      "goal": 4,
+      "qaBand": 3
+    },
+    "goal": 4,
+    "previousCompletion": true,
+    "sha256": "ca1a7f3f79c27c2b796ad7f816a2fd2098ce185de83d577cc43e944a03882dbd",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 16,
+    "steps": [
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🌧️",
+      "Play 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 16",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 16,
+      "chapter": 2,
+      "variant": 16,
+      "goal": 5,
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "621d246aff8b24e99c528c70c6e366cdf6b2dc7db02fad6d90280ac81e0b3c58",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 17,
+    "steps": [
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🌧️",
+      "Play 🪇",
+      "Play 🌧️",
+      "Play 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 17",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 17,
+      "chapter": 2,
+      "variant": 17,
+      "goal": 5,
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "6a61568e8bafa464002c1bc1d76ab2f654b88ac1d5e0fc13e2c232e76ae2e704",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 18,
+    "steps": [
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🪇",
+      "Play 🪇",
+      "Play 🪇",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 18",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 18,
+      "chapter": 2,
+      "variant": 18,
+      "goal": 5,
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "b3b6504048f29ccdb2b4e02f0c4b1b76811b68caa34feb9c27ec796d3fea40af",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 19,
+    "steps": [
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🥁",
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 19",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 19,
+      "chapter": 2,
+      "variant": 19,
+      "goal": 5,
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "27aa0f19f60b30fbf82a18c1629689778885c23285f6fcab740ae9c2185c9dfd",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 20,
+    "steps": [
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 20",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 20,
+      "chapter": 2,
+      "variant": 20,
+      "goal": 5,
+      "qaBand": 4
+    },
+    "goal": 5,
+    "previousCompletion": true,
+    "sha256": "9d2eac77b668b3617d290fca7cec74cef74e573cd1c6f95c38dad45b3ff5dbc2",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 21,
+    "steps": [
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🌧️",
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 21",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 21,
+      "chapter": 3,
+      "variant": 21,
+      "goal": 6,
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "b3be3a0405ab514e9c813df1e7d528dfcf650687a251c9c8996b096d7965babe",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 22,
+    "steps": [
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🪇",
+      "Play 🪇",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 22",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        2,
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 22,
+      "chapter": 3,
+      "variant": 22,
+      "goal": 6,
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "d38572f6989d849231da6eff6b35d84df81fb9f5ff0cfda61ed38b6d16803535",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 23,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🌧️",
+      "Play 🌧️",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 23",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 23,
+      "chapter": 3,
+      "variant": 23,
+      "goal": 6,
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "ae9246a507700ad9ff5ba3787b211013a4e1b54add80523bdd9dea0aae5aeab8",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 24,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 24",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 24,
+      "chapter": 3,
+      "variant": 24,
+      "goal": 6,
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "d429f6da7b8e438474b453674bb77f0553d379c646babfce98530c94c8e708aa",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 25,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🪇",
+      "Play 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 25",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 25,
+      "chapter": 3,
+      "variant": 25,
+      "goal": 6,
+      "qaBand": 5
+    },
+    "goal": 6,
+    "previousCompletion": true,
+    "sha256": "a0b421f38e5044db6b3a61a640ff70ea18d0f11d168c342a0c06b133843c1e6d",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 26,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🪇",
+      "Play 🌧️",
+      "Play 🪇",
+      "Play 🌧️"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 26",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "voiceBase": 2,
+      "number": 26,
+      "chapter": 3,
+      "variant": 26,
+      "goal": 7,
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "9f0e132264a1d4886f4e3c3014345370b07bd1a01822414b6018127063d9f87e",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 27,
+    "steps": [
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🪇",
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Soft rain · 27",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        0,
+        0,
+        2,
+        2,
+        1,
+        0,
+        2
+      ],
+      "voiceBase": 1,
+      "number": 27,
+      "chapter": 3,
+      "variant": 27,
+      "goal": 7,
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "390f690e0f38e0bd836e8f258957327a9af86829159cddec100a89cdb2df83f7",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 28,
+    "steps": [
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🌧️",
+      "Play 🪇",
+      "Play 🪇",
+      "Play 🥁",
+      "Play 🥁",
+      "Play 🥁"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 28",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "voiceBase": 2,
+      "number": 28,
+      "chapter": 3,
+      "variant": 28,
+      "goal": 7,
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "00eff0bf0dc7a96a5a7dd2e0a0c935af017d96b32f755ba857b92aa3546b1c6a",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 29,
+    "steps": [
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🪇",
+      "Play 🥁",
+      "Play 🥁",
+      "Play 🪇",
+      "Play 🥁",
+      "Play 🌧️",
+      "Next"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "full challenge completed by real clicks",
+      "next navigation verified"
+    ],
+    "config": {
+      "title": "Soft rain · 29",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "voiceBase": 1,
+      "number": 29,
+      "chapter": 3,
+      "variant": 29,
+      "goal": 7,
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "53311df78d52aba43eec26e10bf0ee97c6b99da5f19e06ff6fb743057538281a",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  },
+  {
+    "id": "G014",
+    "level": 30,
+    "steps": [
+      "Play 🥁",
+      "Free play",
+      "Play 🥁",
+      "Back to challenges",
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🥁",
+      "Play 🌧️",
+      "Play 🌧️",
+      "Play 🪇"
+    ],
+    "checks": [
+      "wrong stays zero",
+      "free mode does not credit completion",
+      "full challenge completed by real clicks"
+    ],
+    "config": {
+      "title": "Drop party · 30",
+      "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+      "items": [
+        "🥁",
+        "🌧️",
+        "🪇"
+      ],
+      "pattern": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "voiceBase": 2,
+      "number": 30,
+      "chapter": 3,
+      "variant": 30,
+      "goal": 7,
+      "qaBand": 6
+    },
+    "goal": 7,
+    "previousCompletion": true,
+    "sha256": "c919822af51d08754a94d06aba08738440ab396cfd794f313627f28a3b17cc96",
+    "audio": [
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/drum.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/rain.wav",
+        "playing": true
+      },
+      {
+        "src": "http://127.0.0.1:58945/audio/effects/shaker.wav",
+        "playing": true
+      }
+    ],
+    "notes": [],
+    "status": "CONFORME"
+  }
+]
