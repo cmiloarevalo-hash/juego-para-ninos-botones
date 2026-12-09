@@ -39,7 +39,11 @@
     "supervisor_av_negative_inputs": 4,
     "supervisor_av_corrected_routes": 12,
     "supervisor_av_es_rhyme_configurations": 15,
-    "supervisor_av_es_asr_samples": 6
+    "supervisor_av_es_asr_samples": 6,
+    "rework_visual_initial_configs": 120,
+    "rework_visual_directed_levels": 16,
+    "rework_visual_animal_sound_routes": 26,
+    "rework_visual_negative_checks": 16
   },
   "games": [
     {
@@ -852,7 +856,7 @@
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G039.json",
       "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G039.json",
-      "supervisorAV": "AV 08-12: captura L1 ES/EN con fruta y tijeras; revisar si la representación de corte con tijeras induce una asociación incorrecta en el contexto preescolar. No es hallazgo de contenido adulto."
+      "supervisorAV": "AV 08-12: captura L1 ES/EN con fruta y tijeras; revisar si la representación de corte con tijeras induce una asociación incorrecta en el contexto preescolar. No es hallazgo de contenido adulto. REWORK visual: se retiran tijeras; control muestra fruta actual, corte virtual sobre la fruta, bandeja con mitades separadas. Toque fuera del blanco no acredita avance. 30 configuraciones y 4 resoluciones dirigidas por idioma conformes."
     },
     {
       "id": "G040",
@@ -1653,7 +1657,7 @@
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G078.json",
       "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G078.json",
-      "supervisorAV": "AV 08-12: captura L1 y catálogo muestran pares de emojis de especie/rostro frente a cuerpo (gato, perro, oveja); verificar que la diferencia de edad sea perceptible, no solo tamaño o especie. No se declara defecto funcional."
+      "supervisorAV": "AV 08-12: captura L1 y catálogo muestran pares de emojis de especie/rostro frente a cuerpo (gato, perro, oveja); verificar que la diferencia de edad sea perceptible, no solo tamaño o especie. No se declara defecto funcional. REWORK visual: cinco parejas ilustradas en SVG propio, cría/adulto con rasgos y proporciones diferenciados; etiquetas por especie y etapa. 30 configuraciones y 4 resoluciones dirigidas por idioma conformes; 26 asociaciones de sonido, cinco especies por idioma, sin avance al elegir adulto incorrecto."
     },
     {
       "id": "G079",
@@ -2114,5 +2118,12 @@
     "corrected_en": "d7a684adc2d62b467f09ed76ed7daa39a07b7f50",
     "status": "REWORK parcial verificado técnicamente; observación integral vigente",
     "limits": "Sin escucha perceptiva humana ni revisión audiovisual exhaustiva. No publicación/merge comercial ni nueva APK."
+  },
+  "rework_visual": {
+    "baseline_es": "a242ecc381f242becbef83dbd797f7627164f64b",
+    "baseline_en": "d7a684adc2d62b467f09ed76ed7daa39a07b7f50",
+    "corrected_en": "267e540c4319d6a726f98987559ece7e5af1e7da",
+    "status": "REWORK visual dirigido conforme; observación integral vigente",
+    "limits": "Pruebas representativas con demoras reducidas; sin escucha humana, dispositivo físico ni observación infantil."
   }
 }
