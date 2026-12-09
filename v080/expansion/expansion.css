@@ -308,3 +308,27 @@ body[data-view="settings"] .settings{max-height:85%;overflow:auto;touch-action:p
 .ex-root[data-v2="G030"] .r80-row .r80-choice:has([data-v2-sprite="camera"]){min-width:150px;background:linear-gradient(#ffdc78,#ffae5e)}
 .ex-root[data-v2="G032"] .r80-scene,.ex-root[data-v2="G082"] .r80-scene,.ex-root[data-v2="G086"] .r80-scene{height:clamp(260px,53dvh,450px)}
 @media(max-height:620px){.ex-root[data-v2="G032"] .r80-scene,.ex-root[data-v2="G082"] .r80-scene,.ex-root[data-v2="G086"] .r80-scene{height:260px}}
+/* V2 rework 02: consistent train, real storage destinations and freshwater fish. */
+.ex-root[data-v2="G041"] .r80-scene{height:clamp(235px,41dvh,350px)}
+.ex-root[data-v2="G041"] .v2-train-model{display:flex;flex-wrap:nowrap;gap:2px;justify-content:center;background:#fffdf5;border-radius:16px;padding:5px;min-height:62px}
+.ex-root[data-v2="G041"] .v2-train-model [data-v2-sprite]{width:clamp(26px,10vw,48px);height:48px;flex:1;min-width:0}
+.ex-root[data-v2="G041"] .r80-choice{min-width:78px;padding:4px}
+.ex-root[data-v2="G041"] .r80-choice [data-v2-sprite]{width:70px;height:70px}
+.ex-root[data-v2="G026"] .r80-scene{height:clamp(260px,47dvh,420px)}
+.ex-root[data-v2="G026"] .r80-choice [data-v2-sprite]{width:62px;height:62px}
+.ex-root[data-v2="G026"] .r80-cargo{width:90%;min-height:66px;background:#e6fafa;border-color:#fff}
+.ex-root[data-v2="G026"] .r80-cargo .ex-icon{font-size:35px}
+.ex-root[data-v2="G040"] .v2-bin-row{min-height:clamp(210px,34dvh,300px);align-items:stretch;background:linear-gradient(#e6f3ef 65%,#e9c9a0);gap:7px;padding:8px}
+.ex-root[data-v2="G040"] .v2-storage{width:100%;min-width:0;max-width:none;height:100%;display:flex;flex-direction:column;justify-content:center;padding:5px;gap:4px;background:#fffbeb;border-radius:18px;border:2px solid #d4aa74}
+.ex-root[data-v2="G040"] .v2-bin-art{display:block;width:100%;height:clamp(86px,19vw,140px);font-size:0!important;background-repeat:no-repeat;background-size:contain;background-position:center}
+.ex-root[data-v2="G040"] .v2-bin-title{font-size:clamp(11px,3vw,15px);font-weight:800;line-height:1.2;text-align:center}
+.ex-root[data-v2="G040"] .ex-bin-sample{min-height:42px;gap:3px;align-items:center}
+.ex-root[data-v2="G040"] .ex-bin-sample .ex-history-icon{font-size:clamp(23px,6vw,32px)}
+.ex-root[data-v2="G040"] .v2-bin-sources .ex-source{min-height:90px;border-radius:18px}
+.ex-root[data-v2="G040"] .v2-bin-sources .ex-icon{font-size:clamp(36px,12vw,53px)}
+.ex-root[data-v2="G040"] .v2-bin-row{min-height:clamp(220px,35dvh,300px);align-content:stretch;grid-auto-rows:1fr}
+.ex-root[data-v2="G040"] .v2-storage{min-height:225px;max-height:none;height:auto;align-self:stretch;justify-content:flex-start;padding-top:9px}
+.ex-root[data-v2="G040"] .v2-bin-art{flex-shrink:0;height:clamp(103px,34vw,150px);background-size:120% auto}
+.ex-root[data-v2="G040"] .ex-bin-sample{flex:1;align-content:center;min-height:50px}
+.ex-root[data-v2="G041"] .v2-model-current{outline:3px solid #27936e;border-radius:10px;background-color:#fff0b8}
+.ex-root[data-v2="G041"] .v2-model-done{opacity:.68}

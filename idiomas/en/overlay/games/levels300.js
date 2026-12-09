@@ -115,22 +115,31 @@ function make300(key,l,p){
    }stage();
  }
  if(key==='stack'){
-   function stage(){nextRound();let size=batch(goal-count,Math.min(6,pa.stageMaxPieces)),colors=C.slice(),slots;
-     // Each board is a complete little construction, with late overlays placed after wall blocks.
-     if(size===2)slots=[[180,300,'block'],[180,230,'roof']];
-     else if(size===3)slots=[[180,310,'block'],[180,245,'roof'],[180,322,'door']];
-     else if(size===4)slots=[[130,320,'block'],[230,320,'block'],[180,253,'roof'],[180,333,'door']];
-     else if(size===5)slots=[[130,320,'block'],[230,320,'block'],[180,253,'roof'],[180,333,'door'],[245,320,'window']];
-     else slots=[[130,320,'block'],[230,320,'block'],[180,253,'roof'],[180,333,'door'],[123,320,'window'],[245,320,'window']];
-     P(p,'M53 365Q45 346 85 345H275Q315 347 305 375H65Z','#9fa59d','#6f8279',3);
-     function shape(g,t,col,s=1,a=1){let z=G(g,0,0,s);z.setAttribute('opacity',a);if(t==='roof')P(z,'M-106 32L0-43L106 32Z','#d98191','#af6977',2);else if(t==='door')R(z,-16,-29,32,58,'#b68560',6,'#8b6547',2);else if(t==='window'){R(z,-19,-19,38,38,'#bce8fa',5,'#fff8e8',3);P(z,'M0-18V18M-18 0H18','none','#fff8e8',2)}else{R(z,-49,-35,98,70,col,5,'#b28d65',2);P(z,'M-40-25H40M-40 23H40','none','#fff7d066',2)}return z}
+   function stage(){nextRound();let size=batch(goal-count,n<=3?8:Math.min(6,pa.stageMaxPieces||6)),colors=C.slice(),slots;
+     // V2: each roof and doorway belong to exactly one facade. Preserve stage size and match indices.
+     if(size===1)slots=[[180,310,'complete']];
+     else if(size===2)slots=[[180,310,'wallDone'],[180,225,'roof']];
+     else if(size===3)slots=[[180,310,'wall'],[180,225,'roof'],[180,340,'door']];
+     else if(size===4)slots=[[105,310,'wallDone'],[255,310,'wallDone'],[105,225,'roof'],[255,225,'roof']];
+     else if(size===5)slots=[[105,310,'wallDone'],[255,310,'wall'],[105,225,'roof'],[255,225,'roof'],[255,340,'door']];
+     else if(size===6)slots=[[105,310,'wall'],[255,310,'wall'],[105,225,'roof'],[255,225,'roof'],[105,340,'door'],[255,340,'door']];
+     else if(size===7)slots=[[105,310,'wallBare'],[255,310,'wall'],[105,225,'roof'],[255,225,'roof'],[105,279,'window'],[105,340,'door'],[255,340,'door']];
+     else slots=[[105,310,'wallBare'],[255,310,'wallBare'],[105,225,'roof'],[255,225,'roof'],[105,279,'window'],[255,279,'window'],[105,340,'door'],[255,340,'door']];
+     P(p,'M27 376Q21 359 63 359H300Q341 359 333 389H38Z','#b3ab90','#7e8875',3);
+     function shape(g,t,col,s=1,a=1){let z=G(g,0,0,s);z.setAttribute('opacity',a);
+       function roof(z){P(z,'M-59 20L0-35L59 20Z','#d87573','#9f545d',2);P(z,'M-49 12L0-32L49 12','none','#f4b29e',3);P(z,'M-35 7H35M-19-8H19','none','#bd6569',1.5)}
+       function door(z,y=0){R(z,-16,y-23,32,46,'#a86e48',6,'#744e39',2);R(z,-10,y-17,20,34,'#bf875b',4);R(z,6,y,4,4,'#ffe098',2)}
+       function windowArt(z,y=-27){R(z,-23,y-15,46,29,'#bde9f5',5,'#fff8e8',3);P(z,'M0 '+(y-13)+'V'+(y+12)+'M-21 '+y+'H21','none','#fff8e8',2)}
+       function wall(z,done,bare=false){R(z,-54,-55,108,104,col,6,'#9c795e',2);R(z,-54,41,108,8,'#ad8e68',2);if(!bare)windowArt(z);if(done)door(z,26)}
+       if(t==='roof')roof(z);else if(t==='door')door(z);else if(t==='window')windowArt(z,0);else if(t==='complete'){wall(z,true);roof(G(z,0,-75))}else wall(z,t==='wallDone',t==='wallBare');return z
+     }
      let built=0,tray=null;function deal(){if(tray)tray.remove();tray=G(p);let k=Math.min(2,size-built),offset=built,ts=[],ss=[],left=k;
-       slots.slice(built,built+k).forEach(([x,y,t],i)=>{let g=G(p,x,y),col=colors[(n+round+offset+i)%6];shape(g,t,col,1,pa.guideOpacity);hit(g,t==='roof'?-106:-35,-38,t==='roof'?212:70,76);ts.push({g,x,y,w:t==='roof'?212:70,h:76,match:offset+i,type:t,col})});
-       order(ts).forEach((t,i)=>{let x=180+(i-(k-1)/2)*120,y=495,g=G(tray,x,y);R(g,-52,-53,104,106,'#fff8e8',16,'#fff',2);shape(g,t.type,t.col,t.type==='roof'?.42:.8);ss.push({g,x,y,match:t.match})});
-       pairSources(ss,ts,(s,t)=>{t.g.replaceChildren();shape(t.g,t.type,t.col);t.g.style.pointerEvents='none';left--;if(award(t.x,t.y))return;if(!left){built+=k;if(built===size)stage();else deal()}});
+       slots.slice(built,built+k).forEach(([x,y,t],i)=>{let g=G(p,x,y),col=colors[(n+round+offset+i)%6];shape(g,t,col,1.15,pa.guideOpacity??.4);let width=t==='roof'?136:t==='door'||t==='window'?60:124,height=t==='roof'?65:t==='door'?62:t==='window'?51:120;hit(g,-width/2,t==='roof'?-40:-height/2,width,height);ts.push({g,x,y,w:width,h:height,match:offset+i,type:t,col})});
+       order(ts).forEach((t,i)=>{let x=180+(i-(k-1)/2)*120,y=495,g=G(tray,x,y);R(g,-52,-53,104,106,'#fff8e8',16,'#fff',2);shape(g,t.type,t.col,t.type==='complete'?.48:.82);ss.push({g,x,y,match:t.match})});
+       pairSources(ss,ts,(s,t)=>{t.g.replaceChildren();shape(t.g,t.type,t.col,1.15);t.g.style.pointerEvents='none';left--;if(award(t.x,t.y))return;if(!left){built+=k;if(built===size)stage();else deal()}});
      }deal();
    }stage();
  }
  return state;
 }
-makeEngine=function(key,l,p){return l.number<=3?earlyEngine(key,l,p):make300(key,l,p)};
+makeEngine=function(key,l,p){return l.number<=3&&key!=='stack'?earlyEngine(key,l,p):make300(key,l,p)};
