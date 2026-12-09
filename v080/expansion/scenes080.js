@@ -258,7 +258,7 @@ cue=function(){cue080();if(active()&&game.key==='trace'&&helpNode&&!prefs.reduce
 const QA6=['G013','G014','G015','G016','G018','G020'];
 const QA_PROMPTS={
  G013:'Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.',
- G014:'Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.',
+ G014:'Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.',
  G015:'Copia el collar del modelo, una cuenta a la vez. También puedes crear tu propio collar.',
  G016:'Decora la postal con los sellos del modelo. También puedes crear libremente.',
  G018:'Coloca los accesorios del modelo en la cara. También puedes crear libremente.',

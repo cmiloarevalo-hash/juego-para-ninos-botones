@@ -30,7 +30,16 @@
     "rendered_revoice_route_pass": 16,
     "current_game_voice_routes": 70,
     "public_web_pages_rendered": 18,
-    "english_voice_game_route_pass_historical": 13
+    "english_voice_game_route_pass_historical": 13,
+    "supervisor_av_baseline_wav": 1216,
+    "supervisor_av_baseline_wav_signal_pass": 1216,
+    "supervisor_av_replacement_wav": 5,
+    "supervisor_av_effect_routes": 34,
+    "supervisor_av_word_rhyme_routes": 30,
+    "supervisor_av_negative_inputs": 4,
+    "supervisor_av_corrected_routes": 12,
+    "supervisor_av_es_rhyme_configurations": 15,
+    "supervisor_av_es_asr_samples": 6
   },
   "games": [
     {
@@ -313,7 +322,8 @@
       "renderedES": 30,
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G014.json",
-      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G014.json"
+      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G014.json",
+      "supervisorAV": "AV 08-12: 3 efectos por idioma confirmados (tambor, lluvia, maraca). ES: consigna «sonidos» sustituye «instrumentos»; WAV y texto retest L1/11/30 conformes."
     },
     {
       "id": "G015",
@@ -421,7 +431,8 @@
       "renderedES": 30,
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G019.json",
-      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G019.json"
+      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G019.json",
+      "supervisorAV": "AV 08-12: 7/7 efectos animales por idioma, pulsación y archivo esperado; percepción del timbre/identidad real pendiente."
     },
     {
       "id": "G020",
@@ -840,7 +851,8 @@
       "renderedES": 30,
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G039.json",
-      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G039.json"
+      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G039.json",
+      "supervisorAV": "AV 08-12: captura L1 ES/EN con fruta y tijeras; revisar si la representación de corte con tijeras induce una asociación incorrecta en el contexto preescolar. No es hallazgo de contenido adulto."
     },
     {
       "id": "G040",
@@ -1140,7 +1152,8 @@
       "renderedES": 30,
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G054.json",
-      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G054.json"
+      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G054.json",
+      "supervisorAV": "AV 08-12: EN omitía el modelo requerido. Consigna y voz regeneradas; retest L1/11/30 conforme."
     },
     {
       "id": "G055",
@@ -1160,7 +1173,8 @@
       "renderedES": 30,
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G055.json",
-      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G055.json"
+      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G055.json",
+      "supervisorAV": "AV 08-12: EN omitía el modelo requerido. Consigna y voz regeneradas; retest L1/11/30 conforme."
     },
     {
       "id": "G056",
@@ -1284,7 +1298,8 @@
       "renderedES": 30,
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G061.json",
-      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G061.json"
+      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G061.json",
+      "supervisorAV": "AV 08-12: 7/7 efectos de objetos por idioma con ruta y evento de reproducción confirmados."
     },
     {
       "id": "G062",
@@ -1344,7 +1359,8 @@
       "renderedES": 30,
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G064.json",
-      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G064.json"
+      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G064.json",
+      "supervisorAV": "AV 08-12: 7/7 nombres por idioma, asociación símbolo/archivo/manifiesto conforme; una selección incorrecta por idioma no avanza."
     },
     {
       "id": "G065",
@@ -1450,7 +1466,8 @@
       "renderedES": 30,
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G069.json",
-      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G069.json"
+      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G069.json",
+      "supervisorAV": "AV 08-12: 6/6 consignas de rima y 2/2 listas de opciones por idioma con rutas conformes. Modelo ES distingue /s/ de /θ/; «tres–pez» sustituido por «diez–pez»; 15 configuraciones verificadas, rutas L1/15/29 y hashes conformes. EN conserva Dish–Fish. Una selección incorrecta por idioma no avanza."
     },
     {
       "id": "G070",
@@ -1635,7 +1652,8 @@
       "renderedES": 30,
       "renderedEN": 30,
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G078.json",
-      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G078.json"
+      "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G078.json",
+      "supervisorAV": "AV 08-12: captura L1 y catálogo muestran pares de emojis de especie/rostro frente a cuerpo (gato, perro, oveja); verificar que la diferencia de edad sea perceptible, no solo tamaño o especie. No se declara defecto funcional."
     },
     {
       "id": "G079",
@@ -2089,5 +2107,12 @@
       "evidenceRenderedES": "evidence/preescolar/rendered-content/es/G100.json",
       "evidenceRenderedEN": "evidence/preescolar/rendered-content/en/G100.json"
     }
-  ]
+  ],
+  "supervisor_av": {
+    "baseline_es": "0dfa005be5b4e507d2d020ceab0ce19ebe2b4a90",
+    "baseline_en": "3e2596cfbcc9db0ca198f5899fd98462fdd8f00f",
+    "corrected_en": "d7a684adc2d62b467f09ed76ed7daa39a07b7f50",
+    "status": "REWORK parcial verificado técnicamente; observación integral vigente",
+    "limits": "Sin escucha perceptiva humana ni revisión audiovisual exhaustiva. No publicación/merge comercial ni nueva APK."
+  }
 }

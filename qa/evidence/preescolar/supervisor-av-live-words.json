@@ -1,0 +1,486 @@
+[
+  {
+    "lang": "es",
+    "records": [
+      {
+        "id": "G064",
+        "level": 1,
+        "round": 1,
+        "expected": "extra/G064-1-s0.wav",
+        "symbol": "🍎",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/extra/G064-1-s0.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 1,
+        "wrongSymbol": "🐶",
+        "target": "🍎",
+        "before": 0,
+        "after": 0,
+        "pass": true,
+        "test": "wrong does not advance"
+      },
+      {
+        "id": "G064",
+        "level": 1,
+        "round": 2,
+        "expected": "extra/G064-1-s2.wav",
+        "symbol": "🚗",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/extra/G064-1-s2.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 1,
+        "round": 3,
+        "expected": "extra/G064-1-s1.wav",
+        "symbol": "🐶",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/extra/G064-1-s1.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 2,
+        "round": 1,
+        "expected": "extra/G064-2-s2.wav",
+        "symbol": "🧸",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/extra/G064-2-s2.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 2,
+        "round": 2,
+        "expected": "extra/G064-2-s0.wav",
+        "symbol": "👟",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/extra/G064-2-s0.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 2,
+        "round": 3,
+        "expected": "extra/G064-2-s3.wav",
+        "symbol": "🥛",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/extra/G064-2-s3.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 2,
+        "round": 4,
+        "expected": "extra/G064-2-s1.wav",
+        "symbol": "🌸",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/extra/G064-2-s1.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 1,
+        "options": [
+          "🐱",
+          "🌸",
+          "🐟"
+        ],
+        "expected": "guide/r80-rhyme-options-1.wav",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/guide/r80-rhyme-options-1.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 1,
+        "round": 1,
+        "expected": "guide/r80-rhyme-1-0.wav",
+        "symbol": "🐱",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/guide/r80-rhyme-1-0.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 1,
+        "wrongSymbol": "🌸",
+        "target": "🐱",
+        "before": 0,
+        "after": 0,
+        "pass": true,
+        "test": "wrong does not advance"
+      },
+      {
+        "id": "G069",
+        "level": 1,
+        "round": 2,
+        "expected": "guide/r80-rhyme-1-1.wav",
+        "symbol": "🌸",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/guide/r80-rhyme-1-1.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 1,
+        "round": 3,
+        "expected": "guide/r80-rhyme-1-2.wav",
+        "symbol": "🐟",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/guide/r80-rhyme-1-2.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 2,
+        "options": [
+          "🐭",
+          "🐻",
+          "🐑"
+        ],
+        "expected": "guide/r80-rhyme-options-2.wav",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/guide/r80-rhyme-options-2.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 2,
+        "round": 1,
+        "expected": "guide/r80-rhyme-2-1.wav",
+        "symbol": "🐻",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/guide/r80-rhyme-2-1.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 2,
+        "round": 2,
+        "expected": "guide/r80-rhyme-2-0.wav",
+        "symbol": "🐭",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/guide/r80-rhyme-2-0.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 2,
+        "round": 3,
+        "expected": "guide/r80-rhyme-2-2.wav",
+        "symbol": "🐑",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58946/audio/guide/r80-rhyme-2-2.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "lang": "en",
+    "records": [
+      {
+        "id": "G064",
+        "level": 1,
+        "round": 1,
+        "expected": "extra/G064-1-s0.wav",
+        "symbol": "🍎",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/extra/G064-1-s0.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 1,
+        "wrongSymbol": "🐶",
+        "target": "🍎",
+        "before": 0,
+        "after": 0,
+        "pass": true,
+        "test": "wrong does not advance"
+      },
+      {
+        "id": "G064",
+        "level": 1,
+        "round": 2,
+        "expected": "extra/G064-1-s2.wav",
+        "symbol": "🚗",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/extra/G064-1-s2.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 1,
+        "round": 3,
+        "expected": "extra/G064-1-s1.wav",
+        "symbol": "🐶",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/extra/G064-1-s1.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 2,
+        "round": 1,
+        "expected": "extra/G064-2-s2.wav",
+        "symbol": "🧸",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/extra/G064-2-s2.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 2,
+        "round": 2,
+        "expected": "extra/G064-2-s0.wav",
+        "symbol": "👟",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/extra/G064-2-s0.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 2,
+        "round": 3,
+        "expected": "extra/G064-2-s3.wav",
+        "symbol": "🥛",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/extra/G064-2-s3.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G064",
+        "level": 2,
+        "round": 4,
+        "expected": "extra/G064-2-s1.wav",
+        "symbol": "🌸",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/extra/G064-2-s1.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 1,
+        "options": [
+          "🐱",
+          "🌸",
+          "🐟"
+        ],
+        "expected": "guide/r80-rhyme-options-1.wav",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/guide/r80-rhyme-options-1.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 1,
+        "round": 1,
+        "expected": "guide/r80-rhyme-1-0.wav",
+        "symbol": "🐱",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/guide/r80-rhyme-1-0.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 1,
+        "wrongSymbol": "🌸",
+        "target": "🐱",
+        "before": 0,
+        "after": 0,
+        "pass": true,
+        "test": "wrong does not advance"
+      },
+      {
+        "id": "G069",
+        "level": 1,
+        "round": 2,
+        "expected": "guide/r80-rhyme-1-1.wav",
+        "symbol": "🌸",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/guide/r80-rhyme-1-1.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 1,
+        "round": 3,
+        "expected": "guide/r80-rhyme-1-2.wav",
+        "symbol": "🐟",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/guide/r80-rhyme-1-2.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 2,
+        "options": [
+          "🐭",
+          "🐻",
+          "🐑"
+        ],
+        "expected": "guide/r80-rhyme-options-2.wav",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/guide/r80-rhyme-options-2.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 2,
+        "round": 1,
+        "expected": "guide/r80-rhyme-2-1.wav",
+        "symbol": "🐻",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/guide/r80-rhyme-2-1.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 2,
+        "round": 2,
+        "expected": "guide/r80-rhyme-2-0.wav",
+        "symbol": "🐭",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/guide/r80-rhyme-2-0.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      },
+      {
+        "id": "G069",
+        "level": 2,
+        "round": 3,
+        "expected": "guide/r80-rhyme-2-2.wav",
+        "symbol": "🐑",
+        "actual": [
+          {
+            "src": "http://127.0.0.1:58945/audio/guide/r80-rhyme-2-2.wav",
+            "playing": true
+          }
+        ],
+        "pass": true
+      }
+    ],
+    "errors": []
+  }
+]

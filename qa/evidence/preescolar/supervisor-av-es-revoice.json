@@ -1,0 +1,57 @@
+{
+  "phonemes": {
+    "tres": [
+      [
+        "t",
+        "ɾ",
+        "ˈ",
+        "e",
+        "s"
+      ]
+    ],
+    "pez": [
+      [
+        "p",
+        "ˈ",
+        "e",
+        "θ"
+      ]
+    ],
+    "diez": [
+      [
+        "d",
+        "j",
+        "ˈ",
+        "e",
+        "θ"
+      ]
+    ]
+  },
+  "rhyme_overrides": [
+    {
+      "file": "guide/r80-rhyme-1-2.wav",
+      "source": "expansion/catalog90.js",
+      "old": "Tres",
+      "text": "Diez",
+      "seconds": 0.43,
+      "sha256": "2aee334ccbde732cfac06d29aafe07573da128a83bf5f5366e816bcde9a56578",
+      "previous_reviewed_sha256": "13642e8108ccbfdcd02c101088564f2e76365d9bfbebd8de0b86d15cc11fc381"
+    },
+    {
+      "file": "extra/G069-1-s2.wav",
+      "source": "expansion/catalog90.js",
+      "old": "Tres. Pez",
+      "text": "Diez. Pez",
+      "seconds": 0.916,
+      "sha256": "82b1e8b8bf9b9f886a452911effc9b308a0c8fb5b8f9abf4eeca4ef6bc3efa52",
+      "previous_reviewed_sha256": "e48b2ad4788d134c54c2f695b45bb10129a288e97b86915296edd00290ab998f"
+    }
+  ],
+  "G014": {
+    "old": "Mira los instrumentos del modelo y toca el ritmo en ese orden. También puedes jugar libremente.",
+    "text": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+    "previous_sha256": "989ec8611e6557747400fb788ac0354aad766e87ee38e5ec0794c131de7c8cb4",
+    "sha256": "bcbb08d245d9987fa443fe7beb5b95af15110f5c99168dbea50678d6e12f9c59",
+    "seconds": 4.945
+  }
+}
