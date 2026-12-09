@@ -1,0 +1,1783 @@
+{
+  "id": "G081",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G081",
+        "stage": 7,
+        "name": "Planetas brillantes",
+        "icon": "🪐",
+        "mode": "orbit",
+        "theme": "space",
+        "sound": "chime"
+      },
+      "niveles": [
+        {
+          "title": "Viaje al espacio",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Ruta de planetas",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Viaje al espacio · 3",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Ruta de planetas · 4",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Viaje al espacio · 5",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Ruta de planetas · 6",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Viaje al espacio · 7",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Ruta de planetas · 8",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Viaje al espacio · 9",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Ruta de planetas · 10",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Viaje al espacio · 11",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Ruta de planetas · 12",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Viaje al espacio · 13",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Ruta de planetas · 14",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Viaje al espacio · 15",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Ruta de planetas · 16",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            3,
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Viaje al espacio · 17",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Ruta de planetas · 18",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            0,
+            1,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Viaje al espacio · 19",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Ruta de planetas · 20",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Viaje al espacio · 21",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Ruta de planetas · 22",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            1,
+            3,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Viaje al espacio · 23",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Ruta de planetas · 24",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            3,
+            1,
+            0,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Viaje al espacio · 25",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Ruta de planetas · 26",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            1,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Viaje al espacio · 27",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Ruta de planetas · 28",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            0,
+            3,
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Viaje al espacio · 29",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Ruta de planetas · 30",
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            1,
+            3,
+            0,
+            2,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G081",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "goal": 3,
+          "icons": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "images": [],
+          "buttons": [
+            "Tierra, un planeta",
+            "Saturno, un planeta",
+            "La Luna"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G081",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "goal": 4,
+          "icons": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "images": [],
+          "buttons": [
+            "Tierra, un planeta",
+            "Saturno, un planeta",
+            "La Luna"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G081",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "prompt": "Visita el astro que brilla. Escucha si es un planeta, una luna o una estrella.",
+          "goal": 6,
+          "icons": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "images": [],
+          "buttons": [
+            "Tierra, un planeta",
+            "Saturno, un planeta",
+            "La Luna",
+            "El Sol, una estrella"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0135",
+        "VIS-0240",
+        "VIS-0459",
+        "VIS-0951",
+        "VIS-0952",
+        "VIS-0953",
+        "VIS-0954",
+        "VIS-0955",
+        "VIS-0956",
+        "VIS-0957"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☀️",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌍",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌕",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪐",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "chime",
+        "parametros": [
+          660,
+          "sine",
+          0.19
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G081-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G081-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G081.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G081",
+        "stage": 7,
+        "name": "Shining Planets",
+        "icon": "🪐",
+        "mode": "orbit",
+        "theme": "space",
+        "sound": "chime"
+      },
+      "niveles": [
+        {
+          "title": "Travel to Space",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Planet Path",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Travel to Space · 3",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Planet Path · 4",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Travel to Space · 5",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Planet Path · 6",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Travel to Space · 7",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Planet Path · 8",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Travel to Space · 9",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Planet Path · 10",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Travel to Space · 11",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Planet Path · 12",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Travel to Space · 13",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Planet Path · 14",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Travel to Space · 15",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Planet Path · 16",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            3,
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Travel to Space · 17",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Planet Path · 18",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            0,
+            1,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Travel to Space · 19",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Planet Path · 20",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Travel to Space · 21",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Planet Path · 22",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            1,
+            3,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Travel to Space · 23",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Planet Path · 24",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            3,
+            1,
+            0,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Travel to Space · 25",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Planet Path · 26",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            1,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Travel to Space · 27",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Planet Path · 28",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            0,
+            3,
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Travel to Space · 29",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Planet Path · 30",
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "items": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "targets": [
+            1,
+            3,
+            0,
+            2,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G081",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "goal": 3,
+          "icons": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "images": [],
+          "buttons": [
+            "Earth, a planet",
+            "Saturn, a planet",
+            "The Moon"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G081",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "goal": 4,
+          "icons": [
+            "🌍",
+            "🪐",
+            "🌕"
+          ],
+          "images": [],
+          "buttons": [
+            "Earth, a planet",
+            "Saturn, a planet",
+            "The Moon"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G081",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G081.wav"
+          ],
+          "prompt": "Visit the space object that lights up. Listen to find out if it is a planet, a moon or a star.",
+          "goal": 6,
+          "icons": [
+            "🌍",
+            "🪐",
+            "🌕",
+            "☀️"
+          ],
+          "images": [],
+          "buttons": [
+            "Earth, a planet",
+            "Saturn, a planet",
+            "The Moon",
+            "The Sun, a star"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0135",
+        "VIS-0240",
+        "VIS-0459",
+        "VIS-0951",
+        "VIS-0952",
+        "VIS-0953",
+        "VIS-0954",
+        "VIS-0955",
+        "VIS-0956",
+        "VIS-0957"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☀️",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌍",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌕",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪐",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "chime",
+        "parametros": [
+          660,
+          "sine",
+          0.19
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G081-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G081-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G081.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

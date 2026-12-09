@@ -1,0 +1,1381 @@
+{
+  "id": "G008",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G08",
+        "key": "memory",
+        "name": "Parejas del arca",
+        "visual": "Arca de madera junto a río tranquilo, cartas crema y animales originales",
+        "palette": [
+          "#7FCAD8",
+          "#A87D55",
+          "#FFF8E8"
+        ],
+        "gesture": "Tocar dos cartas para encontrar parejas",
+        "unit": "parejas",
+        "message": "Jesús nos enseña a cuidar",
+        "goals": [
+          2,
+          3,
+          4
+        ],
+        "special": "Más parejas y variaciones por tablero; no límite de intentos.",
+        "assets": [
+          "bg_ark_river",
+          "card_back",
+          "card_lamb",
+          "card_rabbit",
+          "card_bird",
+          "card_fish",
+          "card_elephant",
+          "card_giraffe"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G08-L01",
+          "gameId": "G08",
+          "number": 1,
+          "chapter": "Amor",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 2,
+          "unit": "parejas",
+          "params": {
+            "goal": 2,
+            "maxPairsPerBoard": 2,
+            "revealMs": 1250,
+            "previewMs": 3000
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L02"
+        },
+        {
+          "id": "G08-L02",
+          "gameId": "G08",
+          "number": 2,
+          "chapter": "Amor",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 3,
+          "unit": "parejas",
+          "params": {
+            "goal": 3,
+            "maxPairsPerBoard": 3,
+            "revealMs": 1250,
+            "previewMs": 3000
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L03"
+        },
+        {
+          "id": "G08-L03",
+          "gameId": "G08",
+          "number": 3,
+          "chapter": "Amor",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 4,
+          "unit": "parejas",
+          "params": {
+            "goal": 4,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 3000
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L04"
+        },
+        {
+          "id": "G08-L04",
+          "gameId": "G08",
+          "number": 4,
+          "chapter": "Amor",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 4,
+          "unit": "parejas",
+          "params": {
+            "goal": 4,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L05"
+        },
+        {
+          "id": "G08-L05",
+          "gameId": "G08",
+          "number": 5,
+          "chapter": "Amor",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 4,
+          "unit": "parejas",
+          "params": {
+            "goal": 4,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L06"
+        },
+        {
+          "id": "G08-L06",
+          "gameId": "G08",
+          "number": 6,
+          "chapter": "Amor",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 5,
+          "unit": "parejas",
+          "params": {
+            "goal": 5,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L07"
+        },
+        {
+          "id": "G08-L07",
+          "gameId": "G08",
+          "number": 7,
+          "chapter": "Amor",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 5,
+          "unit": "parejas",
+          "params": {
+            "goal": 5,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L08"
+        },
+        {
+          "id": "G08-L08",
+          "gameId": "G08",
+          "number": 8,
+          "chapter": "Amor",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 5,
+          "unit": "parejas",
+          "params": {
+            "goal": 5,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L09"
+        },
+        {
+          "id": "G08-L09",
+          "gameId": "G08",
+          "number": 9,
+          "chapter": "Amor",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 6,
+          "unit": "parejas",
+          "params": {
+            "goal": 6,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L10"
+        },
+        {
+          "id": "G08-L10",
+          "gameId": "G08",
+          "number": 10,
+          "chapter": "Amor",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 6,
+          "unit": "parejas",
+          "params": {
+            "goal": 6,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L11"
+        },
+        {
+          "id": "G08-L11",
+          "gameId": "G08",
+          "number": 11,
+          "chapter": "Bondad",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 6,
+          "unit": "parejas",
+          "params": {
+            "goal": 6,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L12"
+        },
+        {
+          "id": "G08-L12",
+          "gameId": "G08",
+          "number": 12,
+          "chapter": "Bondad",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 7,
+          "unit": "parejas",
+          "params": {
+            "goal": 7,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L13"
+        },
+        {
+          "id": "G08-L13",
+          "gameId": "G08",
+          "number": 13,
+          "chapter": "Bondad",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 7,
+          "unit": "parejas",
+          "params": {
+            "goal": 7,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L14"
+        },
+        {
+          "id": "G08-L14",
+          "gameId": "G08",
+          "number": 14,
+          "chapter": "Bondad",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 7,
+          "unit": "parejas",
+          "params": {
+            "goal": 7,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L15"
+        },
+        {
+          "id": "G08-L15",
+          "gameId": "G08",
+          "number": 15,
+          "chapter": "Bondad",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 8,
+          "unit": "parejas",
+          "params": {
+            "goal": 8,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L16"
+        },
+        {
+          "id": "G08-L16",
+          "gameId": "G08",
+          "number": 16,
+          "chapter": "Bondad",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 8,
+          "unit": "parejas",
+          "params": {
+            "goal": 8,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L17"
+        },
+        {
+          "id": "G08-L17",
+          "gameId": "G08",
+          "number": 17,
+          "chapter": "Bondad",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 8,
+          "unit": "parejas",
+          "params": {
+            "goal": 8,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L18"
+        },
+        {
+          "id": "G08-L18",
+          "gameId": "G08",
+          "number": 18,
+          "chapter": "Bondad",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 9,
+          "unit": "parejas",
+          "params": {
+            "goal": 9,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L19"
+        },
+        {
+          "id": "G08-L19",
+          "gameId": "G08",
+          "number": 19,
+          "chapter": "Bondad",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 9,
+          "unit": "parejas",
+          "params": {
+            "goal": 9,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L20"
+        },
+        {
+          "id": "G08-L20",
+          "gameId": "G08",
+          "number": 20,
+          "chapter": "Bondad",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 9,
+          "unit": "parejas",
+          "params": {
+            "goal": 9,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L21"
+        },
+        {
+          "id": "G08-L21",
+          "gameId": "G08",
+          "number": 21,
+          "chapter": "Alegría",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 10,
+          "unit": "parejas",
+          "params": {
+            "goal": 10,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L22"
+        },
+        {
+          "id": "G08-L22",
+          "gameId": "G08",
+          "number": 22,
+          "chapter": "Alegría",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 10,
+          "unit": "parejas",
+          "params": {
+            "goal": 10,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L23"
+        },
+        {
+          "id": "G08-L23",
+          "gameId": "G08",
+          "number": 23,
+          "chapter": "Alegría",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 10,
+          "unit": "parejas",
+          "params": {
+            "goal": 10,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L24"
+        },
+        {
+          "id": "G08-L24",
+          "gameId": "G08",
+          "number": 24,
+          "chapter": "Alegría",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 11,
+          "unit": "parejas",
+          "params": {
+            "goal": 11,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L25"
+        },
+        {
+          "id": "G08-L25",
+          "gameId": "G08",
+          "number": 25,
+          "chapter": "Alegría",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 11,
+          "unit": "parejas",
+          "params": {
+            "goal": 11,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L26"
+        },
+        {
+          "id": "G08-L26",
+          "gameId": "G08",
+          "number": 26,
+          "chapter": "Alegría",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 11,
+          "unit": "parejas",
+          "params": {
+            "goal": 11,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L27"
+        },
+        {
+          "id": "G08-L27",
+          "gameId": "G08",
+          "number": 27,
+          "chapter": "Alegría",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 12,
+          "unit": "parejas",
+          "params": {
+            "goal": 12,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L28"
+        },
+        {
+          "id": "G08-L28",
+          "gameId": "G08",
+          "number": 28,
+          "chapter": "Alegría",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 12,
+          "unit": "parejas",
+          "params": {
+            "goal": 12,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L29"
+        },
+        {
+          "id": "G08-L29",
+          "gameId": "G08",
+          "number": 29,
+          "chapter": "Alegría",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 12,
+          "unit": "parejas",
+          "params": {
+            "goal": 12,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": "G08-L30"
+        },
+        {
+          "id": "G08-L30",
+          "gameId": "G08",
+          "number": 30,
+          "chapter": "Alegría",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 13,
+          "unit": "parejas",
+          "params": {
+            "goal": 13,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesús nos enseña a cuidar",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G08",
+          "n": 1,
+          "entry": [
+            "audio/es/memory.wav"
+          ],
+          "goal": 2,
+          "screen": "JuegosNivelesPausaEscucha0 de 2",
+          "images": [],
+          "svgCount": 8
+        },
+        {
+          "id": "G08",
+          "n": 5,
+          "entry": [
+            "audio/es/memory.wav"
+          ],
+          "goal": 4,
+          "screen": "JuegosNivelesPausaEscucha0 de 4",
+          "images": [],
+          "svgCount": 9
+        },
+        {
+          "id": "G08",
+          "n": 30,
+          "entry": [
+            "audio/es/memory.wav"
+          ],
+          "goal": 13,
+          "screen": "JuegosNivelesPausaEscucha0 de 13",
+          "images": [],
+          "svgCount": 17
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0064",
+        "VIS-0065",
+        "VIS-0066",
+        "VIS-0067",
+        "VIS-0068",
+        "VIS-0069",
+        "VIS-0070",
+        "VIS-0071",
+        "VIS-0072",
+        "VIS-0073"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/memory.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/memory_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G08",
+        "key": "memory",
+        "name": "Pairs on the Ark",
+        "visual": "Wooden ark by quiet river, cream cards and original animals",
+        "palette": [
+          "#7FCAD8",
+          "#A87D55",
+          "#FFF8E8"
+        ],
+        "gesture": "Touch two cards to find pairs",
+        "unit": "pairs",
+        "message": "Jesus teaches us to care",
+        "goals": [
+          2,
+          3,
+          4
+        ],
+        "special": "More pairs and variations per board; no limit of attempts.",
+        "assets": [
+          "bg_ark_river",
+          "card_back",
+          "card_lamb",
+          "card_rabbit",
+          "card_bird",
+          "card_fish",
+          "card_elephant",
+          "card_giraffe"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G08-L01",
+          "gameId": "G08",
+          "number": 1,
+          "chapter": "Love",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 2,
+          "unit": "pairs",
+          "params": {
+            "goal": 2,
+            "maxPairsPerBoard": 2,
+            "revealMs": 1250,
+            "previewMs": 3000
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L02"
+        },
+        {
+          "id": "G08-L02",
+          "gameId": "G08",
+          "number": 2,
+          "chapter": "Love",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 3,
+          "unit": "pairs",
+          "params": {
+            "goal": 3,
+            "maxPairsPerBoard": 3,
+            "revealMs": 1250,
+            "previewMs": 3000
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L03"
+        },
+        {
+          "id": "G08-L03",
+          "gameId": "G08",
+          "number": 3,
+          "chapter": "Love",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 4,
+          "unit": "pairs",
+          "params": {
+            "goal": 4,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 3000
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L04"
+        },
+        {
+          "id": "G08-L04",
+          "gameId": "G08",
+          "number": 4,
+          "chapter": "Love",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 4,
+          "unit": "pairs",
+          "params": {
+            "goal": 4,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L05"
+        },
+        {
+          "id": "G08-L05",
+          "gameId": "G08",
+          "number": 5,
+          "chapter": "Love",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 4,
+          "unit": "pairs",
+          "params": {
+            "goal": 4,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L06"
+        },
+        {
+          "id": "G08-L06",
+          "gameId": "G08",
+          "number": 6,
+          "chapter": "Love",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 5,
+          "unit": "pairs",
+          "params": {
+            "goal": 5,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L07"
+        },
+        {
+          "id": "G08-L07",
+          "gameId": "G08",
+          "number": 7,
+          "chapter": "Love",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 5,
+          "unit": "pairs",
+          "params": {
+            "goal": 5,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L08"
+        },
+        {
+          "id": "G08-L08",
+          "gameId": "G08",
+          "number": 8,
+          "chapter": "Love",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 5,
+          "unit": "pairs",
+          "params": {
+            "goal": 5,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L09"
+        },
+        {
+          "id": "G08-L09",
+          "gameId": "G08",
+          "number": 9,
+          "chapter": "Love",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 6,
+          "unit": "pairs",
+          "params": {
+            "goal": 6,
+            "maxPairsPerBoard": 4,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L10"
+        },
+        {
+          "id": "G08-L10",
+          "gameId": "G08",
+          "number": 10,
+          "chapter": "Love",
+          "scene": "g08_amor",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 6,
+          "unit": "pairs",
+          "params": {
+            "goal": 6,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1250,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L11"
+        },
+        {
+          "id": "G08-L11",
+          "gameId": "G08",
+          "number": 11,
+          "chapter": "Kindness",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 6,
+          "unit": "pairs",
+          "params": {
+            "goal": 6,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L12"
+        },
+        {
+          "id": "G08-L12",
+          "gameId": "G08",
+          "number": 12,
+          "chapter": "Kindness",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 7,
+          "unit": "pairs",
+          "params": {
+            "goal": 7,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L13"
+        },
+        {
+          "id": "G08-L13",
+          "gameId": "G08",
+          "number": 13,
+          "chapter": "Kindness",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 7,
+          "unit": "pairs",
+          "params": {
+            "goal": 7,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L14"
+        },
+        {
+          "id": "G08-L14",
+          "gameId": "G08",
+          "number": 14,
+          "chapter": "Kindness",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 7,
+          "unit": "pairs",
+          "params": {
+            "goal": 7,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L15"
+        },
+        {
+          "id": "G08-L15",
+          "gameId": "G08",
+          "number": 15,
+          "chapter": "Kindness",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 8,
+          "unit": "pairs",
+          "params": {
+            "goal": 8,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L16"
+        },
+        {
+          "id": "G08-L16",
+          "gameId": "G08",
+          "number": 16,
+          "chapter": "Kindness",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 8,
+          "unit": "pairs",
+          "params": {
+            "goal": 8,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L17"
+        },
+        {
+          "id": "G08-L17",
+          "gameId": "G08",
+          "number": 17,
+          "chapter": "Kindness",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 8,
+          "unit": "pairs",
+          "params": {
+            "goal": 8,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L18"
+        },
+        {
+          "id": "G08-L18",
+          "gameId": "G08",
+          "number": 18,
+          "chapter": "Kindness",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 9,
+          "unit": "pairs",
+          "params": {
+            "goal": 9,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L19"
+        },
+        {
+          "id": "G08-L19",
+          "gameId": "G08",
+          "number": 19,
+          "chapter": "Kindness",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 9,
+          "unit": "pairs",
+          "params": {
+            "goal": 9,
+            "maxPairsPerBoard": 5,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L20"
+        },
+        {
+          "id": "G08-L20",
+          "gameId": "G08",
+          "number": 20,
+          "chapter": "Kindness",
+          "scene": "g08_bondad",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 9,
+          "unit": "pairs",
+          "params": {
+            "goal": 9,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L21"
+        },
+        {
+          "id": "G08-L21",
+          "gameId": "G08",
+          "number": 21,
+          "chapter": "Joy",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 10,
+          "unit": "pairs",
+          "params": {
+            "goal": 10,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L22"
+        },
+        {
+          "id": "G08-L22",
+          "gameId": "G08",
+          "number": 22,
+          "chapter": "Joy",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 10,
+          "unit": "pairs",
+          "params": {
+            "goal": 10,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L23"
+        },
+        {
+          "id": "G08-L23",
+          "gameId": "G08",
+          "number": 23,
+          "chapter": "Joy",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 10,
+          "unit": "pairs",
+          "params": {
+            "goal": 10,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L24"
+        },
+        {
+          "id": "G08-L24",
+          "gameId": "G08",
+          "number": 24,
+          "chapter": "Joy",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 11,
+          "unit": "pairs",
+          "params": {
+            "goal": 11,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L25"
+        },
+        {
+          "id": "G08-L25",
+          "gameId": "G08",
+          "number": 25,
+          "chapter": "Joy",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 11,
+          "unit": "pairs",
+          "params": {
+            "goal": 11,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L26"
+        },
+        {
+          "id": "G08-L26",
+          "gameId": "G08",
+          "number": 26,
+          "chapter": "Joy",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 11,
+          "unit": "pairs",
+          "params": {
+            "goal": 11,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L27"
+        },
+        {
+          "id": "G08-L27",
+          "gameId": "G08",
+          "number": 27,
+          "chapter": "Joy",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 12,
+          "unit": "pairs",
+          "params": {
+            "goal": 12,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L28"
+        },
+        {
+          "id": "G08-L28",
+          "gameId": "G08",
+          "number": 28,
+          "chapter": "Joy",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 12,
+          "unit": "pairs",
+          "params": {
+            "goal": 12,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L29"
+        },
+        {
+          "id": "G08-L29",
+          "gameId": "G08",
+          "number": 29,
+          "chapter": "Joy",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 12,
+          "unit": "pairs",
+          "params": {
+            "goal": 12,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": "G08-L30"
+        },
+        {
+          "id": "G08-L30",
+          "gameId": "G08",
+          "number": 30,
+          "chapter": "Joy",
+          "scene": "g08_alegria",
+          "status": "playable",
+          "mechanic": "memory",
+          "goal": 13,
+          "unit": "pairs",
+          "params": {
+            "goal": 13,
+            "maxPairsPerBoard": 6,
+            "revealMs": 1050,
+            "previewMs": 1800
+          },
+          "message": "Jesus teaches us to care",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G08",
+          "n": 1,
+          "entry": [
+            "audio/es/memory.wav"
+          ],
+          "goal": 2,
+          "screen": "GamesLevelsPauseListen.0 of 2",
+          "images": [],
+          "svgCount": 8
+        },
+        {
+          "id": "G08",
+          "n": 5,
+          "entry": [
+            "audio/es/memory.wav"
+          ],
+          "goal": 4,
+          "screen": "GamesLevelsPauseListen.0 of 4",
+          "images": [],
+          "svgCount": 9
+        },
+        {
+          "id": "G08",
+          "n": 30,
+          "entry": [
+            "audio/es/memory.wav"
+          ],
+          "goal": 13,
+          "screen": "GamesLevelsPauseListen.0 of 13",
+          "images": [],
+          "svgCount": 17
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0064",
+        "VIS-0065",
+        "VIS-0066",
+        "VIS-0067",
+        "VIS-0068",
+        "VIS-0069",
+        "VIS-0070",
+        "VIS-0071",
+        "VIS-0073",
+        "VIS-0074"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/memory.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/memory_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    }
+  }
+}

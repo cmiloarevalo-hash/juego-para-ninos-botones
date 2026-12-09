@@ -1,0 +1,1377 @@
+{
+  "id": "G009",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G09",
+        "key": "sort",
+        "name": "Arcoíris de colores",
+        "visual": "Taller de arcoíris con nubes, franjas de colores, estrellas y ranuras con símbolos",
+        "palette": [
+          "#D8C9F5",
+          "#BCE8FA",
+          "#FFD166"
+        ],
+        "gesture": "Arrastrar o tocar objeto y ranura correspondiente",
+        "unit": "objetos",
+        "message": "Jesús cumple sus promesas",
+        "goals": [
+          4,
+          5,
+          7
+        ],
+        "special": "Ordenar por forma y color combinados; no usar color como única clave.",
+        "assets": [
+          "bg_rainbow_workshop",
+          "rainbow_band",
+          "shape_circle",
+          "shape_star",
+          "shape_heart",
+          "slot",
+          "cloud"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G09-L01",
+          "gameId": "G09",
+          "number": 1,
+          "chapter": "Amor",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 4,
+          "unit": "objetos",
+          "params": {
+            "goal": 4,
+            "categoryCount": 2,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L02"
+        },
+        {
+          "id": "G09-L02",
+          "gameId": "G09",
+          "number": 2,
+          "chapter": "Amor",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 5,
+          "unit": "objetos",
+          "params": {
+            "goal": 5,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L03"
+        },
+        {
+          "id": "G09-L03",
+          "gameId": "G09",
+          "number": 3,
+          "chapter": "Amor",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 7,
+          "unit": "objetos",
+          "params": {
+            "goal": 7,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L04"
+        },
+        {
+          "id": "G09-L04",
+          "gameId": "G09",
+          "number": 4,
+          "chapter": "Amor",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 7,
+          "unit": "objetos",
+          "params": {
+            "goal": 7,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L05"
+        },
+        {
+          "id": "G09-L05",
+          "gameId": "G09",
+          "number": 5,
+          "chapter": "Amor",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 7,
+          "unit": "objetos",
+          "params": {
+            "goal": 7,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L06"
+        },
+        {
+          "id": "G09-L06",
+          "gameId": "G09",
+          "number": 6,
+          "chapter": "Amor",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 8,
+          "unit": "objetos",
+          "params": {
+            "goal": 8,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L07"
+        },
+        {
+          "id": "G09-L07",
+          "gameId": "G09",
+          "number": 7,
+          "chapter": "Amor",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 8,
+          "unit": "objetos",
+          "params": {
+            "goal": 8,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L08"
+        },
+        {
+          "id": "G09-L08",
+          "gameId": "G09",
+          "number": 8,
+          "chapter": "Amor",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 8,
+          "unit": "objetos",
+          "params": {
+            "goal": 8,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L09"
+        },
+        {
+          "id": "G09-L09",
+          "gameId": "G09",
+          "number": 9,
+          "chapter": "Amor",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 9,
+          "unit": "objetos",
+          "params": {
+            "goal": 9,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L10"
+        },
+        {
+          "id": "G09-L10",
+          "gameId": "G09",
+          "number": 10,
+          "chapter": "Amor",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 9,
+          "unit": "objetos",
+          "params": {
+            "goal": 9,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L11"
+        },
+        {
+          "id": "G09-L11",
+          "gameId": "G09",
+          "number": 11,
+          "chapter": "Bondad",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 9,
+          "unit": "objetos",
+          "params": {
+            "goal": 9,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L12"
+        },
+        {
+          "id": "G09-L12",
+          "gameId": "G09",
+          "number": 12,
+          "chapter": "Bondad",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 10,
+          "unit": "objetos",
+          "params": {
+            "goal": 10,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L13"
+        },
+        {
+          "id": "G09-L13",
+          "gameId": "G09",
+          "number": 13,
+          "chapter": "Bondad",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 10,
+          "unit": "objetos",
+          "params": {
+            "goal": 10,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L14"
+        },
+        {
+          "id": "G09-L14",
+          "gameId": "G09",
+          "number": 14,
+          "chapter": "Bondad",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 10,
+          "unit": "objetos",
+          "params": {
+            "goal": 10,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L15"
+        },
+        {
+          "id": "G09-L15",
+          "gameId": "G09",
+          "number": 15,
+          "chapter": "Bondad",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 11,
+          "unit": "objetos",
+          "params": {
+            "goal": 11,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L16"
+        },
+        {
+          "id": "G09-L16",
+          "gameId": "G09",
+          "number": 16,
+          "chapter": "Bondad",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 11,
+          "unit": "objetos",
+          "params": {
+            "goal": 11,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L17"
+        },
+        {
+          "id": "G09-L17",
+          "gameId": "G09",
+          "number": 17,
+          "chapter": "Bondad",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 11,
+          "unit": "objetos",
+          "params": {
+            "goal": 11,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L18"
+        },
+        {
+          "id": "G09-L18",
+          "gameId": "G09",
+          "number": 18,
+          "chapter": "Bondad",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 12,
+          "unit": "objetos",
+          "params": {
+            "goal": 12,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L19"
+        },
+        {
+          "id": "G09-L19",
+          "gameId": "G09",
+          "number": 19,
+          "chapter": "Bondad",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 12,
+          "unit": "objetos",
+          "params": {
+            "goal": 12,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L20"
+        },
+        {
+          "id": "G09-L20",
+          "gameId": "G09",
+          "number": 20,
+          "chapter": "Bondad",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 12,
+          "unit": "objetos",
+          "params": {
+            "goal": 12,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L21"
+        },
+        {
+          "id": "G09-L21",
+          "gameId": "G09",
+          "number": 21,
+          "chapter": "Alegría",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 13,
+          "unit": "objetos",
+          "params": {
+            "goal": 13,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L22"
+        },
+        {
+          "id": "G09-L22",
+          "gameId": "G09",
+          "number": 22,
+          "chapter": "Alegría",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 13,
+          "unit": "objetos",
+          "params": {
+            "goal": 13,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L23"
+        },
+        {
+          "id": "G09-L23",
+          "gameId": "G09",
+          "number": 23,
+          "chapter": "Alegría",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 13,
+          "unit": "objetos",
+          "params": {
+            "goal": 13,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L24"
+        },
+        {
+          "id": "G09-L24",
+          "gameId": "G09",
+          "number": 24,
+          "chapter": "Alegría",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 14,
+          "unit": "objetos",
+          "params": {
+            "goal": 14,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L25"
+        },
+        {
+          "id": "G09-L25",
+          "gameId": "G09",
+          "number": 25,
+          "chapter": "Alegría",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 14,
+          "unit": "objetos",
+          "params": {
+            "goal": 14,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L26"
+        },
+        {
+          "id": "G09-L26",
+          "gameId": "G09",
+          "number": 26,
+          "chapter": "Alegría",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 14,
+          "unit": "objetos",
+          "params": {
+            "goal": 14,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L27"
+        },
+        {
+          "id": "G09-L27",
+          "gameId": "G09",
+          "number": 27,
+          "chapter": "Alegría",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 15,
+          "unit": "objetos",
+          "params": {
+            "goal": 15,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L28"
+        },
+        {
+          "id": "G09-L28",
+          "gameId": "G09",
+          "number": 28,
+          "chapter": "Alegría",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 15,
+          "unit": "objetos",
+          "params": {
+            "goal": 15,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L29"
+        },
+        {
+          "id": "G09-L29",
+          "gameId": "G09",
+          "number": 29,
+          "chapter": "Alegría",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 15,
+          "unit": "objetos",
+          "params": {
+            "goal": 15,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": "G09-L30"
+        },
+        {
+          "id": "G09-L30",
+          "gameId": "G09",
+          "number": 30,
+          "chapter": "Alegría",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 16,
+          "unit": "objetos",
+          "params": {
+            "goal": 16,
+            "categoryCount": 6,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesús cumple sus promesas",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G09",
+          "n": 1,
+          "entry": [
+            "audio/es/sort.wav"
+          ],
+          "goal": 4,
+          "screen": "JuegosNivelesPausaEscucha0 de 4",
+          "images": [],
+          "svgCount": 22
+        },
+        {
+          "id": "G09",
+          "n": 5,
+          "entry": [
+            "audio/es/sort.wav"
+          ],
+          "goal": 7,
+          "screen": "JuegosNivelesPausaEscucha0 de 7",
+          "images": [],
+          "svgCount": 24
+        },
+        {
+          "id": "G09",
+          "n": 30,
+          "entry": [
+            "audio/es/sort.wav"
+          ],
+          "goal": 16,
+          "screen": "JuegosNivelesPausaEscucha0 de 16",
+          "images": [],
+          "svgCount": 28
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0075",
+        "VIS-0076",
+        "VIS-0077",
+        "VIS-0078",
+        "VIS-0079",
+        "VIS-0080",
+        "VIS-0081",
+        "VIS-0082",
+        "VIS-0083"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/sort.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/sort_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G09",
+        "key": "sort",
+        "name": "Colorful Rainbow",
+        "visual": "Rainbow workshop with clouds, colored stripes, stars and slots with symbols",
+        "palette": [
+          "#D8C9F5",
+          "#BCE8FA",
+          "#FFD166"
+        ],
+        "gesture": "Drag or touch object and corresponding slot",
+        "unit": "objects",
+        "message": "Jesus keeps his promises",
+        "goals": [
+          4,
+          5,
+          7
+        ],
+        "special": "Sort by combined shape and color; do not use color as the only key.",
+        "assets": [
+          "bg_rainbow_workshop",
+          "rainbow_band",
+          "shape_circle",
+          "shape_star",
+          "shape_heart",
+          "slot",
+          "cloud"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G09-L01",
+          "gameId": "G09",
+          "number": 1,
+          "chapter": "Love",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 4,
+          "unit": "objects",
+          "params": {
+            "goal": 4,
+            "categoryCount": 2,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L02"
+        },
+        {
+          "id": "G09-L02",
+          "gameId": "G09",
+          "number": 2,
+          "chapter": "Love",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 5,
+          "unit": "objects",
+          "params": {
+            "goal": 5,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L03"
+        },
+        {
+          "id": "G09-L03",
+          "gameId": "G09",
+          "number": 3,
+          "chapter": "Love",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 7,
+          "unit": "objects",
+          "params": {
+            "goal": 7,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L04"
+        },
+        {
+          "id": "G09-L04",
+          "gameId": "G09",
+          "number": 4,
+          "chapter": "Love",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 7,
+          "unit": "objects",
+          "params": {
+            "goal": 7,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L05"
+        },
+        {
+          "id": "G09-L05",
+          "gameId": "G09",
+          "number": 5,
+          "chapter": "Love",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 7,
+          "unit": "objects",
+          "params": {
+            "goal": 7,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L06"
+        },
+        {
+          "id": "G09-L06",
+          "gameId": "G09",
+          "number": 6,
+          "chapter": "Love",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 8,
+          "unit": "objects",
+          "params": {
+            "goal": 8,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L07"
+        },
+        {
+          "id": "G09-L07",
+          "gameId": "G09",
+          "number": 7,
+          "chapter": "Love",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 8,
+          "unit": "objects",
+          "params": {
+            "goal": 8,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L08"
+        },
+        {
+          "id": "G09-L08",
+          "gameId": "G09",
+          "number": 8,
+          "chapter": "Love",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 8,
+          "unit": "objects",
+          "params": {
+            "goal": 8,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L09"
+        },
+        {
+          "id": "G09-L09",
+          "gameId": "G09",
+          "number": 9,
+          "chapter": "Love",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 9,
+          "unit": "objects",
+          "params": {
+            "goal": 9,
+            "categoryCount": 3,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L10"
+        },
+        {
+          "id": "G09-L10",
+          "gameId": "G09",
+          "number": 10,
+          "chapter": "Love",
+          "scene": "g09_amor",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 9,
+          "unit": "objects",
+          "params": {
+            "goal": 9,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L11"
+        },
+        {
+          "id": "G09-L11",
+          "gameId": "G09",
+          "number": 11,
+          "chapter": "Kindness",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 9,
+          "unit": "objects",
+          "params": {
+            "goal": 9,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L12"
+        },
+        {
+          "id": "G09-L12",
+          "gameId": "G09",
+          "number": 12,
+          "chapter": "Kindness",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 10,
+          "unit": "objects",
+          "params": {
+            "goal": 10,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L13"
+        },
+        {
+          "id": "G09-L13",
+          "gameId": "G09",
+          "number": 13,
+          "chapter": "Kindness",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 10,
+          "unit": "objects",
+          "params": {
+            "goal": 10,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L14"
+        },
+        {
+          "id": "G09-L14",
+          "gameId": "G09",
+          "number": 14,
+          "chapter": "Kindness",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 10,
+          "unit": "objects",
+          "params": {
+            "goal": 10,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L15"
+        },
+        {
+          "id": "G09-L15",
+          "gameId": "G09",
+          "number": 15,
+          "chapter": "Kindness",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 11,
+          "unit": "objects",
+          "params": {
+            "goal": 11,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L16"
+        },
+        {
+          "id": "G09-L16",
+          "gameId": "G09",
+          "number": 16,
+          "chapter": "Kindness",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 11,
+          "unit": "objects",
+          "params": {
+            "goal": 11,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L17"
+        },
+        {
+          "id": "G09-L17",
+          "gameId": "G09",
+          "number": 17,
+          "chapter": "Kindness",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 11,
+          "unit": "objects",
+          "params": {
+            "goal": 11,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L18"
+        },
+        {
+          "id": "G09-L18",
+          "gameId": "G09",
+          "number": 18,
+          "chapter": "Kindness",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 12,
+          "unit": "objects",
+          "params": {
+            "goal": 12,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L19"
+        },
+        {
+          "id": "G09-L19",
+          "gameId": "G09",
+          "number": 19,
+          "chapter": "Kindness",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 12,
+          "unit": "objects",
+          "params": {
+            "goal": 12,
+            "categoryCount": 4,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L20"
+        },
+        {
+          "id": "G09-L20",
+          "gameId": "G09",
+          "number": 20,
+          "chapter": "Kindness",
+          "scene": "g09_bondad",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 12,
+          "unit": "objects",
+          "params": {
+            "goal": 12,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L21"
+        },
+        {
+          "id": "G09-L21",
+          "gameId": "G09",
+          "number": 21,
+          "chapter": "Joy",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 13,
+          "unit": "objects",
+          "params": {
+            "goal": 13,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L22"
+        },
+        {
+          "id": "G09-L22",
+          "gameId": "G09",
+          "number": 22,
+          "chapter": "Joy",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 13,
+          "unit": "objects",
+          "params": {
+            "goal": 13,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L23"
+        },
+        {
+          "id": "G09-L23",
+          "gameId": "G09",
+          "number": 23,
+          "chapter": "Joy",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 13,
+          "unit": "objects",
+          "params": {
+            "goal": 13,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L24"
+        },
+        {
+          "id": "G09-L24",
+          "gameId": "G09",
+          "number": 24,
+          "chapter": "Joy",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 14,
+          "unit": "objects",
+          "params": {
+            "goal": 14,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L25"
+        },
+        {
+          "id": "G09-L25",
+          "gameId": "G09",
+          "number": 25,
+          "chapter": "Joy",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 14,
+          "unit": "objects",
+          "params": {
+            "goal": 14,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L26"
+        },
+        {
+          "id": "G09-L26",
+          "gameId": "G09",
+          "number": 26,
+          "chapter": "Joy",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 14,
+          "unit": "objects",
+          "params": {
+            "goal": 14,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L27"
+        },
+        {
+          "id": "G09-L27",
+          "gameId": "G09",
+          "number": 27,
+          "chapter": "Joy",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 15,
+          "unit": "objects",
+          "params": {
+            "goal": 15,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L28"
+        },
+        {
+          "id": "G09-L28",
+          "gameId": "G09",
+          "number": 28,
+          "chapter": "Joy",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 15,
+          "unit": "objects",
+          "params": {
+            "goal": 15,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L29"
+        },
+        {
+          "id": "G09-L29",
+          "gameId": "G09",
+          "number": 29,
+          "chapter": "Joy",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 15,
+          "unit": "objects",
+          "params": {
+            "goal": 15,
+            "categoryCount": 5,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": "G09-L30"
+        },
+        {
+          "id": "G09-L30",
+          "gameId": "G09",
+          "number": 30,
+          "chapter": "Joy",
+          "scene": "g09_alegria",
+          "status": "playable",
+          "mechanic": "sort",
+          "goal": 16,
+          "unit": "objects",
+          "params": {
+            "goal": 16,
+            "categoryCount": 6,
+            "maxObjectsPerScene": 6,
+            "snapRadius": 28
+          },
+          "message": "Jesus keeps his promises",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G09",
+          "n": 1,
+          "entry": [
+            "audio/es/sort.wav"
+          ],
+          "goal": 4,
+          "screen": "GamesLevelsPauseListen.0 of 4",
+          "images": [],
+          "svgCount": 22
+        },
+        {
+          "id": "G09",
+          "n": 5,
+          "entry": [
+            "audio/es/sort.wav"
+          ],
+          "goal": 7,
+          "screen": "GamesLevelsPauseListen.0 of 7",
+          "images": [],
+          "svgCount": 24
+        },
+        {
+          "id": "G09",
+          "n": 30,
+          "entry": [
+            "audio/es/sort.wav"
+          ],
+          "goal": 16,
+          "screen": "GamesLevelsPauseListen.0 of 16",
+          "images": [],
+          "svgCount": 28
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0075",
+        "VIS-0076",
+        "VIS-0077",
+        "VIS-0078",
+        "VIS-0079",
+        "VIS-0080",
+        "VIS-0081",
+        "VIS-0083",
+        "VIS-0084"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/sort.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/sort_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    }
+  }
+}

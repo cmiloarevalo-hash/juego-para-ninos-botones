@@ -1,0 +1,2501 @@
+{
+  "id": "G077",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G077",
+        "stage": 6,
+        "name": "La caja de donaciones",
+        "icon": "🎁",
+        "mode": "bins",
+        "theme": "home",
+        "sound": "bell"
+      },
+      "niveles": [
+        {
+          "title": "Para compartir",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍎",
+            "👕",
+            "🍞",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Ayudamos juntos",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍞",
+            "👕",
+            "🧸",
+            "🍎",
+            "🧦",
+            "⚽"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Para compartir · 3",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "👕",
+            "🧦",
+            "🍎",
+            "🍞"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Ayudamos juntos · 4",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍞",
+            "⚽",
+            "🍎",
+            "🧸",
+            "👕",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            2,
+            0,
+            2,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Para compartir · 5",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍎",
+            "🍞",
+            "👕",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Ayudamos juntos · 6",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "👕",
+            "🧸",
+            "🍞",
+            "🍎",
+            "🧦",
+            "⚽"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Para compartir · 7",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "👕",
+            "🍞",
+            "🍎",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Ayudamos juntos · 8",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍎",
+            "🧦",
+            "⚽",
+            "👕",
+            "🧸",
+            "🍞"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Para compartir · 9",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🧦",
+            "👕",
+            "🍞",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Ayudamos juntos · 10",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🧦",
+            "🍎",
+            "⚽",
+            "🧸",
+            "🍞",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Para compartir · 11",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🧦",
+            "🍞",
+            "👕",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Ayudamos juntos · 12",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "⚽",
+            "🧦",
+            "🧸",
+            "🍞",
+            "🍎",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            2,
+            1,
+            2,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Para compartir · 13",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🧦",
+            "🍎",
+            "🍞",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Ayudamos juntos · 14",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍎",
+            "👕",
+            "🧦",
+            "⚽",
+            "🍞",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Para compartir · 15",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍎",
+            "🧦",
+            "👕",
+            "🍞"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Ayudamos juntos · 16",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🧸",
+            "🍞",
+            "👕",
+            "🧦",
+            "⚽",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Para compartir · 17",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "👕",
+            "🧦",
+            "🍎",
+            "🍞"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Ayudamos juntos · 18",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍞",
+            "🧸",
+            "🍎",
+            "⚽",
+            "👕",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            2,
+            0,
+            2,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Para compartir · 19",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍎",
+            "🍞",
+            "👕",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Ayudamos juntos · 20",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "👕",
+            "🍞",
+            "🧸",
+            "🍎",
+            "🧦",
+            "⚽"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Para compartir · 21",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍞",
+            "👕",
+            "🍎",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Ayudamos juntos · 22",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🧦",
+            "👕",
+            "🍎",
+            "🍞",
+            "🧸",
+            "⚽"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Para compartir · 23",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "👕",
+            "🧦",
+            "🍞",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Ayudamos juntos · 24",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍎",
+            "🧦",
+            "👕",
+            "🧸",
+            "⚽",
+            "🍞"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Para compartir · 25",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍞",
+            "👕",
+            "🧦",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Ayudamos juntos · 26",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍎",
+            "⚽",
+            "🧦",
+            "🍞",
+            "🧸",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Para compartir · 27",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🧦",
+            "🍎",
+            "🍞",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Ayudamos juntos · 28",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍎",
+            "🧦",
+            "⚽",
+            "👕",
+            "🍞",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Para compartir · 29",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🍎",
+            "🍞",
+            "🧦",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Ayudamos juntos · 30",
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "items": [
+            "🧸",
+            "👕",
+            "🍞",
+            "🧦",
+            "⚽",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G077",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "goal": 4,
+          "icons": [
+            "🧺",
+            "📦",
+            "🍎",
+            "👕",
+            "🍞",
+            "🧦"
+          ],
+          "images": [],
+          "buttons": [
+            "Colocar aquí",
+            "Elegir 🍎",
+            "Elegir 👕",
+            "Elegir 🍞",
+            "Elegir 🧦"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G077",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "goal": 4,
+          "icons": [
+            "🧺",
+            "📦",
+            "🍎",
+            "🍞",
+            "👕",
+            "🧦"
+          ],
+          "images": [],
+          "buttons": [
+            "Colocar aquí",
+            "Elegir 🍎",
+            "Elegir 🍞",
+            "Elegir 👕",
+            "Elegir 🧦"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G077",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "prompt": "Elige algo para compartir y colócalo en su caja.",
+          "goal": 6,
+          "icons": [
+            "🧺",
+            "📦",
+            "🎁",
+            "🧸",
+            "👕",
+            "🍞",
+            "🧦",
+            "⚽",
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Colocar aquí",
+            "Elegir 🧸",
+            "Elegir 👕",
+            "Elegir 🍞",
+            "Elegir 🧦",
+            "Elegir ⚽",
+            "Elegir 🍎"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0184",
+        "VIS-0220",
+        "VIS-0236",
+        "VIS-0524",
+        "VIS-0530",
+        "VIS-0546",
+        "VIS-0614",
+        "VIS-0632",
+        "VIS-0635",
+        "VIS-0637",
+        "VIS-0638",
+        "VIS-0640",
+        "VIS-0643",
+        "VIS-0647",
+        "VIS-0649",
+        "VIS-0777",
+        "VIS-0778",
+        "VIS-0909",
+        "VIS-0927",
+        "VIS-0928"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "bins[]",
+          "valor": "🎁",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "bins[]",
+          "valor": "📦",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "bins[]",
+          "valor": "🧺",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍞",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👕",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧦",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bell",
+        "parametros": [
+          784,
+          "sine",
+          0.22
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G077-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G077-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G077.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G077",
+        "stage": 6,
+        "name": "Donation Box",
+        "icon": "🎁",
+        "mode": "bins",
+        "theme": "home",
+        "sound": "bell"
+      },
+      "niveles": [
+        {
+          "title": "To share",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍎",
+            "👕",
+            "🍞",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "We help together.",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍞",
+            "👕",
+            "🧸",
+            "🍎",
+            "🧦",
+            "⚽"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "To share · 3",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "👕",
+            "🧦",
+            "🍎",
+            "🍞"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "We help together. · 4",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍞",
+            "⚽",
+            "🍎",
+            "🧸",
+            "👕",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            2,
+            0,
+            2,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "To share · 5",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍎",
+            "🍞",
+            "👕",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "We help together. · 6",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "👕",
+            "🧸",
+            "🍞",
+            "🍎",
+            "🧦",
+            "⚽"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "To share · 7",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "👕",
+            "🍞",
+            "🍎",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "We help together. · 8",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍎",
+            "🧦",
+            "⚽",
+            "👕",
+            "🧸",
+            "🍞"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "To share · 9",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🧦",
+            "👕",
+            "🍞",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "We help together. · 10",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🧦",
+            "🍎",
+            "⚽",
+            "🧸",
+            "🍞",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "To share · 11",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🧦",
+            "🍞",
+            "👕",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "We help together. · 12",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "⚽",
+            "🧦",
+            "🧸",
+            "🍞",
+            "🍎",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            2,
+            1,
+            2,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "To share · 13",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🧦",
+            "🍎",
+            "🍞",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "We help together. · 14",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍎",
+            "👕",
+            "🧦",
+            "⚽",
+            "🍞",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "To share · 15",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍎",
+            "🧦",
+            "👕",
+            "🍞"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "We help together. · 16",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🧸",
+            "🍞",
+            "👕",
+            "🧦",
+            "⚽",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "To share · 17",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "👕",
+            "🧦",
+            "🍎",
+            "🍞"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "We help together. · 18",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍞",
+            "🧸",
+            "🍎",
+            "⚽",
+            "👕",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            2,
+            0,
+            2,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "To share · 19",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍎",
+            "🍞",
+            "👕",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "We help together. · 20",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "👕",
+            "🍞",
+            "🧸",
+            "🍎",
+            "🧦",
+            "⚽"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "To share · 21",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍞",
+            "👕",
+            "🍎",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "We help together. · 22",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🧦",
+            "👕",
+            "🍎",
+            "🍞",
+            "🧸",
+            "⚽"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "To share · 23",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "👕",
+            "🧦",
+            "🍞",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "We help together. · 24",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍎",
+            "🧦",
+            "👕",
+            "🧸",
+            "⚽",
+            "🍞"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            1,
+            2,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "To share · 25",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍞",
+            "👕",
+            "🧦",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "We help together. · 26",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍎",
+            "⚽",
+            "🧦",
+            "🍞",
+            "🧸",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "To share · 27",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🧦",
+            "🍎",
+            "🍞",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "We help together. · 28",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍎",
+            "🧦",
+            "⚽",
+            "👕",
+            "🍞",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "To share · 29",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🍎",
+            "🍞",
+            "🧦",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "We help together. · 30",
+          "prompt": "Choose something to share and place it in your box.",
+          "items": [
+            "🧸",
+            "👕",
+            "🍞",
+            "🧦",
+            "⚽",
+            "🍎"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "🎁"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G077",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "prompt": "Choose something to share and place it in your box.",
+          "goal": 4,
+          "icons": [
+            "🧺",
+            "📦",
+            "🍎",
+            "👕",
+            "🍞",
+            "🧦"
+          ],
+          "images": [],
+          "buttons": [
+            "Place here",
+            "Choose 🍎",
+            "Choose 👕",
+            "Choose 🍞",
+            "Choose 🧦"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G077",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "prompt": "Choose something to share and place it in your box.",
+          "goal": 4,
+          "icons": [
+            "🧺",
+            "📦",
+            "🍎",
+            "🍞",
+            "👕",
+            "🧦"
+          ],
+          "images": [],
+          "buttons": [
+            "Place here",
+            "Choose 🍎",
+            "Choose 🍞",
+            "Choose 👕",
+            "Choose 🧦"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G077",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G077.wav"
+          ],
+          "prompt": "Choose something to share and place it in your box.",
+          "goal": 6,
+          "icons": [
+            "🧺",
+            "📦",
+            "🎁",
+            "🧸",
+            "👕",
+            "🍞",
+            "🧦",
+            "⚽",
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Place here",
+            "Choose 🧸",
+            "Choose 👕",
+            "Choose 🍞",
+            "Choose 🧦",
+            "Choose ⚽",
+            "Choose 🍎"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0184",
+        "VIS-0220",
+        "VIS-0236",
+        "VIS-0524",
+        "VIS-0530",
+        "VIS-0546",
+        "VIS-0614",
+        "VIS-0632",
+        "VIS-0635",
+        "VIS-0637",
+        "VIS-0638",
+        "VIS-0640",
+        "VIS-0643",
+        "VIS-0647",
+        "VIS-0649",
+        "VIS-0777",
+        "VIS-0778",
+        "VIS-0909",
+        "VIS-0927",
+        "VIS-0928"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "bins[]",
+          "valor": "🎁",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "bins[]",
+          "valor": "📦",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "bins[]",
+          "valor": "🧺",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍞",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👕",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧦",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bell",
+        "parametros": [
+          784,
+          "sine",
+          0.22
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G077-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G077-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G077.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

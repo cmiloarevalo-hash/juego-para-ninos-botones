@@ -1,0 +1,2635 @@
+{
+  "id": "G013",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "Piano reconocible y curvo, teclas reales; nivel 1 corto; modelo por color/figura; nota afinada y escucha perceptiva.",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G013",
+        "stage": 0,
+        "name": "Piano de colores",
+        "icon": "🎹",
+        "mode": "instrument",
+        "theme": "music",
+        "sound": "piano"
+      },
+      "niveles": [
+        {
+          "title": "Cinco teclas",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "pattern": [
+            1,
+            2
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Melodías de colores",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 2,
+          "pattern": [
+            2,
+            0
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Cinco teclas · 3",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3,
+          "pattern": [
+            0,
+            1
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Melodías de colores · 4",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4,
+          "pattern": [
+            2,
+            1
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Cinco teclas · 5",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5,
+          "pattern": [
+            2,
+            2
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Melodías de colores · 6",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6,
+          "pattern": [
+            1,
+            0,
+            2
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Cinco teclas · 7",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7,
+          "pattern": [
+            1,
+            1,
+            3
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Melodías de colores · 8",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8,
+          "pattern": [
+            1,
+            2,
+            0
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Cinco teclas · 9",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9,
+          "pattern": [
+            2,
+            3,
+            0
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Melodías de colores · 10",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10,
+          "pattern": [
+            2,
+            0,
+            1
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Cinco teclas · 11",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11,
+          "pattern": [
+            3,
+            2,
+            3,
+            0
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Melodías de colores · 12",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12,
+          "pattern": [
+            3,
+            3,
+            4,
+            0
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Cinco teclas · 13",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13,
+          "pattern": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Melodías de colores · 14",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14,
+          "pattern": [
+            4,
+            1,
+            1,
+            2
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Cinco teclas · 15",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15,
+          "pattern": [
+            4,
+            3,
+            2,
+            2
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Melodías de colores · 16",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16,
+          "pattern": [
+            5,
+            5,
+            3,
+            4,
+            4
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Cinco teclas · 17",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17,
+          "pattern": [
+            0,
+            1,
+            5,
+            5,
+            3
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Melodías de colores · 18",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18,
+          "pattern": [
+            0,
+            2,
+            0,
+            5,
+            1
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Cinco teclas · 19",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19,
+          "pattern": [
+            1,
+            4,
+            1,
+            0,
+            0
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Melodías de colores · 20",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20,
+          "pattern": [
+            1,
+            0,
+            2,
+            1,
+            4
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Cinco teclas · 21",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21,
+          "pattern": [
+            2,
+            2,
+            4,
+            2,
+            3,
+            2
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Melodías de colores · 22",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22,
+          "pattern": [
+            2,
+            4,
+            6,
+            3,
+            1,
+            3
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Cinco teclas · 23",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23,
+          "pattern": [
+            3,
+            6,
+            0,
+            4,
+            0,
+            4
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Melodías de colores · 24",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24,
+          "pattern": [
+            3,
+            1,
+            2,
+            5,
+            5,
+            4
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Cinco teclas · 25",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25,
+          "pattern": [
+            4,
+            3,
+            3,
+            6,
+            3,
+            5
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Melodías de colores · 26",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26,
+          "pattern": [
+            4,
+            5,
+            4,
+            0,
+            1,
+            6,
+            2
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Cinco teclas · 27",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27,
+          "pattern": [
+            5,
+            0,
+            6,
+            1,
+            0,
+            0,
+            4
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Melodías de colores · 28",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28,
+          "pattern": [
+            5,
+            2,
+            0,
+            2,
+            5,
+            1,
+            0
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Cinco teclas · 29",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29,
+          "pattern": [
+            6,
+            4,
+            2,
+            3,
+            3,
+            2,
+            3
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Melodías de colores · 30",
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30,
+          "pattern": [
+            6,
+            6,
+            3,
+            4,
+            1,
+            3,
+            5
+          ],
+          "qaBand": 6
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G013",
+          "n": 1,
+          "entry": [
+            "audio/qa/G013.wav"
+          ],
+          "listen": [
+            "audio/qa/G013.wav"
+          ],
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "goal": 2,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Tocar 🔴",
+            "Tocar 🟡",
+            "Tocar 🔵",
+            "Escuchar modelo",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G013",
+          "n": 5,
+          "entry": [
+            "audio/qa/G013.wav"
+          ],
+          "listen": [
+            "audio/qa/G013.wav"
+          ],
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "goal": 2,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Tocar 🔴",
+            "Tocar 🟡",
+            "Tocar 🔵",
+            "Escuchar modelo",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G013",
+          "n": 30,
+          "entry": [
+            "audio/qa/G013.wav"
+          ],
+          "listen": [
+            "audio/qa/G013.wav"
+          ],
+          "prompt": "Mira la melodía de colores y toca las teclas en ese orden. También puedes jugar libremente.",
+          "goal": 7,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Tocar 🔴",
+            "Tocar 🟡",
+            "Tocar 🔵",
+            "Tocar 🟢",
+            "Tocar 🟣",
+            "Tocar 🟠",
+            "Tocar 🩷",
+            "Escuchar modelo",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0099",
+        "VIS-0100",
+        "VIS-0101",
+        "VIS-0102",
+        "VIS-0103",
+        "VIS-0104",
+        "VIS-0105",
+        "VIS-0106",
+        "VIS-0107",
+        "VIS-0108",
+        "VIS-0109",
+        "VIS-0110",
+        "VIS-0111",
+        "VIS-0112",
+        "VIS-0113",
+        "VIS-0114",
+        "VIS-0115",
+        "VIS-0116"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🔴",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🔵",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟠",
+          "niveles": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟡",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟢",
+          "niveles": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟣",
+          "niveles": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🩷",
+          "niveles": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "piano",
+        "parametros": [
+          523,
+          "triangle",
+          0.21
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G013-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G013-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G013.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G013.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G013",
+        "stage": 0,
+        "name": "Colorful Piano",
+        "icon": "🎹",
+        "mode": "instrument",
+        "theme": "music",
+        "sound": "piano"
+      },
+      "niveles": [
+        {
+          "title": "Five-key",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "pattern": [
+            1,
+            2
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Colorful Melodies",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 2,
+          "pattern": [
+            2,
+            0
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Five-key · 3",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3,
+          "pattern": [
+            0,
+            1
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Colorful Melodies · 4",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4,
+          "pattern": [
+            2,
+            1
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Five-key · 5",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5,
+          "pattern": [
+            2,
+            2
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Colorful Melodies · 6",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6,
+          "pattern": [
+            1,
+            0,
+            2
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Five-key · 7",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7,
+          "pattern": [
+            1,
+            1,
+            3
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Colorful Melodies · 8",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8,
+          "pattern": [
+            1,
+            2,
+            0
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Five-key · 9",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9,
+          "pattern": [
+            2,
+            3,
+            0
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Colorful Melodies · 10",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10,
+          "pattern": [
+            2,
+            0,
+            1
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Five-key · 11",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11,
+          "pattern": [
+            3,
+            2,
+            3,
+            0
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Colorful Melodies · 12",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12,
+          "pattern": [
+            3,
+            3,
+            4,
+            0
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Five-key · 13",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13,
+          "pattern": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Colorful Melodies · 14",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14,
+          "pattern": [
+            4,
+            1,
+            1,
+            2
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Five-key · 15",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15,
+          "pattern": [
+            4,
+            3,
+            2,
+            2
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Colorful Melodies · 16",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16,
+          "pattern": [
+            5,
+            5,
+            3,
+            4,
+            4
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Five-key · 17",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17,
+          "pattern": [
+            0,
+            1,
+            5,
+            5,
+            3
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Colorful Melodies · 18",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18,
+          "pattern": [
+            0,
+            2,
+            0,
+            5,
+            1
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Five-key · 19",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19,
+          "pattern": [
+            1,
+            4,
+            1,
+            0,
+            0
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Colorful Melodies · 20",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20,
+          "pattern": [
+            1,
+            0,
+            2,
+            1,
+            4
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Five-key · 21",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21,
+          "pattern": [
+            2,
+            2,
+            4,
+            2,
+            3,
+            2
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Colorful Melodies · 22",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22,
+          "pattern": [
+            2,
+            4,
+            6,
+            3,
+            1,
+            3
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Five-key · 23",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23,
+          "pattern": [
+            3,
+            6,
+            0,
+            4,
+            0,
+            4
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Colorful Melodies · 24",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24,
+          "pattern": [
+            3,
+            1,
+            2,
+            5,
+            5,
+            4
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Five-key · 25",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25,
+          "pattern": [
+            4,
+            3,
+            3,
+            6,
+            3,
+            5
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Colorful Melodies · 26",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26,
+          "pattern": [
+            4,
+            5,
+            4,
+            0,
+            1,
+            6,
+            2
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Five-key · 27",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27,
+          "pattern": [
+            5,
+            0,
+            6,
+            1,
+            0,
+            0,
+            4
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Colorful Melodies · 28",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28,
+          "pattern": [
+            5,
+            2,
+            0,
+            2,
+            5,
+            1,
+            0
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Five-key · 29",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29,
+          "pattern": [
+            6,
+            4,
+            2,
+            3,
+            3,
+            2,
+            3
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Colorful Melodies · 30",
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30,
+          "pattern": [
+            6,
+            6,
+            3,
+            4,
+            1,
+            3,
+            5
+          ],
+          "qaBand": 6
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G013",
+          "n": 1,
+          "entry": [
+            "audio/qa/G013.wav"
+          ],
+          "listen": [
+            "audio/qa/G013.wav"
+          ],
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "goal": 2,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Play 🔴",
+            "Play 🟡",
+            "Play 🔵",
+            "Listen to pattern",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G013",
+          "n": 5,
+          "entry": [
+            "audio/qa/G013.wav"
+          ],
+          "listen": [
+            "audio/qa/G013.wav"
+          ],
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "goal": 2,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Play 🔴",
+            "Play 🟡",
+            "Play 🔵",
+            "Listen to pattern",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G013",
+          "n": 30,
+          "entry": [
+            "audio/qa/G013.wav"
+          ],
+          "listen": [
+            "audio/qa/G013.wav"
+          ],
+          "prompt": "Look at the color pattern. Tap the keys in that order. You can also play freely.",
+          "goal": 7,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Play 🔴",
+            "Play 🟡",
+            "Play 🔵",
+            "Play 🟢",
+            "Play 🟣",
+            "Play 🟠",
+            "Play 🩷",
+            "Listen to pattern",
+            "Free play"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0099",
+        "VIS-0100",
+        "VIS-0101",
+        "VIS-0102",
+        "VIS-0103",
+        "VIS-0104",
+        "VIS-0105",
+        "VIS-0106",
+        "VIS-0107",
+        "VIS-0108",
+        "VIS-0109",
+        "VIS-0110",
+        "VIS-0111",
+        "VIS-0112",
+        "VIS-0113",
+        "VIS-0114",
+        "VIS-0115",
+        "VIS-0116"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🔴",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🔵",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟠",
+          "niveles": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟡",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟢",
+          "niveles": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟣",
+          "niveles": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🩷",
+          "niveles": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "piano",
+        "parametros": [
+          523,
+          "triangle",
+          0.21
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G013-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G013-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G013.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G013.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

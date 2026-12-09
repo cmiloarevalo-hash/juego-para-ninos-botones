@@ -1,0 +1,1853 @@
+{
+  "id": "G092",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G092",
+        "stage": 8,
+        "name": "Robot de pasos",
+        "icon": "🤖",
+        "mode": "program",
+        "theme": "workshop",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Dos pasos",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Robot explorador",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            0,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Dos pasos · 3",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            3,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Robot explorador · 4",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Dos pasos · 5",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Robot explorador · 6",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Dos pasos · 7",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            3,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Robot explorador · 8",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Dos pasos · 9",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Robot explorador · 10",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            3,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Dos pasos · 11",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            0,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Robot explorador · 12",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            1,
+            2,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Dos pasos · 13",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Robot explorador · 14",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            2,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Dos pasos · 15",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            0,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Robot explorador · 16",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            1,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Dos pasos · 17",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            2,
+            1,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Robot explorador · 18",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            1,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Dos pasos · 19",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            1,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Robot explorador · 20",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            2,
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Dos pasos · 21",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            3,
+            0,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Robot explorador · 22",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            0,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Dos pasos · 23",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            2,
+            1,
+            2,
+            0,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Robot explorador · 24",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            3,
+            2,
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Dos pasos · 25",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            0,
+            1,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Robot explorador · 26",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            0,
+            1,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Dos pasos · 27",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            1,
+            2,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Robot explorador · 28",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            2,
+            1,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Dos pasos · 29",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            0,
+            3,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Robot explorador · 30",
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G092",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "goal": 3,
+          "icons": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir ⬆️",
+            "Añadir ➡️",
+            "Añadir ⬇️",
+            "Añadir ⬅️"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G092",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "goal": 4,
+          "icons": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir ⬆️",
+            "Añadir ➡️",
+            "Añadir ⬇️",
+            "Añadir ⬅️"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G092",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "prompt": "Toca las flechas del modelo y mira cómo se mueve el robot.",
+          "goal": 6,
+          "icons": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir ⬆️",
+            "Añadir ➡️",
+            "Añadir ⬇️",
+            "Añadir ⬅️"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0485",
+        "VIS-0678",
+        "VIS-0679",
+        "VIS-0708",
+        "VIS-0745",
+        "VIS-1001",
+        "VIS-1002",
+        "VIS-1003",
+        "VIS-1004",
+        "VIS-1005"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "➡️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⬅️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⬆️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⬇️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G092-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G092-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G092.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G092",
+        "stage": 8,
+        "name": "Step-by-Step Robot",
+        "icon": "🤖",
+        "mode": "program",
+        "theme": "workshop",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Two steps",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Robot Explorer",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            0,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Two steps · 3",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            3,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Robot Explorer · 4",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Two steps · 5",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Robot Explorer · 6",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Two steps · 7",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            3,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Robot Explorer · 8",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Two steps · 9",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Robot Explorer · 10",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            3,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Two steps · 11",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            0,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Robot Explorer · 12",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            1,
+            2,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Two steps · 13",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Robot Explorer · 14",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            2,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Two steps · 15",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            0,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Robot Explorer · 16",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            1,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Two steps · 17",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            2,
+            1,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Robot Explorer · 18",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            1,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Two steps · 19",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            1,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Robot Explorer · 20",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            0,
+            2,
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Two steps · 21",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            3,
+            0,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Robot Explorer · 22",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            0,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Two steps · 23",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            2,
+            1,
+            2,
+            0,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Robot Explorer · 24",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            1,
+            3,
+            2,
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Two steps · 25",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            0,
+            1,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Robot Explorer · 26",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            0,
+            1,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Two steps · 27",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            2,
+            1,
+            2,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Robot Explorer · 28",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            2,
+            1,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Two steps · 29",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            0,
+            3,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Robot Explorer · 30",
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "items": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "pattern": [
+            3,
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G092",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "goal": 3,
+          "icons": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "images": [],
+          "buttons": [
+            "Add ⬆️",
+            "Add ➡️",
+            "Add ⬇️",
+            "Add ⬅️"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G092",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "goal": 4,
+          "icons": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "images": [],
+          "buttons": [
+            "Add ⬆️",
+            "Add ➡️",
+            "Add ⬇️",
+            "Add ⬅️"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G092",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G092.wav"
+          ],
+          "prompt": "Tap the arrows of the model and watch the robot move.",
+          "goal": 6,
+          "icons": [
+            "⬆️",
+            "➡️",
+            "⬇️",
+            "⬅️"
+          ],
+          "images": [],
+          "buttons": [
+            "Add ⬆️",
+            "Add ➡️",
+            "Add ⬇️",
+            "Add ⬅️"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0485",
+        "VIS-0678",
+        "VIS-0679",
+        "VIS-0708",
+        "VIS-0745",
+        "VIS-1001",
+        "VIS-1002",
+        "VIS-1003",
+        "VIS-1004",
+        "VIS-1005"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "➡️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⬅️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⬆️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⬇️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G092-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G092-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G092.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

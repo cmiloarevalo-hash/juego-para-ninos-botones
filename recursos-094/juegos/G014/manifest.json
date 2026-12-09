@@ -1,0 +1,1847 @@
+{
+  "id": "G014",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "Instrumentos ilustrados con volumen, no tarjetas cuadradas; tambor/lluvia/sonajero reconocibles; comprobar cada sonido, ayuda no lectora.",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G014",
+        "stage": 0,
+        "name": "Tambor de lluvia",
+        "icon": "🥁",
+        "mode": "rhythm",
+        "theme": "music",
+        "sound": "drum"
+      },
+      "niveles": [
+        {
+          "title": "Lluvia suave",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "goal": 2,
+          "qaBand": 1
+        },
+        {
+          "title": "Fiesta de gotas",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "goal": 2,
+          "qaBand": 1
+        },
+        {
+          "title": "Lluvia suave · 3",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3,
+          "goal": 2,
+          "qaBand": 1
+        },
+        {
+          "title": "Fiesta de gotas · 4",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4,
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Lluvia suave · 5",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5,
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Fiesta de gotas · 6",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6,
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Lluvia suave · 7",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7,
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Fiesta de gotas · 8",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8,
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Lluvia suave · 9",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9,
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Fiesta de gotas · 10",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10,
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Lluvia suave · 11",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11,
+          "goal": 4,
+          "qaBand": 3
+        },
+        {
+          "title": "Fiesta de gotas · 12",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12,
+          "goal": 4,
+          "qaBand": 3
+        },
+        {
+          "title": "Lluvia suave · 13",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13,
+          "goal": 4,
+          "qaBand": 3
+        },
+        {
+          "title": "Fiesta de gotas · 14",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14,
+          "goal": 4,
+          "qaBand": 3
+        },
+        {
+          "title": "Lluvia suave · 15",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15,
+          "goal": 4,
+          "qaBand": 3
+        },
+        {
+          "title": "Fiesta de gotas · 16",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16,
+          "goal": 5,
+          "qaBand": 4
+        },
+        {
+          "title": "Lluvia suave · 17",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17,
+          "goal": 5,
+          "qaBand": 4
+        },
+        {
+          "title": "Fiesta de gotas · 18",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18,
+          "goal": 5,
+          "qaBand": 4
+        },
+        {
+          "title": "Lluvia suave · 19",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19,
+          "goal": 5,
+          "qaBand": 4
+        },
+        {
+          "title": "Fiesta de gotas · 20",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20,
+          "goal": 5,
+          "qaBand": 4
+        },
+        {
+          "title": "Lluvia suave · 21",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            1,
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21,
+          "goal": 6,
+          "qaBand": 5
+        },
+        {
+          "title": "Fiesta de gotas · 22",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            2,
+            2,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22,
+          "goal": 6,
+          "qaBand": 5
+        },
+        {
+          "title": "Lluvia suave · 23",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            0,
+            2,
+            1,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23,
+          "goal": 6,
+          "qaBand": 5
+        },
+        {
+          "title": "Fiesta de gotas · 24",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24,
+          "goal": 6,
+          "qaBand": 5
+        },
+        {
+          "title": "Lluvia suave · 25",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            2,
+            0,
+            1,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25,
+          "goal": 6,
+          "qaBand": 5
+        },
+        {
+          "title": "Fiesta de gotas · 26",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            0,
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26,
+          "goal": 7,
+          "qaBand": 6
+        },
+        {
+          "title": "Lluvia suave · 27",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            0,
+            2,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27,
+          "goal": 7,
+          "qaBand": 6
+        },
+        {
+          "title": "Fiesta de gotas · 28",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            1,
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28,
+          "goal": 7,
+          "qaBand": 6
+        },
+        {
+          "title": "Lluvia suave · 29",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            2,
+            0,
+            0,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29,
+          "goal": 7,
+          "qaBand": 6
+        },
+        {
+          "title": "Fiesta de gotas · 30",
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30,
+          "goal": 7,
+          "qaBand": 6
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G014",
+          "n": 1,
+          "entry": [
+            "audio/qa/G014.wav"
+          ],
+          "listen": [
+            "audio/qa/G014.wav"
+          ],
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "goal": 2,
+          "icons": [
+            "🥁",
+            "🌧️",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Tocar 🥁",
+            "Tocar 🌧️",
+            "Escuchar modelo",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G014",
+          "n": 5,
+          "entry": [
+            "audio/qa/G014.wav"
+          ],
+          "listen": [
+            "audio/qa/G014.wav"
+          ],
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "goal": 3,
+          "icons": [
+            "🥁",
+            "🌧️",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Tocar 🥁",
+            "Tocar 🌧️",
+            "Escuchar modelo",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G014",
+          "n": 30,
+          "entry": [
+            "audio/qa/G014.wav"
+          ],
+          "listen": [
+            "audio/qa/G014.wav"
+          ],
+          "prompt": "Mira el modelo y toca los sonidos en ese orden. También puedes jugar libremente.",
+          "goal": 7,
+          "icons": [
+            "🥁",
+            "🌧️",
+            "🪇",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Tocar 🥁",
+            "Tocar 🌧️",
+            "Tocar 🪇",
+            "Escuchar modelo",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0110",
+        "VIS-0115",
+        "VIS-0117",
+        "VIS-0118",
+        "VIS-0119",
+        "VIS-0120",
+        "VIS-0121",
+        "VIS-0122",
+        "VIS-0123"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🌧️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥁",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪇",
+          "niveles": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "drum",
+        "parametros": [
+          130,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/effects/drum.wav",
+          "tipo": [
+            "regla qaAudio"
+          ]
+        },
+        {
+          "ruta": "audio/effects/rain.wav",
+          "tipo": [
+            "regla qaAudio"
+          ]
+        },
+        {
+          "ruta": "audio/effects/shaker.wav",
+          "tipo": [
+            "regla qaAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G014-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G014-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G014.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G014.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G014",
+        "stage": 0,
+        "name": "Rain Drum",
+        "icon": "🥁",
+        "mode": "rhythm",
+        "theme": "music",
+        "sound": "drum"
+      },
+      "niveles": [
+        {
+          "title": "Soft rain",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "goal": 2,
+          "qaBand": 1
+        },
+        {
+          "title": "Drop party",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "goal": 2,
+          "qaBand": 1
+        },
+        {
+          "title": "Soft rain · 3",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3,
+          "goal": 2,
+          "qaBand": 1
+        },
+        {
+          "title": "Drop party · 4",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4,
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Soft rain · 5",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️"
+          ],
+          "pattern": [
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5,
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Drop party · 6",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6,
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Soft rain · 7",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7,
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Drop party · 8",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8,
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Soft rain · 9",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9,
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Drop party · 10",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10,
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Soft rain · 11",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11,
+          "goal": 4,
+          "qaBand": 3
+        },
+        {
+          "title": "Drop party · 12",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12,
+          "goal": 4,
+          "qaBand": 3
+        },
+        {
+          "title": "Soft rain · 13",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13,
+          "goal": 4,
+          "qaBand": 3
+        },
+        {
+          "title": "Drop party · 14",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14,
+          "goal": 4,
+          "qaBand": 3
+        },
+        {
+          "title": "Soft rain · 15",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15,
+          "goal": 4,
+          "qaBand": 3
+        },
+        {
+          "title": "Drop party · 16",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16,
+          "goal": 5,
+          "qaBand": 4
+        },
+        {
+          "title": "Soft rain · 17",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17,
+          "goal": 5,
+          "qaBand": 4
+        },
+        {
+          "title": "Drop party · 18",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18,
+          "goal": 5,
+          "qaBand": 4
+        },
+        {
+          "title": "Soft rain · 19",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19,
+          "goal": 5,
+          "qaBand": 4
+        },
+        {
+          "title": "Drop party · 20",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20,
+          "goal": 5,
+          "qaBand": 4
+        },
+        {
+          "title": "Soft rain · 21",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            1,
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21,
+          "goal": 6,
+          "qaBand": 5
+        },
+        {
+          "title": "Drop party · 22",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            2,
+            2,
+            2,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22,
+          "goal": 6,
+          "qaBand": 5
+        },
+        {
+          "title": "Soft rain · 23",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            0,
+            2,
+            1,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23,
+          "goal": 6,
+          "qaBand": 5
+        },
+        {
+          "title": "Drop party · 24",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24,
+          "goal": 6,
+          "qaBand": 5
+        },
+        {
+          "title": "Soft rain · 25",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            2,
+            0,
+            1,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25,
+          "goal": 6,
+          "qaBand": 5
+        },
+        {
+          "title": "Drop party · 26",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            0,
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26,
+          "goal": 7,
+          "qaBand": 6
+        },
+        {
+          "title": "Soft rain · 27",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            0,
+            0,
+            2,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27,
+          "goal": 7,
+          "qaBand": 6
+        },
+        {
+          "title": "Drop party · 28",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            1,
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28,
+          "goal": 7,
+          "qaBand": 6
+        },
+        {
+          "title": "Soft rain · 29",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            2,
+            0,
+            0,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29,
+          "goal": 7,
+          "qaBand": 6
+        },
+        {
+          "title": "Drop party · 30",
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "items": [
+            "🥁",
+            "🌧️",
+            "🪇"
+          ],
+          "pattern": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30,
+          "goal": 7,
+          "qaBand": 6
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G014",
+          "n": 1,
+          "entry": [
+            "audio/qa/G014.wav"
+          ],
+          "listen": [
+            "audio/qa/G014.wav"
+          ],
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "goal": 2,
+          "icons": [
+            "🥁",
+            "🌧️",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Play 🥁",
+            "Play 🌧️",
+            "Listen to pattern",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G014",
+          "n": 5,
+          "entry": [
+            "audio/qa/G014.wav"
+          ],
+          "listen": [
+            "audio/qa/G014.wav"
+          ],
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "goal": 3,
+          "icons": [
+            "🥁",
+            "🌧️",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Play 🥁",
+            "Play 🌧️",
+            "Listen to pattern",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G014",
+          "n": 30,
+          "entry": [
+            "audio/qa/G014.wav"
+          ],
+          "listen": [
+            "audio/qa/G014.wav"
+          ],
+          "prompt": "Look at the sound pattern. Play the sounds in that order. You can also play freely.",
+          "goal": 7,
+          "icons": [
+            "🥁",
+            "🌧️",
+            "🪇",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Play 🥁",
+            "Play 🌧️",
+            "Play 🪇",
+            "Listen to pattern",
+            "Free play"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0110",
+        "VIS-0115",
+        "VIS-0117",
+        "VIS-0118",
+        "VIS-0119",
+        "VIS-0120",
+        "VIS-0121",
+        "VIS-0122",
+        "VIS-0123"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🌧️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥁",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪇",
+          "niveles": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "drum",
+        "parametros": [
+          130,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/effects/drum.wav",
+          "tipo": [
+            "regla qaAudio"
+          ]
+        },
+        {
+          "ruta": "audio/effects/rain.wav",
+          "tipo": [
+            "regla qaAudio"
+          ]
+        },
+        {
+          "ruta": "audio/effects/shaker.wav",
+          "tipo": [
+            "regla qaAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G014-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G014-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G014.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G014.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

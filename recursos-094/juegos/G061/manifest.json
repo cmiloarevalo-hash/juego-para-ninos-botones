@@ -1,0 +1,2391 @@
+{
+  "id": "G061",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G061",
+        "stage": 5,
+        "name": "Sonidos de la casa",
+        "icon": "🔔",
+        "mode": "listen",
+        "theme": "home",
+        "sound": "bell"
+      },
+      "niveles": [
+        {
+          "title": "¿Qué suena?",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Sonidos cotidianos",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "¿Qué suena? · 3",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Sonidos cotidianos · 4",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "¿Qué suena? · 5",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Sonidos cotidianos · 6",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "¿Qué suena? · 7",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Sonidos cotidianos · 8",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "¿Qué suena? · 9",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            2
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Sonidos cotidianos · 10",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "¿Qué suena? · 11",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Sonidos cotidianos · 12",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            1,
+            2,
+            3,
+            0,
+            2
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "¿Qué suena? · 13",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Sonidos cotidianos · 14",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            3,
+            0,
+            2,
+            1,
+            1
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "¿Qué suena? · 15",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Sonidos cotidianos · 16",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            3,
+            1,
+            0
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "¿Qué suena? · 17",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Sonidos cotidianos · 18",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            1,
+            0,
+            3,
+            2,
+            0
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "¿Qué suena? · 19",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Sonidos cotidianos · 20",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            3,
+            2
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "¿Qué suena? · 21",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Sonidos cotidianos · 22",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            3,
+            1,
+            3
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "¿Qué suena? · 23",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Sonidos cotidianos · 24",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0,
+            0,
+            2
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "¿Qué suena? · 25",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Sonidos cotidianos · 26",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0,
+            0,
+            1
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "¿Qué suena? · 27",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            2,
+            1,
+            0
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Sonidos cotidianos · 28",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            3,
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "¿Qué suena? · 29",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Din don",
+            "Toc toc",
+            "Rin rin"
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Sonidos cotidianos · 30",
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            3,
+            1,
+            3,
+            0
+          ],
+          "audio": [
+            "Tic tac",
+            "Bip bip",
+            "Chu chu",
+            "Pum pum"
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G061",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🔔",
+            "🚪",
+            "📞",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Ayuda",
+            "Escuchar 🔔",
+            "Escuchar 🚪",
+            "Escuchar 📞",
+            "Conocer sonidos"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G061",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "goal": 4,
+          "icons": [
+            "🔊",
+            "🔔",
+            "🚪",
+            "📞",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Ayuda",
+            "Escuchar 🔔",
+            "Escuchar 🚪",
+            "Escuchar 📞",
+            "Conocer sonidos"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G061",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "prompt": "Escucha el sonido y toca el objeto que lo produce.",
+          "goal": 6,
+          "icons": [
+            "🔊",
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Opción 4",
+            "Ayuda",
+            "Escuchar ⏰",
+            "Escuchar 🚗",
+            "Escuchar 🚂",
+            "Escuchar 🥁",
+            "Conocer sonidos"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0117",
+        "VIS-0120",
+        "VIS-0242",
+        "VIS-0359",
+        "VIS-0360",
+        "VIS-0365",
+        "VIS-0524",
+        "VIS-0630",
+        "VIS-0641",
+        "VIS-0644",
+        "VIS-0769",
+        "VIS-0770",
+        "VIS-0771",
+        "VIS-0772",
+        "VIS-0773",
+        "VIS-0774",
+        "VIS-0775",
+        "VIS-0776"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⏰",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📞",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🔔",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚂",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚗",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚪",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥁",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bell",
+        "parametros": [
+          784,
+          "sine",
+          0.22
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/effects/bell.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/car.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/clock.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/door.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/drum.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/phone.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/train.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-1-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-1-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-1-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-2-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-2-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-2-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-2-s3.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G061.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G061",
+        "stage": 5,
+        "name": "Sounds at Home",
+        "icon": "🔔",
+        "mode": "listen",
+        "theme": "home",
+        "sound": "bell"
+      },
+      "niveles": [
+        {
+          "title": "What's the sound?",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Daily sounds",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "What's the sound? · 3",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Daily sounds · 4",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "What's the sound? · 5",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Daily sounds · 6",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "What's the sound? · 7",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Daily sounds · 8",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "What's the sound? · 9",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            2
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Daily sounds · 10",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "What's the sound? · 11",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Daily sounds · 12",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            1,
+            2,
+            3,
+            0,
+            2
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "What's the sound? · 13",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Daily sounds · 14",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            3,
+            0,
+            2,
+            1,
+            1
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "What's the sound? · 15",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Daily sounds · 16",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            3,
+            1,
+            0
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "What's the sound? · 17",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Daily sounds · 18",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            1,
+            0,
+            3,
+            2,
+            0
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "What's the sound? · 19",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Daily sounds · 20",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            3,
+            2
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "What's the sound? · 21",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Daily sounds · 22",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            3,
+            1,
+            3
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "What's the sound? · 23",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Daily sounds · 24",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0,
+            0,
+            2
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "What's the sound? · 25",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Daily sounds · 26",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0,
+            0,
+            1
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "What's the sound? · 27",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            2,
+            1,
+            0
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Daily sounds · 28",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            3,
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "What's the sound? · 29",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "🔔",
+            "🚪",
+            "📞"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Ding dong",
+            "Knock knock",
+            "Ring ring"
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Daily sounds · 30",
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "items": [
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁"
+          ],
+          "answer": [
+            0,
+            2,
+            3,
+            1,
+            3,
+            0
+          ],
+          "audio": [
+            "Tick tock",
+            "Beep beep",
+            "Choo choo",
+            "Drum beat"
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G061",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🔔",
+            "🚪",
+            "📞",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Help",
+            "Listen 🔔",
+            "Listen 🚪",
+            "Listen 📞",
+            "Knowing Sounds"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G061",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "goal": 4,
+          "icons": [
+            "🔊",
+            "🔔",
+            "🚪",
+            "📞",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Help",
+            "Listen 🔔",
+            "Listen 🚪",
+            "Listen 📞",
+            "Knowing Sounds"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G061",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G061.wav"
+          ],
+          "prompt": "Listen to the sound and tap the object that produces it.",
+          "goal": 6,
+          "icons": [
+            "🔊",
+            "⏰",
+            "🚗",
+            "🚂",
+            "🥁",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Option 4",
+            "Help",
+            "Listen ⏰",
+            "Listen 🚗",
+            "Listen 🚂",
+            "Listen 🥁",
+            "Knowing Sounds"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0117",
+        "VIS-0120",
+        "VIS-0242",
+        "VIS-0359",
+        "VIS-0360",
+        "VIS-0365",
+        "VIS-0524",
+        "VIS-0630",
+        "VIS-0641",
+        "VIS-0644",
+        "VIS-0769",
+        "VIS-0770",
+        "VIS-0771",
+        "VIS-0772",
+        "VIS-0773",
+        "VIS-0774",
+        "VIS-0775",
+        "VIS-0776"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⏰",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📞",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🔔",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚂",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚗",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚪",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥁",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bell",
+        "parametros": [
+          784,
+          "sine",
+          0.22
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/effects/bell.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/car.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/clock.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/door.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/drum.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/phone.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/train.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-1-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-1-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-1-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-2-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-2-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-2-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-2-s3.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G061-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G061.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

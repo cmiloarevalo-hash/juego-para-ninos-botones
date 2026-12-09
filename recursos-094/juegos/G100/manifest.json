@@ -1,0 +1,2699 @@
+{
+  "id": "G100",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G100",
+        "stage": 8,
+        "name": "Invento musical",
+        "icon": "🎶",
+        "mode": "instrument",
+        "theme": "workshop",
+        "sound": "bell"
+      },
+      "niveles": [
+        {
+          "title": "Máquina de campanas",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0,
+          "pattern": [
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Caja de música",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0,
+          "pattern": [
+            0,
+            2
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 3",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2,
+          "pattern": [
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Caja de música · 4",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3,
+          "pattern": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 5",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4,
+          "pattern": [
+            2,
+            0
+          ]
+        },
+        {
+          "title": "Caja de música · 6",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5,
+          "pattern": [
+            1,
+            3,
+            0
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 7",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0,
+          "pattern": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Caja de música · 8",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1,
+          "pattern": [
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 9",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2,
+          "pattern": [
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "title": "Caja de música · 10",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3,
+          "pattern": [
+            2,
+            3,
+            2
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 11",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4,
+          "pattern": [
+            4,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Caja de música · 12",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5,
+          "pattern": [
+            4,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 13",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0,
+          "pattern": [
+            4,
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Caja de música · 14",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1,
+          "pattern": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 15",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2,
+          "pattern": [
+            0,
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Caja de música · 16",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3,
+          "pattern": [
+            0,
+            5,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 17",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4,
+          "pattern": [
+            1,
+            2,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Caja de música · 18",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5,
+          "pattern": [
+            1,
+            3,
+            5,
+            4,
+            1
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 19",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0,
+          "pattern": [
+            2,
+            0,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Caja de música · 20",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1,
+          "pattern": [
+            2,
+            3,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 21",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2,
+          "pattern": [
+            3,
+            2,
+            4,
+            5,
+            6,
+            0
+          ]
+        },
+        {
+          "title": "Caja de música · 22",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3,
+          "pattern": [
+            3,
+            6,
+            0,
+            3,
+            4,
+            0
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 23",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4,
+          "pattern": [
+            4,
+            2,
+            3,
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "title": "Caja de música · 24",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5,
+          "pattern": [
+            4,
+            5,
+            6,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 25",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0,
+          "pattern": [
+            5,
+            2,
+            1,
+            3,
+            5,
+            1
+          ]
+        },
+        {
+          "title": "Caja de música · 26",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1,
+          "pattern": [
+            5,
+            6,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 27",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2,
+          "pattern": [
+            6,
+            2,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Caja de música · 28",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3,
+          "pattern": [
+            6,
+            5,
+            2,
+            3,
+            6,
+            4,
+            1
+          ]
+        },
+        {
+          "title": "Máquina de campanas · 29",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4,
+          "pattern": [
+            0,
+            1,
+            5,
+            1,
+            4,
+            5,
+            1
+          ]
+        },
+        {
+          "title": "Caja de música · 30",
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5,
+          "pattern": [
+            0,
+            5,
+            0,
+            6,
+            2,
+            6,
+            1
+          ]
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G100",
+          "n": 1,
+          "entry": [
+            "audio/qa/G100.wav"
+          ],
+          "listen": [
+            "audio/qa/G100.wav"
+          ],
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "goal": 2,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Tocar 🔴",
+            "Tocar 🟡",
+            "Tocar 🔵",
+            "Escuchar modelo",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G100",
+          "n": 5,
+          "entry": [
+            "audio/qa/G100.wav"
+          ],
+          "listen": [
+            "audio/qa/G100.wav"
+          ],
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "goal": 2,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Tocar 🔴",
+            "Tocar 🟡",
+            "Tocar 🔵",
+            "Escuchar modelo",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G100",
+          "n": 30,
+          "entry": [
+            "audio/qa/G100.wav"
+          ],
+          "listen": [
+            "audio/qa/G100.wav"
+          ],
+          "prompt": "Mira el modelo y toca las campanas en ese orden. También puedes jugar libremente.",
+          "goal": 7,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Tocar 🔴",
+            "Tocar 🟡",
+            "Tocar 🔵",
+            "Tocar 🟢",
+            "Tocar 🟣",
+            "Tocar 🟠",
+            "Tocar 🩷",
+            "Escuchar modelo",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0099",
+        "VIS-0100",
+        "VIS-0101",
+        "VIS-0102",
+        "VIS-0103",
+        "VIS-0104",
+        "VIS-0105",
+        "VIS-0106",
+        "VIS-0107",
+        "VIS-0108",
+        "VIS-0109",
+        "VIS-0110",
+        "VIS-0111",
+        "VIS-0112",
+        "VIS-0113",
+        "VIS-0114",
+        "VIS-0116",
+        "VIS-0745"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🔴",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🔵",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟠",
+          "niveles": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟡",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟢",
+          "niveles": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟣",
+          "niveles": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🩷",
+          "niveles": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bell",
+        "parametros": [
+          784,
+          "sine",
+          0.22
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G100-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G100-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G100.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G100.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G100",
+        "stage": 8,
+        "name": "Musical Invention",
+        "icon": "🎶",
+        "mode": "instrument",
+        "theme": "workshop",
+        "sound": "bell"
+      },
+      "niveles": [
+        {
+          "title": "Bell machine",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0,
+          "pattern": [
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Music box",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0,
+          "pattern": [
+            0,
+            2
+          ]
+        },
+        {
+          "title": "Bell machine · 3",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2,
+          "pattern": [
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Music box · 4",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3,
+          "pattern": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Bell machine · 5",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵"
+          ],
+          "notes": [
+            262,
+            294,
+            330
+          ],
+          "goal": 2,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4,
+          "pattern": [
+            2,
+            0
+          ]
+        },
+        {
+          "title": "Music box · 6",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5,
+          "pattern": [
+            1,
+            3,
+            0
+          ]
+        },
+        {
+          "title": "Bell machine · 7",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0,
+          "pattern": [
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Music box · 8",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1,
+          "pattern": [
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Bell machine · 9",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2,
+          "pattern": [
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "title": "Music box · 10",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349
+          ],
+          "goal": 3,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3,
+          "pattern": [
+            2,
+            3,
+            2
+          ]
+        },
+        {
+          "title": "Bell machine · 11",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4,
+          "pattern": [
+            4,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Music box · 12",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5,
+          "pattern": [
+            4,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Bell machine · 13",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0,
+          "pattern": [
+            4,
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Music box · 14",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1,
+          "pattern": [
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Bell machine · 15",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2,
+          "pattern": [
+            0,
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Music box · 16",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3,
+          "pattern": [
+            0,
+            5,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Bell machine · 17",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4,
+          "pattern": [
+            1,
+            2,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Music box · 18",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5,
+          "pattern": [
+            1,
+            3,
+            5,
+            4,
+            1
+          ]
+        },
+        {
+          "title": "Bell machine · 19",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0,
+          "pattern": [
+            2,
+            0,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Music box · 20",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1,
+          "pattern": [
+            2,
+            3,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Bell machine · 21",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2,
+          "pattern": [
+            3,
+            2,
+            4,
+            5,
+            6,
+            0
+          ]
+        },
+        {
+          "title": "Music box · 22",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3,
+          "pattern": [
+            3,
+            6,
+            0,
+            3,
+            4,
+            0
+          ]
+        },
+        {
+          "title": "Bell machine · 23",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4,
+          "pattern": [
+            4,
+            2,
+            3,
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "title": "Music box · 24",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5,
+          "pattern": [
+            4,
+            5,
+            6,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Bell machine · 25",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 6,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0,
+          "pattern": [
+            5,
+            2,
+            1,
+            3,
+            5,
+            1
+          ]
+        },
+        {
+          "title": "Music box · 26",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1,
+          "pattern": [
+            5,
+            6,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Bell machine · 27",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2,
+          "pattern": [
+            6,
+            2,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "title": "Music box · 28",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3,
+          "pattern": [
+            6,
+            5,
+            2,
+            3,
+            6,
+            4,
+            1
+          ]
+        },
+        {
+          "title": "Bell machine · 29",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4,
+          "pattern": [
+            0,
+            1,
+            5,
+            1,
+            4,
+            5,
+            1
+          ]
+        },
+        {
+          "title": "Music box · 30",
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "items": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷"
+          ],
+          "notes": [
+            262,
+            294,
+            330,
+            349,
+            392,
+            440,
+            494
+          ],
+          "goal": 7,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5,
+          "pattern": [
+            0,
+            5,
+            0,
+            6,
+            2,
+            6,
+            1
+          ]
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G100",
+          "n": 1,
+          "entry": [
+            "audio/qa/G100.wav"
+          ],
+          "listen": [
+            "audio/qa/G100.wav"
+          ],
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "goal": 2,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Play 🔴",
+            "Play 🟡",
+            "Play 🔵",
+            "Listen to pattern",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G100",
+          "n": 5,
+          "entry": [
+            "audio/qa/G100.wav"
+          ],
+          "listen": [
+            "audio/qa/G100.wav"
+          ],
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "goal": 2,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Play 🔴",
+            "Play 🟡",
+            "Play 🔵",
+            "Listen to pattern",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G100",
+          "n": 30,
+          "entry": [
+            "audio/qa/G100.wav"
+          ],
+          "listen": [
+            "audio/qa/G100.wav"
+          ],
+          "prompt": "Look at the model. Play the bells in that order. You can also play freely.",
+          "goal": 7,
+          "icons": [
+            "🔴",
+            "🟡",
+            "🔵",
+            "🟢",
+            "🟣",
+            "🟠",
+            "🩷",
+            "🔊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Play 🔴",
+            "Play 🟡",
+            "Play 🔵",
+            "Play 🟢",
+            "Play 🟣",
+            "Play 🟠",
+            "Play 🩷",
+            "Listen to pattern",
+            "Free play"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0099",
+        "VIS-0100",
+        "VIS-0101",
+        "VIS-0102",
+        "VIS-0103",
+        "VIS-0104",
+        "VIS-0105",
+        "VIS-0106",
+        "VIS-0107",
+        "VIS-0108",
+        "VIS-0109",
+        "VIS-0110",
+        "VIS-0111",
+        "VIS-0112",
+        "VIS-0113",
+        "VIS-0114",
+        "VIS-0116",
+        "VIS-0745"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🔴",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🔵",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟠",
+          "niveles": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟡",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟢",
+          "niveles": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟣",
+          "niveles": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🩷",
+          "niveles": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bell",
+        "parametros": [
+          784,
+          "sine",
+          0.22
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G100-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G100-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G100.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G100.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

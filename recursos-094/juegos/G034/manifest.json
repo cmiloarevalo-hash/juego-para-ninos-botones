@@ -1,0 +1,1311 @@
+{
+  "id": "G034",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G034",
+        "stage": 2,
+        "name": "Cepilla los dientes",
+        "icon": "🪥",
+        "mode": "rub",
+        "theme": "bath",
+        "sound": "water"
+      },
+      "niveles": [
+        {
+          "title": "Dientes de arriba",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 1
+        },
+        {
+          "title": "Sonrisa limpia",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2
+        },
+        {
+          "title": "Dientes de arriba · 3",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Sonrisa limpia · 4",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Dientes de arriba · 5",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Sonrisa limpia · 6",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Dientes de arriba · 7",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Sonrisa limpia · 8",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Dientes de arriba · 9",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Sonrisa limpia · 10",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Dientes de arriba · 11",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Sonrisa limpia · 12",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Dientes de arriba · 13",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Sonrisa limpia · 14",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Dientes de arriba · 15",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Sonrisa limpia · 16",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Dientes de arriba · 17",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Sonrisa limpia · 18",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Dientes de arriba · 19",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Sonrisa limpia · 20",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Dientes de arriba · 21",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Sonrisa limpia · 22",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Dientes de arriba · 23",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Sonrisa limpia · 24",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Dientes de arriba · 25",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Sonrisa limpia · 26",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Dientes de arriba · 27",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Sonrisa limpia · 28",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Dientes de arriba · 29",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Sonrisa limpia · 30",
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G034",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "goal": 4,
+          "icons": [
+            "🟤"
+          ],
+          "images": [],
+          "buttons": [
+            "Limpiar mancha 1",
+            "Limpiar mancha 2",
+            "Limpiar mancha 3",
+            "Limpiar mancha 4"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G034",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "goal": 4,
+          "icons": [
+            "🟤"
+          ],
+          "images": [],
+          "buttons": [
+            "Limpiar mancha 1",
+            "Limpiar mancha 2",
+            "Limpiar mancha 3",
+            "Limpiar mancha 4"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G034",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "prompt": "Pasa el cepillo por las manchas de los dientes.",
+          "goal": 6,
+          "icons": [
+            "🟤"
+          ],
+          "images": [],
+          "buttons": [
+            "Limpiar mancha 1",
+            "Limpiar mancha 2",
+            "Limpiar mancha 3",
+            "Limpiar mancha 4",
+            "Limpiar mancha 5",
+            "Limpiar mancha 6"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0391",
+        "VIS-0528",
+        "VIS-0529",
+        "VIS-0557"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🦷",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "water",
+        "parametros": [
+          440,
+          "sine",
+          0.15
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G034-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G034-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G034.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G034",
+        "stage": 2,
+        "name": "Brush Your Teeth",
+        "icon": "🪥",
+        "mode": "rub",
+        "theme": "bath",
+        "sound": "water"
+      },
+      "niveles": [
+        {
+          "title": "Top Teeth",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 1
+        },
+        {
+          "title": "Clean smile",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2
+        },
+        {
+          "title": "Top Teeth · 3",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Clean smile · 4",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Top Teeth · 5",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Clean smile · 6",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Top Teeth · 7",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Clean smile · 8",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Top Teeth · 9",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Clean smile · 10",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Top Teeth · 11",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Clean smile · 12",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Top Teeth · 13",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Clean smile · 14",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Top Teeth · 15",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Clean smile · 16",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Top Teeth · 17",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Clean smile · 18",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Top Teeth · 19",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Clean smile · 20",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Top Teeth · 21",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Clean smile · 22",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Top Teeth · 23",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Clean smile · 24",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Top Teeth · 25",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Clean smile · 26",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Top Teeth · 27",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Clean smile · 28",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Top Teeth · 29",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Clean smile · 30",
+          "prompt": "Brush the marks off the teeth.",
+          "items": [
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷",
+            "🦷"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G034",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "prompt": "Brush the marks off the teeth.",
+          "goal": 4,
+          "icons": [
+            "🟤"
+          ],
+          "images": [],
+          "buttons": [
+            "Clean spot 1",
+            "Clean spot 2",
+            "Clean spot 3",
+            "Clean spot 4"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G034",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "prompt": "Brush the marks off the teeth.",
+          "goal": 4,
+          "icons": [
+            "🟤"
+          ],
+          "images": [],
+          "buttons": [
+            "Clean spot 1",
+            "Clean spot 2",
+            "Clean spot 3",
+            "Clean spot 4"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G034",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G034.wav"
+          ],
+          "prompt": "Brush the marks off the teeth.",
+          "goal": 6,
+          "icons": [
+            "🟤"
+          ],
+          "images": [],
+          "buttons": [
+            "Clean spot 1",
+            "Clean spot 2",
+            "Clean spot 3",
+            "Clean spot 4",
+            "Clean spot 5",
+            "Clean spot 6"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0391",
+        "VIS-0528",
+        "VIS-0529",
+        "VIS-0557"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🦷",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "water",
+        "parametros": [
+          440,
+          "sine",
+          0.15
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G034-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G034-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G034.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

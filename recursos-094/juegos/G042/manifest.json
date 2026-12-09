@@ -1,0 +1,1351 @@
+{
+  "id": "G042",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G042",
+        "stage": 3,
+        "name": "Semáforo del peatón",
+        "icon": "🚦",
+        "mode": "signal",
+        "theme": "road",
+        "sound": "bell"
+      },
+      "niveles": [
+        {
+          "title": "Cruzar con cuidado",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3,
+          "voiceBase": 1
+        },
+        {
+          "title": "Paseo con mamá",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 2
+        },
+        {
+          "title": "Cruzar con cuidado · 3",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Paseo con mamá · 4",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Cruzar con cuidado · 5",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Paseo con mamá · 6",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6,
+          "avatar": "👣"
+        },
+        {
+          "title": "Cruzar con cuidado · 7",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Paseo con mamá · 8",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Cruzar con cuidado · 9",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Paseo con mamá · 10",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10,
+          "avatar": "👣"
+        },
+        {
+          "title": "Cruzar con cuidado · 11",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Paseo con mamá · 12",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Cruzar con cuidado · 13",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Paseo con mamá · 14",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14,
+          "avatar": "👣"
+        },
+        {
+          "title": "Cruzar con cuidado · 15",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Paseo con mamá · 16",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Cruzar con cuidado · 17",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Paseo con mamá · 18",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Cruzar con cuidado · 19",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Paseo con mamá · 20",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20,
+          "avatar": "👣"
+        },
+        {
+          "title": "Cruzar con cuidado · 21",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Paseo con mamá · 22",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Cruzar con cuidado · 23",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Paseo con mamá · 24",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24,
+          "avatar": "👣"
+        },
+        {
+          "title": "Cruzar con cuidado · 25",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Paseo con mamá · 26",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Cruzar con cuidado · 27",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Paseo con mamá · 28",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28,
+          "avatar": "👣"
+        },
+        {
+          "title": "Cruzar con cuidado · 29",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Paseo con mamá · 30",
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30,
+          "avatar": "🧍"
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G042",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "goal": 3,
+          "icons": [
+            "👀"
+          ],
+          "images": [],
+          "buttons": [
+            "Mira con un adulto"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G042",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "goal": 3,
+          "icons": [
+            "👀"
+          ],
+          "images": [],
+          "buttons": [
+            "Mira con un adulto"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G042",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "prompt": "Detente y mira con un adulto. Cuando sea seguro, cruza acompañado.",
+          "goal": 6,
+          "icons": [
+            "👀"
+          ],
+          "images": [],
+          "buttons": [
+            "Mira con un adulto"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0102",
+        "VIS-0344",
+        "VIS-0658",
+        "VIS-0660",
+        "VIS-0661",
+        "VIS-0662",
+        "VIS-0663",
+        "VIS-0664",
+        "VIS-0665"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "avatar",
+          "valor": "👣",
+          "niveles": [
+            6,
+            10,
+            14,
+            20,
+            24,
+            28
+          ]
+        },
+        {
+          "campo": "avatar",
+          "valor": "🚶",
+          "niveles": [
+            3,
+            7,
+            11,
+            15,
+            17,
+            21,
+            25,
+            29
+          ]
+        },
+        {
+          "campo": "avatar",
+          "valor": "🧍",
+          "niveles": [
+            4,
+            8,
+            12,
+            16,
+            18,
+            22,
+            26,
+            30
+          ]
+        },
+        {
+          "campo": "avatar",
+          "valor": "🧒",
+          "niveles": [
+            5,
+            9,
+            13,
+            19,
+            23,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🛑",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟢",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bell",
+        "parametros": [
+          784,
+          "sine",
+          0.22
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G042-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G042-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G042.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G042",
+        "stage": 3,
+        "name": "Crosswalk Lights",
+        "icon": "🚦",
+        "mode": "signal",
+        "theme": "road",
+        "sound": "bell"
+      },
+      "niveles": [
+        {
+          "title": "Crossing Carefully",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3,
+          "voiceBase": 1
+        },
+        {
+          "title": "Walk with Mom",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 2
+        },
+        {
+          "title": "Crossing Carefully · 3",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Walk with Mom · 4",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Crossing Carefully · 5",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Walk with Mom · 6",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6,
+          "avatar": "👣"
+        },
+        {
+          "title": "Crossing Carefully · 7",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Walk with Mom · 8",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Crossing Carefully · 9",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 3,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Walk with Mom · 10",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10,
+          "avatar": "👣"
+        },
+        {
+          "title": "Crossing Carefully · 11",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Walk with Mom · 12",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Crossing Carefully · 13",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Walk with Mom · 14",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14,
+          "avatar": "👣"
+        },
+        {
+          "title": "Crossing Carefully · 15",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Walk with Mom · 16",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Crossing Carefully · 17",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Walk with Mom · 18",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Crossing Carefully · 19",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 4,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Walk with Mom · 20",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20,
+          "avatar": "👣"
+        },
+        {
+          "title": "Crossing Carefully · 21",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Walk with Mom · 22",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Crossing Carefully · 23",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Walk with Mom · 24",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24,
+          "avatar": "👣"
+        },
+        {
+          "title": "Crossing Carefully · 25",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Walk with Mom · 26",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26,
+          "avatar": "🧍"
+        },
+        {
+          "title": "Crossing Carefully · 27",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27,
+          "avatar": "🧒"
+        },
+        {
+          "title": "Walk with Mom · 28",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28,
+          "avatar": "👣"
+        },
+        {
+          "title": "Crossing Carefully · 29",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 5,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29,
+          "avatar": "🚶"
+        },
+        {
+          "title": "Walk with Mom · 30",
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "items": [
+            "🛑",
+            "🟢"
+          ],
+          "goal": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30,
+          "avatar": "🧍"
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G042",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "goal": 3,
+          "icons": [
+            "👀"
+          ],
+          "images": [],
+          "buttons": [
+            "Look with a grown-up"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G042",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "goal": 3,
+          "icons": [
+            "👀"
+          ],
+          "images": [],
+          "buttons": [
+            "Look with a grown-up"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G042",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G042.wav"
+          ],
+          "prompt": "Stop and look with a grown-up. When it's safe, cross together.",
+          "goal": 6,
+          "icons": [
+            "👀"
+          ],
+          "images": [],
+          "buttons": [
+            "Look with a grown-up"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0102",
+        "VIS-0344",
+        "VIS-0658",
+        "VIS-0660",
+        "VIS-0661",
+        "VIS-0662",
+        "VIS-0663",
+        "VIS-0664",
+        "VIS-0665"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "avatar",
+          "valor": "👣",
+          "niveles": [
+            6,
+            10,
+            14,
+            20,
+            24,
+            28
+          ]
+        },
+        {
+          "campo": "avatar",
+          "valor": "🚶",
+          "niveles": [
+            3,
+            7,
+            11,
+            15,
+            17,
+            21,
+            25,
+            29
+          ]
+        },
+        {
+          "campo": "avatar",
+          "valor": "🧍",
+          "niveles": [
+            4,
+            8,
+            12,
+            16,
+            18,
+            22,
+            26,
+            30
+          ]
+        },
+        {
+          "campo": "avatar",
+          "valor": "🧒",
+          "niveles": [
+            5,
+            9,
+            13,
+            19,
+            23,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🛑",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟢",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bell",
+        "parametros": [
+          784,
+          "sine",
+          0.22
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G042-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G042-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G042.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

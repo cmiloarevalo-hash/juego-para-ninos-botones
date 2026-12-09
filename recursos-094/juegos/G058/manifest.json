@@ -1,0 +1,1341 @@
+{
+  "id": "G058",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G058",
+        "stage": 4,
+        "name": "Llenar vasos",
+        "icon": "🥛",
+        "mode": "hold",
+        "theme": "kitchen",
+        "sound": "water"
+      },
+      "niveles": [
+        {
+          "title": "Un vaso lleno",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🥛"
+          ],
+          "goal": 2,
+          "seconds": 1.15,
+          "voiceBase": 1
+        },
+        {
+          "title": "Vasos para amigos",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🥛"
+          ],
+          "goal": 3,
+          "seconds": 1.4,
+          "voiceBase": 2
+        },
+        {
+          "title": "Un vaso lleno · 3",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🥛"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Vasos para amigos · 4",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🥤"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Un vaso lleno · 5",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🫙"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Vasos para amigos · 6",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🫖"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Un vaso lleno · 7",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🧃"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Vasos para amigos · 8",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "☕"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Un vaso lleno · 9",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🧊"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Vasos para amigos · 10",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🥛"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Un vaso lleno · 11",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🥤"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Vasos para amigos · 12",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🫙"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Un vaso lleno · 13",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🫖"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Vasos para amigos · 14",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🧃"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Un vaso lleno · 15",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "☕"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Vasos para amigos · 16",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🧊"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Un vaso lleno · 17",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🥛"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Vasos para amigos · 18",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🥤"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Un vaso lleno · 19",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🫙"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Vasos para amigos · 20",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🫖"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Un vaso lleno · 21",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🧃"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Vasos para amigos · 22",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "☕"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Un vaso lleno · 23",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🧊"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Vasos para amigos · 24",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🥛"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Un vaso lleno · 25",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🥤"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Vasos para amigos · 26",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🫙"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Un vaso lleno · 27",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "🫖"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Vasos para amigos · 28",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🧃"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Un vaso lleno · 29",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "🫗",
+            "☕"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Vasos para amigos · 30",
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "items": [
+            "💧",
+            "🧊"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G058",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "goal": 2,
+          "icons": [
+            "🫗"
+          ],
+          "images": [],
+          "buttons": [
+            "Mantener pulsado"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G058",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "goal": 2,
+          "icons": [
+            "🫗"
+          ],
+          "images": [],
+          "buttons": [
+            "Mantener pulsado"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G058",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "prompt": "Mantén pulsada la jarra y mira cómo se llena el vaso.",
+          "goal": 4,
+          "icons": [
+            "🫗"
+          ],
+          "images": [],
+          "buttons": [
+            "Mantener pulsado"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0229",
+        "VIS-0232",
+        "VIS-0476",
+        "VIS-0577",
+        "VIS-0607",
+        "VIS-0755",
+        "VIS-0756",
+        "VIS-0757",
+        "VIS-0758",
+        "VIS-0759",
+        "VIS-0760",
+        "VIS-0761"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☕",
+          "niveles": [
+            8,
+            15,
+            22,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥛",
+          "niveles": [
+            1,
+            2,
+            3,
+            10,
+            17,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥤",
+          "niveles": [
+            4,
+            11,
+            18,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧃",
+          "niveles": [
+            7,
+            14,
+            21,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧊",
+          "niveles": [
+            9,
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🫖",
+          "niveles": [
+            6,
+            13,
+            20,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🫗",
+          "niveles": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🫙",
+          "niveles": [
+            5,
+            12,
+            19,
+            26
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "water",
+        "parametros": [
+          440,
+          "sine",
+          0.15
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G058-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G058-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G058.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G058",
+        "stage": 4,
+        "name": "Fill the Cups",
+        "icon": "🥛",
+        "mode": "hold",
+        "theme": "kitchen",
+        "sound": "water"
+      },
+      "niveles": [
+        {
+          "title": "A full glass",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🥛"
+          ],
+          "goal": 2,
+          "seconds": 1.15,
+          "voiceBase": 1
+        },
+        {
+          "title": "Glasses for friends",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🥛"
+          ],
+          "goal": 3,
+          "seconds": 1.4,
+          "voiceBase": 2
+        },
+        {
+          "title": "A full glass · 3",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🥛"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Glasses for friends · 4",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🥤"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "A full glass · 5",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🫙"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Glasses for friends · 6",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🫖"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "A full glass · 7",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🧃"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Glasses for friends · 8",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "☕"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "A full glass · 9",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🧊"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Glasses for friends · 10",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🥛"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "A full glass · 11",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🥤"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Glasses for friends · 12",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🫙"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "A full glass · 13",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🫖"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Glasses for friends · 14",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🧃"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "A full glass · 15",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "☕"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Glasses for friends · 16",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🧊"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "A full glass · 17",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🥛"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Glasses for friends · 18",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🥤"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "A full glass · 19",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🫙"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Glasses for friends · 20",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🫖"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "A full glass · 21",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🧃"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Glasses for friends · 22",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "☕"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "A full glass · 23",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🧊"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Glasses for friends · 24",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🥛"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "A full glass · 25",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🥤"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Glasses for friends · 26",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🫙"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "A full glass · 27",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "🫖"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Glasses for friends · 28",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🧃"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "A full glass · 29",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "🫗",
+            "☕"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Glasses for friends · 30",
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "items": [
+            "💧",
+            "🧊"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G058",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "goal": 2,
+          "icons": [
+            "🫗"
+          ],
+          "images": [],
+          "buttons": [
+            "Keep Pressed"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G058",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "goal": 2,
+          "icons": [
+            "🫗"
+          ],
+          "images": [],
+          "buttons": [
+            "Keep Pressed"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G058",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G058.wav"
+          ],
+          "prompt": "Hold the pitcher down and watch the glass fill.",
+          "goal": 4,
+          "icons": [
+            "🫗"
+          ],
+          "images": [],
+          "buttons": [
+            "Keep Pressed"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0229",
+        "VIS-0232",
+        "VIS-0476",
+        "VIS-0577",
+        "VIS-0607",
+        "VIS-0755",
+        "VIS-0756",
+        "VIS-0757",
+        "VIS-0758",
+        "VIS-0759",
+        "VIS-0760",
+        "VIS-0761"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☕",
+          "niveles": [
+            8,
+            15,
+            22,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥛",
+          "niveles": [
+            1,
+            2,
+            3,
+            10,
+            17,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥤",
+          "niveles": [
+            4,
+            11,
+            18,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧃",
+          "niveles": [
+            7,
+            14,
+            21,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧊",
+          "niveles": [
+            9,
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🫖",
+          "niveles": [
+            6,
+            13,
+            20,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🫗",
+          "niveles": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🫙",
+          "niveles": [
+            5,
+            12,
+            19,
+            26
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "water",
+        "parametros": [
+          440,
+          "sine",
+          0.15
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G058-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G058-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G058.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

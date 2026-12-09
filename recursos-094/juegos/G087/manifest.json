@@ -1,0 +1,1327 @@
+{
+  "id": "G087",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G087",
+        "stage": 7,
+        "name": "Cohete de papel",
+        "icon": "🚀",
+        "mode": "hold",
+        "theme": "space",
+        "sound": "wind"
+      },
+      "niveles": [
+        {
+          "title": "Despega el cohete",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 2,
+          "seconds": 1.25,
+          "voiceBase": 1
+        },
+        {
+          "title": "Viaje a la luna",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 3,
+          "seconds": 1.5,
+          "voiceBase": 2
+        },
+        {
+          "title": "Despega el cohete · 3",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Viaje a la luna · 4",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Despega el cohete · 5",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🪐"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Viaje a la luna · 6",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌍"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Despega el cohete · 7",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "✨"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Viaje a la luna · 8",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌟"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Despega el cohete · 9",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌙"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Viaje a la luna · 10",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Despega el cohete · 11",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Viaje a la luna · 12",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🪐"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Despega el cohete · 13",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌍"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Viaje a la luna · 14",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "✨"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Despega el cohete · 15",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌟"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Viaje a la luna · 16",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌙"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Despega el cohete · 17",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Viaje a la luna · 18",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Despega el cohete · 19",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🪐"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Viaje a la luna · 20",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌍"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Despega el cohete · 21",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "✨"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Viaje a la luna · 22",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌟"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Despega el cohete · 23",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌙"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Viaje a la luna · 24",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Despega el cohete · 25",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Viaje a la luna · 26",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🪐"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Despega el cohete · 27",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌍"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Viaje a la luna · 28",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "✨"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Despega el cohete · 29",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌟"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Viaje a la luna · 30",
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "items": [
+            "🚀",
+            "🌙"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G087",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "goal": 2,
+          "icons": [
+            "🚀"
+          ],
+          "images": [],
+          "buttons": [
+            "Despegar"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G087",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "goal": 2,
+          "icons": [
+            "🚀"
+          ],
+          "images": [],
+          "buttons": [
+            "Despegar"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G087",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "prompt": "Toca el cohete y mira cómo despega.",
+          "goal": 4,
+          "icons": [
+            "🚀"
+          ],
+          "images": [],
+          "buttons": [
+            "Despegar"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0134",
+        "VIS-0135",
+        "VIS-0136",
+        "VIS-0171",
+        "VIS-0172",
+        "VIS-0191",
+        "VIS-0476",
+        "VIS-0951",
+        "VIS-0952",
+        "VIS-0956",
+        "VIS-0988"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "✨",
+          "niveles": [
+            7,
+            14,
+            21,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            1,
+            4,
+            11,
+            18,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌍",
+          "niveles": [
+            6,
+            13,
+            20,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌕",
+          "niveles": [
+            2,
+            3,
+            10,
+            17,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            9,
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌟",
+          "niveles": [
+            8,
+            15,
+            22,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚀",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪐",
+          "niveles": [
+            5,
+            12,
+            19,
+            26
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wind",
+        "parametros": [
+          294,
+          "sine",
+          0.2
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G087-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G087-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G087.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G087",
+        "stage": 7,
+        "name": "Paper Rocket",
+        "icon": "🚀",
+        "mode": "hold",
+        "theme": "space",
+        "sound": "wind"
+      },
+      "niveles": [
+        {
+          "title": "Fire the rocket",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 2,
+          "seconds": 1.25,
+          "voiceBase": 1
+        },
+        {
+          "title": "Trip to the moon",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 3,
+          "seconds": 1.5,
+          "voiceBase": 2
+        },
+        {
+          "title": "Fire the rocket · 3",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Trip to the moon · 4",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Fire the rocket · 5",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🪐"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Trip to the moon · 6",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌍"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Fire the rocket · 7",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "✨"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Trip to the moon · 8",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌟"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Fire the rocket · 9",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌙"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Trip to the moon · 10",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 2,
+          "seconds": 1,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Fire the rocket · 11",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Trip to the moon · 12",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🪐"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Fire the rocket · 13",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌍"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Trip to the moon · 14",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "✨"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Fire the rocket · 15",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌟"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Trip to the moon · 16",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌙"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Fire the rocket · 17",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Trip to the moon · 18",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Fire the rocket · 19",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🪐"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Trip to the moon · 20",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌍"
+          ],
+          "goal": 3,
+          "seconds": 1.2,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Fire the rocket · 21",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "✨"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Trip to the moon · 22",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌟"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Fire the rocket · 23",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌙"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Trip to the moon · 24",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌕"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Fire the rocket · 25",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "⭐"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Trip to the moon · 26",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🪐"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Fire the rocket · 27",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌍"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Trip to the moon · 28",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "✨"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Fire the rocket · 29",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌟"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Trip to the moon · 30",
+          "prompt": "Tap the rocket and watch it take off.",
+          "items": [
+            "🚀",
+            "🌙"
+          ],
+          "goal": 4,
+          "seconds": 1.4,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G087",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "prompt": "Tap the rocket and watch it take off.",
+          "goal": 2,
+          "icons": [
+            "🚀"
+          ],
+          "images": [],
+          "buttons": [
+            "Take off"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G087",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "prompt": "Tap the rocket and watch it take off.",
+          "goal": 2,
+          "icons": [
+            "🚀"
+          ],
+          "images": [],
+          "buttons": [
+            "Take off"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G087",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G087.wav"
+          ],
+          "prompt": "Tap the rocket and watch it take off.",
+          "goal": 4,
+          "icons": [
+            "🚀"
+          ],
+          "images": [],
+          "buttons": [
+            "Take off"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0134",
+        "VIS-0135",
+        "VIS-0136",
+        "VIS-0171",
+        "VIS-0172",
+        "VIS-0191",
+        "VIS-0476",
+        "VIS-0951",
+        "VIS-0952",
+        "VIS-0956",
+        "VIS-0988"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "✨",
+          "niveles": [
+            7,
+            14,
+            21,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            1,
+            4,
+            11,
+            18,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌍",
+          "niveles": [
+            6,
+            13,
+            20,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌕",
+          "niveles": [
+            2,
+            3,
+            10,
+            17,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            9,
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌟",
+          "niveles": [
+            8,
+            15,
+            22,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚀",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪐",
+          "niveles": [
+            5,
+            12,
+            19,
+            26
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wind",
+        "parametros": [
+          294,
+          "sine",
+          0.2
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G087-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G087-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G087.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

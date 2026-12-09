@@ -1,0 +1,2935 @@
+{
+  "id": "G089",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "Muñeco volumétrico, accesorios anatómicos y compatibles; controles completos en pantalla.",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G089",
+        "stage": 7,
+        "name": "Nieve y muñecos",
+        "icon": "⛄",
+        "mode": "dress",
+        "theme": "snow",
+        "sound": "chime"
+      },
+      "niveles": [
+        {
+          "title": "Muñeco de nieve",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🥕",
+            "🌸",
+            "⭐",
+            "🧣",
+            "🎩",
+            "🧤"
+          ],
+          "base": "⛄",
+          "slots": 2,
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "🥕",
+            "🌸"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧤",
+            "🧢",
+            "🥕",
+            "🎀",
+            "❄️",
+            "👓"
+          ],
+          "base": "⛄",
+          "slots": 2,
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "🥕",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 3",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "👒",
+            "🧣",
+            "👓",
+            "🧤",
+            "🥕",
+            "⭐"
+          ],
+          "base": "⛄",
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2,
+          "model": [
+            "🥕",
+            "🧣"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 4",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "⭐",
+            "🥕",
+            "🧣",
+            "🧤",
+            "🎩",
+            "🌸"
+          ],
+          "base": "⛄",
+          "slots": 2,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3,
+          "model": [
+            "🥕",
+            "🌸"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 5",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "👓",
+            "🎀",
+            "🧢",
+            "🥕",
+            "🧤",
+            "❄️"
+          ],
+          "base": "⛄",
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4,
+          "model": [
+            "🥕",
+            "🎀"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 6",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🥕",
+            "🧣",
+            "🧤",
+            "👒",
+            "⭐",
+            "👓"
+          ],
+          "base": "⛄",
+          "slots": 3,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5,
+          "model": [
+            "🥕",
+            "🧤",
+            "⭐"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 7",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "⭐",
+            "🌸",
+            "🧤",
+            "🎩",
+            "🧣",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 3,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0,
+          "model": [
+            "🥕",
+            "🌸",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 8",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧢",
+            "❄️",
+            "👓",
+            "🧤",
+            "🎀",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 3,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1,
+          "model": [
+            "🥕",
+            "❄️",
+            "🎀"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 9",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧣",
+            "👓",
+            "🥕",
+            "🧤",
+            "⭐",
+            "👒"
+          ],
+          "base": "⛄",
+          "slots": 3,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2,
+          "model": [
+            "👒",
+            "👓",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 10",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🎩",
+            "🌸",
+            "🧤",
+            "⭐",
+            "🥕",
+            "🧣"
+          ],
+          "base": "⛄",
+          "slots": 3,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3,
+          "model": [
+            "🧣",
+            "⭐",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 11",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧤",
+            "🎀",
+            "🥕",
+            "👓",
+            "❄️",
+            "🧢"
+          ],
+          "base": "⛄",
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4,
+          "model": [
+            "🧤",
+            "👓",
+            "🧢",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 12",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "⭐",
+            "🥕",
+            "👒",
+            "👓",
+            "🧤",
+            "🧣"
+          ],
+          "base": "⛄",
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5,
+          "model": [
+            "👒",
+            "🧤",
+            "👓",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 13",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🥕",
+            "🌸",
+            "🧣",
+            "🧤",
+            "⭐",
+            "🎩"
+          ],
+          "base": "⛄",
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0,
+          "model": [
+            "🥕",
+            "🎩",
+            "⭐",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 14",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "❄️",
+            "🎀",
+            "👓",
+            "🥕",
+            "🧢",
+            "🧤"
+          ],
+          "base": "⛄",
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1,
+          "model": [
+            "🥕",
+            "👓",
+            "🧤",
+            "🧢"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 15",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "👒",
+            "👓",
+            "⭐",
+            "🥕",
+            "🧣",
+            "🧤"
+          ],
+          "base": "⛄",
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2,
+          "model": [
+            "👓",
+            "🥕",
+            "👒",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 16",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧤",
+            "🥕",
+            "🎩",
+            "🧣",
+            "🌸",
+            "⭐"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3,
+          "model": [
+            "🧤",
+            "⭐",
+            "🥕",
+            "🧣",
+            "🎩"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 17",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧤",
+            "🧢",
+            "❄️",
+            "🎀",
+            "🥕",
+            "👓"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4,
+          "model": [
+            "❄️",
+            "🥕",
+            "🧤",
+            "🎀",
+            "🧢"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 18",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "👓",
+            "🧣",
+            "🥕",
+            "🧤",
+            "👒",
+            "⭐"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5,
+          "model": [
+            "🥕",
+            "🧤",
+            "🧣",
+            "⭐",
+            "👒"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 19",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧣",
+            "🎩",
+            "⭐",
+            "🥕",
+            "🧤",
+            "🌸"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0,
+          "model": [
+            "🎩",
+            "⭐",
+            "🧤",
+            "🥕",
+            "🧣"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 20",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧤",
+            "🎀",
+            "🧢",
+            "🥕",
+            "👓",
+            "❄️"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1,
+          "model": [
+            "🧢",
+            "🧤",
+            "🎀",
+            "🥕",
+            "❄️"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 21",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "👓",
+            "🧣",
+            "🧤",
+            "⭐",
+            "👒",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2,
+          "model": [
+            "🧤",
+            "🧣",
+            "⭐",
+            "👒",
+            "🥕",
+            "👓"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 22",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧣",
+            "🌸",
+            "🧤",
+            "⭐",
+            "🎩",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3,
+          "model": [
+            "⭐",
+            "🧣",
+            "🎩",
+            "🥕",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 23",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧢",
+            "❄️",
+            "🎀",
+            "👓",
+            "🧤",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4,
+          "model": [
+            "🎀",
+            "👓",
+            "🧢",
+            "🧤",
+            "🥕",
+            "❄️"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 24",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧤",
+            "👓",
+            "🧣",
+            "⭐",
+            "🥕",
+            "👒"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5,
+          "model": [
+            "👒",
+            "⭐",
+            "🧣",
+            "👓",
+            "🥕",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 25",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🎩",
+            "🧤",
+            "🥕",
+            "⭐",
+            "🌸",
+            "🧣"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0,
+          "model": [
+            "🧣",
+            "🎩",
+            "🌸",
+            "🥕",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 26",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "👓",
+            "❄️",
+            "🥕",
+            "🧢",
+            "🧤",
+            "🎀"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1,
+          "model": [
+            "🎀",
+            "🧢",
+            "🧤",
+            "❄️",
+            "🥕",
+            "👓"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 27",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🧤",
+            "🥕",
+            "👒",
+            "👓",
+            "⭐",
+            "🧣"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2,
+          "model": [
+            "🧤",
+            "👓",
+            "🧣",
+            "👒",
+            "⭐",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 28",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "🥕",
+            "🌸",
+            "⭐",
+            "🧤",
+            "🧣",
+            "🎩"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3,
+          "model": [
+            "🎩",
+            "🧤",
+            "🌸",
+            "🧣",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Muñeco de nieve · 29",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "❄️",
+            "👓",
+            "🧢",
+            "🥕",
+            "🎀",
+            "🧤"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4,
+          "model": [
+            "🎀",
+            "🧤",
+            "❄️",
+            "🧢",
+            "👓",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Fiesta de nieve · 30",
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "items": [
+            "⭐",
+            "🥕",
+            "🧣",
+            "👒",
+            "👓",
+            "🧤"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5,
+          "model": [
+            "🧤",
+            "🥕",
+            "🧣",
+            "⭐",
+            "👒",
+            "👓"
+          ]
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G089",
+          "n": 1,
+          "entry": [
+            "audio/qa/G089.wav"
+          ],
+          "listen": [
+            "audio/qa/G089.wav"
+          ],
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "goal": 2,
+          "icons": [
+            "🥕",
+            "🌸",
+            "⭐",
+            "🧣",
+            "🎩",
+            "🧤",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir 🥕",
+            "Elegir 🌸",
+            "Elegir ⭐",
+            "Elegir 🧣",
+            "Elegir 🎩",
+            "Elegir 🧤",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G089",
+          "n": 5,
+          "entry": [
+            "audio/qa/G089.wav"
+          ],
+          "listen": [
+            "audio/qa/G089.wav"
+          ],
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "goal": 2,
+          "icons": [
+            "👓",
+            "🎀",
+            "🧢",
+            "🥕",
+            "🧤",
+            "❄️",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir 👓",
+            "Elegir 🎀",
+            "Elegir 🧢",
+            "Elegir 🥕",
+            "Elegir 🧤",
+            "Elegir ❄️",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G089",
+          "n": 30,
+          "entry": [
+            "audio/qa/G089.wav"
+          ],
+          "listen": [
+            "audio/qa/G089.wav"
+          ],
+          "prompt": "Decora el muñeco de nieve con los accesorios del modelo. También puedes crear libremente.",
+          "goal": 6,
+          "icons": [
+            "⭐",
+            "🥕",
+            "🧣",
+            "👒",
+            "👓",
+            "🧤",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir ⭐",
+            "Elegir 🥕",
+            "Elegir 🧣",
+            "Elegir 👒",
+            "Elegir 👓",
+            "Elegir 🧤",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0134",
+        "VIS-0151",
+        "VIS-0254",
+        "VIS-0255",
+        "VIS-0257",
+        "VIS-0314",
+        "VIS-0316",
+        "VIS-0317",
+        "VIS-0319",
+        "VIS-0324",
+        "VIS-0329",
+        "VIS-0333",
+        "VIS-0334",
+        "VIS-0336",
+        "VIS-0337",
+        "VIS-0338",
+        "VIS-0339",
+        "VIS-0340",
+        "VIS-0342",
+        "VIS-0343",
+        "VIS-0345",
+        "VIS-0349",
+        "VIS-0352",
+        "VIS-0457",
+        "VIS-0461",
+        "VIS-0536",
+        "VIS-0537",
+        "VIS-0542",
+        "VIS-0549",
+        "VIS-0551",
+        "VIS-0556",
+        "VIS-0596",
+        "VIS-0604",
+        "VIS-0621",
+        "VIS-0990",
+        "VIS-0991"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "base",
+          "valor": "⛄",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "❄️",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎀",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎩",
+          "niveles": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👒",
+          "niveles": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👓",
+          "niveles": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            11,
+            12,
+            14,
+            15,
+            17,
+            18,
+            20,
+            21,
+            23,
+            24,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥕",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧢",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧣",
+          "niveles": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧤",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "❄️",
+          "niveles": [
+            8,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "⭐",
+          "niveles": [
+            6,
+            10,
+            13,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            4,
+            7,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎀",
+          "niveles": [
+            5,
+            8,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎩",
+          "niveles": [
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👒",
+          "niveles": [
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👓",
+          "niveles": [
+            9,
+            11,
+            12,
+            14,
+            15,
+            21,
+            23,
+            24,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🥕",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧢",
+          "niveles": [
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧣",
+          "niveles": [
+            3,
+            10,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧤",
+          "niveles": [
+            2,
+            6,
+            7,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "chime",
+        "parametros": [
+          660,
+          "sine",
+          0.19
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G089-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G089-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G089.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G089.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G089",
+        "stage": 7,
+        "name": "Snow and Snowmen",
+        "icon": "⛄",
+        "mode": "dress",
+        "theme": "snow",
+        "sound": "chime"
+      },
+      "niveles": [
+        {
+          "title": "Snowman",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🥕",
+            "🌸",
+            "⭐",
+            "🧣",
+            "🎩",
+            "🧤"
+          ],
+          "base": "⛄",
+          "slots": 2,
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "🥕",
+            "🌸"
+          ]
+        },
+        {
+          "title": "Snow party",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧤",
+            "🧢",
+            "🥕",
+            "🎀",
+            "❄️",
+            "👓"
+          ],
+          "base": "⛄",
+          "slots": 2,
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "🥕",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Snowman · 3",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "👒",
+            "🧣",
+            "👓",
+            "🧤",
+            "🥕",
+            "⭐"
+          ],
+          "base": "⛄",
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2,
+          "model": [
+            "🥕",
+            "🧣"
+          ]
+        },
+        {
+          "title": "Snow party · 4",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "⭐",
+            "🥕",
+            "🧣",
+            "🧤",
+            "🎩",
+            "🌸"
+          ],
+          "base": "⛄",
+          "slots": 2,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3,
+          "model": [
+            "🥕",
+            "🌸"
+          ]
+        },
+        {
+          "title": "Snowman · 5",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "👓",
+            "🎀",
+            "🧢",
+            "🥕",
+            "🧤",
+            "❄️"
+          ],
+          "base": "⛄",
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4,
+          "model": [
+            "🥕",
+            "🎀"
+          ]
+        },
+        {
+          "title": "Snow party · 6",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🥕",
+            "🧣",
+            "🧤",
+            "👒",
+            "⭐",
+            "👓"
+          ],
+          "base": "⛄",
+          "slots": 3,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5,
+          "model": [
+            "🥕",
+            "🧤",
+            "⭐"
+          ]
+        },
+        {
+          "title": "Snowman · 7",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "⭐",
+            "🌸",
+            "🧤",
+            "🎩",
+            "🧣",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 3,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0,
+          "model": [
+            "🥕",
+            "🌸",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Snow party · 8",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧢",
+            "❄️",
+            "👓",
+            "🧤",
+            "🎀",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 3,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1,
+          "model": [
+            "🥕",
+            "❄️",
+            "🎀"
+          ]
+        },
+        {
+          "title": "Snowman · 9",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧣",
+            "👓",
+            "🥕",
+            "🧤",
+            "⭐",
+            "👒"
+          ],
+          "base": "⛄",
+          "slots": 3,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2,
+          "model": [
+            "👒",
+            "👓",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Snow party · 10",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🎩",
+            "🌸",
+            "🧤",
+            "⭐",
+            "🥕",
+            "🧣"
+          ],
+          "base": "⛄",
+          "slots": 3,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3,
+          "model": [
+            "🧣",
+            "⭐",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Snowman · 11",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧤",
+            "🎀",
+            "🥕",
+            "👓",
+            "❄️",
+            "🧢"
+          ],
+          "base": "⛄",
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4,
+          "model": [
+            "🧤",
+            "👓",
+            "🧢",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Snow party · 12",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "⭐",
+            "🥕",
+            "👒",
+            "👓",
+            "🧤",
+            "🧣"
+          ],
+          "base": "⛄",
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5,
+          "model": [
+            "👒",
+            "🧤",
+            "👓",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Snowman · 13",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🥕",
+            "🌸",
+            "🧣",
+            "🧤",
+            "⭐",
+            "🎩"
+          ],
+          "base": "⛄",
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0,
+          "model": [
+            "🥕",
+            "🎩",
+            "⭐",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Snow party · 14",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "❄️",
+            "🎀",
+            "👓",
+            "🥕",
+            "🧢",
+            "🧤"
+          ],
+          "base": "⛄",
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1,
+          "model": [
+            "🥕",
+            "👓",
+            "🧤",
+            "🧢"
+          ]
+        },
+        {
+          "title": "Snowman · 15",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "👒",
+            "👓",
+            "⭐",
+            "🥕",
+            "🧣",
+            "🧤"
+          ],
+          "base": "⛄",
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2,
+          "model": [
+            "👓",
+            "🥕",
+            "👒",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Snow party · 16",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧤",
+            "🥕",
+            "🎩",
+            "🧣",
+            "🌸",
+            "⭐"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3,
+          "model": [
+            "🧤",
+            "⭐",
+            "🥕",
+            "🧣",
+            "🎩"
+          ]
+        },
+        {
+          "title": "Snowman · 17",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧤",
+            "🧢",
+            "❄️",
+            "🎀",
+            "🥕",
+            "👓"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4,
+          "model": [
+            "❄️",
+            "🥕",
+            "🧤",
+            "🎀",
+            "🧢"
+          ]
+        },
+        {
+          "title": "Snow party · 18",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "👓",
+            "🧣",
+            "🥕",
+            "🧤",
+            "👒",
+            "⭐"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5,
+          "model": [
+            "🥕",
+            "🧤",
+            "🧣",
+            "⭐",
+            "👒"
+          ]
+        },
+        {
+          "title": "Snowman · 19",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧣",
+            "🎩",
+            "⭐",
+            "🥕",
+            "🧤",
+            "🌸"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0,
+          "model": [
+            "🎩",
+            "⭐",
+            "🧤",
+            "🥕",
+            "🧣"
+          ]
+        },
+        {
+          "title": "Snow party · 20",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧤",
+            "🎀",
+            "🧢",
+            "🥕",
+            "👓",
+            "❄️"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1,
+          "model": [
+            "🧢",
+            "🧤",
+            "🎀",
+            "🥕",
+            "❄️"
+          ]
+        },
+        {
+          "title": "Snowman · 21",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "👓",
+            "🧣",
+            "🧤",
+            "⭐",
+            "👒",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2,
+          "model": [
+            "🧤",
+            "🧣",
+            "⭐",
+            "👒",
+            "🥕",
+            "👓"
+          ]
+        },
+        {
+          "title": "Snow party · 22",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧣",
+            "🌸",
+            "🧤",
+            "⭐",
+            "🎩",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3,
+          "model": [
+            "⭐",
+            "🧣",
+            "🎩",
+            "🥕",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Snowman · 23",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧢",
+            "❄️",
+            "🎀",
+            "👓",
+            "🧤",
+            "🥕"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4,
+          "model": [
+            "🎀",
+            "👓",
+            "🧢",
+            "🧤",
+            "🥕",
+            "❄️"
+          ]
+        },
+        {
+          "title": "Snow party · 24",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧤",
+            "👓",
+            "🧣",
+            "⭐",
+            "🥕",
+            "👒"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5,
+          "model": [
+            "👒",
+            "⭐",
+            "🧣",
+            "👓",
+            "🥕",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Snowman · 25",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🎩",
+            "🧤",
+            "🥕",
+            "⭐",
+            "🌸",
+            "🧣"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0,
+          "model": [
+            "🧣",
+            "🎩",
+            "🌸",
+            "🥕",
+            "🧤"
+          ]
+        },
+        {
+          "title": "Snow party · 26",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "👓",
+            "❄️",
+            "🥕",
+            "🧢",
+            "🧤",
+            "🎀"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1,
+          "model": [
+            "🎀",
+            "🧢",
+            "🧤",
+            "❄️",
+            "🥕",
+            "👓"
+          ]
+        },
+        {
+          "title": "Snowman · 27",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🧤",
+            "🥕",
+            "👒",
+            "👓",
+            "⭐",
+            "🧣"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2,
+          "model": [
+            "🧤",
+            "👓",
+            "🧣",
+            "👒",
+            "⭐",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Snow party · 28",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "🥕",
+            "🌸",
+            "⭐",
+            "🧤",
+            "🧣",
+            "🎩"
+          ],
+          "base": "⛄",
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3,
+          "model": [
+            "🎩",
+            "🧤",
+            "🌸",
+            "🧣",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Snowman · 29",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "❄️",
+            "👓",
+            "🧢",
+            "🥕",
+            "🎀",
+            "🧤"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4,
+          "model": [
+            "🎀",
+            "🧤",
+            "❄️",
+            "🧢",
+            "👓",
+            "🥕"
+          ]
+        },
+        {
+          "title": "Snow party · 30",
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "items": [
+            "⭐",
+            "🥕",
+            "🧣",
+            "👒",
+            "👓",
+            "🧤"
+          ],
+          "base": "⛄",
+          "slots": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5,
+          "model": [
+            "🧤",
+            "🥕",
+            "🧣",
+            "⭐",
+            "👒",
+            "👓"
+          ]
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G089",
+          "n": 1,
+          "entry": [
+            "audio/qa/G089.wav"
+          ],
+          "listen": [
+            "audio/qa/G089.wav"
+          ],
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "goal": 2,
+          "icons": [
+            "🥕",
+            "🌸",
+            "⭐",
+            "🧣",
+            "🎩",
+            "🧤",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose 🥕",
+            "Choose 🌸",
+            "Choose ⭐",
+            "Choose 🧣",
+            "Choose 🎩",
+            "Choose 🧤",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G089",
+          "n": 5,
+          "entry": [
+            "audio/qa/G089.wav"
+          ],
+          "listen": [
+            "audio/qa/G089.wav"
+          ],
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "goal": 2,
+          "icons": [
+            "👓",
+            "🎀",
+            "🧢",
+            "🥕",
+            "🧤",
+            "❄️",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose 👓",
+            "Choose 🎀",
+            "Choose 🧢",
+            "Choose 🥕",
+            "Choose 🧤",
+            "Choose ❄️",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G089",
+          "n": 30,
+          "entry": [
+            "audio/qa/G089.wav"
+          ],
+          "listen": [
+            "audio/qa/G089.wav"
+          ],
+          "prompt": "Copy the snowman's accessories in the model. You can also create freely.",
+          "goal": 6,
+          "icons": [
+            "⭐",
+            "🥕",
+            "🧣",
+            "👒",
+            "👓",
+            "🧤",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose ⭐",
+            "Choose 🥕",
+            "Choose 🧣",
+            "Choose 👒",
+            "Choose 👓",
+            "Choose 🧤",
+            "Free play"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0134",
+        "VIS-0151",
+        "VIS-0254",
+        "VIS-0255",
+        "VIS-0257",
+        "VIS-0314",
+        "VIS-0316",
+        "VIS-0317",
+        "VIS-0319",
+        "VIS-0324",
+        "VIS-0329",
+        "VIS-0333",
+        "VIS-0334",
+        "VIS-0336",
+        "VIS-0337",
+        "VIS-0338",
+        "VIS-0339",
+        "VIS-0340",
+        "VIS-0342",
+        "VIS-0343",
+        "VIS-0345",
+        "VIS-0349",
+        "VIS-0352",
+        "VIS-0457",
+        "VIS-0461",
+        "VIS-0536",
+        "VIS-0537",
+        "VIS-0542",
+        "VIS-0549",
+        "VIS-0551",
+        "VIS-0556",
+        "VIS-0596",
+        "VIS-0604",
+        "VIS-0621",
+        "VIS-0990",
+        "VIS-0991"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "base",
+          "valor": "⛄",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "❄️",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎀",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎩",
+          "niveles": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👒",
+          "niveles": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👓",
+          "niveles": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            11,
+            12,
+            14,
+            15,
+            17,
+            18,
+            20,
+            21,
+            23,
+            24,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥕",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧢",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧣",
+          "niveles": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧤",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "❄️",
+          "niveles": [
+            8,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "⭐",
+          "niveles": [
+            6,
+            10,
+            13,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            4,
+            7,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎀",
+          "niveles": [
+            5,
+            8,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎩",
+          "niveles": [
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👒",
+          "niveles": [
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👓",
+          "niveles": [
+            9,
+            11,
+            12,
+            14,
+            15,
+            21,
+            23,
+            24,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🥕",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧢",
+          "niveles": [
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧣",
+          "niveles": [
+            3,
+            10,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧤",
+          "niveles": [
+            2,
+            6,
+            7,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "chime",
+        "parametros": [
+          660,
+          "sine",
+          0.19
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G089-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G089-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G089.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G089.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

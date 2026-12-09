@@ -1,0 +1,3769 @@
+{
+  "id": "G066",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G066",
+        "stage": 5,
+        "name": "Antes y después",
+        "icon": "🌱",
+        "mode": "story",
+        "theme": "garden",
+        "sound": "wood"
+      },
+      "niveles": [
+        {
+          "title": "Una planta crece",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🌰",
+            "🌱",
+            "🌿",
+            "🌻"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "La mariposa",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🥚",
+            "🐛",
+            "🟤",
+            "🦋"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Una planta crece · 3",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🌰",
+            "🌱",
+            "🌿",
+            "🌻"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "La mariposa · 4",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🥚",
+            "🐛",
+            "🟤",
+            "🦋"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Una planta crece · 5",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🥚",
+            "🐣",
+            "🐥",
+            "🐔"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "La mariposa · 6",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "☁️",
+            "🌧️",
+            "💧",
+            "🌈"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Una planta crece · 7",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🍎",
+            "🌱",
+            "🌳",
+            "🍎"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "La mariposa · 8",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🧱",
+            "🧱",
+            "🏠",
+            "🪴"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Una planta crece · 9",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🪵",
+            "🪚",
+            "🪑",
+            "🎨"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "La mariposa · 10",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🥛",
+            "🍓",
+            "🥣",
+            "🍨"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Una planta crece · 11",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🧼",
+            "💧",
+            "🫧",
+            "✨"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "La mariposa · 12",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "📄",
+            "🖍️",
+            "🎨",
+            "💌"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Una planta crece · 13",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🌞",
+            "🌇",
+            "🌙",
+            "🌅"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "La mariposa · 14",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🍂",
+            "❄️",
+            "🌱",
+            "🌷"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Una planta crece · 15",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🥣",
+            "🧁",
+            "🎂",
+            "🍽️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "La mariposa · 16",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "☁️",
+            "❄️",
+            "⛄",
+            "💧"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Una planta crece · 17",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🌰",
+            "🌱",
+            "🌿",
+            "🌻",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "La mariposa · 18",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🥚",
+            "🐛",
+            "🟤",
+            "🦋",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Una planta crece · 19",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🥚",
+            "🐣",
+            "🐥",
+            "🐔",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "La mariposa · 20",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "☁️",
+            "🌧️",
+            "💧",
+            "🌈",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Una planta crece · 21",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🍎",
+            "🌱",
+            "🌳",
+            "🍎",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "La mariposa · 22",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🧱",
+            "🧱",
+            "🏠",
+            "🪴",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Una planta crece · 23",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🪵",
+            "🪚",
+            "🪑",
+            "🎨",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "La mariposa · 24",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🥛",
+            "🍓",
+            "🥣",
+            "🍨",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Una planta crece · 25",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🧼",
+            "💧",
+            "🫧",
+            "✨",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "La mariposa · 26",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "📄",
+            "🖍️",
+            "🎨",
+            "💌",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Una planta crece · 27",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🌞",
+            "🌇",
+            "🌙",
+            "🌅",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "La mariposa · 28",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🍂",
+            "❄️",
+            "🌱",
+            "🌷",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Una planta crece · 29",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "🥣",
+            "🧁",
+            "🎂",
+            "🍽️",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "La mariposa · 30",
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "items": [
+            "☁️",
+            "❄️",
+            "⛄",
+            "💧",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G066",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-story-G066-0-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G066-0-0.wav"
+          ],
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar escena",
+            "Continuar cuento",
+            "Reaccionar"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G066",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-story-G066-4-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G066-4-0.wav"
+          ],
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar escena",
+            "Continuar cuento",
+            "Reaccionar"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G066",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-story-G066-13-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G066-13-0.wav"
+          ],
+          "prompt": "Escucha cada escena y mira cómo cambia. Toca la estrella para seguir.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar escena",
+            "Continuar cuento",
+            "Reaccionar"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0118",
+        "VIS-0126",
+        "VIS-0128",
+        "VIS-0129",
+        "VIS-0133",
+        "VIS-0134",
+        "VIS-0136",
+        "VIS-0148",
+        "VIS-0161",
+        "VIS-0168",
+        "VIS-0184",
+        "VIS-0191",
+        "VIS-0194",
+        "VIS-0232",
+        "VIS-0239",
+        "VIS-0241",
+        "VIS-0246",
+        "VIS-0247",
+        "VIS-0248",
+        "VIS-0249",
+        "VIS-0252",
+        "VIS-0255",
+        "VIS-0256",
+        "VIS-0261",
+        "VIS-0262",
+        "VIS-0264",
+        "VIS-0265",
+        "VIS-0266",
+        "VIS-0268",
+        "VIS-0270",
+        "VIS-0277",
+        "VIS-0278",
+        "VIS-0279",
+        "VIS-0282",
+        "VIS-0286",
+        "VIS-0292",
+        "VIS-0293",
+        "VIS-0294",
+        "VIS-0295",
+        "VIS-0296",
+        "VIS-0298",
+        "VIS-0299",
+        "VIS-0302",
+        "VIS-0303",
+        "VIS-0304",
+        "VIS-0306",
+        "VIS-0309",
+        "VIS-0310",
+        "VIS-0311",
+        "VIS-0313",
+        "VIS-0354",
+        "VIS-0392",
+        "VIS-0419",
+        "VIS-0452",
+        "VIS-0472",
+        "VIS-0473",
+        "VIS-0513",
+        "VIS-0515",
+        "VIS-0605",
+        "VIS-0607",
+        "VIS-0746",
+        "VIS-0747",
+        "VIS-0784",
+        "VIS-0785",
+        "VIS-0786",
+        "VIS-0787",
+        "VIS-0788",
+        "VIS-0789",
+        "VIS-0790",
+        "VIS-0791",
+        "VIS-0792",
+        "VIS-0793",
+        "VIS-0794",
+        "VIS-0795",
+        "VIS-0796",
+        "VIS-0797",
+        "VIS-0798",
+        "VIS-0799",
+        "VIS-0800",
+        "VIS-0801",
+        "VIS-0802",
+        "VIS-0803",
+        "VIS-0804",
+        "VIS-0805",
+        "VIS-0806",
+        "VIS-0807",
+        "VIS-0808",
+        "VIS-0809",
+        "VIS-0810",
+        "VIS-0811",
+        "VIS-0812",
+        "VIS-0813",
+        "VIS-0814",
+        "VIS-0815",
+        "VIS-0816",
+        "VIS-0817",
+        "VIS-0818",
+        "VIS-0819",
+        "VIS-0820",
+        "VIS-0821",
+        "VIS-0822",
+        "VIS-0823"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☁️",
+          "niveles": [
+            6,
+            16,
+            20,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⛄",
+          "niveles": [
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "✨",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "❄️",
+          "niveles": [
+            14,
+            16,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌅",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌇",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌈",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌞",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌧️",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌰",
+          "niveles": [
+            1,
+            3,
+            17
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌱",
+          "niveles": [
+            1,
+            3,
+            7,
+            14,
+            17,
+            21,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌳",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌻",
+          "niveles": [
+            1,
+            3,
+            17
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌿",
+          "niveles": [
+            1,
+            3,
+            17
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍂",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍓",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍨",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍽️",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎂",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎨",
+          "niveles": [
+            9,
+            12,
+            23,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🏠",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐔",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐛",
+          "niveles": [
+            2,
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐣",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐥",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💌",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            6,
+            11,
+            16,
+            20,
+            25,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📄",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🖍️",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟤",
+          "niveles": [
+            2,
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥚",
+          "niveles": [
+            2,
+            4,
+            5,
+            18,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥛",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥣",
+          "niveles": [
+            10,
+            15,
+            24,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦋",
+          "niveles": [
+            2,
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧁",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧱",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧼",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪑",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪚",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪴",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪵",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🫧",
+          "niveles": [
+            11,
+            25
+          ]
+        }
+      ],
+      "relatos": [
+        [
+          [
+            "🌰",
+            "🌱",
+            "Una semilla cayó en la tierra."
+          ],
+          [
+            "🌱",
+            "💧",
+            "Con agua y luz apareció un brote."
+          ],
+          [
+            "🌿",
+            "🌻",
+            "Con el tiempo creció una flor."
+          ]
+        ],
+        [
+          [
+            "🥚",
+            "🐛",
+            "De un huevito salió una oruga."
+          ],
+          [
+            "🐛",
+            "🟤",
+            "La oruga formó una crisálida."
+          ],
+          [
+            "🦋",
+            "🌷",
+            "Después salió una mariposa."
+          ]
+        ],
+        [
+          [
+            "☁️",
+            "🌧️",
+            "Las nubes trajeron lluvia."
+          ],
+          [
+            "🌧️",
+            "💧",
+            "El agua llegó al suelo."
+          ],
+          [
+            "☀️",
+            "🌈",
+            "El sol y las gotitas formaron un arcoíris."
+          ]
+        ],
+        [
+          [
+            "🥚",
+            "🐣",
+            "El pollito salió del huevo."
+          ],
+          [
+            "🐥",
+            "🌾",
+            "Creció comiendo y descansando."
+          ],
+          [
+            "🐔",
+            "☀️",
+            "Con el tiempo se convirtió en gallina."
+          ]
+        ],
+        [
+          [
+            "🍎",
+            "🌱",
+            "Una semilla de manzana empezó a brotar."
+          ],
+          [
+            "🌳",
+            "☀️",
+            "Con los años creció un árbol."
+          ],
+          [
+            "🌳",
+            "🍎",
+            "El manzano dio nuevas manzanas."
+          ]
+        ],
+        [
+          [
+            "🧱",
+            "🧱",
+            "Ponemos bloques uno sobre otro."
+          ],
+          [
+            "🧱",
+            "🏠",
+            "Las paredes sostienen el techo."
+          ],
+          [
+            "🏠",
+            "🪴",
+            "La casa tiene un pequeño jardín."
+          ]
+        ],
+        [
+          [
+            "🪵",
+            "🪚",
+            "Un adulto trabaja la madera."
+          ],
+          [
+            "🪵",
+            "🪑",
+            "Las piezas forman una silla."
+          ],
+          [
+            "🪑",
+            "🎨",
+            "La silla queda lista para usar."
+          ]
+        ],
+        [
+          [
+            "🥛",
+            "🍓",
+            "Tenemos leche y frutillas."
+          ],
+          [
+            "🥣",
+            "🍓",
+            "Un adulto mezcla los ingredientes."
+          ],
+          [
+            "🍨",
+            "😊",
+            "Después de enfriarlos tenemos helado."
+          ]
+        ],
+        [
+          [
+            "🧼",
+            "💧",
+            "Mojamos las manos y usamos jabón."
+          ],
+          [
+            "🫧",
+            "🧼",
+            "Lavamos bien todas las partes de las manos con jabón."
+          ],
+          [
+            "💧",
+            "✨",
+            "Enjuagamos las manos y quedan limpias."
+          ]
+        ],
+        [
+          [
+            "📄",
+            "🖍️",
+            "Una hoja está en blanco."
+          ],
+          [
+            "🎨",
+            "📄",
+            "Los colores se convierten en un dibujo."
+          ],
+          [
+            "💌",
+            "❤️",
+            "Podemos compartir nuestro dibujo."
+          ]
+        ],
+        [
+          [
+            "☀️",
+            "🌇",
+            "El día termina y el cielo cambia de color."
+          ],
+          [
+            "🌙",
+            "⭐",
+            "Llega la noche."
+          ],
+          [
+            "🌅",
+            "☀️",
+            "A la mañana siguiente vuelve la luz."
+          ]
+        ],
+        [
+          [
+            "🍂",
+            "❄️",
+            "En otoño caen hojas y llega el frío."
+          ],
+          [
+            "🌱",
+            "☀️",
+            "En primavera aparecen nuevos brotes."
+          ],
+          [
+            "🌷",
+            "🌼",
+            "Muchas flores se abren."
+          ]
+        ],
+        [
+          [
+            "🥣",
+            "🧁",
+            "Un adulto prepara la mezcla de un pastel."
+          ],
+          [
+            "🧁",
+            "🎂",
+            "El pastel se hornea y se enfría."
+          ],
+          [
+            "🎂",
+            "🍽️",
+            "Está listo para compartir."
+          ]
+        ],
+        [
+          [
+            "☁️",
+            "❄️",
+            "Cuando hace frío puede nevar."
+          ],
+          [
+            "❄️",
+            "⛄",
+            "Con la nieve hacemos un muñeco."
+          ],
+          [
+            "☀️",
+            "💧",
+            "Al calentarse, la nieve se derrite."
+          ]
+        ],
+        [
+          [
+            "🧊",
+            "☀️",
+            "Un cubito de hielo recibe calor."
+          ],
+          [
+            "🧊",
+            "💧",
+            "El hielo empieza a derretirse."
+          ],
+          [
+            "💧",
+            "🥛",
+            "Ahora tenemos agua líquida."
+          ]
+        ],
+        [
+          [
+            "🌱",
+            "🌿",
+            "Una planta pequeña crece."
+          ],
+          [
+            "🌿",
+            "🍓",
+            "Aparecen flores y después frutos."
+          ],
+          [
+            "🍓",
+            "🧺",
+            "Cuando maduran podemos recogerlos."
+          ]
+        ]
+      ],
+      "sonido_motor": {
+        "categoria": "wood",
+        "parametros": [
+          240,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G066-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G066-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G066.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-0-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-0-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-0-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-1-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-1-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-1-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-10-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-10-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-10-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-11-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-11-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-11-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-12-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-12-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-12-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-13-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-13-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-13-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-14-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-14-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-14-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-15-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-15-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-15-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-2-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-2-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-2-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-3-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-3-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-3-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-4-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-4-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-4-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-5-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-5-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-5-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-6-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-6-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-6-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-7-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-7-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-7-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-8-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-8-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-8-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-9-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-9-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-9-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G066",
+        "stage": 5,
+        "name": "Before and After",
+        "icon": "🌱",
+        "mode": "story",
+        "theme": "garden",
+        "sound": "wood"
+      },
+      "niveles": [
+        {
+          "title": "A plant grows",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🌰",
+            "🌱",
+            "🌿",
+            "🌻"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "The butterfly",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🥚",
+            "🐛",
+            "🟤",
+            "🦋"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "A plant grows · 3",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🌰",
+            "🌱",
+            "🌿",
+            "🌻"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "The butterfly · 4",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🥚",
+            "🐛",
+            "🟤",
+            "🦋"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "A plant grows · 5",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🥚",
+            "🐣",
+            "🐥",
+            "🐔"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "The butterfly · 6",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "☁️",
+            "🌧️",
+            "💧",
+            "🌈"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "A plant grows · 7",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🍎",
+            "🌱",
+            "🌳",
+            "🍎"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "The butterfly · 8",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🧱",
+            "🧱",
+            "🏠",
+            "🪴"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "A plant grows · 9",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🪵",
+            "🪚",
+            "🪑",
+            "🎨"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "The butterfly · 10",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🥛",
+            "🍓",
+            "🥣",
+            "🍨"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "A plant grows · 11",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🧼",
+            "💧",
+            "🫧",
+            "✨"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "The butterfly · 12",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "📄",
+            "🖍️",
+            "🎨",
+            "💌"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "A plant grows · 13",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🌞",
+            "🌇",
+            "🌙",
+            "🌅"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "The butterfly · 14",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🍂",
+            "❄️",
+            "🌱",
+            "🌷"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "A plant grows · 15",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🥣",
+            "🧁",
+            "🎂",
+            "🍽️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "The butterfly · 16",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "☁️",
+            "❄️",
+            "⛄",
+            "💧"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "A plant grows · 17",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🌰",
+            "🌱",
+            "🌿",
+            "🌻",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "The butterfly · 18",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🥚",
+            "🐛",
+            "🟤",
+            "🦋",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "A plant grows · 19",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🥚",
+            "🐣",
+            "🐥",
+            "🐔",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "The butterfly · 20",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "☁️",
+            "🌧️",
+            "💧",
+            "🌈",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "A plant grows · 21",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🍎",
+            "🌱",
+            "🌳",
+            "🍎",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "The butterfly · 22",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🧱",
+            "🧱",
+            "🏠",
+            "🪴",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "A plant grows · 23",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🪵",
+            "🪚",
+            "🪑",
+            "🎨",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "The butterfly · 24",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🥛",
+            "🍓",
+            "🥣",
+            "🍨",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "A plant grows · 25",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🧼",
+            "💧",
+            "🫧",
+            "✨",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "The butterfly · 26",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "📄",
+            "🖍️",
+            "🎨",
+            "💌",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "A plant grows · 27",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🌞",
+            "🌇",
+            "🌙",
+            "🌅",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "The butterfly · 28",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🍂",
+            "❄️",
+            "🌱",
+            "🌷",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "A plant grows · 29",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "🥣",
+            "🧁",
+            "🎂",
+            "🍽️",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "The butterfly · 30",
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "items": [
+            "☁️",
+            "❄️",
+            "⛄",
+            "💧",
+            "⭐"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G066",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-story-G066-0-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G066-0-0.wav"
+          ],
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen to scene",
+            "Continue story",
+            "React"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G066",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-story-G066-4-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G066-4-0.wav"
+          ],
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen to scene",
+            "Continue story",
+            "React"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G066",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-story-G066-13-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G066-13-0.wav"
+          ],
+          "prompt": "Listen to every scene and watch it change. Tap the star to continue.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen to scene",
+            "Continue story",
+            "React"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0118",
+        "VIS-0126",
+        "VIS-0128",
+        "VIS-0129",
+        "VIS-0133",
+        "VIS-0134",
+        "VIS-0136",
+        "VIS-0148",
+        "VIS-0161",
+        "VIS-0168",
+        "VIS-0184",
+        "VIS-0191",
+        "VIS-0194",
+        "VIS-0232",
+        "VIS-0239",
+        "VIS-0241",
+        "VIS-0246",
+        "VIS-0247",
+        "VIS-0248",
+        "VIS-0249",
+        "VIS-0252",
+        "VIS-0255",
+        "VIS-0256",
+        "VIS-0261",
+        "VIS-0262",
+        "VIS-0264",
+        "VIS-0265",
+        "VIS-0266",
+        "VIS-0268",
+        "VIS-0270",
+        "VIS-0277",
+        "VIS-0278",
+        "VIS-0279",
+        "VIS-0282",
+        "VIS-0286",
+        "VIS-0292",
+        "VIS-0293",
+        "VIS-0294",
+        "VIS-0295",
+        "VIS-0296",
+        "VIS-0298",
+        "VIS-0299",
+        "VIS-0302",
+        "VIS-0303",
+        "VIS-0304",
+        "VIS-0306",
+        "VIS-0309",
+        "VIS-0310",
+        "VIS-0311",
+        "VIS-0313",
+        "VIS-0354",
+        "VIS-0392",
+        "VIS-0419",
+        "VIS-0452",
+        "VIS-0472",
+        "VIS-0473",
+        "VIS-0513",
+        "VIS-0515",
+        "VIS-0605",
+        "VIS-0607",
+        "VIS-0746",
+        "VIS-0747",
+        "VIS-0784",
+        "VIS-0785",
+        "VIS-0786",
+        "VIS-0787",
+        "VIS-0788",
+        "VIS-0789",
+        "VIS-0790",
+        "VIS-0791",
+        "VIS-0792",
+        "VIS-0793",
+        "VIS-0794",
+        "VIS-0795",
+        "VIS-0796",
+        "VIS-0797",
+        "VIS-0798",
+        "VIS-0799",
+        "VIS-0800",
+        "VIS-0801",
+        "VIS-0802",
+        "VIS-0803",
+        "VIS-0804",
+        "VIS-0805",
+        "VIS-0806",
+        "VIS-0807",
+        "VIS-0808",
+        "VIS-0809",
+        "VIS-0810",
+        "VIS-0811",
+        "VIS-0812",
+        "VIS-0813",
+        "VIS-0814",
+        "VIS-0815",
+        "VIS-0816",
+        "VIS-0817",
+        "VIS-0818",
+        "VIS-0819",
+        "VIS-0820",
+        "VIS-0821",
+        "VIS-0822",
+        "VIS-0823"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☁️",
+          "niveles": [
+            6,
+            16,
+            20,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⛄",
+          "niveles": [
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "✨",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "❄️",
+          "niveles": [
+            14,
+            16,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌅",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌇",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌈",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌞",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌧️",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌰",
+          "niveles": [
+            1,
+            3,
+            17
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌱",
+          "niveles": [
+            1,
+            3,
+            7,
+            14,
+            17,
+            21,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌳",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌻",
+          "niveles": [
+            1,
+            3,
+            17
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌿",
+          "niveles": [
+            1,
+            3,
+            17
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍂",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍓",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍨",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍽️",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎂",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎨",
+          "niveles": [
+            9,
+            12,
+            23,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🏠",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐔",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐛",
+          "niveles": [
+            2,
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐣",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐥",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💌",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            6,
+            11,
+            16,
+            20,
+            25,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📄",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🖍️",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟤",
+          "niveles": [
+            2,
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥚",
+          "niveles": [
+            2,
+            4,
+            5,
+            18,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥛",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥣",
+          "niveles": [
+            10,
+            15,
+            24,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦋",
+          "niveles": [
+            2,
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧁",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧱",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧼",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪑",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪚",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪴",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪵",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🫧",
+          "niveles": [
+            11,
+            25
+          ]
+        }
+      ],
+      "relatos": [
+        [
+          [
+            "🌰",
+            "🌱",
+            "A seed fell on the ground."
+          ],
+          [
+            "🌱",
+            "💧",
+            "With water and sunlight, a tiny sprout appeared."
+          ],
+          [
+            "🌿",
+            "🌻",
+            "Eventually a flower grew."
+          ]
+        ],
+        [
+          [
+            "🥚",
+            "🐛",
+            "A caterpillar came out of an egg."
+          ],
+          [
+            "🐛",
+            "🟤",
+            "The caterpillar formed a chrysalis."
+          ],
+          [
+            "🦋",
+            "🌷",
+            "Then a butterfly came out."
+          ]
+        ],
+        [
+          [
+            "☁️",
+            "🌧️",
+            "The clouds brought rain."
+          ],
+          [
+            "🌧️",
+            "💧",
+            "The water came to the ground."
+          ],
+          [
+            "☀️",
+            "🌈",
+            "The sun and droplets formed a rainbow."
+          ]
+        ],
+        [
+          [
+            "🥚",
+            "🐣",
+            "The chick came out of the egg."
+          ],
+          [
+            "🐥",
+            "🌾",
+            "He grew up eating and resting."
+          ],
+          [
+            "🐔",
+            "☀️",
+            "Eventually he became a chicken."
+          ]
+        ],
+        [
+          [
+            "🍎",
+            "🌱",
+            "An apple seed began to sprout."
+          ],
+          [
+            "🌳",
+            "☀️",
+            "Over the years a tree grew."
+          ],
+          [
+            "🌳",
+            "🍎",
+            "The apple tree gave new apples."
+          ]
+        ],
+        [
+          [
+            "🧱",
+            "🧱",
+            "We stack the blocks."
+          ],
+          [
+            "🧱",
+            "🏠",
+            "The walls hold the roof."
+          ],
+          [
+            "🏠",
+            "🪴",
+            "The house has a small garden."
+          ]
+        ],
+        [
+          [
+            "🪵",
+            "🪚",
+            "An adult works wood."
+          ],
+          [
+            "🪵",
+            "🪑",
+            "The pieces form a chair."
+          ],
+          [
+            "🪑",
+            "🎨",
+            "The chair is ready to use."
+          ]
+        ],
+        [
+          [
+            "🥛",
+            "🍓",
+            "We have milk and strawberries."
+          ],
+          [
+            "🥣",
+            "🍓",
+            "An adult mixes the ingredients."
+          ],
+          [
+            "🍨",
+            "😊",
+            "After cooling them we have ice cream."
+          ]
+        ],
+        [
+          [
+            "🧼",
+            "💧",
+            "Let's get our hands wet and use soap."
+          ],
+          [
+            "🫧",
+            "🧼",
+            "We wash all parts of our hands with soap."
+          ],
+          [
+            "💧",
+            "✨",
+            "We rinse our hands and they're clean."
+          ]
+        ],
+        [
+          [
+            "📄",
+            "🖍️",
+            "A sheet of paper is blank."
+          ],
+          [
+            "🎨",
+            "📄",
+            "The colors become a drawing."
+          ],
+          [
+            "💌",
+            "❤️",
+            "We can share our drawing."
+          ]
+        ],
+        [
+          [
+            "☀️",
+            "🌇",
+            "The day ends and the sky changes color."
+          ],
+          [
+            "🌙",
+            "⭐",
+            "Night is coming."
+          ],
+          [
+            "🌅",
+            "☀️",
+            "The next morning the light comes back."
+          ]
+        ],
+        [
+          [
+            "🍂",
+            "❄️",
+            "In autumn leaves fall and cold comes."
+          ],
+          [
+            "🌱",
+            "☀️",
+            "New shoots appear in spring."
+          ],
+          [
+            "🌷",
+            "🌼",
+            "Lots of flowers open up."
+          ]
+        ],
+        [
+          [
+            "🥣",
+            "🧁",
+            "An adult prepares a cake mixture."
+          ],
+          [
+            "🧁",
+            "🎂",
+            "The cake is baked and cooled."
+          ],
+          [
+            "🎂",
+            "🍽️",
+            "The cake is ready to share."
+          ]
+        ],
+        [
+          [
+            "☁️",
+            "❄️",
+            "When it's cold it can snow."
+          ],
+          [
+            "❄️",
+            "⛄",
+            "We make a snowman with the snow."
+          ],
+          [
+            "☀️",
+            "💧",
+            "When it warms up, the snow melts."
+          ]
+        ],
+        [
+          [
+            "🧊",
+            "☀️",
+            "A cube of ice gets hot."
+          ],
+          [
+            "🧊",
+            "💧",
+            "The ice is starting to melt."
+          ],
+          [
+            "💧",
+            "🥛",
+            "Now we have liquid water."
+          ]
+        ],
+        [
+          [
+            "🌱",
+            "🌿",
+            "A small plant grows."
+          ],
+          [
+            "🌿",
+            "🍓",
+            "Flowers appear and fruit then."
+          ],
+          [
+            "🍓",
+            "🧺",
+            "When they grow up, we can pick them up."
+          ]
+        ]
+      ],
+      "sonido_motor": {
+        "categoria": "wood",
+        "parametros": [
+          240,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G066-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G066-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G066.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-0-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-0-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-0-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-1-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-1-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-1-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-10-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-10-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-10-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-11-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-11-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-11-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-12-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-12-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-12-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-13-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-13-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-13-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-14-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-14-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-14-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-15-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-15-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-15-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-2-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-2-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-2-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-3-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-3-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-3-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-4-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-4-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-4-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-5-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-5-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-5-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-6-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-6-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-6-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-7-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-7-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-7-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-8-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-8-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-8-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-9-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-9-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G066-9-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

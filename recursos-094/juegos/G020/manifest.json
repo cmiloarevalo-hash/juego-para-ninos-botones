@@ -1,0 +1,2807 @@
+{
+  "id": "G020",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G020",
+        "stage": 0,
+        "name": "Pincel de luz",
+        "icon": "✨",
+        "mode": "rub",
+        "theme": "night",
+        "sound": "chime"
+      },
+      "niveles": [
+        {
+          "title": "Cielo brillante",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🌷",
+            "🐞",
+            "🌻"
+          ],
+          "patches": 3,
+          "voiceBase": 1,
+          "theme": 0,
+          "variant": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Luces del jardín",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🌙",
+            "🌟",
+            "✨"
+          ],
+          "patches": 3,
+          "voiceBase": 2,
+          "theme": 1,
+          "variant": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Cielo brillante · 3",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🦆",
+            "🐑",
+            "🐢"
+          ],
+          "patches": 3,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 2,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Luces del jardín · 4",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "💛",
+            "🎂",
+            "🎈"
+          ],
+          "patches": 3,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 3,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Cielo brillante · 5",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🐚",
+            "⭐",
+            "🐬"
+          ],
+          "patches": 3,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 4,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Luces del jardín · 6",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🍇",
+            "🍊",
+            "🍌"
+          ],
+          "patches": 3,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 5,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Cielo brillante · 7",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🌼",
+            "🐞",
+            "🌿"
+          ],
+          "patches": 3,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Luces del jardín · 8",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "☁️",
+            "🪐",
+            "⭐"
+          ],
+          "patches": 3,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 1,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Cielo brillante · 9",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🦆",
+            "🐇",
+            "🐶"
+          ],
+          "patches": 3,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 2,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Luces del jardín · 10",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🎁",
+            "💛",
+            "🎉"
+          ],
+          "patches": 3,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 3,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Cielo brillante · 11",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🐠",
+            "🌊",
+            "⭐",
+            "🐬"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 4,
+          "find": 1,
+          "targets": [
+            "🐬"
+          ],
+          "goal": 5,
+          "qaBand": 3
+        },
+        {
+          "title": "Luces del jardín · 12",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🍐",
+            "🍊",
+            "🍎",
+            "🍇"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 5,
+          "find": 1,
+          "targets": [
+            "🍎"
+          ],
+          "goal": 5,
+          "qaBand": 3
+        },
+        {
+          "title": "Cielo brillante · 13",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🌿",
+            "🐞",
+            "🐝",
+            "🌼"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 0,
+          "find": 1,
+          "targets": [
+            "🌿"
+          ],
+          "goal": 5,
+          "qaBand": 3
+        },
+        {
+          "title": "Luces del jardín · 14",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "⭐",
+            "🌟",
+            "☁️",
+            "🌙"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 1,
+          "find": 1,
+          "targets": [
+            "☁️"
+          ],
+          "goal": 5,
+          "qaBand": 3
+        },
+        {
+          "title": "Cielo brillante · 15",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🦆",
+            "🐦",
+            "🐶",
+            "🐇"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 2,
+          "find": 1,
+          "targets": [
+            "🦆"
+          ],
+          "goal": 5,
+          "qaBand": 3
+        },
+        {
+          "title": "Luces del jardín · 16",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🎉",
+            "🧁",
+            "⭐",
+            "🎂",
+            "🎁"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 3,
+          "find": 1,
+          "targets": [
+            "🧁"
+          ],
+          "goal": 6,
+          "qaBand": 4
+        },
+        {
+          "title": "Cielo brillante · 17",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🌊",
+            "⭐",
+            "🐬",
+            "🪸",
+            "🐙"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 4,
+          "find": 1,
+          "targets": [
+            "🌊"
+          ],
+          "goal": 6,
+          "qaBand": 4
+        },
+        {
+          "title": "Luces del jardín · 18",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🍌",
+            "🍎",
+            "🍓",
+            "🍉",
+            "🍇"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 5,
+          "find": 1,
+          "targets": [
+            "🍇"
+          ],
+          "goal": 6,
+          "qaBand": 4
+        },
+        {
+          "title": "Cielo brillante · 19",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🌻",
+            "🌼",
+            "🦋",
+            "🌷",
+            "🐞"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 0,
+          "find": 1,
+          "targets": [
+            "🐞"
+          ],
+          "goal": 6,
+          "qaBand": 4
+        },
+        {
+          "title": "Luces del jardín · 20",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🌟",
+            "🚀",
+            "✨",
+            "🪐",
+            "⭐"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 1,
+          "find": 1,
+          "targets": [
+            "🌟"
+          ],
+          "goal": 6,
+          "qaBand": 4
+        },
+        {
+          "title": "Cielo brillante · 21",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🐱",
+            "🦆",
+            "🐦",
+            "🐑",
+            "🐇"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 2,
+          "find": 2,
+          "targets": [
+            "🐱",
+            "🦆"
+          ],
+          "goal": 7,
+          "qaBand": 5
+        },
+        {
+          "title": "Luces del jardín · 22",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🎈",
+            "💛",
+            "⭐",
+            "🎁",
+            "🎂"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 3,
+          "find": 2,
+          "targets": [
+            "🎈",
+            "🎁"
+          ],
+          "goal": 7,
+          "qaBand": 5
+        },
+        {
+          "title": "Cielo brillante · 23",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🐙",
+            "🐠",
+            "⭐",
+            "🐚",
+            "🐬"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 4,
+          "find": 2,
+          "targets": [
+            "🐙",
+            "🐠"
+          ],
+          "goal": 7,
+          "qaBand": 5
+        },
+        {
+          "title": "Luces del jardín · 24",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🍇",
+            "🍐",
+            "🍎",
+            "🍉",
+            "🍌"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 5,
+          "find": 2,
+          "targets": [
+            "🍉",
+            "🍌"
+          ],
+          "goal": 7,
+          "qaBand": 5
+        },
+        {
+          "title": "Cielo brillante · 25",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🐞",
+            "🦋",
+            "🌻",
+            "🐝",
+            "🌼"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 0,
+          "find": 2,
+          "targets": [
+            "🦋",
+            "🐞"
+          ],
+          "goal": 7,
+          "qaBand": 5
+        },
+        {
+          "title": "Luces del jardín · 26",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🪐",
+            "⭐",
+            "☁️",
+            "✨",
+            "🌙",
+            "🚀"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 1,
+          "find": 2,
+          "targets": [
+            "🪐",
+            "☁️"
+          ],
+          "goal": 8,
+          "qaBand": 6
+        },
+        {
+          "title": "Cielo brillante · 27",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🐦",
+            "🐑",
+            "🦆",
+            "🐱",
+            "🐶",
+            "🐇"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 2,
+          "find": 2,
+          "targets": [
+            "🦆",
+            "🐇"
+          ],
+          "goal": 8,
+          "qaBand": 6
+        },
+        {
+          "title": "Luces del jardín · 28",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🎁",
+            "⭐",
+            "🎉",
+            "🎈",
+            "🧁",
+            "🎂"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 3,
+          "find": 2,
+          "targets": [
+            "🎉",
+            "🧁"
+          ],
+          "goal": 8,
+          "qaBand": 6
+        },
+        {
+          "title": "Cielo brillante · 29",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🐬",
+            "🐙",
+            "🐠",
+            "🐚",
+            "🌊",
+            "🪸"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 4,
+          "find": 2,
+          "targets": [
+            "🐙",
+            "🐠"
+          ],
+          "goal": 8,
+          "qaBand": 6
+        },
+        {
+          "title": "Luces del jardín · 30",
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "items": [
+            "🍉",
+            "🍇",
+            "🍓",
+            "🍊",
+            "🍐",
+            "🍌"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 5,
+          "find": 2,
+          "targets": [
+            "🍇",
+            "🍐"
+          ],
+          "goal": 8,
+          "qaBand": 6
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G020",
+          "n": 1,
+          "entry": [
+            "audio/qa/G020.wav"
+          ],
+          "listen": [
+            "audio/qa/G020.wav"
+          ],
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "goal": 3,
+          "icons": [
+            "🍃"
+          ],
+          "images": [],
+          "buttons": [
+            "Descubrir 1",
+            "Descubrir 2",
+            "Descubrir 3"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G020",
+          "n": 5,
+          "entry": [
+            "audio/qa/G020.wav"
+          ],
+          "listen": [
+            "audio/qa/G020.wav"
+          ],
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "goal": 3,
+          "icons": [
+            "🫧"
+          ],
+          "images": [],
+          "buttons": [
+            "Descubrir 1",
+            "Descubrir 2",
+            "Descubrir 3"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G020",
+          "n": 30,
+          "entry": [
+            "audio/qa/G020.wav"
+          ],
+          "listen": [
+            "audio/qa/G020.wav"
+          ],
+          "prompt": "Descubre los dibujos escondidos. Si aparece un modelo, busca sus dibujos.",
+          "goal": 8,
+          "icons": [
+            "🍃",
+            "🍇",
+            "🍐"
+          ],
+          "images": [],
+          "buttons": [
+            "Descubrir 1",
+            "Descubrir 2",
+            "Descubrir 3",
+            "Descubrir 4",
+            "Descubrir 5",
+            "Descubrir 6"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0126",
+        "VIS-0127",
+        "VIS-0128",
+        "VIS-0129",
+        "VIS-0133",
+        "VIS-0134",
+        "VIS-0135",
+        "VIS-0136",
+        "VIS-0140",
+        "VIS-0141",
+        "VIS-0142",
+        "VIS-0143",
+        "VIS-0147",
+        "VIS-0148",
+        "VIS-0149",
+        "VIS-0153",
+        "VIS-0154",
+        "VIS-0155",
+        "VIS-0156",
+        "VIS-0160",
+        "VIS-0161",
+        "VIS-0162",
+        "VIS-0163",
+        "VIS-0164",
+        "VIS-0168",
+        "VIS-0169",
+        "VIS-0171",
+        "VIS-0172",
+        "VIS-0175",
+        "VIS-0176",
+        "VIS-0178",
+        "VIS-0179",
+        "VIS-0181",
+        "VIS-0182",
+        "VIS-0183",
+        "VIS-0184",
+        "VIS-0188",
+        "VIS-0191",
+        "VIS-0192",
+        "VIS-0194",
+        "VIS-0218",
+        "VIS-0219",
+        "VIS-0366",
+        "VIS-0367",
+        "VIS-0368",
+        "VIS-0369",
+        "VIS-0370",
+        "VIS-0371",
+        "VIS-0372",
+        "VIS-0373",
+        "VIS-0374",
+        "VIS-0375",
+        "VIS-0376",
+        "VIS-0377",
+        "VIS-0378",
+        "VIS-0379",
+        "VIS-0380",
+        "VIS-0381",
+        "VIS-0382",
+        "VIS-0383",
+        "VIS-0384",
+        "VIS-0385",
+        "VIS-0386",
+        "VIS-0387",
+        "VIS-0388",
+        "VIS-0389",
+        "VIS-0390",
+        "VIS-0391"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☁️",
+          "niveles": [
+            8,
+            14,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "✨",
+          "niveles": [
+            2,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            5,
+            8,
+            11,
+            14,
+            16,
+            17,
+            20,
+            22,
+            23,
+            26,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌊",
+          "niveles": [
+            11,
+            17,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            2,
+            14,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌟",
+          "niveles": [
+            2,
+            14,
+            20
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            1,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌻",
+          "niveles": [
+            1,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌿",
+          "niveles": [
+            7,
+            13
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍇",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍉",
+          "niveles": [
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍊",
+          "niveles": [
+            6,
+            12,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍌",
+          "niveles": [
+            6,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            12,
+            18,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍐",
+          "niveles": [
+            12,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍓",
+          "niveles": [
+            18,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎁",
+          "niveles": [
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎂",
+          "niveles": [
+            4,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎈",
+          "niveles": [
+            4,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎉",
+          "niveles": [
+            10,
+            16,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐇",
+          "niveles": [
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            3,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐙",
+          "niveles": [
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐚",
+          "niveles": [
+            5,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐝",
+          "niveles": [
+            13,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐞",
+          "niveles": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐠",
+          "niveles": [
+            11,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐢",
+          "niveles": [
+            3
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐬",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            9,
+            15,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💛",
+          "niveles": [
+            4,
+            10,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚀",
+          "niveles": [
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦆",
+          "niveles": [
+            3,
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦋",
+          "niveles": [
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧁",
+          "niveles": [
+            16,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪐",
+          "niveles": [
+            8,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪸",
+          "niveles": [
+            17,
+            29
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "☁️",
+          "niveles": [
+            14,
+            26
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🌊",
+          "niveles": [
+            17
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🌟",
+          "niveles": [
+            20
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🌿",
+          "niveles": [
+            13
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🍇",
+          "niveles": [
+            18,
+            30
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🍉",
+          "niveles": [
+            24
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🍌",
+          "niveles": [
+            24
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🍎",
+          "niveles": [
+            12
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🍐",
+          "niveles": [
+            30
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🎁",
+          "niveles": [
+            22
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🎈",
+          "niveles": [
+            22
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🎉",
+          "niveles": [
+            28
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐇",
+          "niveles": [
+            27
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐙",
+          "niveles": [
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐞",
+          "niveles": [
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐠",
+          "niveles": [
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐬",
+          "niveles": [
+            11
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐱",
+          "niveles": [
+            21
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🦆",
+          "niveles": [
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🦋",
+          "niveles": [
+            25
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🧁",
+          "niveles": [
+            16,
+            28
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🪐",
+          "niveles": [
+            26
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "chime",
+        "parametros": [
+          660,
+          "sine",
+          0.19
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G020-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G020-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G020.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G020.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G020",
+        "stage": 0,
+        "name": "Light Brush",
+        "icon": "✨",
+        "mode": "rub",
+        "theme": "night",
+        "sound": "chime"
+      },
+      "niveles": [
+        {
+          "title": "Bright sky",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🌷",
+            "🐞",
+            "🌻"
+          ],
+          "patches": 3,
+          "voiceBase": 1,
+          "theme": 0,
+          "variant": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Garden lights",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🌙",
+            "🌟",
+            "✨"
+          ],
+          "patches": 3,
+          "voiceBase": 2,
+          "theme": 1,
+          "variant": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Bright sky · 3",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🦆",
+            "🐑",
+            "🐢"
+          ],
+          "patches": 3,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 2,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Garden lights · 4",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "💛",
+            "🎂",
+            "🎈"
+          ],
+          "patches": 3,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 3,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Bright sky · 5",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🐚",
+            "⭐",
+            "🐬"
+          ],
+          "patches": 3,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 4,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 1
+        },
+        {
+          "title": "Garden lights · 6",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🍇",
+            "🍊",
+            "🍌"
+          ],
+          "patches": 3,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 5,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Bright sky · 7",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🌼",
+            "🐞",
+            "🌿"
+          ],
+          "patches": 3,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Garden lights · 8",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "☁️",
+            "🪐",
+            "⭐"
+          ],
+          "patches": 3,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 1,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Bright sky · 9",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🦆",
+            "🐇",
+            "🐶"
+          ],
+          "patches": 3,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 2,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Garden lights · 10",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🎁",
+            "💛",
+            "🎉"
+          ],
+          "patches": 3,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 3,
+          "find": 0,
+          "targets": [],
+          "goal": 3,
+          "qaBand": 2
+        },
+        {
+          "title": "Bright sky · 11",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🐠",
+            "🌊",
+            "⭐",
+            "🐬"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 4,
+          "find": 1,
+          "targets": [
+            "🐬"
+          ],
+          "goal": 5,
+          "qaBand": 3
+        },
+        {
+          "title": "Garden lights · 12",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🍐",
+            "🍊",
+            "🍎",
+            "🍇"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 5,
+          "find": 1,
+          "targets": [
+            "🍎"
+          ],
+          "goal": 5,
+          "qaBand": 3
+        },
+        {
+          "title": "Bright sky · 13",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🌿",
+            "🐞",
+            "🐝",
+            "🌼"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 0,
+          "find": 1,
+          "targets": [
+            "🌿"
+          ],
+          "goal": 5,
+          "qaBand": 3
+        },
+        {
+          "title": "Garden lights · 14",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "⭐",
+            "🌟",
+            "☁️",
+            "🌙"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 1,
+          "find": 1,
+          "targets": [
+            "☁️"
+          ],
+          "goal": 5,
+          "qaBand": 3
+        },
+        {
+          "title": "Bright sky · 15",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🦆",
+            "🐦",
+            "🐶",
+            "🐇"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 2,
+          "find": 1,
+          "targets": [
+            "🦆"
+          ],
+          "goal": 5,
+          "qaBand": 3
+        },
+        {
+          "title": "Garden lights · 16",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🎉",
+            "🧁",
+            "⭐",
+            "🎂",
+            "🎁"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 3,
+          "find": 1,
+          "targets": [
+            "🧁"
+          ],
+          "goal": 6,
+          "qaBand": 4
+        },
+        {
+          "title": "Bright sky · 17",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🌊",
+            "⭐",
+            "🐬",
+            "🪸",
+            "🐙"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 4,
+          "find": 1,
+          "targets": [
+            "🌊"
+          ],
+          "goal": 6,
+          "qaBand": 4
+        },
+        {
+          "title": "Garden lights · 18",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🍌",
+            "🍎",
+            "🍓",
+            "🍉",
+            "🍇"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 5,
+          "find": 1,
+          "targets": [
+            "🍇"
+          ],
+          "goal": 6,
+          "qaBand": 4
+        },
+        {
+          "title": "Bright sky · 19",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🌻",
+            "🌼",
+            "🦋",
+            "🌷",
+            "🐞"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 0,
+          "find": 1,
+          "targets": [
+            "🐞"
+          ],
+          "goal": 6,
+          "qaBand": 4
+        },
+        {
+          "title": "Garden lights · 20",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🌟",
+            "🚀",
+            "✨",
+            "🪐",
+            "⭐"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 1,
+          "find": 1,
+          "targets": [
+            "🌟"
+          ],
+          "goal": 6,
+          "qaBand": 4
+        },
+        {
+          "title": "Bright sky · 21",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🐱",
+            "🦆",
+            "🐦",
+            "🐑",
+            "🐇"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 2,
+          "find": 2,
+          "targets": [
+            "🐱",
+            "🦆"
+          ],
+          "goal": 7,
+          "qaBand": 5
+        },
+        {
+          "title": "Garden lights · 22",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🎈",
+            "💛",
+            "⭐",
+            "🎁",
+            "🎂"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 3,
+          "find": 2,
+          "targets": [
+            "🎈",
+            "🎁"
+          ],
+          "goal": 7,
+          "qaBand": 5
+        },
+        {
+          "title": "Bright sky · 23",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🐙",
+            "🐠",
+            "⭐",
+            "🐚",
+            "🐬"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 4,
+          "find": 2,
+          "targets": [
+            "🐙",
+            "🐠"
+          ],
+          "goal": 7,
+          "qaBand": 5
+        },
+        {
+          "title": "Garden lights · 24",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🍇",
+            "🍐",
+            "🍎",
+            "🍉",
+            "🍌"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 5,
+          "find": 2,
+          "targets": [
+            "🍉",
+            "🍌"
+          ],
+          "goal": 7,
+          "qaBand": 5
+        },
+        {
+          "title": "Bright sky · 25",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🐞",
+            "🦋",
+            "🌻",
+            "🐝",
+            "🌼"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 0,
+          "find": 2,
+          "targets": [
+            "🦋",
+            "🐞"
+          ],
+          "goal": 7,
+          "qaBand": 5
+        },
+        {
+          "title": "Garden lights · 26",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🪐",
+            "⭐",
+            "☁️",
+            "✨",
+            "🌙",
+            "🚀"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 1,
+          "find": 2,
+          "targets": [
+            "🪐",
+            "☁️"
+          ],
+          "goal": 8,
+          "qaBand": 6
+        },
+        {
+          "title": "Bright sky · 27",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🐦",
+            "🐑",
+            "🦆",
+            "🐱",
+            "🐶",
+            "🐇"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 2,
+          "find": 2,
+          "targets": [
+            "🦆",
+            "🐇"
+          ],
+          "goal": 8,
+          "qaBand": 6
+        },
+        {
+          "title": "Garden lights · 28",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🎁",
+            "⭐",
+            "🎉",
+            "🎈",
+            "🧁",
+            "🎂"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 3,
+          "find": 2,
+          "targets": [
+            "🎉",
+            "🧁"
+          ],
+          "goal": 8,
+          "qaBand": 6
+        },
+        {
+          "title": "Bright sky · 29",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🐬",
+            "🐙",
+            "🐠",
+            "🐚",
+            "🌊",
+            "🪸"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 4,
+          "find": 2,
+          "targets": [
+            "🐙",
+            "🐠"
+          ],
+          "goal": 8,
+          "qaBand": 6
+        },
+        {
+          "title": "Garden lights · 30",
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "items": [
+            "🍉",
+            "🍇",
+            "🍓",
+            "🍊",
+            "🍐",
+            "🍌"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 5,
+          "find": 2,
+          "targets": [
+            "🍇",
+            "🍐"
+          ],
+          "goal": 8,
+          "qaBand": 6
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G020",
+          "n": 1,
+          "entry": [
+            "audio/qa/G020.wav"
+          ],
+          "listen": [
+            "audio/qa/G020.wav"
+          ],
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "goal": 3,
+          "icons": [
+            "🍃"
+          ],
+          "images": [],
+          "buttons": [
+            "Reveal 1",
+            "Reveal 2",
+            "Reveal 3"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G020",
+          "n": 5,
+          "entry": [
+            "audio/qa/G020.wav"
+          ],
+          "listen": [
+            "audio/qa/G020.wav"
+          ],
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "goal": 3,
+          "icons": [
+            "🫧"
+          ],
+          "images": [],
+          "buttons": [
+            "Reveal 1",
+            "Reveal 2",
+            "Reveal 3"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G020",
+          "n": 30,
+          "entry": [
+            "audio/qa/G020.wav"
+          ],
+          "listen": [
+            "audio/qa/G020.wav"
+          ],
+          "prompt": "Find the hidden pictures. If a model appears, find the matching pictures.",
+          "goal": 8,
+          "icons": [
+            "🍃",
+            "🍇",
+            "🍐"
+          ],
+          "images": [],
+          "buttons": [
+            "Reveal 1",
+            "Reveal 2",
+            "Reveal 3",
+            "Reveal 4",
+            "Reveal 5",
+            "Reveal 6"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0126",
+        "VIS-0127",
+        "VIS-0128",
+        "VIS-0129",
+        "VIS-0133",
+        "VIS-0134",
+        "VIS-0135",
+        "VIS-0136",
+        "VIS-0140",
+        "VIS-0141",
+        "VIS-0142",
+        "VIS-0143",
+        "VIS-0147",
+        "VIS-0148",
+        "VIS-0149",
+        "VIS-0153",
+        "VIS-0154",
+        "VIS-0155",
+        "VIS-0156",
+        "VIS-0160",
+        "VIS-0161",
+        "VIS-0162",
+        "VIS-0163",
+        "VIS-0164",
+        "VIS-0168",
+        "VIS-0169",
+        "VIS-0171",
+        "VIS-0172",
+        "VIS-0175",
+        "VIS-0176",
+        "VIS-0178",
+        "VIS-0179",
+        "VIS-0181",
+        "VIS-0182",
+        "VIS-0183",
+        "VIS-0184",
+        "VIS-0188",
+        "VIS-0191",
+        "VIS-0192",
+        "VIS-0194",
+        "VIS-0218",
+        "VIS-0219",
+        "VIS-0366",
+        "VIS-0367",
+        "VIS-0368",
+        "VIS-0369",
+        "VIS-0370",
+        "VIS-0371",
+        "VIS-0372",
+        "VIS-0373",
+        "VIS-0374",
+        "VIS-0375",
+        "VIS-0376",
+        "VIS-0377",
+        "VIS-0378",
+        "VIS-0379",
+        "VIS-0380",
+        "VIS-0381",
+        "VIS-0382",
+        "VIS-0383",
+        "VIS-0384",
+        "VIS-0385",
+        "VIS-0386",
+        "VIS-0387",
+        "VIS-0388",
+        "VIS-0389",
+        "VIS-0390",
+        "VIS-0391"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☁️",
+          "niveles": [
+            8,
+            14,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "✨",
+          "niveles": [
+            2,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            5,
+            8,
+            11,
+            14,
+            16,
+            17,
+            20,
+            22,
+            23,
+            26,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌊",
+          "niveles": [
+            11,
+            17,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            2,
+            14,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌟",
+          "niveles": [
+            2,
+            14,
+            20
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            1,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌻",
+          "niveles": [
+            1,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌿",
+          "niveles": [
+            7,
+            13
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍇",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍉",
+          "niveles": [
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍊",
+          "niveles": [
+            6,
+            12,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍌",
+          "niveles": [
+            6,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            12,
+            18,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍐",
+          "niveles": [
+            12,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍓",
+          "niveles": [
+            18,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎁",
+          "niveles": [
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎂",
+          "niveles": [
+            4,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎈",
+          "niveles": [
+            4,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎉",
+          "niveles": [
+            10,
+            16,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐇",
+          "niveles": [
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            3,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐙",
+          "niveles": [
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐚",
+          "niveles": [
+            5,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐝",
+          "niveles": [
+            13,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐞",
+          "niveles": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐠",
+          "niveles": [
+            11,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐢",
+          "niveles": [
+            3
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐬",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            9,
+            15,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💛",
+          "niveles": [
+            4,
+            10,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚀",
+          "niveles": [
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦆",
+          "niveles": [
+            3,
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦋",
+          "niveles": [
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧁",
+          "niveles": [
+            16,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪐",
+          "niveles": [
+            8,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪸",
+          "niveles": [
+            17,
+            29
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "☁️",
+          "niveles": [
+            14,
+            26
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🌊",
+          "niveles": [
+            17
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🌟",
+          "niveles": [
+            20
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🌿",
+          "niveles": [
+            13
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🍇",
+          "niveles": [
+            18,
+            30
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🍉",
+          "niveles": [
+            24
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🍌",
+          "niveles": [
+            24
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🍎",
+          "niveles": [
+            12
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🍐",
+          "niveles": [
+            30
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🎁",
+          "niveles": [
+            22
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🎈",
+          "niveles": [
+            22
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🎉",
+          "niveles": [
+            28
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐇",
+          "niveles": [
+            27
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐙",
+          "niveles": [
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐞",
+          "niveles": [
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐠",
+          "niveles": [
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐬",
+          "niveles": [
+            11
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐱",
+          "niveles": [
+            21
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🦆",
+          "niveles": [
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🦋",
+          "niveles": [
+            25
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🧁",
+          "niveles": [
+            16,
+            28
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🪐",
+          "niveles": [
+            26
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "chime",
+        "parametros": [
+          660,
+          "sine",
+          0.19
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G020-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G020-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G020.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G020.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

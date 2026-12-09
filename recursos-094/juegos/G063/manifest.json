@@ -1,0 +1,1817 @@
+{
+  "id": "G063",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G063",
+        "stage": 5,
+        "name": "Mitades divertidas",
+        "icon": "🍉",
+        "mode": "half",
+        "theme": "lab",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Dos mitades",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Frutas y juguetes",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Dos mitades · 3",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Frutas y juguetes · 4",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Dos mitades · 5",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Frutas y juguetes · 6",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Dos mitades · 7",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Frutas y juguetes · 8",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Dos mitades · 9",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Frutas y juguetes · 10",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Dos mitades · 11",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Frutas y juguetes · 12",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            3,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Dos mitades · 13",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Frutas y juguetes · 14",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Dos mitades · 15",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Frutas y juguetes · 16",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Dos mitades · 17",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Frutas y juguetes · 18",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Dos mitades · 19",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Frutas y juguetes · 20",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Dos mitades · 21",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Frutas y juguetes · 22",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            2,
+            3,
+            1,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Dos mitades · 23",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Frutas y juguetes · 24",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            0,
+            3,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Dos mitades · 25",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Frutas y juguetes · 26",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            3,
+            1,
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Dos mitades · 27",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Frutas y juguetes · 28",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Dos mitades · 29",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Frutas y juguetes · 30",
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            3,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G063",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "goal": 3,
+          "icons": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "images": [],
+          "buttons": [
+            "Otra mitad"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G063",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "goal": 4,
+          "icons": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "images": [],
+          "buttons": [
+            "Otra mitad"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G063",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "prompt": "Busca la mitad que completa el dibujo. Mira cómo se unen.",
+          "goal": 6,
+          "icons": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "images": [],
+          "buttons": [
+            "Otra mitad"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0149",
+        "VIS-0160",
+        "VIS-0162",
+        "VIS-0163",
+        "VIS-0164",
+        "VIS-0184",
+        "VIS-0218",
+        "VIS-0219",
+        "VIS-0220",
+        "VIS-0223",
+        "VIS-0224",
+        "VIS-0709",
+        "VIS-0777",
+        "VIS-0778",
+        "VIS-0779",
+        "VIS-0781"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍇",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍉",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍊",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍐",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎈",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G063-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G063-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G063.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G063",
+        "stage": 5,
+        "name": "Matching Halves",
+        "icon": "🍉",
+        "mode": "half",
+        "theme": "lab",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Two halves",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Fruit and toys",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Two halves · 3",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Fruit and toys · 4",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Two halves · 5",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Fruit and toys · 6",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Two halves · 7",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Fruit and toys · 8",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Two halves · 9",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Fruit and toys · 10",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Two halves · 11",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Fruit and toys · 12",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            3,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Two halves · 13",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Fruit and toys · 14",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Two halves · 15",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Fruit and toys · 16",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Two halves · 17",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Fruit and toys · 18",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Two halves · 19",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Fruit and toys · 20",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Two halves · 21",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Fruit and toys · 22",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            2,
+            3,
+            1,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Two halves · 23",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Fruit and toys · 24",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            0,
+            3,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Two halves · 25",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Fruit and toys · 26",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            0,
+            3,
+            1,
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Two halves · 27",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Fruit and toys · 28",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Two halves · 29",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Fruit and toys · 30",
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "items": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            3,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G063",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "goal": 3,
+          "icons": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "images": [],
+          "buttons": [
+            "Another half"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G063",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "goal": 4,
+          "icons": [
+            "🍉",
+            "🍎",
+            "🍐"
+          ],
+          "images": [],
+          "buttons": [
+            "Another half"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G063",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G063.wav"
+          ],
+          "prompt": "Find the half that completes the drawing. Look how they bond.",
+          "goal": 6,
+          "icons": [
+            "🍊",
+            "🍇",
+            "⚽",
+            "🎈"
+          ],
+          "images": [],
+          "buttons": [
+            "Another half"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0149",
+        "VIS-0160",
+        "VIS-0162",
+        "VIS-0163",
+        "VIS-0164",
+        "VIS-0184",
+        "VIS-0218",
+        "VIS-0219",
+        "VIS-0220",
+        "VIS-0223",
+        "VIS-0224",
+        "VIS-0709",
+        "VIS-0777",
+        "VIS-0778",
+        "VIS-0779",
+        "VIS-0781"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍇",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍉",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍊",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍐",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎈",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G063-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G063-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G063.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

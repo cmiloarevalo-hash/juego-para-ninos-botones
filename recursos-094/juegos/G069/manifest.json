@@ -1,0 +1,2259 @@
+{
+  "id": "G069",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "P0: «cuyo» percibido como «culo». Sustituir texto y voz; revisar rimas ES/EN, imágenes grandes.",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G069",
+        "stage": 5,
+        "name": "La pareja que rima",
+        "icon": "🎵",
+        "mode": "listen",
+        "theme": "music",
+        "sound": "chime"
+      },
+      "niveles": [
+        {
+          "title": "Rimas sencillas",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Rimas de amigos",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Rimas sencillas · 3",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Rimas de amigos · 4",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Rimas sencillas · 5",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Rimas de amigos · 6",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Rimas sencillas · 7",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Rimas de amigos · 8",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Rimas sencillas · 9",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Rimas de amigos · 10",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Rimas sencillas · 11",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            0,
+            1
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Rimas de amigos · 12",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Rimas sencillas · 13",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Rimas de amigos · 14",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Rimas sencillas · 15",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            1,
+            0
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Rimas de amigos · 16",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Rimas sencillas · 17",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Rimas de amigos · 18",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Rimas sencillas · 19",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Rimas de amigos · 20",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Rimas sencillas · 21",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Rimas de amigos · 22",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Rimas sencillas · 23",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Rimas de amigos · 24",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Rimas sencillas · 25",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Rimas de amigos · 26",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Rimas sencillas · 27",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            1,
+            0
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Rimas de amigos · 28",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Rimas sencillas · 29",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Zapato. Gato",
+            "Color. Flor",
+            "Diez. Pez"
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Rimas de amigos · 30",
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Camión. Ratón",
+            "Hermoso. Oso",
+            "Abeja. Oveja"
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G069",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🐱",
+            "🌸",
+            "🐟",
+            "💡",
+            "👂"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Ayuda",
+            "Escuchar opciones"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G069",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "goal": 4,
+          "icons": [
+            "🔊",
+            "🐱",
+            "🌸",
+            "🐟",
+            "💡",
+            "👂"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Ayuda",
+            "Escuchar opciones"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G069",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "prompt": "Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.",
+          "goal": 6,
+          "icons": [
+            "🔊",
+            "🐭",
+            "🐻",
+            "🐑",
+            "💡",
+            "👂"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Ayuda",
+            "Escuchar opciones"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0115",
+        "VIS-0141",
+        "VIS-0175",
+        "VIS-0314",
+        "VIS-0340",
+        "VIS-0358",
+        "VIS-0359",
+        "VIS-0362",
+        "VIS-0365",
+        "VIS-0443",
+        "VIS-0444",
+        "VIS-0494",
+        "VIS-0829",
+        "VIS-0830",
+        "VIS-0831",
+        "VIS-0832"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐟",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐭",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐻",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "chime",
+        "parametros": [
+          660,
+          "sine",
+          0.19
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G069-1-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-1-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-1-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-2-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-2-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-2-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G069.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-1-0.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-1-1.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-1-2.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-2-0.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-2-1.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-2-2.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-options-1.wav",
+          "tipo": [
+            "regla escuchar opciones"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-options-2.wav",
+          "tipo": [
+            "regla escuchar opciones"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G069",
+        "stage": 5,
+        "name": "Rhyme Time",
+        "icon": "🎵",
+        "mode": "listen",
+        "theme": "music",
+        "sound": "chime"
+      },
+      "niveles": [
+        {
+          "title": "Simple rhymes",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Rhymes of Friends",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Simple rhymes · 3",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Rhymes of Friends · 4",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Simple rhymes · 5",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Rhymes of Friends · 6",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Simple rhymes · 7",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Rhymes of Friends · 8",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Simple rhymes · 9",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Rhymes of Friends · 10",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Simple rhymes · 11",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            0,
+            1
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Rhymes of Friends · 12",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Simple rhymes · 13",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Rhymes of Friends · 14",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Simple rhymes · 15",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            1,
+            0
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Rhymes of Friends · 16",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Simple rhymes · 17",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Rhymes of Friends · 18",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Simple rhymes · 19",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Rhymes of Friends · 20",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Simple rhymes · 21",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Rhymes of Friends · 22",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Simple rhymes · 23",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Rhymes of Friends · 24",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Simple rhymes · 25",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Rhymes of Friends · 26",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Simple rhymes · 27",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            1,
+            0
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Rhymes of Friends · 28",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Simple rhymes · 29",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐱",
+            "🌸",
+            "🐟"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Hat. Cat.",
+            "Power. Flower.",
+            "Dish. Fish."
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Rhymes of Friends · 30",
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "items": [
+            "🐭",
+            "🐻",
+            "🐑"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "House. Mouse.",
+            "Chair. Bear.",
+            "Sleep. Sheep."
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G069",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🐱",
+            "🌸",
+            "🐟",
+            "💡",
+            "👂"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Help",
+            "Listen to Options"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G069",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "goal": 4,
+          "icons": [
+            "🔊",
+            "🐱",
+            "🌸",
+            "🐟",
+            "💡",
+            "👂"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Help",
+            "Listen to Options"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G069",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G069.wav"
+          ],
+          "prompt": "Listen to the word and look for a drawing whose name rhymes. You can ask for help.",
+          "goal": 6,
+          "icons": [
+            "🔊",
+            "🐭",
+            "🐻",
+            "🐑",
+            "💡",
+            "👂"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Help",
+            "Listen to Options"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0115",
+        "VIS-0141",
+        "VIS-0175",
+        "VIS-0314",
+        "VIS-0340",
+        "VIS-0358",
+        "VIS-0359",
+        "VIS-0362",
+        "VIS-0365",
+        "VIS-0443",
+        "VIS-0444",
+        "VIS-0494",
+        "VIS-0829",
+        "VIS-0830",
+        "VIS-0831",
+        "VIS-0832"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐟",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐭",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐻",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "chime",
+        "parametros": [
+          660,
+          "sine",
+          0.19
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G069-1-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-1-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-1-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-2-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-2-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-2-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G069-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G069.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-1-0.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-1-1.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-1-2.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-2-0.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-2-1.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-2-2.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-options-1.wav",
+          "tipo": [
+            "regla escuchar opciones"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-rhyme-options-2.wav",
+          "tipo": [
+            "regla escuchar opciones"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

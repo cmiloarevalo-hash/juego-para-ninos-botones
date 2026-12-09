@@ -1,0 +1,2445 @@
+{
+  "id": "G097",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G097",
+        "stage": 8,
+        "name": "El tubo de pelotas",
+        "icon": "⚽",
+        "mode": "route",
+        "theme": "workshop",
+        "sound": "pop"
+      },
+      "niveles": [
+        {
+          "title": "Pelota al cesto",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Tubos con curvas",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Pelota al cesto · 3",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Tubos con curvas · 4",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Pelota al cesto · 5",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Tubos con curvas · 6",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Pelota al cesto · 7",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Tubos con curvas · 8",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Pelota al cesto · 9",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Tubos con curvas · 10",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Pelota al cesto · 11",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Tubos con curvas · 12",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Pelota al cesto · 13",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Tubos con curvas · 14",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Pelota al cesto · 15",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Tubos con curvas · 16",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Pelota al cesto · 17",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Tubos con curvas · 18",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Pelota al cesto · 19",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Tubos con curvas · 20",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Pelota al cesto · 21",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Tubos con curvas · 22",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Pelota al cesto · 23",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Tubos con curvas · 24",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Pelota al cesto · 25",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Tubos con curvas · 26",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Pelota al cesto · 27",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Tubos con curvas · 28",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Pelota al cesto · 29",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Tubos con curvas · 30",
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G097",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "goal": 2,
+          "icons": [
+            "⬇️"
+          ],
+          "images": [],
+          "buttons": [
+            "Tubo 1",
+            "Tubo 2",
+            "Tubo 3"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G097",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "goal": 3,
+          "icons": [
+            "⬇️"
+          ],
+          "images": [],
+          "buttons": [
+            "Tubo 1",
+            "Tubo 2",
+            "Tubo 3"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G097",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "prompt": "Prueba por dónde cae la pelota. Busca el tubo que llega a la cesta.",
+          "goal": 5,
+          "icons": [
+            "⬇️"
+          ],
+          "images": [],
+          "buttons": [
+            "Tubo 1",
+            "Tubo 2",
+            "Tubo 3"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0228",
+        "VIS-0708",
+        "VIS-0745",
+        "VIS-0777",
+        "VIS-1034"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧺",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "pop",
+        "parametros": [
+          500,
+          "sine",
+          0.09
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G097-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G097-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G097.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G097",
+        "stage": 8,
+        "name": "Ball maze",
+        "icon": "⚽",
+        "mode": "route",
+        "theme": "workshop",
+        "sound": "pop"
+      },
+      "niveles": [
+        {
+          "title": "Ball to the basket",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Curved tubes",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Ball to the basket · 3",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Curved tubes · 4",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Ball to the basket · 5",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Curved tubes · 6",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Ball to the basket · 7",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Curved tubes · 8",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Ball to the basket · 9",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Curved tubes · 10",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Ball to the basket · 11",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Curved tubes · 12",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Ball to the basket · 13",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Curved tubes · 14",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Ball to the basket · 15",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Curved tubes · 16",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Ball to the basket · 17",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Curved tubes · 18",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Ball to the basket · 19",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Curved tubes · 20",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Ball to the basket · 21",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Curved tubes · 22",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Ball to the basket · 23",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Curved tubes · 24",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Ball to the basket · 25",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Curved tubes · 26",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Ball to the basket · 27",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Curved tubes · 28",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Ball to the basket · 29",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Curved tubes · 30",
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "items": [
+            "⚽",
+            "🧺"
+          ],
+          "routes": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G097",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "goal": 2,
+          "icons": [
+            "⬇️"
+          ],
+          "images": [],
+          "buttons": [
+            "Tube 1",
+            "Tube 2",
+            "Tube 3"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G097",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "goal": 3,
+          "icons": [
+            "⬇️"
+          ],
+          "images": [],
+          "buttons": [
+            "Tube 1",
+            "Tube 2",
+            "Tube 3"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G097",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G097.wav"
+          ],
+          "prompt": "Try where the ball falls. Look for the tube that comes to the basket.",
+          "goal": 5,
+          "icons": [
+            "⬇️"
+          ],
+          "images": [],
+          "buttons": [
+            "Tube 1",
+            "Tube 2",
+            "Tube 3"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0228",
+        "VIS-0708",
+        "VIS-0745",
+        "VIS-0777",
+        "VIS-1034"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧺",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "pop",
+        "parametros": [
+          500,
+          "sine",
+          0.09
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G097-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G097-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G097.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

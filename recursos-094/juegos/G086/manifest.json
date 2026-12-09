@@ -1,0 +1,1373 @@
+{
+  "id": "G086",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "Cueva, haz de luz, tesoros y pistas localizadas.",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G086",
+        "stage": 7,
+        "name": "Linterna en la cueva",
+        "icon": "🔦",
+        "mode": "torch",
+        "theme": "cave",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Busca cristales",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 3,
+          "voiceBase": 1
+        },
+        {
+          "title": "Cueva de colores",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "⭐",
+            "🪨",
+            "💎",
+            "⭐"
+          ],
+          "patches": 5,
+          "voiceBase": 2
+        },
+        {
+          "title": "Busca cristales · 3",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Cueva de colores · 4",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "⭐",
+            "💎",
+            "⭐",
+            "💎",
+            "🪨"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Busca cristales · 5",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Cueva de colores · 6",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "⭐",
+            "🪨",
+            "⭐",
+            "💎"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Busca cristales · 7",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Cueva de colores · 8",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "🪨",
+            "💎",
+            "⭐",
+            "⭐"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Busca cristales · 9",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Cueva de colores · 10",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "🪨",
+            "💎",
+            "⭐",
+            "💎",
+            "⭐"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Busca cristales · 11",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Cueva de colores · 12",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "🪨",
+            "💎",
+            "⭐",
+            "⭐",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Busca cristales · 13",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Cueva de colores · 14",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "🪨",
+            "⭐",
+            "💎",
+            "⭐"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Busca cristales · 15",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Cueva de colores · 16",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "⭐",
+            "💎",
+            "💎",
+            "🪨",
+            "⭐"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Busca cristales · 17",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Cueva de colores · 18",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "⭐",
+            "⭐",
+            "💎",
+            "💎",
+            "🪨"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Busca cristales · 19",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Cueva de colores · 20",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "⭐",
+            "⭐",
+            "🪨",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Busca cristales · 21",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Cueva de colores · 22",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "🪨",
+            "💎",
+            "💎",
+            "⭐",
+            "⭐"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Busca cristales · 23",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Cueva de colores · 24",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "🪨",
+            "💎",
+            "⭐",
+            "💎",
+            "⭐"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Busca cristales · 25",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Cueva de colores · 26",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "⭐",
+            "🪨",
+            "⭐",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Busca cristales · 27",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Cueva de colores · 28",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "🪨",
+            "⭐",
+            "💎",
+            "⭐"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Busca cristales · 29",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Cueva de colores · 30",
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "items": [
+            "💎",
+            "⭐",
+            "💎",
+            "🪨",
+            "⭐"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G086",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "goal": 3,
+          "icons": [
+            "?",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Explorar rincón 1",
+            "Explorar rincón 2",
+            "Explorar rincón 3",
+            "Muéstrame una pista"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G086",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "goal": 4,
+          "icons": [
+            "?",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Explorar rincón 1",
+            "Explorar rincón 2",
+            "Explorar rincón 3",
+            "Explorar rincón 4",
+            "Muéstrame una pista"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G086",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "prompt": "Mueve la linterna por la cueva para descubrir tesoros.",
+          "goal": 6,
+          "icons": [
+            "?",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Explorar rincón 1",
+            "Explorar rincón 2",
+            "Explorar rincón 3",
+            "Explorar rincón 4",
+            "Explorar rincón 5",
+            "Explorar rincón 6",
+            "Muéstrame una pista"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0134",
+        "VIS-0359",
+        "VIS-0725",
+        "VIS-0985",
+        "VIS-0986",
+        "VIS-0987"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💎",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪨",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G086-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G086-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G086.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [
+        {
+          "ruta_runtime": "art/visual-v2/copito.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/personajes/comun/copito.png",
+          "sha256": "e721c4d323521c288563f2a3af4d78c2b4b736948ada501420c6da7e817370d7"
+        }
+      ],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G086",
+        "stage": 7,
+        "name": "Cave Flashlight",
+        "icon": "🔦",
+        "mode": "torch",
+        "theme": "cave",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Look for crystals",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 3,
+          "voiceBase": 1
+        },
+        {
+          "title": "Color Cave",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "⭐",
+            "🪨",
+            "💎",
+            "⭐"
+          ],
+          "patches": 5,
+          "voiceBase": 2
+        },
+        {
+          "title": "Look for crystals · 3",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Color Cave · 4",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "⭐",
+            "💎",
+            "⭐",
+            "💎",
+            "🪨"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Look for crystals · 5",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Color Cave · 6",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "⭐",
+            "🪨",
+            "⭐",
+            "💎"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Look for crystals · 7",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Color Cave · 8",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "🪨",
+            "💎",
+            "⭐",
+            "⭐"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Look for crystals · 9",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Color Cave · 10",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "🪨",
+            "💎",
+            "⭐",
+            "💎",
+            "⭐"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Look for crystals · 11",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Color Cave · 12",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "🪨",
+            "💎",
+            "⭐",
+            "⭐",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Look for crystals · 13",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Color Cave · 14",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "🪨",
+            "⭐",
+            "💎",
+            "⭐"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Look for crystals · 15",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Color Cave · 16",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "⭐",
+            "💎",
+            "💎",
+            "🪨",
+            "⭐"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Look for crystals · 17",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Color Cave · 18",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "⭐",
+            "⭐",
+            "💎",
+            "💎",
+            "🪨"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Look for crystals · 19",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Color Cave · 20",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "⭐",
+            "⭐",
+            "🪨",
+            "💎"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Look for crystals · 21",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Color Cave · 22",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "🪨",
+            "💎",
+            "💎",
+            "⭐",
+            "⭐"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Look for crystals · 23",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Color Cave · 24",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "🪨",
+            "💎",
+            "⭐",
+            "💎",
+            "⭐"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Look for crystals · 25",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Color Cave · 26",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "⭐",
+            "🪨",
+            "⭐",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Look for crystals · 27",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Color Cave · 28",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "🪨",
+            "⭐",
+            "💎",
+            "⭐"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Look for crystals · 29",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "💎",
+            "💎"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Color Cave · 30",
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "items": [
+            "💎",
+            "⭐",
+            "💎",
+            "🪨",
+            "⭐"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G086",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "goal": 3,
+          "icons": [
+            "?",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Explore Corner 1",
+            "Explore Corner 2",
+            "Explore Corner 3",
+            "Show a hint"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G086",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "goal": 4,
+          "icons": [
+            "?",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Explore Corner 1",
+            "Explore Corner 2",
+            "Explore Corner 3",
+            "Explore Corner 4",
+            "Show a hint"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G086",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G086.wav"
+          ],
+          "prompt": "Move the flashlight through the cave to discover treasures.",
+          "goal": 6,
+          "icons": [
+            "?",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Explore Corner 1",
+            "Explore Corner 2",
+            "Explore Corner 3",
+            "Explore Corner 4",
+            "Explore Corner 5",
+            "Explore Corner 6",
+            "Show a hint"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0134",
+        "VIS-0359",
+        "VIS-0725",
+        "VIS-0985",
+        "VIS-0986",
+        "VIS-0987"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💎",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪨",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G086-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G086-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G086.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [
+        {
+          "ruta_runtime": "art/visual-v2/copito.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/personajes/comun/copito.png",
+          "sha256": "e721c4d323521c288563f2a3af4d78c2b4b736948ada501420c6da7e817370d7"
+        }
+      ],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

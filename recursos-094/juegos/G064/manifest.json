@@ -1,0 +1,2287 @@
+{
+  "id": "G064",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G064",
+        "stage": 5,
+        "name": "Caja de palabras",
+        "icon": "📦",
+        "mode": "listen",
+        "theme": "playroom",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "Escucha y elige",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Más palabras",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Escucha y elige · 3",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Más palabras · 4",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Escucha y elige · 5",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Más palabras · 6",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Escucha y elige · 7",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Más palabras · 8",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Escucha y elige · 9",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Más palabras · 10",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Escucha y elige · 11",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Más palabras · 12",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            3,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Escucha y elige · 13",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            1,
+            0
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Más palabras · 14",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            1,
+            0,
+            3,
+            2,
+            3
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Escucha y elige · 15",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Más palabras · 16",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            3,
+            0
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Escucha y elige · 17",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Más palabras · 18",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Escucha y elige · 19",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1,
+            2
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Más palabras · 20",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Escucha y elige · 21",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Más palabras · 22",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0,
+            3,
+            0
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Escucha y elige · 23",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Más palabras · 24",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            3,
+            1
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Escucha y elige · 25",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Más palabras · 26",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            3,
+            0,
+            1,
+            0,
+            1
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Escucha y elige · 27",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Más palabras · 28",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            0,
+            1,
+            3,
+            2,
+            1,
+            2
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Escucha y elige · 29",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Manzana",
+            "Perro",
+            "Auto"
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Más palabras · 30",
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            1,
+            3,
+            0,
+            2,
+            3,
+            0
+          ],
+          "audio": [
+            "Zapato",
+            "Flor",
+            "Osito",
+            "Vaso de leche"
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G064",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🍎",
+            "🐶",
+            "🚗",
+            "💡"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Ayuda"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G064",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "goal": 4,
+          "icons": [
+            "🔊",
+            "🍎",
+            "🐶",
+            "🚗",
+            "💡"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Ayuda"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G064",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "prompt": "Escucha la palabra y toca el dibujo que corresponde.",
+          "goal": 6,
+          "icons": [
+            "🔊",
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛",
+            "💡"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Opción 4",
+            "Ayuda"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0142",
+        "VIS-0184",
+        "VIS-0220",
+        "VIS-0236",
+        "VIS-0314",
+        "VIS-0340",
+        "VIS-0359",
+        "VIS-0361",
+        "VIS-0365",
+        "VIS-0532",
+        "VIS-0548",
+        "VIS-0607",
+        "VIS-0615",
+        "VIS-0630",
+        "VIS-0640",
+        "VIS-0641",
+        "VIS-0648"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👟",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚗",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥛",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G064-1-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-1-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-1-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-2-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-2-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-2-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-2-s3.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G064.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G064",
+        "stage": 5,
+        "name": "Word Box",
+        "icon": "📦",
+        "mode": "listen",
+        "theme": "playroom",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "Listen and choose",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "More words",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Listen and choose · 3",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "More words · 4",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Listen and choose · 5",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "More words · 6",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Listen and choose · 7",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "More words · 8",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Listen and choose · 9",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "More words · 10",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Listen and choose · 11",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "More words · 12",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            3,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Listen and choose · 13",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            1,
+            0
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "More words · 14",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            1,
+            0,
+            3,
+            2,
+            3
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Listen and choose · 15",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "More words · 16",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            3,
+            0
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Listen and choose · 17",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "More words · 18",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Listen and choose · 19",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1,
+            2
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "More words · 20",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            3,
+            1,
+            0,
+            1
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Listen and choose · 21",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "More words · 22",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0,
+            3,
+            0
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Listen and choose · 23",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "More words · 24",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            3,
+            1
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Listen and choose · 25",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "More words · 26",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            2,
+            3,
+            0,
+            1,
+            0,
+            1
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Listen and choose · 27",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "More words · 28",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            0,
+            1,
+            3,
+            2,
+            1,
+            2
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Listen and choose · 29",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "🍎",
+            "🐶",
+            "🚗"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Apple",
+            "Dog",
+            "Car"
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "More words · 30",
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "items": [
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛"
+          ],
+          "answer": [
+            1,
+            3,
+            0,
+            2,
+            3,
+            0
+          ],
+          "audio": [
+            "Shoe",
+            "Flower",
+            "Teddy bear",
+            "Glass of milk"
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G064",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🍎",
+            "🐶",
+            "🚗",
+            "💡"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Help"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G064",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "goal": 4,
+          "icons": [
+            "🔊",
+            "🍎",
+            "🐶",
+            "🚗",
+            "💡"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Help"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G064",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G064.wav"
+          ],
+          "prompt": "Listen to the word and tap the corresponding drawing.",
+          "goal": 6,
+          "icons": [
+            "🔊",
+            "👟",
+            "🌸",
+            "🧸",
+            "🥛",
+            "💡"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Option 4",
+            "Help"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0142",
+        "VIS-0184",
+        "VIS-0220",
+        "VIS-0236",
+        "VIS-0314",
+        "VIS-0340",
+        "VIS-0359",
+        "VIS-0361",
+        "VIS-0365",
+        "VIS-0532",
+        "VIS-0548",
+        "VIS-0607",
+        "VIS-0615",
+        "VIS-0630",
+        "VIS-0640",
+        "VIS-0641",
+        "VIS-0648"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👟",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚗",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥛",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G064-1-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-1-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-1-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-2-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-2-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-2-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-2-s3.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla exPlayAudio"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G064-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G064.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

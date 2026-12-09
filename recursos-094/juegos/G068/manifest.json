@@ -1,0 +1,1831 @@
+{
+  "id": "G068",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G068",
+        "stage": 5,
+        "name": "Encuentra la silueta",
+        "icon": "🌒",
+        "mode": "shadow",
+        "theme": "theatre",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Sombras de juguetes",
+          "prompt": "Toca el dibujo que coincide con la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Sombras de animales",
+          "prompt": "Mira la silueta y elige el animal.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Sombras de juguetes · 3",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Sombras de animales · 4",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Sombras de juguetes · 5",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Sombras de animales · 6",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Sombras de juguetes · 7",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Sombras de animales · 8",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Sombras de juguetes · 9",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Sombras de animales · 10",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Sombras de juguetes · 11",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Sombras de animales · 12",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Sombras de juguetes · 13",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Sombras de animales · 14",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            0,
+            3,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Sombras de juguetes · 15",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Sombras de animales · 16",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Sombras de juguetes · 17",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Sombras de animales · 18",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Sombras de juguetes · 19",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Sombras de animales · 20",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            1,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Sombras de juguetes · 21",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Sombras de animales · 22",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            3,
+            1,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Sombras de juguetes · 23",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Sombras de animales · 24",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Sombras de juguetes · 25",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Sombras de animales · 26",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Sombras de juguetes · 27",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Sombras de animales · 28",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            1,
+            3,
+            0,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Sombras de juguetes · 29",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Sombras de animales · 30",
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            0,
+            1,
+            3,
+            2,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G068",
+          "n": 1,
+          "entry": [
+            "audio/extra/G068-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G068-1.wav"
+          ],
+          "prompt": "Toca el dibujo que coincide con la sombra.",
+          "goal": 3,
+          "icons": [
+            "🧸",
+            "🚗",
+            "⚽"
+          ],
+          "images": [],
+          "buttons": [
+            "Opción 1",
+            "Opción 2",
+            "Opción 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G068",
+          "n": 5,
+          "entry": [
+            "audio/guide/shadow.wav"
+          ],
+          "listen": [
+            "audio/guide/shadow.wav"
+          ],
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "goal": 4,
+          "icons": [
+            "⚽",
+            "🚗",
+            "🧸"
+          ],
+          "images": [],
+          "buttons": [
+            "Opción 1",
+            "Opción 2",
+            "Opción 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G068",
+          "n": 30,
+          "entry": [
+            "audio/guide/shadow.wav"
+          ],
+          "listen": [
+            "audio/guide/shadow.wav"
+          ],
+          "prompt": "Busca el dibujo que corresponde a la sombra.",
+          "goal": 6,
+          "icons": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "images": [],
+          "buttons": [
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Opción 4"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0140",
+        "VIS-0176",
+        "VIS-0236",
+        "VIS-0312",
+        "VIS-0356",
+        "VIS-0481",
+        "VIS-0487",
+        "VIS-0630",
+        "VIS-0640",
+        "VIS-0641",
+        "VIS-0697",
+        "VIS-0777",
+        "VIS-0778",
+        "VIS-0826",
+        "VIS-0827",
+        "VIS-0828"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐇",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐈",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐘",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚗",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G068-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G068-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/shadow.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G068",
+        "stage": 5,
+        "name": "Find the Silhouette",
+        "icon": "🌒",
+        "mode": "shadow",
+        "theme": "theatre",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Toy shadows",
+          "prompt": "Tap the drawing that matches the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Shadows of animals",
+          "prompt": "Look at the silhouette and choose the animal.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Toy shadows · 3",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Shadows of animals · 4",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Toy shadows · 5",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Shadows of animals · 6",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Toy shadows · 7",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Shadows of animals · 8",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Toy shadows · 9",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Shadows of animals · 10",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Toy shadows · 11",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Shadows of animals · 12",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Toy shadows · 13",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Shadows of animals · 14",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            0,
+            3,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Toy shadows · 15",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Shadows of animals · 16",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Toy shadows · 17",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Shadows of animals · 18",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Toy shadows · 19",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Shadows of animals · 20",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            1,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Toy shadows · 21",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Shadows of animals · 22",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            3,
+            1,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Toy shadows · 23",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Shadows of animals · 24",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Toy shadows · 25",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Shadows of animals · 26",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Toy shadows · 27",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Shadows of animals · 28",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            1,
+            3,
+            0,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Toy shadows · 29",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🚗",
+            "🧸",
+            "⚽"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Shadows of animals · 30",
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "items": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "targets": [
+            0,
+            1,
+            3,
+            2,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G068",
+          "n": 1,
+          "entry": [
+            "audio/extra/G068-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G068-1.wav"
+          ],
+          "prompt": "Tap the drawing that matches the shadow.",
+          "goal": 3,
+          "icons": [
+            "🧸",
+            "🚗",
+            "⚽"
+          ],
+          "images": [],
+          "buttons": [
+            "Option 1",
+            "Option 2",
+            "Option 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G068",
+          "n": 5,
+          "entry": [
+            "audio/guide/shadow.wav"
+          ],
+          "listen": [
+            "audio/guide/shadow.wav"
+          ],
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "goal": 4,
+          "icons": [
+            "⚽",
+            "🚗",
+            "🧸"
+          ],
+          "images": [],
+          "buttons": [
+            "Option 1",
+            "Option 2",
+            "Option 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G068",
+          "n": 30,
+          "entry": [
+            "audio/guide/shadow.wav"
+          ],
+          "listen": [
+            "audio/guide/shadow.wav"
+          ],
+          "prompt": "Look for the drawing that corresponds to the shadow.",
+          "goal": 6,
+          "icons": [
+            "🐈",
+            "🐇",
+            "🐘",
+            "🐦"
+          ],
+          "images": [],
+          "buttons": [
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Option 4"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0140",
+        "VIS-0176",
+        "VIS-0236",
+        "VIS-0312",
+        "VIS-0356",
+        "VIS-0481",
+        "VIS-0487",
+        "VIS-0630",
+        "VIS-0640",
+        "VIS-0641",
+        "VIS-0697",
+        "VIS-0777",
+        "VIS-0778",
+        "VIS-0826",
+        "VIS-0827",
+        "VIS-0828"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐇",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐈",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐘",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚗",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G068-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G068-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/shadow.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

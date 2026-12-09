@@ -1,0 +1,1465 @@
+{
+  "id": "G067",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G067",
+        "stage": 5,
+        "name": "Cuenta con los dedos",
+        "icon": "✋",
+        "mode": "count",
+        "theme": "playroom",
+        "sound": "pop"
+      },
+      "niveles": [
+        {
+          "title": "Uno, dos, tres",
+          "prompt": "Añade tantas manzanas como puntos hay arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            2,
+            3
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1
+        },
+        {
+          "title": "Cuatro y cinco",
+          "prompt": "Pon cuatro o cinco pelotas en la caja.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            4,
+            5
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2
+        },
+        {
+          "title": "Uno, dos, tres · 3",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            3,
+            2
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Cuatro y cinco · 4",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            3,
+            2
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Uno, dos, tres · 5",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            2,
+            3
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Cuatro y cinco · 6",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            2,
+            3
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Uno, dos, tres · 7",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            3
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Cuatro y cinco · 8",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            3,
+            1
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Uno, dos, tres · 9",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            3,
+            1
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Cuatro y cinco · 10",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            1,
+            3
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Uno, dos, tres · 11",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            2,
+            1,
+            4
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Cuatro y cinco · 12",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            2,
+            4,
+            1
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Uno, dos, tres · 13",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            3,
+            2
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Cuatro y cinco · 14",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            1,
+            2,
+            3
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Uno, dos, tres · 15",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            2,
+            3
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Cuatro y cinco · 16",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            2,
+            3,
+            4
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Uno, dos, tres · 17",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            3,
+            4,
+            2
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Cuatro y cinco · 18",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            4,
+            2,
+            3
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Uno, dos, tres · 19",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            3,
+            2,
+            4
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Cuatro y cinco · 20",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            1,
+            3,
+            4
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Uno, dos, tres · 21",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            4,
+            5,
+            1,
+            3
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Cuatro y cinco · 22",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            1,
+            5,
+            2,
+            4
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Uno, dos, tres · 23",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            4,
+            5,
+            2,
+            1
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Cuatro y cinco · 24",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Uno, dos, tres · 25",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            2,
+            1,
+            3,
+            5
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Cuatro y cinco · 26",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            2,
+            3,
+            5,
+            1
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Uno, dos, tres · 27",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            3,
+            1,
+            5,
+            2
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Cuatro y cinco · 28",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            4,
+            1,
+            2,
+            3
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Uno, dos, tres · 29",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Cuatro y cinco · 30",
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            3,
+            2,
+            4,
+            1
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G067",
+          "n": 1,
+          "entry": [
+            "audio/extra/G067-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G067-1.wav"
+          ],
+          "prompt": "Añade tantas manzanas como puntos hay arriba.",
+          "goal": 3,
+          "icons": [
+            "🧺",
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir uno"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G067",
+          "n": 5,
+          "entry": [
+            "audio/guide/count.wav"
+          ],
+          "listen": [
+            "audio/guide/count.wav"
+          ],
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "goal": 2,
+          "icons": [
+            "🧺",
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir uno"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G067",
+          "n": 30,
+          "entry": [
+            "audio/guide/count.wav"
+          ],
+          "listen": [
+            "audio/guide/count.wav"
+          ],
+          "prompt": "Pon tantos como puntos ves arriba.",
+          "goal": 4,
+          "icons": [
+            "📦",
+            "⚽"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir uno"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0184",
+        "VIS-0220",
+        "VIS-0420",
+        "VIS-0638",
+        "VIS-0643",
+        "VIS-0648",
+        "VIS-0777",
+        "VIS-0778",
+        "VIS-0824",
+        "VIS-0825"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "targetIcon",
+          "valor": "📦",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "targetIcon",
+          "valor": "🧺",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "pop",
+        "parametros": [
+          500,
+          "sine",
+          0.09
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G067-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G067-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/count.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G067",
+        "stage": 5,
+        "name": "Count on Your Fingers",
+        "icon": "✋",
+        "mode": "count",
+        "theme": "playroom",
+        "sound": "pop"
+      },
+      "niveles": [
+        {
+          "title": "One, two, three",
+          "prompt": "Add as many apples as there are dots up there.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            2,
+            3
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1
+        },
+        {
+          "title": "Four and five",
+          "prompt": "Put four or five balls in the box.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            4,
+            5
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2
+        },
+        {
+          "title": "One, two, three · 3",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            3,
+            2
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Four and five · 4",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            3,
+            2
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "One, two, three · 5",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            2,
+            3
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Four and five · 6",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            2,
+            3
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "One, two, three · 7",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            3
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Four and five · 8",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            3,
+            1
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "One, two, three · 9",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            3,
+            1
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Four and five · 10",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            1,
+            3
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "One, two, three · 11",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            2,
+            1,
+            4
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Four and five · 12",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            2,
+            4,
+            1
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "One, two, three · 13",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            3,
+            2
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Four and five · 14",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            1,
+            2,
+            3
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "One, two, three · 15",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            2,
+            3
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Four and five · 16",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            2,
+            3,
+            4
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "One, two, three · 17",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            3,
+            4,
+            2
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Four and five · 18",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            4,
+            2,
+            3
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "One, two, three · 19",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            3,
+            2,
+            4
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Four and five · 20",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            1,
+            3,
+            4
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "One, two, three · 21",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            4,
+            5,
+            1,
+            3
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Four and five · 22",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            1,
+            5,
+            2,
+            4
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "One, two, three · 23",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            4,
+            5,
+            2,
+            1
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Four and five · 24",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "One, two, three · 25",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            2,
+            1,
+            3,
+            5
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Four and five · 26",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            2,
+            3,
+            5,
+            1
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "One, two, three · 27",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            3,
+            1,
+            5,
+            2
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Four and five · 28",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            4,
+            1,
+            2,
+            3
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "One, two, three · 29",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "🍎"
+          ],
+          "counts": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "targetIcon": "🧺",
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Four and five · 30",
+          "prompt": "Add as many objects as the dots above.",
+          "items": [
+            "⚽"
+          ],
+          "counts": [
+            3,
+            2,
+            4,
+            1
+          ],
+          "targetIcon": "📦",
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G067",
+          "n": 1,
+          "entry": [
+            "audio/extra/G067-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G067-1.wav"
+          ],
+          "prompt": "Add as many apples as there are dots up there.",
+          "goal": 3,
+          "icons": [
+            "🧺",
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Add One"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G067",
+          "n": 5,
+          "entry": [
+            "audio/guide/count.wav"
+          ],
+          "listen": [
+            "audio/guide/count.wav"
+          ],
+          "prompt": "Add as many objects as the dots above.",
+          "goal": 2,
+          "icons": [
+            "🧺",
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Add One"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G067",
+          "n": 30,
+          "entry": [
+            "audio/guide/count.wav"
+          ],
+          "listen": [
+            "audio/guide/count.wav"
+          ],
+          "prompt": "Add as many objects as the dots above.",
+          "goal": 4,
+          "icons": [
+            "📦",
+            "⚽"
+          ],
+          "images": [],
+          "buttons": [
+            "Add One"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0184",
+        "VIS-0220",
+        "VIS-0420",
+        "VIS-0638",
+        "VIS-0643",
+        "VIS-0648",
+        "VIS-0777",
+        "VIS-0778",
+        "VIS-0824",
+        "VIS-0825"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "targetIcon",
+          "valor": "📦",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "targetIcon",
+          "valor": "🧺",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "pop",
+        "parametros": [
+          500,
+          "sine",
+          0.09
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G067-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G067-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/count.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

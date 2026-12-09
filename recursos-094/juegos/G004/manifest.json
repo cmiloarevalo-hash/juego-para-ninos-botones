@@ -1,0 +1,1433 @@
+{
+  "id": "G004",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G04",
+        "key": "puzzle",
+        "name": "Rompecabezas del amor",
+        "visual": "Mesa de cuento crema, marco de madera redondeado e ilustraciones bíblicas originales",
+        "palette": [
+          "#FFF8E8",
+          "#D8C9F5",
+          "#A87D55"
+        ],
+        "gesture": "Arrastrar pieza a silueta o tocar pieza y destino",
+        "unit": "piezas",
+        "message": "Jesús está conmigo",
+        "goals": [
+          4,
+          6,
+          8
+        ],
+        "special": "Progresar en piezas y escenas; imagen guía siempre visible, páginas de piezas si hace falta.",
+        "assets": [
+          "bg_story_table",
+          "puzzle_frame",
+          "picture_lamb",
+          "picture_pastor",
+          "picture_family",
+          "picture_garden"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G04-L01",
+          "gameId": "G04",
+          "number": 1,
+          "chapter": "Amor",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 4,
+          "unit": "piezas",
+          "params": {
+            "goal": 4,
+            "pieceCount": 4,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L02"
+        },
+        {
+          "id": "G04-L02",
+          "gameId": "G04",
+          "number": 2,
+          "chapter": "Amor",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 6,
+          "unit": "piezas",
+          "params": {
+            "goal": 6,
+            "pieceCount": 6,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L03"
+        },
+        {
+          "id": "G04-L03",
+          "gameId": "G04",
+          "number": 3,
+          "chapter": "Amor",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 8,
+          "unit": "piezas",
+          "params": {
+            "goal": 8,
+            "pieceCount": 8,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L04"
+        },
+        {
+          "id": "G04-L04",
+          "gameId": "G04",
+          "number": 4,
+          "chapter": "Amor",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 8,
+          "unit": "piezas",
+          "params": {
+            "goal": 8,
+            "pieceCount": 8,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L05"
+        },
+        {
+          "id": "G04-L05",
+          "gameId": "G04",
+          "number": 5,
+          "chapter": "Amor",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 8,
+          "unit": "piezas",
+          "params": {
+            "goal": 8,
+            "pieceCount": 8,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L06"
+        },
+        {
+          "id": "G04-L06",
+          "gameId": "G04",
+          "number": 6,
+          "chapter": "Amor",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 9,
+          "unit": "piezas",
+          "params": {
+            "goal": 9,
+            "pieceCount": 9,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L07"
+        },
+        {
+          "id": "G04-L07",
+          "gameId": "G04",
+          "number": 7,
+          "chapter": "Amor",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 9,
+          "unit": "piezas",
+          "params": {
+            "goal": 9,
+            "pieceCount": 9,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L08"
+        },
+        {
+          "id": "G04-L08",
+          "gameId": "G04",
+          "number": 8,
+          "chapter": "Amor",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 9,
+          "unit": "piezas",
+          "params": {
+            "goal": 9,
+            "pieceCount": 9,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L09"
+        },
+        {
+          "id": "G04-L09",
+          "gameId": "G04",
+          "number": 9,
+          "chapter": "Amor",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 10,
+          "unit": "piezas",
+          "params": {
+            "goal": 10,
+            "pieceCount": 10,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L10"
+        },
+        {
+          "id": "G04-L10",
+          "gameId": "G04",
+          "number": 10,
+          "chapter": "Amor",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 10,
+          "unit": "piezas",
+          "params": {
+            "goal": 10,
+            "pieceCount": 10,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L11"
+        },
+        {
+          "id": "G04-L11",
+          "gameId": "G04",
+          "number": 11,
+          "chapter": "Bondad",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 10,
+          "unit": "piezas",
+          "params": {
+            "goal": 10,
+            "pieceCount": 10,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L12"
+        },
+        {
+          "id": "G04-L12",
+          "gameId": "G04",
+          "number": 12,
+          "chapter": "Bondad",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 11,
+          "unit": "piezas",
+          "params": {
+            "goal": 11,
+            "pieceCount": 11,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L13"
+        },
+        {
+          "id": "G04-L13",
+          "gameId": "G04",
+          "number": 13,
+          "chapter": "Bondad",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 11,
+          "unit": "piezas",
+          "params": {
+            "goal": 11,
+            "pieceCount": 11,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L14"
+        },
+        {
+          "id": "G04-L14",
+          "gameId": "G04",
+          "number": 14,
+          "chapter": "Bondad",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 11,
+          "unit": "piezas",
+          "params": {
+            "goal": 11,
+            "pieceCount": 11,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L15"
+        },
+        {
+          "id": "G04-L15",
+          "gameId": "G04",
+          "number": 15,
+          "chapter": "Bondad",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 12,
+          "unit": "piezas",
+          "params": {
+            "goal": 12,
+            "pieceCount": 12,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L16"
+        },
+        {
+          "id": "G04-L16",
+          "gameId": "G04",
+          "number": 16,
+          "chapter": "Bondad",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 12,
+          "unit": "piezas",
+          "params": {
+            "goal": 12,
+            "pieceCount": 12,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L17"
+        },
+        {
+          "id": "G04-L17",
+          "gameId": "G04",
+          "number": 17,
+          "chapter": "Bondad",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 12,
+          "unit": "piezas",
+          "params": {
+            "goal": 12,
+            "pieceCount": 12,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L18"
+        },
+        {
+          "id": "G04-L18",
+          "gameId": "G04",
+          "number": 18,
+          "chapter": "Bondad",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 13,
+          "unit": "piezas",
+          "params": {
+            "goal": 13,
+            "pieceCount": 13,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L19"
+        },
+        {
+          "id": "G04-L19",
+          "gameId": "G04",
+          "number": 19,
+          "chapter": "Bondad",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 13,
+          "unit": "piezas",
+          "params": {
+            "goal": 13,
+            "pieceCount": 13,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L20"
+        },
+        {
+          "id": "G04-L20",
+          "gameId": "G04",
+          "number": 20,
+          "chapter": "Bondad",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 13,
+          "unit": "piezas",
+          "params": {
+            "goal": 13,
+            "pieceCount": 13,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L21"
+        },
+        {
+          "id": "G04-L21",
+          "gameId": "G04",
+          "number": 21,
+          "chapter": "Alegría",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 14,
+          "unit": "piezas",
+          "params": {
+            "goal": 14,
+            "pieceCount": 14,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L22"
+        },
+        {
+          "id": "G04-L22",
+          "gameId": "G04",
+          "number": 22,
+          "chapter": "Alegría",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 14,
+          "unit": "piezas",
+          "params": {
+            "goal": 14,
+            "pieceCount": 14,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L23"
+        },
+        {
+          "id": "G04-L23",
+          "gameId": "G04",
+          "number": 23,
+          "chapter": "Alegría",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 14,
+          "unit": "piezas",
+          "params": {
+            "goal": 14,
+            "pieceCount": 14,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L24"
+        },
+        {
+          "id": "G04-L24",
+          "gameId": "G04",
+          "number": 24,
+          "chapter": "Alegría",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 15,
+          "unit": "piezas",
+          "params": {
+            "goal": 15,
+            "pieceCount": 15,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L25"
+        },
+        {
+          "id": "G04-L25",
+          "gameId": "G04",
+          "number": 25,
+          "chapter": "Alegría",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 15,
+          "unit": "piezas",
+          "params": {
+            "goal": 15,
+            "pieceCount": 15,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L26"
+        },
+        {
+          "id": "G04-L26",
+          "gameId": "G04",
+          "number": 26,
+          "chapter": "Alegría",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 15,
+          "unit": "piezas",
+          "params": {
+            "goal": 15,
+            "pieceCount": 15,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L27"
+        },
+        {
+          "id": "G04-L27",
+          "gameId": "G04",
+          "number": 27,
+          "chapter": "Alegría",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 16,
+          "unit": "piezas",
+          "params": {
+            "goal": 16,
+            "pieceCount": 16,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L28"
+        },
+        {
+          "id": "G04-L28",
+          "gameId": "G04",
+          "number": 28,
+          "chapter": "Alegría",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 16,
+          "unit": "piezas",
+          "params": {
+            "goal": 16,
+            "pieceCount": 16,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L29"
+        },
+        {
+          "id": "G04-L29",
+          "gameId": "G04",
+          "number": 29,
+          "chapter": "Alegría",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 16,
+          "unit": "piezas",
+          "params": {
+            "goal": 16,
+            "pieceCount": 16,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": "G04-L30"
+        },
+        {
+          "id": "G04-L30",
+          "gameId": "G04",
+          "number": 30,
+          "chapter": "Alegría",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 17,
+          "unit": "piezas",
+          "params": {
+            "goal": 17,
+            "pieceCount": 17,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesús está conmigo",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G04",
+          "n": 1,
+          "entry": [
+            "audio/es/puzzle.wav"
+          ],
+          "goal": 4,
+          "screen": "JuegosNivelesPausaEscucha0 de 4",
+          "images": [],
+          "svgCount": 10
+        },
+        {
+          "id": "G04",
+          "n": 5,
+          "entry": [
+            "audio/es/puzzle.wav"
+          ],
+          "goal": 8,
+          "screen": "JuegosNivelesPausaEscucha0 de 8",
+          "images": [],
+          "svgCount": 12
+        },
+        {
+          "id": "G04",
+          "n": 30,
+          "entry": [
+            "audio/es/puzzle.wav"
+          ],
+          "goal": 17,
+          "screen": "JuegosNivelesPausaEscucha0 de 17",
+          "images": [],
+          "svgCount": 18
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0028",
+        "VIS-0029",
+        "VIS-0030",
+        "VIS-0031",
+        "VIS-0032",
+        "VIS-0033",
+        "VIS-0034",
+        "VIS-0035"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/puzzle.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/puzzle_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G04",
+        "key": "puzzle",
+        "name": "Love Puzzle",
+        "visual": "Creamy story table, rounded wooden frame and original biblical illustrations",
+        "palette": [
+          "#FFF8E8",
+          "#D8C9F5",
+          "#A87D55"
+        ],
+        "gesture": "Drag piece to silhouette or touch piece and destination",
+        "unit": "pieces",
+        "message": "Jesus is with me",
+        "goals": [
+          4,
+          6,
+          8
+        ],
+        "special": "Progress in pieces and scenes; always visible guide image, piece pages if needed.",
+        "assets": [
+          "bg_story_table",
+          "puzzle_frame",
+          "picture_lamb",
+          "picture_pastor",
+          "picture_family",
+          "picture_garden"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G04-L01",
+          "gameId": "G04",
+          "number": 1,
+          "chapter": "Love",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 4,
+          "unit": "pieces",
+          "params": {
+            "goal": 4,
+            "pieceCount": 4,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L02"
+        },
+        {
+          "id": "G04-L02",
+          "gameId": "G04",
+          "number": 2,
+          "chapter": "Love",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 6,
+          "unit": "pieces",
+          "params": {
+            "goal": 6,
+            "pieceCount": 6,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L03"
+        },
+        {
+          "id": "G04-L03",
+          "gameId": "G04",
+          "number": 3,
+          "chapter": "Love",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 8,
+          "unit": "pieces",
+          "params": {
+            "goal": 8,
+            "pieceCount": 8,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L04"
+        },
+        {
+          "id": "G04-L04",
+          "gameId": "G04",
+          "number": 4,
+          "chapter": "Love",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 8,
+          "unit": "pieces",
+          "params": {
+            "goal": 8,
+            "pieceCount": 8,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L05"
+        },
+        {
+          "id": "G04-L05",
+          "gameId": "G04",
+          "number": 5,
+          "chapter": "Love",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 8,
+          "unit": "pieces",
+          "params": {
+            "goal": 8,
+            "pieceCount": 8,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L06"
+        },
+        {
+          "id": "G04-L06",
+          "gameId": "G04",
+          "number": 6,
+          "chapter": "Love",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 9,
+          "unit": "pieces",
+          "params": {
+            "goal": 9,
+            "pieceCount": 9,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L07"
+        },
+        {
+          "id": "G04-L07",
+          "gameId": "G04",
+          "number": 7,
+          "chapter": "Love",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 9,
+          "unit": "pieces",
+          "params": {
+            "goal": 9,
+            "pieceCount": 9,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L08"
+        },
+        {
+          "id": "G04-L08",
+          "gameId": "G04",
+          "number": 8,
+          "chapter": "Love",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 9,
+          "unit": "pieces",
+          "params": {
+            "goal": 9,
+            "pieceCount": 9,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L09"
+        },
+        {
+          "id": "G04-L09",
+          "gameId": "G04",
+          "number": 9,
+          "chapter": "Love",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 10,
+          "unit": "pieces",
+          "params": {
+            "goal": 10,
+            "pieceCount": 10,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L10"
+        },
+        {
+          "id": "G04-L10",
+          "gameId": "G04",
+          "number": 10,
+          "chapter": "Love",
+          "scene": "g04_amor",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 10,
+          "unit": "pieces",
+          "params": {
+            "goal": 10,
+            "pieceCount": 10,
+            "snapRadius": 28,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.55
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L11"
+        },
+        {
+          "id": "G04-L11",
+          "gameId": "G04",
+          "number": 11,
+          "chapter": "Kindness",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 10,
+          "unit": "pieces",
+          "params": {
+            "goal": 10,
+            "pieceCount": 10,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L12"
+        },
+        {
+          "id": "G04-L12",
+          "gameId": "G04",
+          "number": 12,
+          "chapter": "Kindness",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 11,
+          "unit": "pieces",
+          "params": {
+            "goal": 11,
+            "pieceCount": 11,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L13"
+        },
+        {
+          "id": "G04-L13",
+          "gameId": "G04",
+          "number": 13,
+          "chapter": "Kindness",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 11,
+          "unit": "pieces",
+          "params": {
+            "goal": 11,
+            "pieceCount": 11,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L14"
+        },
+        {
+          "id": "G04-L14",
+          "gameId": "G04",
+          "number": 14,
+          "chapter": "Kindness",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 11,
+          "unit": "pieces",
+          "params": {
+            "goal": 11,
+            "pieceCount": 11,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L15"
+        },
+        {
+          "id": "G04-L15",
+          "gameId": "G04",
+          "number": 15,
+          "chapter": "Kindness",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 12,
+          "unit": "pieces",
+          "params": {
+            "goal": 12,
+            "pieceCount": 12,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L16"
+        },
+        {
+          "id": "G04-L16",
+          "gameId": "G04",
+          "number": 16,
+          "chapter": "Kindness",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 12,
+          "unit": "pieces",
+          "params": {
+            "goal": 12,
+            "pieceCount": 12,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L17"
+        },
+        {
+          "id": "G04-L17",
+          "gameId": "G04",
+          "number": 17,
+          "chapter": "Kindness",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 12,
+          "unit": "pieces",
+          "params": {
+            "goal": 12,
+            "pieceCount": 12,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L18"
+        },
+        {
+          "id": "G04-L18",
+          "gameId": "G04",
+          "number": 18,
+          "chapter": "Kindness",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 13,
+          "unit": "pieces",
+          "params": {
+            "goal": 13,
+            "pieceCount": 13,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L19"
+        },
+        {
+          "id": "G04-L19",
+          "gameId": "G04",
+          "number": 19,
+          "chapter": "Kindness",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 13,
+          "unit": "pieces",
+          "params": {
+            "goal": 13,
+            "pieceCount": 13,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L20"
+        },
+        {
+          "id": "G04-L20",
+          "gameId": "G04",
+          "number": 20,
+          "chapter": "Kindness",
+          "scene": "g04_bondad",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 13,
+          "unit": "pieces",
+          "params": {
+            "goal": 13,
+            "pieceCount": 13,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L21"
+        },
+        {
+          "id": "G04-L21",
+          "gameId": "G04",
+          "number": 21,
+          "chapter": "Joy",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 14,
+          "unit": "pieces",
+          "params": {
+            "goal": 14,
+            "pieceCount": 14,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L22"
+        },
+        {
+          "id": "G04-L22",
+          "gameId": "G04",
+          "number": 22,
+          "chapter": "Joy",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 14,
+          "unit": "pieces",
+          "params": {
+            "goal": 14,
+            "pieceCount": 14,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L23"
+        },
+        {
+          "id": "G04-L23",
+          "gameId": "G04",
+          "number": 23,
+          "chapter": "Joy",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 14,
+          "unit": "pieces",
+          "params": {
+            "goal": 14,
+            "pieceCount": 14,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L24"
+        },
+        {
+          "id": "G04-L24",
+          "gameId": "G04",
+          "number": 24,
+          "chapter": "Joy",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 15,
+          "unit": "pieces",
+          "params": {
+            "goal": 15,
+            "pieceCount": 15,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L25"
+        },
+        {
+          "id": "G04-L25",
+          "gameId": "G04",
+          "number": 25,
+          "chapter": "Joy",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 15,
+          "unit": "pieces",
+          "params": {
+            "goal": 15,
+            "pieceCount": 15,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L26"
+        },
+        {
+          "id": "G04-L26",
+          "gameId": "G04",
+          "number": 26,
+          "chapter": "Joy",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 15,
+          "unit": "pieces",
+          "params": {
+            "goal": 15,
+            "pieceCount": 15,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L27"
+        },
+        {
+          "id": "G04-L27",
+          "gameId": "G04",
+          "number": 27,
+          "chapter": "Joy",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 16,
+          "unit": "pieces",
+          "params": {
+            "goal": 16,
+            "pieceCount": 16,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L28"
+        },
+        {
+          "id": "G04-L28",
+          "gameId": "G04",
+          "number": 28,
+          "chapter": "Joy",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 16,
+          "unit": "pieces",
+          "params": {
+            "goal": 16,
+            "pieceCount": 16,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L29"
+        },
+        {
+          "id": "G04-L29",
+          "gameId": "G04",
+          "number": 29,
+          "chapter": "Joy",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 16,
+          "unit": "pieces",
+          "params": {
+            "goal": 16,
+            "pieceCount": 16,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": "G04-L30"
+        },
+        {
+          "id": "G04-L30",
+          "gameId": "G04",
+          "number": 30,
+          "chapter": "Joy",
+          "scene": "g04_alegria",
+          "status": "playable",
+          "mechanic": "puzzle",
+          "goal": 17,
+          "unit": "pieces",
+          "params": {
+            "goal": 17,
+            "pieceCount": 17,
+            "snapRadius": 24,
+            "visibleTrayMax": 6,
+            "guideOpacity": 0.35
+          },
+          "message": "Jesus is with me",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G04",
+          "n": 1,
+          "entry": [
+            "audio/es/puzzle.wav"
+          ],
+          "goal": 4,
+          "screen": "GamesLevelsPauseListen.0 of 4",
+          "images": [],
+          "svgCount": 10
+        },
+        {
+          "id": "G04",
+          "n": 5,
+          "entry": [
+            "audio/es/puzzle.wav"
+          ],
+          "goal": 8,
+          "screen": "GamesLevelsPauseListen.0 of 8",
+          "images": [],
+          "svgCount": 12
+        },
+        {
+          "id": "G04",
+          "n": 30,
+          "entry": [
+            "audio/es/puzzle.wav"
+          ],
+          "goal": 17,
+          "screen": "GamesLevelsPauseListen.0 of 17",
+          "images": [],
+          "svgCount": 18
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0028",
+        "VIS-0029",
+        "VIS-0030",
+        "VIS-0031",
+        "VIS-0032",
+        "VIS-0033",
+        "VIS-0035",
+        "VIS-0036"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/puzzle.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/puzzle_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    }
+  }
+}

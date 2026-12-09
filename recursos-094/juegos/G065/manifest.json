@@ -1,0 +1,3625 @@
+{
+  "id": "G065",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G065",
+        "stage": 5,
+        "name": "Uno diferente",
+        "icon": "🔎",
+        "mode": "odd",
+        "theme": "lab",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Encuentra al diferente",
+          "prompt": "Toca el objeto distinto de los demás.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              3,
+              2,
+              2
+            ]
+          ],
+          "targets": [
+            2,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Busca el detalle",
+          "prompt": "Encuentra el dibujo distinto en cada grupo.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              4,
+              4,
+              5,
+              4,
+              4
+            ]
+          ],
+          "targets": [
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Encuentra al diferente · 3",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              2,
+              2,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ]
+          ],
+          "targets": [
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Busca el detalle · 4",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              4,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          "targets": [
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Encuentra al diferente · 5",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              3,
+              3,
+              0,
+              3
+            ]
+          ],
+          "targets": [
+            3,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Busca el detalle · 6",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              3,
+              2
+            ],
+            [
+              5,
+              5,
+              4,
+              5
+            ],
+            [
+              0,
+              0,
+              5,
+              0
+            ]
+          ],
+          "targets": [
+            3,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Encuentra al diferente · 7",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              3,
+              3,
+              0,
+              3
+            ]
+          ],
+          "targets": [
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Busca el detalle · 8",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              1,
+              4,
+              4,
+              4
+            ],
+            [
+              2,
+              2,
+              4,
+              2
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ]
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Encuentra al diferente · 9",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              3,
+              1,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              3,
+              3,
+              0,
+              3
+            ]
+          ],
+          "targets": [
+            1,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Busca el detalle · 10",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              2,
+              3,
+              2,
+              2
+            ],
+            [
+              4,
+              4,
+              2,
+              4
+            ],
+            [
+              3,
+              5,
+              5,
+              5
+            ]
+          ],
+          "targets": [
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Encuentra al diferente · 11",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              2,
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          ],
+          "targets": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Busca el detalle · 12",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              5,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              2
+            ]
+          ],
+          "targets": [
+            2,
+            3,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Encuentra al diferente · 13",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              2,
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              0,
+              3
+            ],
+            [
+              2,
+              2,
+              2,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3,
+              1,
+              1
+            ]
+          ],
+          "targets": [
+            4,
+            3,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Busca el detalle · 14",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              1,
+              1,
+              1,
+              4,
+              1
+            ],
+            [
+              5,
+              5,
+              5,
+              4,
+              5
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              3,
+              1,
+              3,
+              3
+            ]
+          ],
+          "targets": [
+            3,
+            3,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Encuentra al diferente · 15",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              3,
+              0,
+              3,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              2,
+              2,
+              2,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "targets": [
+            1,
+            3,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Busca el detalle · 16",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              5,
+              4,
+              5,
+              5,
+              5
+            ],
+            [
+              3,
+              2,
+              3,
+              3,
+              3
+            ]
+          ],
+          "targets": [
+            0,
+            4,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Encuentra al diferente · 17",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              1,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              3,
+              3,
+              2,
+              3,
+              3
+            ]
+          ],
+          "targets": [
+            2,
+            4,
+            4,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Busca el detalle · 18",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              4,
+              0,
+              4,
+              4,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              2
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "targets": [
+            1,
+            4,
+            4,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Encuentra al diferente · 19",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              3,
+              3,
+              0,
+              3,
+              3
+            ]
+          ],
+          "targets": [
+            3,
+            4,
+            4,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Busca el detalle · 20",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              1,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              5,
+              2
+            ]
+          ],
+          "targets": [
+            2,
+            4,
+            3,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Encuentra al diferente · 21",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              3,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              2,
+              3,
+              3,
+              3
+            ]
+          ],
+          "targets": [
+            0,
+            3,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Busca el detalle · 22",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              1,
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              4,
+              4
+            ],
+            [
+              5,
+              5,
+              0,
+              5
+            ],
+            [
+              1,
+              1,
+              2,
+              1
+            ]
+          ],
+          "targets": [
+            3,
+            3,
+            1,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Encuentra al diferente · 23",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              3,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              1,
+              3
+            ]
+          ],
+          "targets": [
+            1,
+            3,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Busca el detalle · 24",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              3,
+              2
+            ],
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            [
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              5,
+              5
+            ],
+            [
+              2,
+              2,
+              4,
+              2
+            ]
+          ],
+          "targets": [
+            3,
+            0,
+            0,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Encuentra al diferente · 25",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              3,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              3,
+              0,
+              3
+            ]
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Busca el detalle · 26",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              0,
+              3,
+              3,
+              3
+            ],
+            [
+              2,
+              3,
+              3,
+              3
+            ],
+            [
+              4,
+              4,
+              4,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              5
+            ],
+            [
+              2,
+              2,
+              1,
+              2
+            ]
+          ],
+          "targets": [
+            0,
+            0,
+            3,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Encuentra al diferente · 27",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              2,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2,
+              1
+            ],
+            [
+              3,
+              3,
+              2,
+              3
+            ]
+          ],
+          "targets": [
+            3,
+            3,
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Busca el detalle · 28",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              2,
+              3,
+              3,
+              3
+            ],
+            [
+              4,
+              4,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              3,
+              3,
+              4,
+              3
+            ]
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Encuentra al diferente · 29",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              3,
+              0
+            ],
+            [
+              1,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              0,
+              3
+            ],
+            [
+              1,
+              2,
+              1,
+              1
+            ]
+          ],
+          "targets": [
+            0,
+            3,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Busca el detalle · 30",
+          "prompt": "Encuentra el dibujo diferente.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              5,
+              3
+            ],
+            [
+              1,
+              5,
+              5,
+              5
+            ],
+            [
+              5,
+              3,
+              5,
+              5
+            ],
+            [
+              4,
+              1,
+              4,
+              4
+            ],
+            [
+              0,
+              0,
+              3,
+              0
+            ]
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G065",
+          "n": 1,
+          "entry": [
+            "audio/extra/G065-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G065-1.wav"
+          ],
+          "prompt": "Toca el objeto distinto de los demás.",
+          "goal": 2,
+          "icons": [
+            "🔎",
+            "🍎",
+            "🍌"
+          ],
+          "images": [],
+          "buttons": [
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Opción 4"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G065",
+          "n": 5,
+          "entry": [
+            "audio/guide/odd.wav"
+          ],
+          "listen": [
+            "audio/guide/odd.wav"
+          ],
+          "prompt": "Encuentra el dibujo diferente.",
+          "goal": 3,
+          "icons": [
+            "🔎",
+            "🍌",
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Opción 4"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G065",
+          "n": 30,
+          "entry": [
+            "audio/guide/odd.wav"
+          ],
+          "listen": [
+            "audio/guide/odd.wav"
+          ],
+          "prompt": "Encuentra el dibujo diferente.",
+          "goal": 5,
+          "icons": [
+            "🔎",
+            "🔵",
+            "🐇"
+          ],
+          "images": [],
+          "buttons": [
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Opción 4"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0101",
+        "VIS-0102",
+        "VIS-0108",
+        "VIS-0134",
+        "VIS-0140",
+        "VIS-0141",
+        "VIS-0142",
+        "VIS-0175",
+        "VIS-0183",
+        "VIS-0184",
+        "VIS-0191",
+        "VIS-0220",
+        "VIS-0222",
+        "VIS-0697",
+        "VIS-0709",
+        "VIS-0782",
+        "VIS-0783"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍌",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐇",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🔵",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟢",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G065-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G065-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/odd.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G065",
+        "stage": 5,
+        "name": "Spot the Odd One",
+        "icon": "🔎",
+        "mode": "odd",
+        "theme": "lab",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Find the different one",
+          "prompt": "Tap the object other than the others.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              3,
+              2,
+              2
+            ]
+          ],
+          "targets": [
+            2,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Find the detail",
+          "prompt": "Find the different drawing in each group.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              4,
+              4,
+              5,
+              4,
+              4
+            ]
+          ],
+          "targets": [
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Find the different one · 3",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              2,
+              2,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ]
+          ],
+          "targets": [
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Find the detail · 4",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              4,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ]
+          ],
+          "targets": [
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Find the different one · 5",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              3,
+              3,
+              0,
+              3
+            ]
+          ],
+          "targets": [
+            3,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Find the detail · 6",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              3,
+              2
+            ],
+            [
+              5,
+              5,
+              4,
+              5
+            ],
+            [
+              0,
+              0,
+              5,
+              0
+            ]
+          ],
+          "targets": [
+            3,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Find the different one · 7",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              3,
+              3,
+              0,
+              3
+            ]
+          ],
+          "targets": [
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Find the detail · 8",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              1,
+              4,
+              4,
+              4
+            ],
+            [
+              2,
+              2,
+              4,
+              2
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ]
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Find the different one · 9",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              3,
+              1,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              3,
+              3,
+              0,
+              3
+            ]
+          ],
+          "targets": [
+            1,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Find the detail · 10",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              2,
+              3,
+              2,
+              2
+            ],
+            [
+              4,
+              4,
+              2,
+              4
+            ],
+            [
+              3,
+              5,
+              5,
+              5
+            ]
+          ],
+          "targets": [
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Find the different one · 11",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              2,
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              2,
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          ],
+          "targets": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Find the detail · 12",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              5,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              2
+            ]
+          ],
+          "targets": [
+            2,
+            3,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Find the different one · 13",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              2,
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              0,
+              3
+            ],
+            [
+              2,
+              2,
+              2,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3,
+              1,
+              1
+            ]
+          ],
+          "targets": [
+            4,
+            3,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Find the detail · 14",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              1,
+              1,
+              1,
+              4,
+              1
+            ],
+            [
+              5,
+              5,
+              5,
+              4,
+              5
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              3,
+              1,
+              3,
+              3
+            ]
+          ],
+          "targets": [
+            3,
+            3,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Find the different one · 15",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              3,
+              0,
+              3,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              2,
+              2,
+              2,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "targets": [
+            1,
+            3,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Find the detail · 16",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              5,
+              4,
+              5,
+              5,
+              5
+            ],
+            [
+              3,
+              2,
+              3,
+              3,
+              3
+            ]
+          ],
+          "targets": [
+            0,
+            4,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Find the different one · 17",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              1,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              3,
+              3,
+              2,
+              3,
+              3
+            ]
+          ],
+          "targets": [
+            2,
+            4,
+            4,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Find the detail · 18",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              4,
+              0,
+              4,
+              4,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              2
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "targets": [
+            1,
+            4,
+            4,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Find the different one · 19",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              3,
+              3,
+              0,
+              3,
+              3
+            ]
+          ],
+          "targets": [
+            3,
+            4,
+            4,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Find the detail · 20",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              1,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              5,
+              2
+            ]
+          ],
+          "targets": [
+            2,
+            4,
+            3,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Find the different one · 21",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              3,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              2,
+              3,
+              3,
+              3
+            ]
+          ],
+          "targets": [
+            0,
+            3,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Find the detail · 22",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              1,
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              4,
+              4
+            ],
+            [
+              5,
+              5,
+              0,
+              5
+            ],
+            [
+              1,
+              1,
+              2,
+              1
+            ]
+          ],
+          "targets": [
+            3,
+            3,
+            1,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Find the different one · 23",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              3,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              1,
+              3
+            ]
+          ],
+          "targets": [
+            1,
+            3,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Find the detail · 24",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              3,
+              2
+            ],
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            [
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              5,
+              5
+            ],
+            [
+              2,
+              2,
+              4,
+              2
+            ]
+          ],
+          "targets": [
+            3,
+            0,
+            0,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Find the different one · 25",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              3,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              3,
+              2
+            ],
+            [
+              3,
+              3,
+              0,
+              3
+            ]
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Find the detail · 26",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              0,
+              3,
+              3,
+              3
+            ],
+            [
+              2,
+              3,
+              3,
+              3
+            ],
+            [
+              4,
+              4,
+              4,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              5
+            ],
+            [
+              2,
+              2,
+              1,
+              2
+            ]
+          ],
+          "targets": [
+            0,
+            0,
+            3,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Find the different one · 27",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              2,
+              2,
+              2,
+              3
+            ],
+            [
+              2,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2,
+              1
+            ],
+            [
+              3,
+              3,
+              2,
+              3
+            ]
+          ],
+          "targets": [
+            3,
+            3,
+            0,
+            2,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Find the detail · 28",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              2,
+              3,
+              3,
+              3
+            ],
+            [
+              4,
+              4,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              3,
+              3,
+              4,
+              3
+            ]
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Find the different one · 29",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "🍎",
+            "🍌",
+            "🐶",
+            "🐱"
+          ],
+          "sets": [
+            [
+              0,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              3,
+              0
+            ],
+            [
+              1,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              0,
+              3
+            ],
+            [
+              1,
+              2,
+              1,
+              1
+            ]
+          ],
+          "targets": [
+            0,
+            3,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Find the detail · 30",
+          "prompt": "Find the different drawing.",
+          "items": [
+            "⭐",
+            "🌙",
+            "🟢",
+            "🔵",
+            "🐑",
+            "🐇"
+          ],
+          "sets": [
+            [
+              3,
+              3,
+              5,
+              3
+            ],
+            [
+              1,
+              5,
+              5,
+              5
+            ],
+            [
+              5,
+              3,
+              5,
+              5
+            ],
+            [
+              4,
+              1,
+              4,
+              4
+            ],
+            [
+              0,
+              0,
+              3,
+              0
+            ]
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G065",
+          "n": 1,
+          "entry": [
+            "audio/extra/G065-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G065-1.wav"
+          ],
+          "prompt": "Tap the object other than the others.",
+          "goal": 2,
+          "icons": [
+            "🔎",
+            "🍎",
+            "🍌"
+          ],
+          "images": [],
+          "buttons": [
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Option 4"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G065",
+          "n": 5,
+          "entry": [
+            "audio/guide/odd.wav"
+          ],
+          "listen": [
+            "audio/guide/odd.wav"
+          ],
+          "prompt": "Find the different drawing.",
+          "goal": 3,
+          "icons": [
+            "🔎",
+            "🍌",
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Option 4"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G065",
+          "n": 30,
+          "entry": [
+            "audio/guide/odd.wav"
+          ],
+          "listen": [
+            "audio/guide/odd.wav"
+          ],
+          "prompt": "Find the different drawing.",
+          "goal": 5,
+          "icons": [
+            "🔎",
+            "🔵",
+            "🐇"
+          ],
+          "images": [],
+          "buttons": [
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Option 4"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0101",
+        "VIS-0102",
+        "VIS-0108",
+        "VIS-0134",
+        "VIS-0140",
+        "VIS-0141",
+        "VIS-0142",
+        "VIS-0175",
+        "VIS-0183",
+        "VIS-0184",
+        "VIS-0191",
+        "VIS-0220",
+        "VIS-0222",
+        "VIS-0697",
+        "VIS-0709",
+        "VIS-0782",
+        "VIS-0783"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍌",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐇",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🔵",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🟢",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G065-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G065-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/odd.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

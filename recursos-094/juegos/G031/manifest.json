@@ -1,0 +1,3021 @@
+{
+  "id": "G031",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "Animal grande, comida/agua correctas por especie; acciones acumuladas visibles; no confundir afecto con alimento.",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G031",
+        "stage": 2,
+        "name": "Cuida tu mascota",
+        "icon": "🐶",
+        "mode": "care",
+        "theme": "home",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "Perrito contento",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🍖",
+            "❤️",
+            "💧",
+            "🪮"
+          ],
+          "pet": "🐶",
+          "steps": [
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "🍖",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Gatito cuidado",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "❤️",
+            "💧",
+            "🐟",
+            "🪮"
+          ],
+          "pet": "🐱",
+          "steps": [
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "🪮",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Perrito contento · 3",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "💧",
+            "🥬",
+            "❤️",
+            "🌿"
+          ],
+          "pet": "🐇",
+          "steps": [
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2,
+          "model": [
+            "❤️",
+            "🌿"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 4",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "❤️",
+            "🌾",
+            "💧",
+            "🏠"
+          ],
+          "pet": "🐹",
+          "steps": [
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3,
+          "model": [
+            "❤️",
+            "🏠"
+          ]
+        },
+        {
+          "title": "Perrito contento · 5",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "☀️",
+            "💧",
+            "🥬",
+            "❤️"
+          ],
+          "pet": "🐢",
+          "steps": [
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4,
+          "model": [
+            "💧",
+            "🥬"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 6",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🌾",
+            "💧",
+            "🪺",
+            "❤️"
+          ],
+          "pet": "🐦",
+          "steps": [
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5,
+          "model": [
+            "💧",
+            "🪺"
+          ]
+        },
+        {
+          "title": "Perrito contento · 7",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🌾",
+            "🪮",
+            "💧",
+            "❤️"
+          ],
+          "pet": "🐴",
+          "steps": [
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0,
+          "model": [
+            "🪮",
+            "🌾"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 8",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🪮",
+            "🌿",
+            "❤️",
+            "💧"
+          ],
+          "pet": "🐑",
+          "steps": [
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1,
+          "model": [
+            "🪮",
+            "🌿"
+          ]
+        },
+        {
+          "title": "Perrito contento · 9",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "❤️",
+            "🏠",
+            "🌿",
+            "💧"
+          ],
+          "pet": "🐐",
+          "steps": [
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2,
+          "model": [
+            "🌿",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 10",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🌾",
+            "❤️",
+            "🌿",
+            "💧"
+          ],
+          "pet": "🐮",
+          "steps": [
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3,
+          "model": [
+            "🌿",
+            "💧"
+          ]
+        },
+        {
+          "title": "Perrito contento · 11",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🌾",
+            "🪺",
+            "❤️",
+            "💧"
+          ],
+          "pet": "🐔",
+          "steps": [
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4,
+          "model": [
+            "❤️",
+            "🪺",
+            "💧"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 12",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🏠",
+            "💧",
+            "❤️",
+            "🌿"
+          ],
+          "pet": "🦆",
+          "steps": [
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5,
+          "model": [
+            "🌿",
+            "❤️",
+            "💧"
+          ]
+        },
+        {
+          "title": "Perrito contento · 13",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "💧",
+            "❤️",
+            "🪵",
+            "🌾"
+          ],
+          "pet": "🦜",
+          "steps": [
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0,
+          "model": [
+            "💧",
+            "🌾",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 14",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🌊",
+            "❤️",
+            "🌿",
+            "🫧"
+          ],
+          "pet": "🐟",
+          "steps": [
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1,
+          "model": [
+            "🌊",
+            "🌿",
+            "🫧"
+          ]
+        },
+        {
+          "title": "Perrito contento · 15",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "❤️",
+            "🪮",
+            "💧",
+            "🍖"
+          ],
+          "pet": "🐶",
+          "steps": [
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2,
+          "model": [
+            "🪮",
+            "🍖",
+            "💧"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 16",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "❤️",
+            "💧",
+            "🐟",
+            "🪮"
+          ],
+          "pet": "🐱",
+          "steps": [
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3,
+          "model": [
+            "🪮",
+            "🐟",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Perrito contento · 17",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🥬",
+            "💧",
+            "❤️",
+            "🌿"
+          ],
+          "pet": "🐇",
+          "steps": [
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4,
+          "model": [
+            "🥬",
+            "❤️",
+            "🌿"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 18",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "❤️",
+            "🌾",
+            "💧",
+            "🏠"
+          ],
+          "pet": "🐹",
+          "steps": [
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5,
+          "model": [
+            "🏠",
+            "💧",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Perrito contento · 19",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "💧",
+            "☀️",
+            "🥬",
+            "❤️"
+          ],
+          "pet": "🐢",
+          "steps": [
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0,
+          "model": [
+            "❤️",
+            "☀️",
+            "💧"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 20",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🌾",
+            "💧",
+            "🪺",
+            "❤️"
+          ],
+          "pet": "🐦",
+          "steps": [
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1,
+          "model": [
+            "🌾",
+            "💧",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Perrito contento · 21",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🌾",
+            "💧",
+            "🪮",
+            "❤️"
+          ],
+          "pet": "🐴",
+          "steps": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2,
+          "model": [
+            "💧",
+            "🌾",
+            "❤️",
+            "🪮"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 22",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🪮",
+            "🌿",
+            "💧",
+            "❤️"
+          ],
+          "pet": "🐑",
+          "steps": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3,
+          "model": [
+            "💧",
+            "🪮",
+            "🌿",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Perrito contento · 23",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "❤️",
+            "🏠",
+            "🌿",
+            "💧"
+          ],
+          "pet": "🐐",
+          "steps": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4,
+          "model": [
+            "🏠",
+            "🌿",
+            "❤️",
+            "💧"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 24",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "❤️",
+            "🌾",
+            "🌿",
+            "💧"
+          ],
+          "pet": "🐮",
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5,
+          "model": [
+            "❤️",
+            "🌾",
+            "🌿",
+            "💧"
+          ]
+        },
+        {
+          "title": "Perrito contento · 25",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🌾",
+            "🪺",
+            "❤️",
+            "💧"
+          ],
+          "pet": "🐔",
+          "steps": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0,
+          "model": [
+            "❤️",
+            "💧",
+            "🪺",
+            "🌾"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 26",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🏠",
+            "💧",
+            "❤️",
+            "🌿"
+          ],
+          "pet": "🦆",
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1,
+          "model": [
+            "🏠",
+            "💧",
+            "❤️",
+            "🌿"
+          ]
+        },
+        {
+          "title": "Perrito contento · 27",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "💧",
+            "❤️",
+            "🪵",
+            "🌾"
+          ],
+          "pet": "🦜",
+          "steps": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2,
+          "model": [
+            "🌾",
+            "❤️",
+            "💧",
+            "🪵"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 28",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🌊",
+            "❤️",
+            "🌿",
+            "🫧"
+          ],
+          "pet": "🐟",
+          "steps": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3,
+          "model": [
+            "🫧",
+            "🌊",
+            "❤️",
+            "🌿"
+          ]
+        },
+        {
+          "title": "Perrito contento · 29",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "🪮",
+            "❤️",
+            "💧",
+            "🍖"
+          ],
+          "pet": "🐶",
+          "steps": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4,
+          "model": [
+            "💧",
+            "🍖",
+            "🪮",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Gatito cuidado · 30",
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "items": [
+            "❤️",
+            "💧",
+            "🐟",
+            "🪮"
+          ],
+          "pet": "🐱",
+          "steps": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5,
+          "model": [
+            "💧",
+            "🪮",
+            "🐟",
+            "❤️"
+          ]
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G031",
+          "n": 1,
+          "entry": [
+            "audio/qa/G031.wav"
+          ],
+          "listen": [
+            "audio/qa/G031.wav"
+          ],
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "goal": 2,
+          "icons": [
+            "🍖",
+            "❤️",
+            "💧",
+            "🪮",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir 🍖",
+            "Elegir ❤️",
+            "Elegir 💧",
+            "Elegir 🪮",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G031",
+          "n": 5,
+          "entry": [
+            "audio/qa/G031.wav"
+          ],
+          "listen": [
+            "audio/qa/G031.wav"
+          ],
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "goal": 2,
+          "icons": [
+            "☀️",
+            "💧",
+            "🥬",
+            "❤️",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir ☀️",
+            "Elegir 💧",
+            "Elegir 🥬",
+            "Elegir ❤️",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G031",
+          "n": 30,
+          "entry": [
+            "audio/qa/G031.wav"
+          ],
+          "listen": [
+            "audio/qa/G031.wav"
+          ],
+          "prompt": "Cuida al animal siguiendo el modelo de cuidados. También puedes explorar libremente.",
+          "goal": 4,
+          "icons": [
+            "❤️",
+            "💧",
+            "🐟",
+            "🪮",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir ❤️",
+            "Elegir 💧",
+            "Elegir 🐟",
+            "Elegir 🪮",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0129",
+        "VIS-0154",
+        "VIS-0196",
+        "VIS-0205",
+        "VIS-0227",
+        "VIS-0232",
+        "VIS-0233",
+        "VIS-0239",
+        "VIS-0240",
+        "VIS-0250",
+        "VIS-0251",
+        "VIS-0311",
+        "VIS-0444",
+        "VIS-0450",
+        "VIS-0459",
+        "VIS-0490",
+        "VIS-0491",
+        "VIS-0492",
+        "VIS-0493",
+        "VIS-0494",
+        "VIS-0495",
+        "VIS-0496",
+        "VIS-0497",
+        "VIS-0498",
+        "VIS-0499",
+        "VIS-0500",
+        "VIS-0501",
+        "VIS-0502",
+        "VIS-0503",
+        "VIS-0504",
+        "VIS-0505",
+        "VIS-0506",
+        "VIS-0507",
+        "VIS-0508",
+        "VIS-0509",
+        "VIS-0510",
+        "VIS-0511",
+        "VIS-0512",
+        "VIS-0513",
+        "VIS-0514",
+        "VIS-0515",
+        "VIS-0516",
+        "VIS-0517",
+        "VIS-0518",
+        "VIS-0519",
+        "VIS-0520",
+        "VIS-0521",
+        "VIS-0522",
+        "VIS-0523",
+        "VIS-0524",
+        "VIS-0525"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☀️",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "❤️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌊",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌾",
+          "niveles": [
+            4,
+            6,
+            7,
+            10,
+            11,
+            13,
+            18,
+            20,
+            21,
+            24,
+            25,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌿",
+          "niveles": [
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            22,
+            23,
+            24,
+            26,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍖",
+          "niveles": [
+            1,
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🏠",
+          "niveles": [
+            4,
+            9,
+            12,
+            18,
+            23,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐟",
+          "niveles": [
+            2,
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥬",
+          "niveles": [
+            3,
+            5,
+            17,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪮",
+          "niveles": [
+            1,
+            2,
+            7,
+            8,
+            15,
+            16,
+            21,
+            22,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪵",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪺",
+          "niveles": [
+            6,
+            11,
+            20,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🫧",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "☀️",
+          "niveles": [
+            19
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "❤️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            9,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌊",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌾",
+          "niveles": [
+            7,
+            13,
+            20,
+            21,
+            24,
+            25,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌿",
+          "niveles": [
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            22,
+            23,
+            24,
+            26,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍖",
+          "niveles": [
+            1,
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🏠",
+          "niveles": [
+            4,
+            18,
+            23,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐟",
+          "niveles": [
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "💧",
+          "niveles": [
+            5,
+            6,
+            10,
+            11,
+            12,
+            13,
+            15,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🥬",
+          "niveles": [
+            5,
+            17
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪮",
+          "niveles": [
+            2,
+            7,
+            8,
+            15,
+            16,
+            21,
+            22,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪵",
+          "niveles": [
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪺",
+          "niveles": [
+            6,
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🫧",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐇",
+          "niveles": [
+            3,
+            17
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐐",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐑",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐔",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐟",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐢",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐦",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐮",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐱",
+          "niveles": [
+            2,
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐴",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐶",
+          "niveles": [
+            1,
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐹",
+          "niveles": [
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🦆",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🦜",
+          "niveles": [
+            13,
+            27
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G031-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G031-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G031.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G031.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G031",
+        "stage": 2,
+        "name": "Care for Your Pet",
+        "icon": "🐶",
+        "mode": "care",
+        "theme": "home",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "Happy little dog",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🍖",
+            "❤️",
+            "💧",
+            "🪮"
+          ],
+          "pet": "🐶",
+          "steps": [
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "🍖",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Kitty, watch out.",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "❤️",
+            "💧",
+            "🐟",
+            "🪮"
+          ],
+          "pet": "🐱",
+          "steps": [
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "🪮",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Happy little dog · 3",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "💧",
+            "🥬",
+            "❤️",
+            "🌿"
+          ],
+          "pet": "🐇",
+          "steps": [
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2,
+          "model": [
+            "❤️",
+            "🌿"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 4",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "❤️",
+            "🌾",
+            "💧",
+            "🏠"
+          ],
+          "pet": "🐹",
+          "steps": [
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3,
+          "model": [
+            "❤️",
+            "🏠"
+          ]
+        },
+        {
+          "title": "Happy little dog · 5",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "☀️",
+            "💧",
+            "🥬",
+            "❤️"
+          ],
+          "pet": "🐢",
+          "steps": [
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4,
+          "model": [
+            "💧",
+            "🥬"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 6",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🌾",
+            "💧",
+            "🪺",
+            "❤️"
+          ],
+          "pet": "🐦",
+          "steps": [
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5,
+          "model": [
+            "💧",
+            "🪺"
+          ]
+        },
+        {
+          "title": "Happy little dog · 7",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🌾",
+            "🪮",
+            "💧",
+            "❤️"
+          ],
+          "pet": "🐴",
+          "steps": [
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0,
+          "model": [
+            "🪮",
+            "🌾"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 8",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🪮",
+            "🌿",
+            "❤️",
+            "💧"
+          ],
+          "pet": "🐑",
+          "steps": [
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1,
+          "model": [
+            "🪮",
+            "🌿"
+          ]
+        },
+        {
+          "title": "Happy little dog · 9",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "❤️",
+            "🏠",
+            "🌿",
+            "💧"
+          ],
+          "pet": "🐐",
+          "steps": [
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2,
+          "model": [
+            "🌿",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 10",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🌾",
+            "❤️",
+            "🌿",
+            "💧"
+          ],
+          "pet": "🐮",
+          "steps": [
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3,
+          "model": [
+            "🌿",
+            "💧"
+          ]
+        },
+        {
+          "title": "Happy little dog · 11",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🌾",
+            "🪺",
+            "❤️",
+            "💧"
+          ],
+          "pet": "🐔",
+          "steps": [
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4,
+          "model": [
+            "❤️",
+            "🪺",
+            "💧"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 12",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🏠",
+            "💧",
+            "❤️",
+            "🌿"
+          ],
+          "pet": "🦆",
+          "steps": [
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5,
+          "model": [
+            "🌿",
+            "❤️",
+            "💧"
+          ]
+        },
+        {
+          "title": "Happy little dog · 13",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "💧",
+            "❤️",
+            "🪵",
+            "🌾"
+          ],
+          "pet": "🦜",
+          "steps": [
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0,
+          "model": [
+            "💧",
+            "🌾",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 14",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🌊",
+            "❤️",
+            "🌿",
+            "🫧"
+          ],
+          "pet": "🐟",
+          "steps": [
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1,
+          "model": [
+            "🌊",
+            "🌿",
+            "🫧"
+          ]
+        },
+        {
+          "title": "Happy little dog · 15",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "❤️",
+            "🪮",
+            "💧",
+            "🍖"
+          ],
+          "pet": "🐶",
+          "steps": [
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2,
+          "model": [
+            "🪮",
+            "🍖",
+            "💧"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 16",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "❤️",
+            "💧",
+            "🐟",
+            "🪮"
+          ],
+          "pet": "🐱",
+          "steps": [
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3,
+          "model": [
+            "🪮",
+            "🐟",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Happy little dog · 17",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🥬",
+            "💧",
+            "❤️",
+            "🌿"
+          ],
+          "pet": "🐇",
+          "steps": [
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4,
+          "model": [
+            "🥬",
+            "❤️",
+            "🌿"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 18",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "❤️",
+            "🌾",
+            "💧",
+            "🏠"
+          ],
+          "pet": "🐹",
+          "steps": [
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5,
+          "model": [
+            "🏠",
+            "💧",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Happy little dog · 19",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "💧",
+            "☀️",
+            "🥬",
+            "❤️"
+          ],
+          "pet": "🐢",
+          "steps": [
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0,
+          "model": [
+            "❤️",
+            "☀️",
+            "💧"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 20",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🌾",
+            "💧",
+            "🪺",
+            "❤️"
+          ],
+          "pet": "🐦",
+          "steps": [
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1,
+          "model": [
+            "🌾",
+            "💧",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Happy little dog · 21",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🌾",
+            "💧",
+            "🪮",
+            "❤️"
+          ],
+          "pet": "🐴",
+          "steps": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2,
+          "model": [
+            "💧",
+            "🌾",
+            "❤️",
+            "🪮"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 22",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🪮",
+            "🌿",
+            "💧",
+            "❤️"
+          ],
+          "pet": "🐑",
+          "steps": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3,
+          "model": [
+            "💧",
+            "🪮",
+            "🌿",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Happy little dog · 23",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "❤️",
+            "🏠",
+            "🌿",
+            "💧"
+          ],
+          "pet": "🐐",
+          "steps": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4,
+          "model": [
+            "🏠",
+            "🌿",
+            "❤️",
+            "💧"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 24",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "❤️",
+            "🌾",
+            "🌿",
+            "💧"
+          ],
+          "pet": "🐮",
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5,
+          "model": [
+            "❤️",
+            "🌾",
+            "🌿",
+            "💧"
+          ]
+        },
+        {
+          "title": "Happy little dog · 25",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🌾",
+            "🪺",
+            "❤️",
+            "💧"
+          ],
+          "pet": "🐔",
+          "steps": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0,
+          "model": [
+            "❤️",
+            "💧",
+            "🪺",
+            "🌾"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 26",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🏠",
+            "💧",
+            "❤️",
+            "🌿"
+          ],
+          "pet": "🦆",
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1,
+          "model": [
+            "🏠",
+            "💧",
+            "❤️",
+            "🌿"
+          ]
+        },
+        {
+          "title": "Happy little dog · 27",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "💧",
+            "❤️",
+            "🪵",
+            "🌾"
+          ],
+          "pet": "🦜",
+          "steps": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2,
+          "model": [
+            "🌾",
+            "❤️",
+            "💧",
+            "🪵"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 28",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🌊",
+            "❤️",
+            "🌿",
+            "🫧"
+          ],
+          "pet": "🐟",
+          "steps": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3,
+          "model": [
+            "🫧",
+            "🌊",
+            "❤️",
+            "🌿"
+          ]
+        },
+        {
+          "title": "Happy little dog · 29",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "🪮",
+            "❤️",
+            "💧",
+            "🍖"
+          ],
+          "pet": "🐶",
+          "steps": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4,
+          "model": [
+            "💧",
+            "🍖",
+            "🪮",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Kitty, watch out. · 30",
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "items": [
+            "❤️",
+            "💧",
+            "🐟",
+            "🪮"
+          ],
+          "pet": "🐱",
+          "steps": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5,
+          "model": [
+            "💧",
+            "🪮",
+            "🐟",
+            "❤️"
+          ]
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G031",
+          "n": 1,
+          "entry": [
+            "audio/qa/G031.wav"
+          ],
+          "listen": [
+            "audio/qa/G031.wav"
+          ],
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "goal": 2,
+          "icons": [
+            "🍖",
+            "❤️",
+            "💧",
+            "🪮",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose 🍖",
+            "Choose ❤️",
+            "Choose 💧",
+            "Choose 🪮",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G031",
+          "n": 5,
+          "entry": [
+            "audio/qa/G031.wav"
+          ],
+          "listen": [
+            "audio/qa/G031.wav"
+          ],
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "goal": 2,
+          "icons": [
+            "☀️",
+            "💧",
+            "🥬",
+            "❤️",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose ☀️",
+            "Choose 💧",
+            "Choose 🥬",
+            "Choose ❤️",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G031",
+          "n": 30,
+          "entry": [
+            "audio/qa/G031.wav"
+          ],
+          "listen": [
+            "audio/qa/G031.wav"
+          ],
+          "prompt": "Follow the pictures to care for the animal. You can also explore freely.",
+          "goal": 4,
+          "icons": [
+            "❤️",
+            "💧",
+            "🐟",
+            "🪮",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose ❤️",
+            "Choose 💧",
+            "Choose 🐟",
+            "Choose 🪮",
+            "Free play"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0129",
+        "VIS-0154",
+        "VIS-0196",
+        "VIS-0205",
+        "VIS-0227",
+        "VIS-0232",
+        "VIS-0233",
+        "VIS-0239",
+        "VIS-0240",
+        "VIS-0250",
+        "VIS-0251",
+        "VIS-0311",
+        "VIS-0444",
+        "VIS-0450",
+        "VIS-0459",
+        "VIS-0490",
+        "VIS-0491",
+        "VIS-0492",
+        "VIS-0493",
+        "VIS-0494",
+        "VIS-0495",
+        "VIS-0496",
+        "VIS-0497",
+        "VIS-0498",
+        "VIS-0499",
+        "VIS-0500",
+        "VIS-0501",
+        "VIS-0502",
+        "VIS-0503",
+        "VIS-0504",
+        "VIS-0505",
+        "VIS-0506",
+        "VIS-0507",
+        "VIS-0508",
+        "VIS-0509",
+        "VIS-0510",
+        "VIS-0511",
+        "VIS-0512",
+        "VIS-0513",
+        "VIS-0514",
+        "VIS-0515",
+        "VIS-0516",
+        "VIS-0517",
+        "VIS-0518",
+        "VIS-0519",
+        "VIS-0520",
+        "VIS-0521",
+        "VIS-0522",
+        "VIS-0523",
+        "VIS-0524",
+        "VIS-0525"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☀️",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "❤️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌊",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌾",
+          "niveles": [
+            4,
+            6,
+            7,
+            10,
+            11,
+            13,
+            18,
+            20,
+            21,
+            24,
+            25,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌿",
+          "niveles": [
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            22,
+            23,
+            24,
+            26,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍖",
+          "niveles": [
+            1,
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🏠",
+          "niveles": [
+            4,
+            9,
+            12,
+            18,
+            23,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐟",
+          "niveles": [
+            2,
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥬",
+          "niveles": [
+            3,
+            5,
+            17,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪮",
+          "niveles": [
+            1,
+            2,
+            7,
+            8,
+            15,
+            16,
+            21,
+            22,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪵",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪺",
+          "niveles": [
+            6,
+            11,
+            20,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🫧",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "☀️",
+          "niveles": [
+            19
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "❤️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            9,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌊",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌾",
+          "niveles": [
+            7,
+            13,
+            20,
+            21,
+            24,
+            25,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌿",
+          "niveles": [
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            22,
+            23,
+            24,
+            26,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍖",
+          "niveles": [
+            1,
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🏠",
+          "niveles": [
+            4,
+            18,
+            23,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐟",
+          "niveles": [
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "💧",
+          "niveles": [
+            5,
+            6,
+            10,
+            11,
+            12,
+            13,
+            15,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🥬",
+          "niveles": [
+            5,
+            17
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪮",
+          "niveles": [
+            2,
+            7,
+            8,
+            15,
+            16,
+            21,
+            22,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪵",
+          "niveles": [
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪺",
+          "niveles": [
+            6,
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🫧",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐇",
+          "niveles": [
+            3,
+            17
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐐",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐑",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐔",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐟",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐢",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐦",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐮",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐱",
+          "niveles": [
+            2,
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐴",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐶",
+          "niveles": [
+            1,
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🐹",
+          "niveles": [
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🦆",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🦜",
+          "niveles": [
+            13,
+            27
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G031-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G031-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G031.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G031.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

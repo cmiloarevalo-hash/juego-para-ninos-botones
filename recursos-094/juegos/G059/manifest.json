@@ -1,0 +1,1347 @@
+{
+  "id": "G059",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G059",
+        "stage": 4,
+        "name": "Burbujas de jabón",
+        "icon": "🫧",
+        "mode": "inflate",
+        "theme": "bath",
+        "sound": "pop"
+      },
+      "niveles": [
+        {
+          "title": "Haz una burbuja",
+          "prompt": "Toca varias veces el aro para que la burbuja crezca.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            3,
+            4
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Burbujas grandes",
+          "prompt": "Haz crecer tres burbujas de diferentes tamaños.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            6
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Haz una burbuja · 3",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Burbujas grandes · 4",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            4,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Haz una burbuja · 5",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            4,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Burbujas grandes · 6",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Haz una burbuja · 7",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            3,
+            5,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Burbujas grandes · 8",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            3,
+            5,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Haz una burbuja · 9",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Burbujas grandes · 10",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Haz una burbuja · 11",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            6,
+            5,
+            5
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Burbujas grandes · 12",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            6,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Haz una burbuja · 13",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            4,
+            6,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Burbujas grandes · 14",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            6,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Haz una burbuja · 15",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            6,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Burbujas grandes · 16",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            4,
+            6,
+            6
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Haz una burbuja · 17",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            6,
+            4,
+            5
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Burbujas grandes · 18",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            5,
+            4,
+            6
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Haz una burbuja · 19",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            5,
+            4,
+            5
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Burbujas grandes · 20",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            6,
+            4,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Haz una burbuja · 21",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            7,
+            5,
+            7,
+            6
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Burbujas grandes · 22",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            7,
+            6,
+            7,
+            6
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Haz una burbuja · 23",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            7,
+            5,
+            6,
+            5,
+            7
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Burbujas grandes · 24",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            7,
+            5,
+            6,
+            5,
+            6
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Haz una burbuja · 25",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            7,
+            6,
+            6,
+            5
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Burbujas grandes · 26",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            7,
+            6,
+            6,
+            7
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Haz una burbuja · 27",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            5,
+            7,
+            7,
+            5
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Burbujas grandes · 28",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            5,
+            7,
+            7,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Haz una burbuja · 29",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            6,
+            7,
+            5,
+            6
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Burbujas grandes · 30",
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            5,
+            7,
+            5,
+            6
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G059",
+          "n": 1,
+          "entry": [
+            "audio/extra/G059-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G059-1.wav"
+          ],
+          "prompt": "Toca varias veces el aro para que la burbuja crezca.",
+          "goal": 2,
+          "icons": [
+            "🫧"
+          ],
+          "images": [],
+          "buttons": [
+            "Soplar burbujas"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G059",
+          "n": 5,
+          "entry": [
+            "audio/guide/inflate.wav"
+          ],
+          "listen": [
+            "audio/guide/inflate.wav"
+          ],
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "goal": 3,
+          "icons": [
+            "🫧"
+          ],
+          "images": [],
+          "buttons": [
+            "Soplar burbujas"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G059",
+          "n": 30,
+          "entry": [
+            "audio/guide/inflate.wav"
+          ],
+          "listen": [
+            "audio/guide/inflate.wav"
+          ],
+          "prompt": "Toca para hacer crecer la burbuja.",
+          "goal": 5,
+          "icons": [
+            "🫧"
+          ],
+          "images": [],
+          "buttons": [
+            "Soplar burbujas"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0389",
+        "VIS-0515",
+        "VIS-0529",
+        "VIS-0762"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🫧",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "pop",
+        "parametros": [
+          500,
+          "sine",
+          0.09
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G059-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G059-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/inflate.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G059",
+        "stage": 4,
+        "name": "Soap Bubbles",
+        "icon": "🫧",
+        "mode": "inflate",
+        "theme": "bath",
+        "sound": "pop"
+      },
+      "niveles": [
+        {
+          "title": "Make a bubble",
+          "prompt": "Tap the bubble ring several times to make a bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            3,
+            4
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Large bubbles",
+          "prompt": "Grow three bubbles of different sizes.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            6
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Make a bubble · 3",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Large bubbles · 4",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            4,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Make a bubble · 5",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            4,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Large bubbles · 6",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Make a bubble · 7",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            3,
+            5,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Large bubbles · 8",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            3,
+            5,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Make a bubble · 9",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Large bubbles · 10",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Make a bubble · 11",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            6,
+            5,
+            5
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Large bubbles · 12",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            6,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Make a bubble · 13",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            4,
+            6,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Large bubbles · 14",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            6,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Make a bubble · 15",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            4,
+            5,
+            6,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Large bubbles · 16",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            4,
+            6,
+            6
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Make a bubble · 17",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            6,
+            4,
+            5
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Large bubbles · 18",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            5,
+            4,
+            6
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Make a bubble · 19",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            5,
+            4,
+            5
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Large bubbles · 20",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            6,
+            4,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Make a bubble · 21",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            7,
+            5,
+            7,
+            6
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Large bubbles · 22",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            7,
+            6,
+            7,
+            6
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Make a bubble · 23",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            7,
+            5,
+            6,
+            5,
+            7
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Large bubbles · 24",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            7,
+            5,
+            6,
+            5,
+            6
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Make a bubble · 25",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            7,
+            6,
+            6,
+            5
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Large bubbles · 26",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            7,
+            6,
+            6,
+            7
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Make a bubble · 27",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            5,
+            7,
+            7,
+            5
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Large bubbles · 28",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            5,
+            7,
+            7,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Make a bubble · 29",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            5,
+            6,
+            7,
+            5,
+            6
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Large bubbles · 30",
+          "prompt": "Tap to grow the bubble.",
+          "items": [
+            "🫧"
+          ],
+          "steps": [
+            6,
+            5,
+            7,
+            5,
+            6
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G059",
+          "n": 1,
+          "entry": [
+            "audio/extra/G059-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G059-1.wav"
+          ],
+          "prompt": "Tap the bubble ring several times to make a bubble.",
+          "goal": 2,
+          "icons": [
+            "🫧"
+          ],
+          "images": [],
+          "buttons": [
+            "Blow bubbles"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G059",
+          "n": 5,
+          "entry": [
+            "audio/guide/inflate.wav"
+          ],
+          "listen": [
+            "audio/guide/inflate.wav"
+          ],
+          "prompt": "Tap to grow the bubble.",
+          "goal": 3,
+          "icons": [
+            "🫧"
+          ],
+          "images": [],
+          "buttons": [
+            "Blow bubbles"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G059",
+          "n": 30,
+          "entry": [
+            "audio/guide/inflate.wav"
+          ],
+          "listen": [
+            "audio/guide/inflate.wav"
+          ],
+          "prompt": "Tap to grow the bubble.",
+          "goal": 5,
+          "icons": [
+            "🫧"
+          ],
+          "images": [],
+          "buttons": [
+            "Blow bubbles"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0389",
+        "VIS-0515",
+        "VIS-0529",
+        "VIS-0762"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🫧",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "pop",
+        "parametros": [
+          500,
+          "sine",
+          0.09
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G059-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G059-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/inflate.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1365 @@
+{
+  "id": "G052",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G052",
+        "stage": 4,
+        "name": "Balanza de frutas",
+        "icon": "⚖️",
+        "mode": "balance",
+        "theme": "lab",
+        "sound": "wood"
+      },
+      "niveles": [
+        {
+          "title": "Equilibra la balanza",
+          "prompt": "Pon frutas a un lado hasta que la balanza quede pareja.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Balanza de la huerta",
+          "prompt": "Equilibra la balanza con otras frutas.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Equilibra la balanza · 3",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Balanza de la huerta · 4",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Equilibra la balanza · 5",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Balanza de la huerta · 6",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Equilibra la balanza · 7",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Balanza de la huerta · 8",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Equilibra la balanza · 9",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Balanza de la huerta · 10",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Equilibra la balanza · 11",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            3,
+            4,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Balanza de la huerta · 12",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Equilibra la balanza · 13",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            4,
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Balanza de la huerta · 14",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Equilibra la balanza · 15",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            4,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Balanza de la huerta · 16",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            4,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Equilibra la balanza · 17",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            2,
+            1,
+            4,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Balanza de la huerta · 18",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            3,
+            1,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Equilibra la balanza · 19",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Balanza de la huerta · 20",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Equilibra la balanza · 21",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            2,
+            5,
+            3,
+            4,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Balanza de la huerta · 22",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            3,
+            4,
+            5,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Equilibra la balanza · 23",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            5,
+            4,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Balanza de la huerta · 24",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            3,
+            5,
+            4,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Equilibra la balanza · 25",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            4,
+            5,
+            3,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Balanza de la huerta · 26",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            4,
+            3,
+            5,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Equilibra la balanza · 27",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            2,
+            4,
+            1,
+            5,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Balanza de la huerta · 28",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            5,
+            1,
+            2,
+            4,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Equilibra la balanza · 29",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            5,
+            4,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Balanza de la huerta · 30",
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            2,
+            5,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G052",
+          "n": 1,
+          "entry": [
+            "audio/extra/G052-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G052-1.wav"
+          ],
+          "prompt": "Pon frutas a un lado hasta que la balanza quede pareja.",
+          "goal": 3,
+          "icons": [
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Poner fruta"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G052",
+          "n": 5,
+          "entry": [
+            "audio/guide/balance.wav"
+          ],
+          "listen": [
+            "audio/guide/balance.wav"
+          ],
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "goal": 3,
+          "icons": [
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Poner fruta"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G052",
+          "n": 30,
+          "entry": [
+            "audio/guide/balance.wav"
+          ],
+          "listen": [
+            "audio/guide/balance.wav"
+          ],
+          "prompt": "Añade frutas hasta equilibrar los dos lados.",
+          "goal": 5,
+          "icons": [
+            "🍐"
+          ],
+          "images": [],
+          "buttons": [
+            "Poner fruta"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0163",
+        "VIS-0184",
+        "VIS-0218",
+        "VIS-0220",
+        "VIS-0709",
+        "VIS-0711"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍐",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wood",
+        "parametros": [
+          240,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G052-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G052-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/balance.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G052",
+        "stage": 4,
+        "name": "Fruit Balance",
+        "icon": "⚖️",
+        "mode": "balance",
+        "theme": "lab",
+        "sound": "wood"
+      },
+      "niveles": [
+        {
+          "title": "Balance the scales",
+          "prompt": "Add fruit to one side until the scales balance.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Garden scales",
+          "prompt": "Balance the balance with other fruits.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Balance the scales · 3",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Garden scales · 4",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Balance the scales · 5",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Garden scales · 6",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Balance the scales · 7",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Garden scales · 8",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Balance the scales · 9",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Garden scales · 10",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Balance the scales · 11",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            3,
+            4,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Garden scales · 12",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            3,
+            1,
+            4,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Balance the scales · 13",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            4,
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Garden scales · 14",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Balance the scales · 15",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            4,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Garden scales · 16",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            4,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Balance the scales · 17",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            2,
+            1,
+            4,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Garden scales · 18",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            3,
+            1,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Balance the scales · 19",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            1,
+            3,
+            2,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Garden scales · 20",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Balance the scales · 21",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            2,
+            5,
+            3,
+            4,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Garden scales · 22",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            2,
+            3,
+            4,
+            5,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Balance the scales · 23",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            5,
+            4,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Garden scales · 24",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            3,
+            5,
+            4,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Balance the scales · 25",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            4,
+            5,
+            3,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Garden scales · 26",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            4,
+            3,
+            5,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Balance the scales · 27",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            2,
+            4,
+            1,
+            5,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Garden scales · 28",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            5,
+            1,
+            2,
+            4,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Balance the scales · 29",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍎"
+          ],
+          "weights": [
+            5,
+            4,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Garden scales · 30",
+          "prompt": "Add fruit to balance both sides.",
+          "items": [
+            "🍐"
+          ],
+          "weights": [
+            1,
+            2,
+            5,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G052",
+          "n": 1,
+          "entry": [
+            "audio/extra/G052-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G052-1.wav"
+          ],
+          "prompt": "Add fruit to one side until the scales balance.",
+          "goal": 3,
+          "icons": [
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Put fruit"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G052",
+          "n": 5,
+          "entry": [
+            "audio/guide/balance.wav"
+          ],
+          "listen": [
+            "audio/guide/balance.wav"
+          ],
+          "prompt": "Add fruit to balance both sides.",
+          "goal": 3,
+          "icons": [
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Put fruit"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G052",
+          "n": 30,
+          "entry": [
+            "audio/guide/balance.wav"
+          ],
+          "listen": [
+            "audio/guide/balance.wav"
+          ],
+          "prompt": "Add fruit to balance both sides.",
+          "goal": 5,
+          "icons": [
+            "🍐"
+          ],
+          "images": [],
+          "buttons": [
+            "Put fruit"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0163",
+        "VIS-0184",
+        "VIS-0218",
+        "VIS-0220",
+        "VIS-0709",
+        "VIS-0711"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍐",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wood",
+        "parametros": [
+          240,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G052-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G052-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/balance.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

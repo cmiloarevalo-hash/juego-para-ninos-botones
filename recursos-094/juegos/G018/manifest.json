@@ -1,0 +1,3139 @@
+{
+  "id": "G018",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "Ojos como par, nariz y boca en posiciones anatómicas; accesorios compatibles y capas; sin scroll.",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G018",
+        "stage": 0,
+        "name": "Caritas de arcilla",
+        "icon": "🙂",
+        "mode": "compose",
+        "theme": "studio",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "Una cara feliz",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🌸",
+            "👃",
+            "👓",
+            "🎀",
+            "👀",
+            "🎩",
+            "😊"
+          ],
+          "slots": 2,
+          "base": "🙂",
+          "voiceBase": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "👀",
+            "👃"
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Cara divertida",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🎀",
+            "🕶️",
+            "👃",
+            "🧢",
+            "😮",
+            "🌸",
+            "👁️"
+          ],
+          "slots": 2,
+          "base": "🙂",
+          "voiceBase": 2,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "👁️",
+            "👃"
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Una cara feliz · 3",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "😋",
+            "🎀",
+            "👀",
+            "👒",
+            "👓",
+            "👃",
+            "🌸"
+          ],
+          "slots": 2,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 2,
+          "model": [
+            "👀",
+            "👃"
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Cara divertida · 4",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "👃",
+            "😊",
+            "🌸",
+            "🎀",
+            "🎩",
+            "👀",
+            "👓"
+          ],
+          "slots": 2,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 3,
+          "model": [
+            "👃",
+            "👀"
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Una cara feliz · 5",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🎀",
+            "👁️",
+            "👃",
+            "🕶️",
+            "🧢",
+            "🌸",
+            "😮"
+          ],
+          "slots": 2,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 4,
+          "model": [
+            "👃",
+            "👁️"
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Cara divertida · 6",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🎀",
+            "🌸",
+            "👃",
+            "😋",
+            "👓",
+            "👀",
+            "👒"
+          ],
+          "slots": 3,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 5,
+          "model": [
+            "👀",
+            "👃",
+            "😋"
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Una cara feliz · 7",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🎩",
+            "🎀",
+            "👀",
+            "👃",
+            "🌸",
+            "😊",
+            "👓"
+          ],
+          "slots": 3,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 0,
+          "model": [
+            "👃",
+            "👀",
+            "😊"
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Cara divertida · 8",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🧢",
+            "😮",
+            "👁️",
+            "👃",
+            "🌸",
+            "🕶️",
+            "🎀"
+          ],
+          "slots": 3,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 1,
+          "model": [
+            "😮",
+            "👁️",
+            "👃"
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Una cara feliz · 9",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "👃",
+            "👒",
+            "🌸",
+            "👀",
+            "👓",
+            "😋",
+            "🎀"
+          ],
+          "slots": 3,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 2,
+          "model": [
+            "👀",
+            "😋",
+            "👃"
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Cara divertida · 10",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🌸",
+            "🎩",
+            "👃",
+            "👀",
+            "👓",
+            "🎀",
+            "😊"
+          ],
+          "slots": 3,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 3,
+          "model": [
+            "😊",
+            "👃",
+            "👀"
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Una cara feliz · 11",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🌸",
+            "😮",
+            "👁️",
+            "🧢",
+            "👃",
+            "🕶️",
+            "🎀"
+          ],
+          "slots": 4,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 4,
+          "model": [
+            "🌸",
+            "👃",
+            "😮",
+            "👁️"
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Cara divertida · 12",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "👓",
+            "🎀",
+            "👃",
+            "👒",
+            "😋",
+            "🌸",
+            "👀"
+          ],
+          "slots": 4,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 5,
+          "model": [
+            "👒",
+            "👃",
+            "👀",
+            "😋"
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Una cara feliz · 13",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🌸",
+            "🎩",
+            "👃",
+            "👀",
+            "😊",
+            "👓",
+            "🎀"
+          ],
+          "slots": 4,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 0,
+          "model": [
+            "👀",
+            "😊",
+            "👃",
+            "🌸"
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Cara divertida · 14",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🕶️",
+            "👁️",
+            "👃",
+            "🌸",
+            "🧢",
+            "🎀",
+            "😮"
+          ],
+          "slots": 4,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 1,
+          "model": [
+            "😮",
+            "👁️",
+            "👃",
+            "🕶️"
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Una cara feliz · 15",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🎀",
+            "👒",
+            "😋",
+            "🌸",
+            "👀",
+            "👓",
+            "👃"
+          ],
+          "slots": 4,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 2,
+          "model": [
+            "🌸",
+            "👀",
+            "😋",
+            "👃"
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Cara divertida · 16",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🎀",
+            "🎩",
+            "👀",
+            "😊",
+            "👃",
+            "👓",
+            "🌸"
+          ],
+          "slots": 5,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 3,
+          "model": [
+            "🎩",
+            "👀",
+            "🎀",
+            "😊",
+            "👃"
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Una cara feliz · 17",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "👃",
+            "🌸",
+            "🎀",
+            "🕶️",
+            "👁️",
+            "😮",
+            "🧢"
+          ],
+          "slots": 5,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 4,
+          "model": [
+            "🧢",
+            "👃",
+            "😮",
+            "🕶️",
+            "👁️"
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Cara divertida · 18",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🎀",
+            "👀",
+            "👓",
+            "👃",
+            "😋",
+            "👒",
+            "🌸"
+          ],
+          "slots": 5,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 5,
+          "model": [
+            "🌸",
+            "👀",
+            "👓",
+            "👃",
+            "😋"
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Una cara feliz · 19",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "😊",
+            "👀",
+            "🎀",
+            "🌸",
+            "👓",
+            "👃",
+            "🎩"
+          ],
+          "slots": 5,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 0,
+          "model": [
+            "🎩",
+            "👀",
+            "👃",
+            "👓",
+            "😊"
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Cara divertida · 20",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🌸",
+            "🎀",
+            "👃",
+            "🕶️",
+            "😮",
+            "🧢",
+            "👁️"
+          ],
+          "slots": 5,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 1,
+          "model": [
+            "👁️",
+            "🎀",
+            "👃",
+            "😮",
+            "🌸"
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Una cara feliz · 21",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "👓",
+            "👃",
+            "👀",
+            "🎀",
+            "👒",
+            "🌸",
+            "😋"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 2,
+          "model": [
+            "👒",
+            "👃",
+            "😋",
+            "🌸",
+            "👀",
+            "🎀"
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Cara divertida · 22",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🌸",
+            "🎩",
+            "👃",
+            "🎀",
+            "👀",
+            "😊",
+            "👓"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 3,
+          "model": [
+            "👀",
+            "🎩",
+            "🌸",
+            "😊",
+            "👃",
+            "🎀"
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Una cara feliz · 23",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🎀",
+            "🧢",
+            "👃",
+            "🕶️",
+            "🌸",
+            "👁️",
+            "😮"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 4,
+          "model": [
+            "🧢",
+            "🌸",
+            "👁️",
+            "😮",
+            "🎀",
+            "👃"
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Cara divertida · 24",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🌸",
+            "👀",
+            "😋",
+            "🎀",
+            "👃",
+            "👒",
+            "👓"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 5,
+          "model": [
+            "🌸",
+            "👃",
+            "👒",
+            "🎀",
+            "😋",
+            "👀"
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Una cara feliz · 25",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "👀",
+            "😊",
+            "👓",
+            "🎩",
+            "🎀",
+            "👃",
+            "🌸"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 0,
+          "model": [
+            "👓",
+            "🎀",
+            "👃",
+            "🌸",
+            "👀",
+            "😊"
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Cara divertida · 26",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🧢",
+            "🕶️",
+            "👁️",
+            "👃",
+            "😮",
+            "🌸",
+            "🎀"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 1,
+          "model": [
+            "👁️",
+            "🌸",
+            "🧢",
+            "👃",
+            "🕶️",
+            "😮"
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Una cara feliz · 27",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "👒",
+            "👀",
+            "👓",
+            "🌸",
+            "🎀",
+            "😋",
+            "👃"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 2,
+          "model": [
+            "👀",
+            "😋",
+            "🎀",
+            "👃",
+            "👓",
+            "👒"
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Cara divertida · 28",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "🌸",
+            "😊",
+            "🎀",
+            "👀",
+            "👓",
+            "👃",
+            "🎩"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 3,
+          "model": [
+            "🎩",
+            "👃",
+            "👓",
+            "👀",
+            "😊",
+            "🎀"
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Una cara feliz · 29",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "👁️",
+            "🌸",
+            "👃",
+            "🧢",
+            "😮",
+            "🕶️",
+            "🎀"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 4,
+          "model": [
+            "🕶️",
+            "👃",
+            "😮",
+            "🎀",
+            "👁️",
+            "🧢"
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Cara divertida · 30",
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "items": [
+            "👓",
+            "😋",
+            "🌸",
+            "👃",
+            "👀",
+            "🎀",
+            "👒"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 5,
+          "model": [
+            "👒",
+            "😋",
+            "👓",
+            "👀",
+            "🌸",
+            "👃"
+          ],
+          "qaBand": 6
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G018",
+          "n": 1,
+          "entry": [
+            "audio/qa/G018.wav"
+          ],
+          "listen": [
+            "audio/qa/G018.wav"
+          ],
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "goal": 2,
+          "icons": [
+            "🌸",
+            "👃",
+            "👓",
+            "🎀",
+            "👀",
+            "🎩",
+            "😊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir 🌸",
+            "Añadir 👃",
+            "Añadir 👓",
+            "Añadir 🎀",
+            "Añadir 👀",
+            "Añadir 🎩",
+            "Añadir 😊",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G018",
+          "n": 5,
+          "entry": [
+            "audio/qa/G018.wav"
+          ],
+          "listen": [
+            "audio/qa/G018.wav"
+          ],
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "goal": 2,
+          "icons": [
+            "🎀",
+            "👁️",
+            "👃",
+            "🕶️",
+            "🧢",
+            "🌸",
+            "😮",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir 🎀",
+            "Añadir 👁️",
+            "Añadir 👃",
+            "Añadir 🕶️",
+            "Añadir 🧢",
+            "Añadir 🌸",
+            "Añadir 😮",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G018",
+          "n": 30,
+          "entry": [
+            "audio/qa/G018.wav"
+          ],
+          "listen": [
+            "audio/qa/G018.wav"
+          ],
+          "prompt": "Coloca los accesorios del modelo en la cara. También puedes crear libremente.",
+          "goal": 6,
+          "icons": [
+            "👓",
+            "😋",
+            "🌸",
+            "👃",
+            "👀",
+            "🎀",
+            "👒",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir 👓",
+            "Añadir 😋",
+            "Añadir 🌸",
+            "Añadir 👃",
+            "Añadir 👀",
+            "Añadir 🎀",
+            "Añadir 👒",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0124",
+        "VIS-0225",
+        "VIS-0230",
+        "VIS-0314",
+        "VIS-0315",
+        "VIS-0316",
+        "VIS-0317",
+        "VIS-0318",
+        "VIS-0319",
+        "VIS-0320",
+        "VIS-0321",
+        "VIS-0322",
+        "VIS-0323",
+        "VIS-0324",
+        "VIS-0325",
+        "VIS-0326",
+        "VIS-0327",
+        "VIS-0328",
+        "VIS-0329",
+        "VIS-0330",
+        "VIS-0331",
+        "VIS-0332",
+        "VIS-0333",
+        "VIS-0334",
+        "VIS-0335",
+        "VIS-0336",
+        "VIS-0337",
+        "VIS-0338",
+        "VIS-0339",
+        "VIS-0340",
+        "VIS-0341",
+        "VIS-0342",
+        "VIS-0343",
+        "VIS-0344",
+        "VIS-0345",
+        "VIS-0346",
+        "VIS-0347",
+        "VIS-0348",
+        "VIS-0349",
+        "VIS-0350",
+        "VIS-0351",
+        "VIS-0352"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "base",
+          "valor": "🙂",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎀",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎩",
+          "niveles": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👀",
+          "niveles": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👁️",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👃",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👒",
+          "niveles": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👓",
+          "niveles": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🕶️",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "😊",
+          "niveles": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "😋",
+          "niveles": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "😮",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧢",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌸",
+          "niveles": [
+            11,
+            13,
+            15,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎀",
+          "niveles": [
+            16,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎩",
+          "niveles": [
+            16,
+            19,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👀",
+          "niveles": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👁️",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👃",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👒",
+          "niveles": [
+            12,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👓",
+          "niveles": [
+            18,
+            19,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🕶️",
+          "niveles": [
+            14,
+            17,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "😊",
+          "niveles": [
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "😋",
+          "niveles": [
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "😮",
+          "niveles": [
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧢",
+          "niveles": [
+            17,
+            23,
+            26,
+            29
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G018-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G018-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G018.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G018.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G018",
+        "stage": 0,
+        "name": "Clay Faces",
+        "icon": "🙂",
+        "mode": "compose",
+        "theme": "studio",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "A Happy Face",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🌸",
+            "👃",
+            "👓",
+            "🎀",
+            "👀",
+            "🎩",
+            "😊"
+          ],
+          "slots": 2,
+          "base": "🙂",
+          "voiceBase": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "👀",
+            "👃"
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Funny face",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🎀",
+            "🕶️",
+            "👃",
+            "🧢",
+            "😮",
+            "🌸",
+            "👁️"
+          ],
+          "slots": 2,
+          "base": "🙂",
+          "voiceBase": 2,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "👁️",
+            "👃"
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "A Happy Face · 3",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "😋",
+            "🎀",
+            "👀",
+            "👒",
+            "👓",
+            "👃",
+            "🌸"
+          ],
+          "slots": 2,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 2,
+          "model": [
+            "👀",
+            "👃"
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Funny face · 4",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "👃",
+            "😊",
+            "🌸",
+            "🎀",
+            "🎩",
+            "👀",
+            "👓"
+          ],
+          "slots": 2,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 3,
+          "model": [
+            "👃",
+            "👀"
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "A Happy Face · 5",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🎀",
+            "👁️",
+            "👃",
+            "🕶️",
+            "🧢",
+            "🌸",
+            "😮"
+          ],
+          "slots": 2,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 4,
+          "model": [
+            "👃",
+            "👁️"
+          ],
+          "qaBand": 1
+        },
+        {
+          "title": "Funny face · 6",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🎀",
+            "🌸",
+            "👃",
+            "😋",
+            "👓",
+            "👀",
+            "👒"
+          ],
+          "slots": 3,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 5,
+          "model": [
+            "👀",
+            "👃",
+            "😋"
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "A Happy Face · 7",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🎩",
+            "🎀",
+            "👀",
+            "👃",
+            "🌸",
+            "😊",
+            "👓"
+          ],
+          "slots": 3,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 0,
+          "model": [
+            "👃",
+            "👀",
+            "😊"
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Funny face · 8",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🧢",
+            "😮",
+            "👁️",
+            "👃",
+            "🌸",
+            "🕶️",
+            "🎀"
+          ],
+          "slots": 3,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 1,
+          "model": [
+            "😮",
+            "👁️",
+            "👃"
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "A Happy Face · 9",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "👃",
+            "👒",
+            "🌸",
+            "👀",
+            "👓",
+            "😋",
+            "🎀"
+          ],
+          "slots": 3,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 2,
+          "model": [
+            "👀",
+            "😋",
+            "👃"
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "Funny face · 10",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🌸",
+            "🎩",
+            "👃",
+            "👀",
+            "👓",
+            "🎀",
+            "😊"
+          ],
+          "slots": 3,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 3,
+          "model": [
+            "😊",
+            "👃",
+            "👀"
+          ],
+          "qaBand": 2
+        },
+        {
+          "title": "A Happy Face · 11",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🌸",
+            "😮",
+            "👁️",
+            "🧢",
+            "👃",
+            "🕶️",
+            "🎀"
+          ],
+          "slots": 4,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 4,
+          "model": [
+            "🌸",
+            "👃",
+            "😮",
+            "👁️"
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Funny face · 12",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "👓",
+            "🎀",
+            "👃",
+            "👒",
+            "😋",
+            "🌸",
+            "👀"
+          ],
+          "slots": 4,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 5,
+          "model": [
+            "👒",
+            "👃",
+            "👀",
+            "😋"
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "A Happy Face · 13",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🌸",
+            "🎩",
+            "👃",
+            "👀",
+            "😊",
+            "👓",
+            "🎀"
+          ],
+          "slots": 4,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 0,
+          "model": [
+            "👀",
+            "😊",
+            "👃",
+            "🌸"
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Funny face · 14",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🕶️",
+            "👁️",
+            "👃",
+            "🌸",
+            "🧢",
+            "🎀",
+            "😮"
+          ],
+          "slots": 4,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 1,
+          "model": [
+            "😮",
+            "👁️",
+            "👃",
+            "🕶️"
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "A Happy Face · 15",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🎀",
+            "👒",
+            "😋",
+            "🌸",
+            "👀",
+            "👓",
+            "👃"
+          ],
+          "slots": 4,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 2,
+          "model": [
+            "🌸",
+            "👀",
+            "😋",
+            "👃"
+          ],
+          "qaBand": 3
+        },
+        {
+          "title": "Funny face · 16",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🎀",
+            "🎩",
+            "👀",
+            "😊",
+            "👃",
+            "👓",
+            "🌸"
+          ],
+          "slots": 5,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 3,
+          "model": [
+            "🎩",
+            "👀",
+            "🎀",
+            "😊",
+            "👃"
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "A Happy Face · 17",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "👃",
+            "🌸",
+            "🎀",
+            "🕶️",
+            "👁️",
+            "😮",
+            "🧢"
+          ],
+          "slots": 5,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 4,
+          "model": [
+            "🧢",
+            "👃",
+            "😮",
+            "🕶️",
+            "👁️"
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Funny face · 18",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🎀",
+            "👀",
+            "👓",
+            "👃",
+            "😋",
+            "👒",
+            "🌸"
+          ],
+          "slots": 5,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 5,
+          "model": [
+            "🌸",
+            "👀",
+            "👓",
+            "👃",
+            "😋"
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "A Happy Face · 19",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "😊",
+            "👀",
+            "🎀",
+            "🌸",
+            "👓",
+            "👃",
+            "🎩"
+          ],
+          "slots": 5,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 0,
+          "model": [
+            "🎩",
+            "👀",
+            "👃",
+            "👓",
+            "😊"
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "Funny face · 20",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🌸",
+            "🎀",
+            "👃",
+            "🕶️",
+            "😮",
+            "🧢",
+            "👁️"
+          ],
+          "slots": 5,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 1,
+          "model": [
+            "👁️",
+            "🎀",
+            "👃",
+            "😮",
+            "🌸"
+          ],
+          "qaBand": 4
+        },
+        {
+          "title": "A Happy Face · 21",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "👓",
+            "👃",
+            "👀",
+            "🎀",
+            "👒",
+            "🌸",
+            "😋"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 2,
+          "model": [
+            "👒",
+            "👃",
+            "😋",
+            "🌸",
+            "👀",
+            "🎀"
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Funny face · 22",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🌸",
+            "🎩",
+            "👃",
+            "🎀",
+            "👀",
+            "😊",
+            "👓"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 3,
+          "model": [
+            "👀",
+            "🎩",
+            "🌸",
+            "😊",
+            "👃",
+            "🎀"
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "A Happy Face · 23",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🎀",
+            "🧢",
+            "👃",
+            "🕶️",
+            "🌸",
+            "👁️",
+            "😮"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 4,
+          "model": [
+            "🧢",
+            "🌸",
+            "👁️",
+            "😮",
+            "🎀",
+            "👃"
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Funny face · 24",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🌸",
+            "👀",
+            "😋",
+            "🎀",
+            "👃",
+            "👒",
+            "👓"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 5,
+          "model": [
+            "🌸",
+            "👃",
+            "👒",
+            "🎀",
+            "😋",
+            "👀"
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "A Happy Face · 25",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "👀",
+            "😊",
+            "👓",
+            "🎩",
+            "🎀",
+            "👃",
+            "🌸"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 0,
+          "model": [
+            "👓",
+            "🎀",
+            "👃",
+            "🌸",
+            "👀",
+            "😊"
+          ],
+          "qaBand": 5
+        },
+        {
+          "title": "Funny face · 26",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🧢",
+            "🕶️",
+            "👁️",
+            "👃",
+            "😮",
+            "🌸",
+            "🎀"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 1,
+          "model": [
+            "👁️",
+            "🌸",
+            "🧢",
+            "👃",
+            "🕶️",
+            "😮"
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "A Happy Face · 27",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "👒",
+            "👀",
+            "👓",
+            "🌸",
+            "🎀",
+            "😋",
+            "👃"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 2,
+          "model": [
+            "👀",
+            "😋",
+            "🎀",
+            "👃",
+            "👓",
+            "👒"
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Funny face · 28",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "🌸",
+            "😊",
+            "🎀",
+            "👀",
+            "👓",
+            "👃",
+            "🎩"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 3,
+          "model": [
+            "🎩",
+            "👃",
+            "👓",
+            "👀",
+            "😊",
+            "🎀"
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "A Happy Face · 29",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "👁️",
+            "🌸",
+            "👃",
+            "🧢",
+            "😮",
+            "🕶️",
+            "🎀"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 4,
+          "model": [
+            "🕶️",
+            "👃",
+            "😮",
+            "🎀",
+            "👁️",
+            "🧢"
+          ],
+          "qaBand": 6
+        },
+        {
+          "title": "Funny face · 30",
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "items": [
+            "👓",
+            "😋",
+            "🌸",
+            "👃",
+            "👀",
+            "🎀",
+            "👒"
+          ],
+          "slots": 6,
+          "base": "🙂",
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 5,
+          "model": [
+            "👒",
+            "😋",
+            "👓",
+            "👀",
+            "🌸",
+            "👃"
+          ],
+          "qaBand": 6
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G018",
+          "n": 1,
+          "entry": [
+            "audio/qa/G018.wav"
+          ],
+          "listen": [
+            "audio/qa/G018.wav"
+          ],
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "goal": 2,
+          "icons": [
+            "🌸",
+            "👃",
+            "👓",
+            "🎀",
+            "👀",
+            "🎩",
+            "😊",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Add 🌸",
+            "Add 👃",
+            "Add 👓",
+            "Add 🎀",
+            "Add 👀",
+            "Add 🎩",
+            "Add 😊",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G018",
+          "n": 5,
+          "entry": [
+            "audio/qa/G018.wav"
+          ],
+          "listen": [
+            "audio/qa/G018.wav"
+          ],
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "goal": 2,
+          "icons": [
+            "🎀",
+            "👁️",
+            "👃",
+            "🕶️",
+            "🧢",
+            "🌸",
+            "😮",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Add 🎀",
+            "Add 👁️",
+            "Add 👃",
+            "Add 🕶️",
+            "Add 🧢",
+            "Add 🌸",
+            "Add 😮",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G018",
+          "n": 30,
+          "entry": [
+            "audio/qa/G018.wav"
+          ],
+          "listen": [
+            "audio/qa/G018.wav"
+          ],
+          "prompt": "Copy the accessories on the picture of the face. You can also create freely.",
+          "goal": 6,
+          "icons": [
+            "👓",
+            "😋",
+            "🌸",
+            "👃",
+            "👀",
+            "🎀",
+            "👒",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Add 👓",
+            "Add 😋",
+            "Add 🌸",
+            "Add 👃",
+            "Add 👀",
+            "Add 🎀",
+            "Add 👒",
+            "Free play"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0124",
+        "VIS-0225",
+        "VIS-0230",
+        "VIS-0314",
+        "VIS-0315",
+        "VIS-0316",
+        "VIS-0317",
+        "VIS-0318",
+        "VIS-0319",
+        "VIS-0320",
+        "VIS-0321",
+        "VIS-0322",
+        "VIS-0323",
+        "VIS-0324",
+        "VIS-0325",
+        "VIS-0326",
+        "VIS-0327",
+        "VIS-0328",
+        "VIS-0329",
+        "VIS-0330",
+        "VIS-0331",
+        "VIS-0332",
+        "VIS-0333",
+        "VIS-0334",
+        "VIS-0335",
+        "VIS-0336",
+        "VIS-0337",
+        "VIS-0338",
+        "VIS-0339",
+        "VIS-0340",
+        "VIS-0341",
+        "VIS-0342",
+        "VIS-0343",
+        "VIS-0344",
+        "VIS-0345",
+        "VIS-0346",
+        "VIS-0347",
+        "VIS-0348",
+        "VIS-0349",
+        "VIS-0350",
+        "VIS-0351",
+        "VIS-0352"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "base",
+          "valor": "🙂",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎀",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎩",
+          "niveles": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👀",
+          "niveles": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👁️",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👃",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👒",
+          "niveles": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👓",
+          "niveles": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🕶️",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "😊",
+          "niveles": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "😋",
+          "niveles": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "😮",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧢",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌸",
+          "niveles": [
+            11,
+            13,
+            15,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎀",
+          "niveles": [
+            16,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎩",
+          "niveles": [
+            16,
+            19,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👀",
+          "niveles": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👁️",
+          "niveles": [
+            2,
+            5,
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👃",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👒",
+          "niveles": [
+            12,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👓",
+          "niveles": [
+            18,
+            19,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🕶️",
+          "niveles": [
+            14,
+            17,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "😊",
+          "niveles": [
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "😋",
+          "niveles": [
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "😮",
+          "niveles": [
+            8,
+            11,
+            14,
+            17,
+            20,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧢",
+          "niveles": [
+            17,
+            23,
+            26,
+            29
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G018-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G018-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G018.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G018.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

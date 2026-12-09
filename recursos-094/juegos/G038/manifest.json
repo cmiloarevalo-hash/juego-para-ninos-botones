@@ -1,0 +1,2133 @@
+{
+  "id": "G038",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G038",
+        "stage": 2,
+        "name": "Luz de buenas noches",
+        "icon": "🌙",
+        "mode": "switch",
+        "theme": "bedroom",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "Apaga la lámpara",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐"
+          ],
+          "states": [
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0
+        },
+        {
+          "title": "Noche tranquila",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐"
+          ],
+          "states": [
+            0,
+            0
+          ],
+          "target": [
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0
+        },
+        {
+          "title": "Apaga la lámpara · 3",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐"
+          ],
+          "states": [
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2
+        },
+        {
+          "title": "Noche tranquila · 4",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3
+        },
+        {
+          "title": "Apaga la lámpara · 5",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4
+        },
+        {
+          "title": "Noche tranquila · 6",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5
+        },
+        {
+          "title": "Apaga la lámpara · 7",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0
+        },
+        {
+          "title": "Noche tranquila · 8",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            0,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1
+        },
+        {
+          "title": "Apaga la lámpara · 9",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2
+        },
+        {
+          "title": "Noche tranquila · 10",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3
+        },
+        {
+          "title": "Apaga la lámpara · 11",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4
+        },
+        {
+          "title": "Noche tranquila · 12",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5
+        },
+        {
+          "title": "Apaga la lámpara · 13",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0
+        },
+        {
+          "title": "Noche tranquila · 14",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1
+        },
+        {
+          "title": "Apaga la lámpara · 15",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2
+        },
+        {
+          "title": "Noche tranquila · 16",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3
+        },
+        {
+          "title": "Apaga la lámpara · 17",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4
+        },
+        {
+          "title": "Noche tranquila · 18",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5
+        },
+        {
+          "title": "Apaga la lámpara · 19",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0
+        },
+        {
+          "title": "Noche tranquila · 20",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1
+        },
+        {
+          "title": "Apaga la lámpara · 21",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2
+        },
+        {
+          "title": "Noche tranquila · 22",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3
+        },
+        {
+          "title": "Apaga la lámpara · 23",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4
+        },
+        {
+          "title": "Noche tranquila · 24",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5
+        },
+        {
+          "title": "Apaga la lámpara · 25",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0
+        },
+        {
+          "title": "Noche tranquila · 26",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1
+        },
+        {
+          "title": "Apaga la lámpara · 27",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2
+        },
+        {
+          "title": "Noche tranquila · 28",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3
+        },
+        {
+          "title": "Apaga la lámpara · 29",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4
+        },
+        {
+          "title": "Noche tranquila · 30",
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G038",
+          "n": 1,
+          "entry": [
+            "audio/qa/G038.wav"
+          ],
+          "listen": [
+            "audio/qa/G038.wav"
+          ],
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "goal": 1,
+          "icons": [
+            "💡",
+            "⭐"
+          ],
+          "images": [],
+          "buttons": [
+            "Interruptor 1",
+            "Interruptor 2"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G038",
+          "n": 5,
+          "entry": [
+            "audio/qa/G038.wav"
+          ],
+          "listen": [
+            "audio/qa/G038.wav"
+          ],
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "goal": 1,
+          "icons": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "images": [],
+          "buttons": [
+            "Interruptor 1",
+            "Interruptor 2",
+            "Interruptor 3"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G038",
+          "n": 30,
+          "entry": [
+            "audio/qa/G038.wav"
+          ],
+          "listen": [
+            "audio/qa/G038.wav"
+          ],
+          "prompt": "Mira el modelo de luces y cambia cada interruptor hasta copiarlo.",
+          "goal": 1,
+          "icons": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "images": [],
+          "buttons": [
+            "Interruptor 1",
+            "Interruptor 2",
+            "Interruptor 3",
+            "Interruptor 4"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0134",
+        "VIS-0191",
+        "VIS-0359",
+        "VIS-0619",
+        "VIS-0620",
+        "VIS-0621",
+        "VIS-0622",
+        "VIS-0623",
+        "VIS-0624",
+        "VIS-0625"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💡",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🕯️",
+          "niveles": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G038-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G038-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G038.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G038.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G038",
+        "stage": 2,
+        "name": "Bedtime Light",
+        "icon": "🌙",
+        "mode": "switch",
+        "theme": "bedroom",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "Turn off the lamp",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐"
+          ],
+          "states": [
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0
+        },
+        {
+          "title": "Quiet night",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐"
+          ],
+          "states": [
+            0,
+            0
+          ],
+          "target": [
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0
+        },
+        {
+          "title": "Turn off the lamp · 3",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐"
+          ],
+          "states": [
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2
+        },
+        {
+          "title": "Quiet night · 4",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3
+        },
+        {
+          "title": "Turn off the lamp · 5",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4
+        },
+        {
+          "title": "Quiet night · 6",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5
+        },
+        {
+          "title": "Turn off the lamp · 7",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0
+        },
+        {
+          "title": "Quiet night · 8",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            0,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1
+        },
+        {
+          "title": "Turn off the lamp · 9",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2
+        },
+        {
+          "title": "Quiet night · 10",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3
+        },
+        {
+          "title": "Turn off the lamp · 11",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4
+        },
+        {
+          "title": "Quiet night · 12",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5
+        },
+        {
+          "title": "Turn off the lamp · 13",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            1,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0
+        },
+        {
+          "title": "Quiet night · 14",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1
+        },
+        {
+          "title": "Turn off the lamp · 15",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "states": [
+            0,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2
+        },
+        {
+          "title": "Quiet night · 16",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3
+        },
+        {
+          "title": "Turn off the lamp · 17",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4
+        },
+        {
+          "title": "Quiet night · 18",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5
+        },
+        {
+          "title": "Turn off the lamp · 19",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0
+        },
+        {
+          "title": "Quiet night · 20",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1
+        },
+        {
+          "title": "Turn off the lamp · 21",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2
+        },
+        {
+          "title": "Quiet night · 22",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3
+        },
+        {
+          "title": "Turn off the lamp · 23",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "target": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4
+        },
+        {
+          "title": "Quiet night · 24",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5
+        },
+        {
+          "title": "Turn off the lamp · 25",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0
+        },
+        {
+          "title": "Quiet night · 26",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1
+        },
+        {
+          "title": "Turn off the lamp · 27",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2
+        },
+        {
+          "title": "Quiet night · 28",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "target": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3
+        },
+        {
+          "title": "Turn off the lamp · 29",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "target": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4
+        },
+        {
+          "title": "Quiet night · 30",
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "items": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "states": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "target": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G038",
+          "n": 1,
+          "entry": [
+            "audio/qa/G038.wav"
+          ],
+          "listen": [
+            "audio/qa/G038.wav"
+          ],
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "goal": 1,
+          "icons": [
+            "💡",
+            "⭐"
+          ],
+          "images": [],
+          "buttons": [
+            "Switch 1",
+            "Switch 2"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G038",
+          "n": 5,
+          "entry": [
+            "audio/qa/G038.wav"
+          ],
+          "listen": [
+            "audio/qa/G038.wav"
+          ],
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "goal": 1,
+          "icons": [
+            "💡",
+            "⭐",
+            "🌙"
+          ],
+          "images": [],
+          "buttons": [
+            "Switch 1",
+            "Switch 2",
+            "Switch 3"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G038",
+          "n": 30,
+          "entry": [
+            "audio/qa/G038.wav"
+          ],
+          "listen": [
+            "audio/qa/G038.wav"
+          ],
+          "prompt": "Look at the lights in the model. Tap the switches to match them.",
+          "goal": 1,
+          "icons": [
+            "💡",
+            "⭐",
+            "🌙",
+            "🕯️"
+          ],
+          "images": [],
+          "buttons": [
+            "Switch 1",
+            "Switch 2",
+            "Switch 3",
+            "Switch 4"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0134",
+        "VIS-0191",
+        "VIS-0359",
+        "VIS-0619",
+        "VIS-0620",
+        "VIS-0621",
+        "VIS-0622",
+        "VIS-0623",
+        "VIS-0624",
+        "VIS-0625"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💡",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🕯️",
+          "niveles": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G038-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G038-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G038.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G038.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

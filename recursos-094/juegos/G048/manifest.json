@@ -1,0 +1,1801 @@
+{
+  "id": "G048",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G048",
+        "stage": 3,
+        "name": "Ascensor del edificio",
+        "icon": "🛗",
+        "mode": "elevator",
+        "theme": "city",
+        "sound": "bell"
+      },
+      "niveles": [
+        {
+          "title": "Piso de colores",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Visita a los amigos",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Piso de colores · 3",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Visita a los amigos · 4",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Piso de colores · 5",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Visita a los amigos · 6",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Piso de colores · 7",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Visita a los amigos · 8",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Piso de colores · 9",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Visita a los amigos · 10",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Piso de colores · 11",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Visita a los amigos · 12",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            0,
+            3,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Piso de colores · 13",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Visita a los amigos · 14",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            0,
+            3,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Piso de colores · 15",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Visita a los amigos · 16",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            0,
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Piso de colores · 17",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Visita a los amigos · 18",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Piso de colores · 19",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Visita a los amigos · 20",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Piso de colores · 21",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Visita a los amigos · 22",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            3,
+            2,
+            1,
+            0,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Piso de colores · 23",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Visita a los amigos · 24",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Piso de colores · 25",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Visita a los amigos · 26",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Piso de colores · 27",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Visita a los amigos · 28",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            0,
+            2,
+            3,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Piso de colores · 29",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Visita a los amigos · 30",
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            0,
+            3,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G048",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "goal": 3,
+          "icons": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "images": [],
+          "buttons": [
+            "Visitar piso"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G048",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "goal": 4,
+          "icons": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "images": [],
+          "buttons": [
+            "Visitar piso"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G048",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "prompt": "Busca el amigo del dibujo y toca su piso. Mira cómo sube el ascensor.",
+          "goal": 6,
+          "icons": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "images": [],
+          "buttons": [
+            "Visitar piso"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0134",
+        "VIS-0140",
+        "VIS-0141",
+        "VIS-0142",
+        "VIS-0176",
+        "VIS-0314",
+        "VIS-0340",
+        "VIS-0356",
+        "VIS-0358",
+        "VIS-0361",
+        "VIS-0621",
+        "VIS-0697",
+        "VIS-0698",
+        "VIS-0699"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐇",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bell",
+        "parametros": [
+          784,
+          "sine",
+          0.22
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G048-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G048-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G048.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G048",
+        "stage": 3,
+        "name": "Elevator Ride",
+        "icon": "🛗",
+        "mode": "elevator",
+        "theme": "city",
+        "sound": "bell"
+      },
+      "niveles": [
+        {
+          "title": "Colored floor",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Visit friends",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Colored floor · 3",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Visit friends · 4",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Colored floor · 5",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Visit friends · 6",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Colored floor · 7",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Visit friends · 8",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Colored floor · 9",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Visit friends · 10",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Colored floor · 11",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Visit friends · 12",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            0,
+            3,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Colored floor · 13",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Visit friends · 14",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            0,
+            3,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Colored floor · 15",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Visit friends · 16",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            0,
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Colored floor · 17",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Visit friends · 18",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Colored floor · 19",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Visit friends · 20",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Colored floor · 21",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Visit friends · 22",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            3,
+            2,
+            1,
+            0,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Colored floor · 23",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Visit friends · 24",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Colored floor · 25",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Visit friends · 26",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            1,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Colored floor · 27",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Visit friends · 28",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            0,
+            2,
+            3,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Colored floor · 29",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Visit friends · 30",
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "items": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "targets": [
+            1,
+            0,
+            3,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G048",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "goal": 3,
+          "icons": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "images": [],
+          "buttons": [
+            "Visit floor"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G048",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "goal": 4,
+          "icons": [
+            "🌸",
+            "🐱",
+            "⭐"
+          ],
+          "images": [],
+          "buttons": [
+            "Visit floor"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G048",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G048.wav"
+          ],
+          "prompt": "Find the friend in the picture and tap that floor. Watch the elevator go up.",
+          "goal": 6,
+          "icons": [
+            "🐶",
+            "🐦",
+            "🐇",
+            "🐱"
+          ],
+          "images": [],
+          "buttons": [
+            "Visit floor"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0134",
+        "VIS-0140",
+        "VIS-0141",
+        "VIS-0142",
+        "VIS-0176",
+        "VIS-0314",
+        "VIS-0340",
+        "VIS-0356",
+        "VIS-0358",
+        "VIS-0361",
+        "VIS-0621",
+        "VIS-0697",
+        "VIS-0698",
+        "VIS-0699"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐇",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bell",
+        "parametros": [
+          784,
+          "sine",
+          0.22
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G048-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G048-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G048.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

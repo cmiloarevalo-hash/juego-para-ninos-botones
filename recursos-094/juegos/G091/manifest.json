@@ -1,0 +1,2149 @@
+{
+  "id": "G091",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G091",
+        "stage": 8,
+        "name": "Tubos de agua",
+        "icon": "🚰",
+        "mode": "connect",
+        "theme": "workshop",
+        "sound": "water"
+      },
+      "niveles": [
+        {
+          "title": "Une las tuberías",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Tres tuberías",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Une las tuberías · 3",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Tres tuberías · 4",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Une las tuberías · 5",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Tres tuberías · 6",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Une las tuberías · 7",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Tres tuberías · 8",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Une las tuberías · 9",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Tres tuberías · 10",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Une las tuberías · 11",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Tres tuberías · 12",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Une las tuberías · 13",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Tres tuberías · 14",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Une las tuberías · 15",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Tres tuberías · 16",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Une las tuberías · 17",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Tres tuberías · 18",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Une las tuberías · 19",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Tres tuberías · 20",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Une las tuberías · 21",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Tres tuberías · 22",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Une las tuberías · 23",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Tres tuberías · 24",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Une las tuberías · 25",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Tres tuberías · 26",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Une las tuberías · 27",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Tres tuberías · 28",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Une las tuberías · 29",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Tres tuberías · 30",
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G091",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "goal": 2,
+          "icons": [
+            "🔵",
+            "🟢"
+          ],
+          "images": [],
+          "buttons": [
+            "Entrada 1",
+            "Entrada 2",
+            "Salida 1",
+            "Salida 2"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G091",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "goal": 2,
+          "icons": [
+            "🟡",
+            "🟣"
+          ],
+          "images": [],
+          "buttons": [
+            "Entrada 1",
+            "Entrada 2",
+            "Salida 1",
+            "Salida 2"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G091",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "prompt": "Toca una entrada y una salida del mismo color para conectar el agua.",
+          "goal": 4,
+          "icons": [
+            "🟠",
+            "🔴",
+            "🔵",
+            "🟣"
+          ],
+          "images": [],
+          "buttons": [
+            "Entrada 1",
+            "Entrada 2",
+            "Entrada 3",
+            "Entrada 4",
+            "Salida 1",
+            "Salida 2",
+            "Salida 3",
+            "Salida 4"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0106",
+        "VIS-0107",
+        "VIS-0108",
+        "VIS-0111",
+        "VIS-0112",
+        "VIS-0113",
+        "VIS-0232",
+        "VIS-0745",
+        "VIS-0994",
+        "VIS-0995",
+        "VIS-0996",
+        "VIS-0997",
+        "VIS-0998",
+        "VIS-0999",
+        "VIS-1000"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🔴",
+          "niveles": [
+            3,
+            6,
+            8,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            20,
+            21,
+            22,
+            25,
+            26,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🔵",
+          "niveles": [
+            1,
+            2,
+            6,
+            7,
+            9,
+            13,
+            14,
+            21,
+            22,
+            23,
+            24,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🟠",
+          "niveles": [
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            23,
+            25,
+            26,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🟡",
+          "niveles": [
+            2,
+            4,
+            5,
+            7,
+            11,
+            12,
+            14,
+            16,
+            18,
+            19,
+            20,
+            21,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🟢",
+          "niveles": [
+            1,
+            9,
+            10,
+            14,
+            15,
+            17,
+            18,
+            19,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🟣",
+          "niveles": [
+            2,
+            3,
+            4,
+            5,
+            8,
+            13,
+            16,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "water",
+        "parametros": [
+          440,
+          "sine",
+          0.15
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G091-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G091-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G091.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G091",
+        "stage": 8,
+        "name": "Water Pipes",
+        "icon": "🚰",
+        "mode": "connect",
+        "theme": "workshop",
+        "sound": "water"
+      },
+      "niveles": [
+        {
+          "title": "Join the pipes",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Three pipes",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Join the pipes · 3",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Three pipes · 4",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Join the pipes · 5",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Three pipes · 6",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Join the pipes · 7",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Three pipes · 8",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Join the pipes · 9",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Three pipes · 10",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Join the pipes · 11",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Three pipes · 12",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Join the pipes · 13",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Three pipes · 14",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Join the pipes · 15",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Three pipes · 16",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Join the pipes · 17",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Three pipes · 18",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Join the pipes · 19",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Three pipes · 20",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Join the pipes · 21",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Three pipes · 22",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Join the pipes · 23",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Three pipes · 24",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟣",
+              "🟣"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Join the pipes · 25",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Three pipes · 26",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Join the pipes · 27",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Three pipes · 28",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🟡",
+              "🟡"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Join the pipes · 29",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟢",
+              "🟢"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Three pipes · 30",
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "items": [
+            "💧"
+          ],
+          "pairs": [
+            [
+              "🟠",
+              "🟠"
+            ],
+            [
+              "🔴",
+              "🔴"
+            ],
+            [
+              "🔵",
+              "🔵"
+            ],
+            [
+              "🟣",
+              "🟣"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G091",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "goal": 2,
+          "icons": [
+            "🔵",
+            "🟢"
+          ],
+          "images": [],
+          "buttons": [
+            "Entry 1",
+            "Entry 2",
+            "Output 1",
+            "Output 2"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G091",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "goal": 2,
+          "icons": [
+            "🟡",
+            "🟣"
+          ],
+          "images": [],
+          "buttons": [
+            "Entry 1",
+            "Entry 2",
+            "Output 1",
+            "Output 2"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G091",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G091.wav"
+          ],
+          "prompt": "Tap a single inlet and an outlet of the same color to connect the water.",
+          "goal": 4,
+          "icons": [
+            "🟠",
+            "🔴",
+            "🔵",
+            "🟣"
+          ],
+          "images": [],
+          "buttons": [
+            "Entry 1",
+            "Entry 2",
+            "Entry 3",
+            "Entry 4",
+            "Output 1",
+            "Output 2",
+            "Output 3",
+            "Output 4"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0106",
+        "VIS-0107",
+        "VIS-0108",
+        "VIS-0111",
+        "VIS-0112",
+        "VIS-0113",
+        "VIS-0232",
+        "VIS-0745",
+        "VIS-0994",
+        "VIS-0995",
+        "VIS-0996",
+        "VIS-0997",
+        "VIS-0998",
+        "VIS-0999",
+        "VIS-1000"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🔴",
+          "niveles": [
+            3,
+            6,
+            8,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            20,
+            21,
+            22,
+            25,
+            26,
+            27,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🔵",
+          "niveles": [
+            1,
+            2,
+            6,
+            7,
+            9,
+            13,
+            14,
+            21,
+            22,
+            23,
+            24,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🟠",
+          "niveles": [
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            23,
+            25,
+            26,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🟡",
+          "niveles": [
+            2,
+            4,
+            5,
+            7,
+            11,
+            12,
+            14,
+            16,
+            18,
+            19,
+            20,
+            21,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🟢",
+          "niveles": [
+            1,
+            9,
+            10,
+            14,
+            15,
+            17,
+            18,
+            19,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🟣",
+          "niveles": [
+            2,
+            3,
+            4,
+            5,
+            8,
+            13,
+            16,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "water",
+        "parametros": [
+          440,
+          "sine",
+          0.15
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G091-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G091-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G091.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

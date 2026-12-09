@@ -1,0 +1,3703 @@
+{
+  "id": "G076",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G076",
+        "stage": 6,
+        "name": "Gracias por el día",
+        "icon": "🙏",
+        "mode": "story",
+        "theme": "home",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "Un día bonito",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "☀️",
+            "🍞",
+            "🤝",
+            "🌙"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Cuidamos lo que tenemos",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🌱",
+            "💧",
+            "🐑",
+            "❤️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Un día bonito · 3",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "☀️",
+            "🍞",
+            "🤝",
+            "🌙"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 4",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🌱",
+            "💧",
+            "🐑",
+            "❤️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Un día bonito · 5",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🏠",
+            "👨‍👩‍👧",
+            "🍲",
+            "❤️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 6",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🐦",
+            "🌾",
+            "🪺",
+            "😊"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Un día bonito · 7",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🌧️",
+            "☂️",
+            "🏡",
+            "💛"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 8",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "📚",
+            "🖍️",
+            "🎨",
+            "😊"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Un día bonito · 9",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🍎",
+            "🧺",
+            "🤝",
+            "💛"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 10",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🌳",
+            "🌼",
+            "🦋",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Un día bonito · 11",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🧸",
+            "🎁",
+            "👋",
+            "❤️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 12",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🛏️",
+            "☀️",
+            "🧦",
+            "🌸"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Un día bonito · 13",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🥛",
+            "🍞",
+            "🍓",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 14",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "💧",
+            "🪴",
+            "🌷",
+            "😊"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Un día bonito · 15",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "📖",
+            "🌙",
+            "⭐",
+            "😴"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 16",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🧹",
+            "🏠",
+            "🤝",
+            "😊"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Un día bonito · 17",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "☀️",
+            "🍞",
+            "🤝",
+            "🌙",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 18",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🌱",
+            "💧",
+            "🐑",
+            "❤️",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Un día bonito · 19",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🏠",
+            "👨‍👩‍👧",
+            "🍲",
+            "❤️",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 20",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🐦",
+            "🌾",
+            "🪺",
+            "😊",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Un día bonito · 21",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🌧️",
+            "☂️",
+            "🏡",
+            "💛",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 22",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "📚",
+            "🖍️",
+            "🎨",
+            "😊",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Un día bonito · 23",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🍎",
+            "🧺",
+            "🤝",
+            "💛",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 24",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🌳",
+            "🌼",
+            "🦋",
+            "🙏",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Un día bonito · 25",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🧸",
+            "🎁",
+            "👋",
+            "❤️",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 26",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🛏️",
+            "☀️",
+            "🧦",
+            "🌸",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Un día bonito · 27",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🥛",
+            "🍞",
+            "🍓",
+            "🙏",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 28",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "💧",
+            "🪴",
+            "🌷",
+            "😊",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Un día bonito · 29",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "📖",
+            "🌙",
+            "⭐",
+            "😴",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Cuidamos lo que tenemos · 30",
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "items": [
+            "🧹",
+            "🏠",
+            "🤝",
+            "😊",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G076",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-story-G076-0-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G076-0-0.wav"
+          ],
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar escena",
+            "Continuar cuento",
+            "Reaccionar"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G076",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-story-G076-4-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G076-4-0.wav"
+          ],
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar escena",
+            "Continuar cuento",
+            "Reaccionar"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G076",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-story-G076-13-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G076-13-0.wav"
+          ],
+          "prompt": "Escucha los momentos del día y disfruta recordando las cosas buenas.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar escena",
+            "Continuar cuento",
+            "Reaccionar"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0118",
+        "VIS-0128",
+        "VIS-0134",
+        "VIS-0147",
+        "VIS-0161",
+        "VIS-0168",
+        "VIS-0175",
+        "VIS-0176",
+        "VIS-0178",
+        "VIS-0184",
+        "VIS-0188",
+        "VIS-0191",
+        "VIS-0226",
+        "VIS-0227",
+        "VIS-0228",
+        "VIS-0230",
+        "VIS-0231",
+        "VIS-0232",
+        "VIS-0234",
+        "VIS-0236",
+        "VIS-0237",
+        "VIS-0238",
+        "VIS-0239",
+        "VIS-0240",
+        "VIS-0241",
+        "VIS-0246",
+        "VIS-0248",
+        "VIS-0250",
+        "VIS-0251",
+        "VIS-0253",
+        "VIS-0258",
+        "VIS-0259",
+        "VIS-0261",
+        "VIS-0262",
+        "VIS-0263",
+        "VIS-0264",
+        "VIS-0266",
+        "VIS-0267",
+        "VIS-0270",
+        "VIS-0272",
+        "VIS-0275",
+        "VIS-0276",
+        "VIS-0277",
+        "VIS-0278",
+        "VIS-0279",
+        "VIS-0281",
+        "VIS-0286",
+        "VIS-0287",
+        "VIS-0292",
+        "VIS-0294",
+        "VIS-0296",
+        "VIS-0297",
+        "VIS-0299",
+        "VIS-0300",
+        "VIS-0302",
+        "VIS-0306",
+        "VIS-0307",
+        "VIS-0309",
+        "VIS-0310",
+        "VIS-0311",
+        "VIS-0313",
+        "VIS-0314",
+        "VIS-0472",
+        "VIS-0473",
+        "VIS-0524",
+        "VIS-0607",
+        "VIS-0629",
+        "VIS-0635",
+        "VIS-0801",
+        "VIS-0805",
+        "VIS-0807",
+        "VIS-0811",
+        "VIS-0812",
+        "VIS-0909",
+        "VIS-0910",
+        "VIS-0911",
+        "VIS-0912",
+        "VIS-0913",
+        "VIS-0914",
+        "VIS-0915",
+        "VIS-0916",
+        "VIS-0917",
+        "VIS-0918",
+        "VIS-0919",
+        "VIS-0920",
+        "VIS-0921",
+        "VIS-0922",
+        "VIS-0923",
+        "VIS-0924",
+        "VIS-0925",
+        "VIS-0926"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☀️",
+          "niveles": [
+            1,
+            3,
+            12,
+            17,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "☂️",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "❤️",
+          "niveles": [
+            2,
+            4,
+            5,
+            11,
+            18,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            1,
+            3,
+            15,
+            17,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌧️",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌱",
+          "niveles": [
+            2,
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌳",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌾",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍓",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍞",
+          "niveles": [
+            1,
+            3,
+            13,
+            17,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍲",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎁",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎨",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🏠",
+          "niveles": [
+            5,
+            16,
+            19,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🏡",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            2,
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👋",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👨‍👩‍👧",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💛",
+          "niveles": [
+            7,
+            9,
+            21,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            2,
+            4,
+            14,
+            18,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📖",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📚",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🖍️",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "😊",
+          "niveles": [
+            6,
+            8,
+            14,
+            16,
+            20,
+            22,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "😴",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🙏",
+          "niveles": [
+            10,
+            13,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🛏️",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🤝",
+          "niveles": [
+            1,
+            3,
+            9,
+            16,
+            17,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥛",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦋",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧦",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧹",
+          "niveles": [
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧺",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪴",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪺",
+          "niveles": [
+            6,
+            20
+          ]
+        }
+      ],
+      "relatos": [
+        [
+          [
+            "🐑",
+            "☀️",
+            "Copito despertó y disfrutó del sol."
+          ],
+          [
+            "🐑",
+            "🍞",
+            "Compartió el desayuno con su familia."
+          ],
+          [
+            "🐑",
+            "❤️",
+            "Copito dio gracias por el cariño."
+          ]
+        ],
+        [
+          [
+            "🐑",
+            "🌱",
+            "Copito encontró una plantita."
+          ],
+          [
+            "🐑",
+            "💧",
+            "Le dio agua y cuidó sus hojas."
+          ],
+          [
+            "🐑",
+            "🌷",
+            "Disfrutó la flor y dio gracias."
+          ]
+        ],
+        [
+          [
+            "🐑",
+            "🧸",
+            "Copito jugó con su juguete favorito."
+          ],
+          [
+            "🐇",
+            "🤝",
+            "Compartió el juguete con un amigo."
+          ],
+          [
+            "🐑",
+            "🌙",
+            "Al anochecer recordó su día con alegría."
+          ]
+        ],
+        [
+          [
+            "🏠",
+            "👨‍👩‍👧",
+            "Copito está en casa con su familia."
+          ],
+          [
+            "🍲",
+            "🏠",
+            "Prepararon una comida juntos."
+          ],
+          [
+            "🐑",
+            "❤️",
+            "Copito agradece estar acompañado."
+          ]
+        ],
+        [
+          [
+            "🐦",
+            "🌾",
+            "Copito encontró un pajarito."
+          ],
+          [
+            "🐦",
+            "🪺",
+            "Lo vio regresar a su nido."
+          ],
+          [
+            "🐑",
+            "😊",
+            "Disfrutó mirando la naturaleza."
+          ]
+        ],
+        [
+          [
+            "🌧️",
+            "☂️",
+            "Comenzó a llover."
+          ],
+          [
+            "☂️",
+            "🏡",
+            "Copito pudo refugiarse en casa."
+          ],
+          [
+            "🐑",
+            "💛",
+            "Dio gracias por un lugar calentito."
+          ]
+        ],
+        [
+          [
+            "📚",
+            "🖍️",
+            "Copito encontró sus lápices y libros."
+          ],
+          [
+            "🎨",
+            "🐑",
+            "Pudo dibujar un mundo de colores."
+          ],
+          [
+            "🐑",
+            "😊",
+            "Agradeció ese momento de juego."
+          ]
+        ],
+        [
+          [
+            "🍎",
+            "🧺",
+            "Copito tenía una canasta de manzanas."
+          ],
+          [
+            "🐇",
+            "🤝",
+            "Compartió algunas con un amigo."
+          ],
+          [
+            "🐑",
+            "💛",
+            "Agradeció tener algo para compartir."
+          ]
+        ],
+        [
+          [
+            "🌳",
+            "🌼",
+            "Copito salió a caminar por el jardín."
+          ],
+          [
+            "🦋",
+            "🌼",
+            "Vio flores y mariposas."
+          ],
+          [
+            "🐑",
+            "🙏",
+            "Dio gracias por la naturaleza."
+          ]
+        ],
+        [
+          [
+            "🧸",
+            "🎁",
+            "Copito recibió un juguete."
+          ],
+          [
+            "👋",
+            "🐇",
+            "Invitó a un amigo a jugar."
+          ],
+          [
+            "🐑",
+            "❤️",
+            "Agradeció el cariño de sus amigos."
+          ]
+        ],
+        [
+          [
+            "🛏️",
+            "☀️",
+            "Copito despertó descansado."
+          ],
+          [
+            "🧦",
+            "🐑",
+            "Se vistió para empezar el día."
+          ],
+          [
+            "🌸",
+            "😊",
+            "Disfrutó de un nuevo día."
+          ]
+        ],
+        [
+          [
+            "🥛",
+            "🍞",
+            "Copito preparó la mesa."
+          ],
+          [
+            "🍓",
+            "🐑",
+            "Compartió su desayuno."
+          ],
+          [
+            "🐑",
+            "🙏",
+            "Dio gracias por los alimentos."
+          ]
+        ],
+        [
+          [
+            "💧",
+            "🪴",
+            "Copito regó su maceta."
+          ],
+          [
+            "🌷",
+            "🐑",
+            "La vio florecer."
+          ],
+          [
+            "🐑",
+            "😊",
+            "Agradeció poder cuidarla."
+          ]
+        ],
+        [
+          [
+            "📖",
+            "🌙",
+            "Al anochecer Copito escuchó un cuento."
+          ],
+          [
+            "⭐",
+            "🐑",
+            "Miró las estrellas."
+          ],
+          [
+            "😴",
+            "❤️",
+            "Se durmió agradecido."
+          ]
+        ],
+        [
+          [
+            "🧹",
+            "🏠",
+            "Copito ayudó a ordenar la casa."
+          ],
+          [
+            "🤝",
+            "🐇",
+            "Su amigo también colaboró."
+          ],
+          [
+            "🐑",
+            "😊",
+            "Agradecieron poder ayudarse."
+          ]
+        ],
+        [
+          [
+            "🐑",
+            "🎵",
+            "Copito escuchó una canción."
+          ],
+          [
+            "🐇",
+            "🎹",
+            "Compartió un momento de música."
+          ],
+          [
+            "🐑",
+            "❤️",
+            "Agradeció disfrutar con su amigo."
+          ]
+        ]
+      ],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G076-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G076-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G076.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-0-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-0-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-0-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-1-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-1-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-1-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-10-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-10-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-10-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-11-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-11-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-11-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-12-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-12-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-12-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-13-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-13-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-13-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-14-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-14-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-14-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-15-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-15-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-15-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-2-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-2-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-2-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-3-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-3-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-3-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-4-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-4-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-4-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-5-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-5-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-5-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-6-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-6-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-6-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-7-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-7-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-7-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-8-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-8-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-8-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-9-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-9-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-9-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G076",
+        "stage": 6,
+        "name": "Thankful for the Day",
+        "icon": "🙏",
+        "mode": "story",
+        "theme": "home",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "A nice day",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "☀️",
+            "🍞",
+            "🤝",
+            "🌙"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "We take care of what we have.",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🌱",
+            "💧",
+            "🐑",
+            "❤️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "A nice day · 3",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "☀️",
+            "🍞",
+            "🤝",
+            "🌙"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "We take care of what we have. · 4",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🌱",
+            "💧",
+            "🐑",
+            "❤️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "A nice day · 5",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🏠",
+            "👨‍👩‍👧",
+            "🍲",
+            "❤️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "We take care of what we have. · 6",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🐦",
+            "🌾",
+            "🪺",
+            "😊"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "A nice day · 7",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🌧️",
+            "☂️",
+            "🏡",
+            "💛"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "We take care of what we have. · 8",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "📚",
+            "🖍️",
+            "🎨",
+            "😊"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "A nice day · 9",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🍎",
+            "🧺",
+            "🤝",
+            "💛"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "We take care of what we have. · 10",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🌳",
+            "🌼",
+            "🦋",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "A nice day · 11",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🧸",
+            "🎁",
+            "👋",
+            "❤️"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "We take care of what we have. · 12",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🛏️",
+            "☀️",
+            "🧦",
+            "🌸"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "A nice day · 13",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🥛",
+            "🍞",
+            "🍓",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "We take care of what we have. · 14",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "💧",
+            "🪴",
+            "🌷",
+            "😊"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "A nice day · 15",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "📖",
+            "🌙",
+            "⭐",
+            "😴"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "We take care of what we have. · 16",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🧹",
+            "🏠",
+            "🤝",
+            "😊"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "A nice day · 17",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "☀️",
+            "🍞",
+            "🤝",
+            "🌙",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "We take care of what we have. · 18",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🌱",
+            "💧",
+            "🐑",
+            "❤️",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "A nice day · 19",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🏠",
+            "👨‍👩‍👧",
+            "🍲",
+            "❤️",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "We take care of what we have. · 20",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🐦",
+            "🌾",
+            "🪺",
+            "😊",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "A nice day · 21",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🌧️",
+            "☂️",
+            "🏡",
+            "💛",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "We take care of what we have. · 22",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "📚",
+            "🖍️",
+            "🎨",
+            "😊",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "A nice day · 23",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🍎",
+            "🧺",
+            "🤝",
+            "💛",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "We take care of what we have. · 24",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🌳",
+            "🌼",
+            "🦋",
+            "🙏",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "A nice day · 25",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🧸",
+            "🎁",
+            "👋",
+            "❤️",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "We take care of what we have. · 26",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🛏️",
+            "☀️",
+            "🧦",
+            "🌸",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "A nice day · 27",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🥛",
+            "🍞",
+            "🍓",
+            "🙏",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "We take care of what we have. · 28",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "💧",
+            "🪴",
+            "🌷",
+            "😊",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "A nice day · 29",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "📖",
+            "🌙",
+            "⭐",
+            "😴",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "We take care of what we have. · 30",
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "items": [
+            "🧹",
+            "🏠",
+            "🤝",
+            "😊",
+            "🙏"
+          ],
+          "order": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G076",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-story-G076-0-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G076-0-0.wav"
+          ],
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen to scene",
+            "Continue story",
+            "React"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G076",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-story-G076-4-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G076-4-0.wav"
+          ],
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen to scene",
+            "Continue story",
+            "React"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G076",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-story-G076-13-0.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-story-G076-13-0.wav"
+          ],
+          "prompt": "Listen to the moments of the day and enjoy remembering the good things.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🌟",
+            "❤️"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen to scene",
+            "Continue story",
+            "React"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0118",
+        "VIS-0128",
+        "VIS-0134",
+        "VIS-0147",
+        "VIS-0161",
+        "VIS-0168",
+        "VIS-0175",
+        "VIS-0176",
+        "VIS-0178",
+        "VIS-0184",
+        "VIS-0188",
+        "VIS-0191",
+        "VIS-0226",
+        "VIS-0227",
+        "VIS-0228",
+        "VIS-0230",
+        "VIS-0231",
+        "VIS-0232",
+        "VIS-0234",
+        "VIS-0236",
+        "VIS-0237",
+        "VIS-0238",
+        "VIS-0239",
+        "VIS-0240",
+        "VIS-0241",
+        "VIS-0246",
+        "VIS-0248",
+        "VIS-0250",
+        "VIS-0251",
+        "VIS-0253",
+        "VIS-0258",
+        "VIS-0259",
+        "VIS-0261",
+        "VIS-0262",
+        "VIS-0263",
+        "VIS-0264",
+        "VIS-0266",
+        "VIS-0267",
+        "VIS-0270",
+        "VIS-0272",
+        "VIS-0275",
+        "VIS-0276",
+        "VIS-0277",
+        "VIS-0278",
+        "VIS-0279",
+        "VIS-0281",
+        "VIS-0286",
+        "VIS-0287",
+        "VIS-0292",
+        "VIS-0294",
+        "VIS-0296",
+        "VIS-0297",
+        "VIS-0299",
+        "VIS-0300",
+        "VIS-0302",
+        "VIS-0306",
+        "VIS-0307",
+        "VIS-0309",
+        "VIS-0310",
+        "VIS-0311",
+        "VIS-0313",
+        "VIS-0314",
+        "VIS-0472",
+        "VIS-0473",
+        "VIS-0524",
+        "VIS-0607",
+        "VIS-0629",
+        "VIS-0635",
+        "VIS-0801",
+        "VIS-0805",
+        "VIS-0807",
+        "VIS-0811",
+        "VIS-0812",
+        "VIS-0909",
+        "VIS-0910",
+        "VIS-0911",
+        "VIS-0912",
+        "VIS-0913",
+        "VIS-0914",
+        "VIS-0915",
+        "VIS-0916",
+        "VIS-0917",
+        "VIS-0918",
+        "VIS-0919",
+        "VIS-0920",
+        "VIS-0921",
+        "VIS-0922",
+        "VIS-0923",
+        "VIS-0924",
+        "VIS-0925",
+        "VIS-0926"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "☀️",
+          "niveles": [
+            1,
+            3,
+            12,
+            17,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "☂️",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "❤️",
+          "niveles": [
+            2,
+            4,
+            5,
+            11,
+            18,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            1,
+            3,
+            15,
+            17,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌧️",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌱",
+          "niveles": [
+            2,
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌳",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌾",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍓",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍞",
+          "niveles": [
+            1,
+            3,
+            13,
+            17,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍲",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎁",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎨",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🏠",
+          "niveles": [
+            5,
+            16,
+            19,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🏡",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            2,
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👋",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👨‍👩‍👧",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💛",
+          "niveles": [
+            7,
+            9,
+            21,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            2,
+            4,
+            14,
+            18,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📖",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📚",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🖍️",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "😊",
+          "niveles": [
+            6,
+            8,
+            14,
+            16,
+            20,
+            22,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "😴",
+          "niveles": [
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🙏",
+          "niveles": [
+            10,
+            13,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🛏️",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🤝",
+          "niveles": [
+            1,
+            3,
+            9,
+            16,
+            17,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥛",
+          "niveles": [
+            13,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦋",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧦",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧹",
+          "niveles": [
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧺",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪴",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪺",
+          "niveles": [
+            6,
+            20
+          ]
+        }
+      ],
+      "relatos": [
+        [
+          [
+            "🐑",
+            "☀️",
+            "Copito woke up and enjoyed the sun."
+          ],
+          [
+            "🐑",
+            "🍞",
+            "He shared breakfast with his family."
+          ],
+          [
+            "🐑",
+            "❤️",
+            "Copito gave thanks for the love he received."
+          ]
+        ],
+        [
+          [
+            "🐑",
+            "🌱",
+            "Copito found a little plant."
+          ],
+          [
+            "🐑",
+            "💧",
+            "He gave her water and took care of her leaves."
+          ],
+          [
+            "🐑",
+            "🌷",
+            "He enjoyed the flower and thanked."
+          ]
+        ],
+        [
+          [
+            "🐑",
+            "🧸",
+            "Copito played with his favorite toy."
+          ],
+          [
+            "🐇",
+            "🤝",
+            "He shared the toy with a friend."
+          ],
+          [
+            "🐑",
+            "🌙",
+            "At dusk he remembered his day with joy."
+          ]
+        ],
+        [
+          [
+            "🏠",
+            "👨‍👩‍👧",
+            "Copito's home with his family."
+          ],
+          [
+            "🍲",
+            "🏠",
+            "They made a meal together."
+          ],
+          [
+            "🐑",
+            "❤️",
+            "Copito is thankful to be with his family."
+          ]
+        ],
+        [
+          [
+            "🐦",
+            "🌾",
+            "Copito found a little bird."
+          ],
+          [
+            "🐦",
+            "🪺",
+            "He saw him return to his nest."
+          ],
+          [
+            "🐑",
+            "😊",
+            "He enjoyed looking at nature."
+          ]
+        ],
+        [
+          [
+            "🌧️",
+            "☂️",
+            "It started raining."
+          ],
+          [
+            "☂️",
+            "🏡",
+            "Copito could have taken refuge at home."
+          ],
+          [
+            "🐑",
+            "💛",
+            "He thanked for a warm place."
+          ]
+        ],
+        [
+          [
+            "📚",
+            "🖍️",
+            "Copito found his pencils and books."
+          ],
+          [
+            "🎨",
+            "🐑",
+            "He could draw a world of colors."
+          ],
+          [
+            "🐑",
+            "😊",
+            "He thanked that moment of play."
+          ]
+        ],
+        [
+          [
+            "🍎",
+            "🧺",
+            "Copito had a basket of apples."
+          ],
+          [
+            "🐇",
+            "🤝",
+            "He shared some with a friend."
+          ],
+          [
+            "🐑",
+            "💛",
+            "He was grateful to have something to share."
+          ]
+        ],
+        [
+          [
+            "🌳",
+            "🌼",
+            "Copito went out for a walk in the garden."
+          ],
+          [
+            "🦋",
+            "🌼",
+            "He saw flowers and butterflies."
+          ],
+          [
+            "🐑",
+            "🙏",
+            "He thanked for nature."
+          ]
+        ],
+        [
+          [
+            "🧸",
+            "🎁",
+            "Copito got a toy."
+          ],
+          [
+            "👋",
+            "🐇",
+            "He invited a friend to play."
+          ],
+          [
+            "🐑",
+            "❤️",
+            "He thanked his friends for their love."
+          ]
+        ],
+        [
+          [
+            "🛏️",
+            "☀️",
+            "Copito woke up rested."
+          ],
+          [
+            "🧦",
+            "🐑",
+            "He dressed to start the day."
+          ],
+          [
+            "🌸",
+            "😊",
+            "He enjoyed a new day."
+          ]
+        ],
+        [
+          [
+            "🥛",
+            "🍞",
+            "Copito set the table."
+          ],
+          [
+            "🍓",
+            "🐑",
+            "He shared his breakfast."
+          ],
+          [
+            "🐑",
+            "🙏",
+            "He thanked for the food."
+          ]
+        ],
+        [
+          [
+            "💧",
+            "🪴",
+            "Copito watered his potted plant."
+          ],
+          [
+            "🌷",
+            "🐑",
+            "He saw it bloom."
+          ],
+          [
+            "🐑",
+            "😊",
+            "She was grateful to be able to take care of her."
+          ]
+        ],
+        [
+          [
+            "📖",
+            "🌙",
+            "At nightfall Copito heard a story."
+          ],
+          [
+            "⭐",
+            "🐑",
+            "He looked at the stars."
+          ],
+          [
+            "😴",
+            "❤️",
+            "He fell asleep gratefully."
+          ]
+        ],
+        [
+          [
+            "🧹",
+            "🏠",
+            "Copito helped sort the house out."
+          ],
+          [
+            "🤝",
+            "🐇",
+            "Your friend also collaborated."
+          ],
+          [
+            "🐑",
+            "😊",
+            "They were grateful to be able to help each other."
+          ]
+        ],
+        [
+          [
+            "🐑",
+            "🎵",
+            "Copito heard a song."
+          ],
+          [
+            "🐇",
+            "🎹",
+            "He shared a moment of music."
+          ],
+          [
+            "🐑",
+            "❤️",
+            "He was grateful to enjoy himself with his friend."
+          ]
+        ]
+      ],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G076-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G076-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G076.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-0-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-0-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-0-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-1-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-1-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-1-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-10-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-10-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-10-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-11-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-11-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-11-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-12-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-12-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-12-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-13-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-13-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-13-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-14-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-14-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-14-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-15-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-15-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-15-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-2-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-2-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-2-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-3-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-3-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-3-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-4-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-4-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-4-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-5-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-5-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-5-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-6-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-6-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-6-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-7-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-7-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-7-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-8-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-8-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-8-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-9-0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-9-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-story-G076-9-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "regla story80"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

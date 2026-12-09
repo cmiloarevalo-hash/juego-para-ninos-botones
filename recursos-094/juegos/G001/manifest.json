@@ -1,0 +1,1493 @@
+{
+  "id": "G001",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G01",
+        "key": "catch",
+        "name": "Lluvia de corazones",
+        "visual": "Pradera luminosa, arcoíris, flores, canasta de mimbre y corazones con volumen",
+        "palette": [
+          "#BCE8FA",
+          "#8AC86B",
+          "#E65375"
+        ],
+        "gesture": "Arrastrar canasta horizontalmente; toque alternativo en modo tranquilo",
+        "unit": "corazones",
+        "message": "Jesús me ama por siempre",
+        "goals": [
+          5,
+          8,
+          10
+        ],
+        "special": "Velocidad, intervalo de aparición y cantidad simultánea; sin penalización por objetos perdidos.",
+        "assets": [
+          "bg_meadow",
+          "basket",
+          "heart_pink",
+          "heart_gold",
+          "flower",
+          "butterfly"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G01-L01",
+          "gameId": "G01",
+          "number": 1,
+          "chapter": "Amor",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 5,
+          "unit": "corazones",
+          "params": {
+            "goal": 5,
+            "fallSpeed": 70,
+            "spawnMs": 1600,
+            "maxActive": 2,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L02"
+        },
+        {
+          "id": "G01-L02",
+          "gameId": "G01",
+          "number": 2,
+          "chapter": "Amor",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 8,
+          "unit": "corazones",
+          "params": {
+            "goal": 8,
+            "fallSpeed": 72,
+            "spawnMs": 1585,
+            "maxActive": 2,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L03"
+        },
+        {
+          "id": "G01-L03",
+          "gameId": "G01",
+          "number": 3,
+          "chapter": "Amor",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 10,
+          "unit": "corazones",
+          "params": {
+            "goal": 10,
+            "fallSpeed": 74,
+            "spawnMs": 1570,
+            "maxActive": 2,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L04"
+        },
+        {
+          "id": "G01-L04",
+          "gameId": "G01",
+          "number": 4,
+          "chapter": "Amor",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 10,
+          "unit": "corazones",
+          "params": {
+            "goal": 10,
+            "fallSpeed": 76,
+            "spawnMs": 1555,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L05"
+        },
+        {
+          "id": "G01-L05",
+          "gameId": "G01",
+          "number": 5,
+          "chapter": "Amor",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 10,
+          "unit": "corazones",
+          "params": {
+            "goal": 10,
+            "fallSpeed": 78,
+            "spawnMs": 1540,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L06"
+        },
+        {
+          "id": "G01-L06",
+          "gameId": "G01",
+          "number": 6,
+          "chapter": "Amor",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 11,
+          "unit": "corazones",
+          "params": {
+            "goal": 11,
+            "fallSpeed": 80,
+            "spawnMs": 1525,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L07"
+        },
+        {
+          "id": "G01-L07",
+          "gameId": "G01",
+          "number": 7,
+          "chapter": "Amor",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 12,
+          "unit": "corazones",
+          "params": {
+            "goal": 12,
+            "fallSpeed": 82,
+            "spawnMs": 1510,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L08"
+        },
+        {
+          "id": "G01-L08",
+          "gameId": "G01",
+          "number": 8,
+          "chapter": "Amor",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 12,
+          "unit": "corazones",
+          "params": {
+            "goal": 12,
+            "fallSpeed": 84,
+            "spawnMs": 1495,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L09"
+        },
+        {
+          "id": "G01-L09",
+          "gameId": "G01",
+          "number": 9,
+          "chapter": "Amor",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 13,
+          "unit": "corazones",
+          "params": {
+            "goal": 13,
+            "fallSpeed": 86,
+            "spawnMs": 1480,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L10"
+        },
+        {
+          "id": "G01-L10",
+          "gameId": "G01",
+          "number": 10,
+          "chapter": "Amor",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 13,
+          "unit": "corazones",
+          "params": {
+            "goal": 13,
+            "fallSpeed": 88,
+            "spawnMs": 1465,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L11"
+        },
+        {
+          "id": "G01-L11",
+          "gameId": "G01",
+          "number": 11,
+          "chapter": "Bondad",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 14,
+          "unit": "corazones",
+          "params": {
+            "goal": 14,
+            "fallSpeed": 90,
+            "spawnMs": 1450,
+            "maxActive": 3,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L12"
+        },
+        {
+          "id": "G01-L12",
+          "gameId": "G01",
+          "number": 12,
+          "chapter": "Bondad",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 15,
+          "unit": "corazones",
+          "params": {
+            "goal": 15,
+            "fallSpeed": 92,
+            "spawnMs": 1435,
+            "maxActive": 3,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L13"
+        },
+        {
+          "id": "G01-L13",
+          "gameId": "G01",
+          "number": 13,
+          "chapter": "Bondad",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 15,
+          "unit": "corazones",
+          "params": {
+            "goal": 15,
+            "fallSpeed": 94,
+            "spawnMs": 1420,
+            "maxActive": 3,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L14"
+        },
+        {
+          "id": "G01-L14",
+          "gameId": "G01",
+          "number": 14,
+          "chapter": "Bondad",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 15,
+          "unit": "corazones",
+          "params": {
+            "goal": 15,
+            "fallSpeed": 96,
+            "spawnMs": 1405,
+            "maxActive": 3,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L15"
+        },
+        {
+          "id": "G01-L15",
+          "gameId": "G01",
+          "number": 15,
+          "chapter": "Bondad",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 17,
+          "unit": "corazones",
+          "params": {
+            "goal": 17,
+            "fallSpeed": 98,
+            "spawnMs": 1390,
+            "maxActive": 3,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L16"
+        },
+        {
+          "id": "G01-L16",
+          "gameId": "G01",
+          "number": 16,
+          "chapter": "Bondad",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 17,
+          "unit": "corazones",
+          "params": {
+            "goal": 17,
+            "fallSpeed": 100,
+            "spawnMs": 1375,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L17"
+        },
+        {
+          "id": "G01-L17",
+          "gameId": "G01",
+          "number": 17,
+          "chapter": "Bondad",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 17,
+          "unit": "corazones",
+          "params": {
+            "goal": 17,
+            "fallSpeed": 102,
+            "spawnMs": 1360,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L18"
+        },
+        {
+          "id": "G01-L18",
+          "gameId": "G01",
+          "number": 18,
+          "chapter": "Bondad",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 18,
+          "unit": "corazones",
+          "params": {
+            "goal": 18,
+            "fallSpeed": 104,
+            "spawnMs": 1345,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L19"
+        },
+        {
+          "id": "G01-L19",
+          "gameId": "G01",
+          "number": 19,
+          "chapter": "Bondad",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 19,
+          "unit": "corazones",
+          "params": {
+            "goal": 19,
+            "fallSpeed": 106,
+            "spawnMs": 1330,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L20"
+        },
+        {
+          "id": "G01-L20",
+          "gameId": "G01",
+          "number": 20,
+          "chapter": "Bondad",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 19,
+          "unit": "corazones",
+          "params": {
+            "goal": 19,
+            "fallSpeed": 108,
+            "spawnMs": 1315,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L21"
+        },
+        {
+          "id": "G01-L21",
+          "gameId": "G01",
+          "number": 21,
+          "chapter": "Alegría",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 20,
+          "unit": "corazones",
+          "params": {
+            "goal": 20,
+            "fallSpeed": 110,
+            "spawnMs": 1300,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L22"
+        },
+        {
+          "id": "G01-L22",
+          "gameId": "G01",
+          "number": 22,
+          "chapter": "Alegría",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 20,
+          "unit": "corazones",
+          "params": {
+            "goal": 20,
+            "fallSpeed": 112,
+            "spawnMs": 1285,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L23"
+        },
+        {
+          "id": "G01-L23",
+          "gameId": "G01",
+          "number": 23,
+          "chapter": "Alegría",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 21,
+          "unit": "corazones",
+          "params": {
+            "goal": 21,
+            "fallSpeed": 114,
+            "spawnMs": 1270,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L24"
+        },
+        {
+          "id": "G01-L24",
+          "gameId": "G01",
+          "number": 24,
+          "chapter": "Alegría",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 22,
+          "unit": "corazones",
+          "params": {
+            "goal": 22,
+            "fallSpeed": 116,
+            "spawnMs": 1255,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L25"
+        },
+        {
+          "id": "G01-L25",
+          "gameId": "G01",
+          "number": 25,
+          "chapter": "Alegría",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 22,
+          "unit": "corazones",
+          "params": {
+            "goal": 22,
+            "fallSpeed": 118,
+            "spawnMs": 1240,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L26"
+        },
+        {
+          "id": "G01-L26",
+          "gameId": "G01",
+          "number": 26,
+          "chapter": "Alegría",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 22,
+          "unit": "corazones",
+          "params": {
+            "goal": 22,
+            "fallSpeed": 120,
+            "spawnMs": 1225,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L27"
+        },
+        {
+          "id": "G01-L27",
+          "gameId": "G01",
+          "number": 27,
+          "chapter": "Alegría",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 24,
+          "unit": "corazones",
+          "params": {
+            "goal": 24,
+            "fallSpeed": 122,
+            "spawnMs": 1210,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L28"
+        },
+        {
+          "id": "G01-L28",
+          "gameId": "G01",
+          "number": 28,
+          "chapter": "Alegría",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 24,
+          "unit": "corazones",
+          "params": {
+            "goal": 24,
+            "fallSpeed": 124,
+            "spawnMs": 1195,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L29"
+        },
+        {
+          "id": "G01-L29",
+          "gameId": "G01",
+          "number": 29,
+          "chapter": "Alegría",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 24,
+          "unit": "corazones",
+          "params": {
+            "goal": 24,
+            "fallSpeed": 126,
+            "spawnMs": 1180,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": "G01-L30"
+        },
+        {
+          "id": "G01-L30",
+          "gameId": "G01",
+          "number": 30,
+          "chapter": "Alegría",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 25,
+          "unit": "corazones",
+          "params": {
+            "goal": 25,
+            "fallSpeed": 128,
+            "spawnMs": 1165,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesús me ama por siempre",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G01",
+          "n": 1,
+          "entry": [
+            "audio/es/catch.wav"
+          ],
+          "goal": 5,
+          "screen": "JuegosNivelesPausaEscucha0 de 5",
+          "images": [],
+          "svgCount": 2
+        },
+        {
+          "id": "G01",
+          "n": 5,
+          "entry": [
+            "audio/es/catch.wav"
+          ],
+          "goal": 10,
+          "screen": "JuegosNivelesPausaEscucha0 de 10",
+          "images": [],
+          "svgCount": 3
+        },
+        {
+          "id": "G01",
+          "n": 30,
+          "entry": [
+            "audio/es/catch.wav"
+          ],
+          "goal": 25,
+          "screen": "JuegosNivelesPausaEscucha0 de 25",
+          "images": [],
+          "svgCount": 9
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0001",
+        "VIS-0002",
+        "VIS-0003",
+        "VIS-0004",
+        "VIS-0005",
+        "VIS-0006",
+        "VIS-0007",
+        "VIS-0008"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/catch.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/catch_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G01",
+        "key": "catch",
+        "name": "Heart Shower",
+        "visual": "Lighted prairie, rainbows, flowers, wicker basket and hearts with volume",
+        "palette": [
+          "#BCE8FA",
+          "#8AC86B",
+          "#E65375"
+        ],
+        "gesture": "Drag basket horizontally; alternative touch in quiet mode",
+        "unit": "hearts",
+        "message": "Jesus loves me forever",
+        "goals": [
+          5,
+          8,
+          10
+        ],
+        "special": "Speed, appearance interval and simultaneous quantity; no penalty for lost objects.",
+        "assets": [
+          "bg_meadow",
+          "basket",
+          "heart_pink",
+          "heart_gold",
+          "flower",
+          "butterfly"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G01-L01",
+          "gameId": "G01",
+          "number": 1,
+          "chapter": "Love",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 5,
+          "unit": "hearts",
+          "params": {
+            "goal": 5,
+            "fallSpeed": 70,
+            "spawnMs": 1600,
+            "maxActive": 2,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L02"
+        },
+        {
+          "id": "G01-L02",
+          "gameId": "G01",
+          "number": 2,
+          "chapter": "Love",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 8,
+          "unit": "hearts",
+          "params": {
+            "goal": 8,
+            "fallSpeed": 72,
+            "spawnMs": 1585,
+            "maxActive": 2,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L03"
+        },
+        {
+          "id": "G01-L03",
+          "gameId": "G01",
+          "number": 3,
+          "chapter": "Love",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 10,
+          "unit": "hearts",
+          "params": {
+            "goal": 10,
+            "fallSpeed": 74,
+            "spawnMs": 1570,
+            "maxActive": 2,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L04"
+        },
+        {
+          "id": "G01-L04",
+          "gameId": "G01",
+          "number": 4,
+          "chapter": "Love",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 10,
+          "unit": "hearts",
+          "params": {
+            "goal": 10,
+            "fallSpeed": 76,
+            "spawnMs": 1555,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L05"
+        },
+        {
+          "id": "G01-L05",
+          "gameId": "G01",
+          "number": 5,
+          "chapter": "Love",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 10,
+          "unit": "hearts",
+          "params": {
+            "goal": 10,
+            "fallSpeed": 78,
+            "spawnMs": 1540,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L06"
+        },
+        {
+          "id": "G01-L06",
+          "gameId": "G01",
+          "number": 6,
+          "chapter": "Love",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 11,
+          "unit": "hearts",
+          "params": {
+            "goal": 11,
+            "fallSpeed": 80,
+            "spawnMs": 1525,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L07"
+        },
+        {
+          "id": "G01-L07",
+          "gameId": "G01",
+          "number": 7,
+          "chapter": "Love",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 12,
+          "unit": "hearts",
+          "params": {
+            "goal": 12,
+            "fallSpeed": 82,
+            "spawnMs": 1510,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L08"
+        },
+        {
+          "id": "G01-L08",
+          "gameId": "G01",
+          "number": 8,
+          "chapter": "Love",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 12,
+          "unit": "hearts",
+          "params": {
+            "goal": 12,
+            "fallSpeed": 84,
+            "spawnMs": 1495,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L09"
+        },
+        {
+          "id": "G01-L09",
+          "gameId": "G01",
+          "number": 9,
+          "chapter": "Love",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 13,
+          "unit": "hearts",
+          "params": {
+            "goal": 13,
+            "fallSpeed": 86,
+            "spawnMs": 1480,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L10"
+        },
+        {
+          "id": "G01-L10",
+          "gameId": "G01",
+          "number": 10,
+          "chapter": "Love",
+          "scene": "g01_amor",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 13,
+          "unit": "hearts",
+          "params": {
+            "goal": 13,
+            "fallSpeed": 88,
+            "spawnMs": 1465,
+            "maxActive": 3,
+            "objectSize": 54,
+            "basketWidth": 100
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L11"
+        },
+        {
+          "id": "G01-L11",
+          "gameId": "G01",
+          "number": 11,
+          "chapter": "Kindness",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 14,
+          "unit": "hearts",
+          "params": {
+            "goal": 14,
+            "fallSpeed": 90,
+            "spawnMs": 1450,
+            "maxActive": 3,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L12"
+        },
+        {
+          "id": "G01-L12",
+          "gameId": "G01",
+          "number": 12,
+          "chapter": "Kindness",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 15,
+          "unit": "hearts",
+          "params": {
+            "goal": 15,
+            "fallSpeed": 92,
+            "spawnMs": 1435,
+            "maxActive": 3,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L13"
+        },
+        {
+          "id": "G01-L13",
+          "gameId": "G01",
+          "number": 13,
+          "chapter": "Kindness",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 15,
+          "unit": "hearts",
+          "params": {
+            "goal": 15,
+            "fallSpeed": 94,
+            "spawnMs": 1420,
+            "maxActive": 3,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L14"
+        },
+        {
+          "id": "G01-L14",
+          "gameId": "G01",
+          "number": 14,
+          "chapter": "Kindness",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 15,
+          "unit": "hearts",
+          "params": {
+            "goal": 15,
+            "fallSpeed": 96,
+            "spawnMs": 1405,
+            "maxActive": 3,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L15"
+        },
+        {
+          "id": "G01-L15",
+          "gameId": "G01",
+          "number": 15,
+          "chapter": "Kindness",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 17,
+          "unit": "hearts",
+          "params": {
+            "goal": 17,
+            "fallSpeed": 98,
+            "spawnMs": 1390,
+            "maxActive": 3,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L16"
+        },
+        {
+          "id": "G01-L16",
+          "gameId": "G01",
+          "number": 16,
+          "chapter": "Kindness",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 17,
+          "unit": "hearts",
+          "params": {
+            "goal": 17,
+            "fallSpeed": 100,
+            "spawnMs": 1375,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L17"
+        },
+        {
+          "id": "G01-L17",
+          "gameId": "G01",
+          "number": 17,
+          "chapter": "Kindness",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 17,
+          "unit": "hearts",
+          "params": {
+            "goal": 17,
+            "fallSpeed": 102,
+            "spawnMs": 1360,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L18"
+        },
+        {
+          "id": "G01-L18",
+          "gameId": "G01",
+          "number": 18,
+          "chapter": "Kindness",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 18,
+          "unit": "hearts",
+          "params": {
+            "goal": 18,
+            "fallSpeed": 104,
+            "spawnMs": 1345,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L19"
+        },
+        {
+          "id": "G01-L19",
+          "gameId": "G01",
+          "number": 19,
+          "chapter": "Kindness",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 19,
+          "unit": "hearts",
+          "params": {
+            "goal": 19,
+            "fallSpeed": 106,
+            "spawnMs": 1330,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L20"
+        },
+        {
+          "id": "G01-L20",
+          "gameId": "G01",
+          "number": 20,
+          "chapter": "Kindness",
+          "scene": "g01_bondad",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 19,
+          "unit": "hearts",
+          "params": {
+            "goal": 19,
+            "fallSpeed": 108,
+            "spawnMs": 1315,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L21"
+        },
+        {
+          "id": "G01-L21",
+          "gameId": "G01",
+          "number": 21,
+          "chapter": "Joy",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 20,
+          "unit": "hearts",
+          "params": {
+            "goal": 20,
+            "fallSpeed": 110,
+            "spawnMs": 1300,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L22"
+        },
+        {
+          "id": "G01-L22",
+          "gameId": "G01",
+          "number": 22,
+          "chapter": "Joy",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 20,
+          "unit": "hearts",
+          "params": {
+            "goal": 20,
+            "fallSpeed": 112,
+            "spawnMs": 1285,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L23"
+        },
+        {
+          "id": "G01-L23",
+          "gameId": "G01",
+          "number": 23,
+          "chapter": "Joy",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 21,
+          "unit": "hearts",
+          "params": {
+            "goal": 21,
+            "fallSpeed": 114,
+            "spawnMs": 1270,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L24"
+        },
+        {
+          "id": "G01-L24",
+          "gameId": "G01",
+          "number": 24,
+          "chapter": "Joy",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 22,
+          "unit": "hearts",
+          "params": {
+            "goal": 22,
+            "fallSpeed": 116,
+            "spawnMs": 1255,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L25"
+        },
+        {
+          "id": "G01-L25",
+          "gameId": "G01",
+          "number": 25,
+          "chapter": "Joy",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 22,
+          "unit": "hearts",
+          "params": {
+            "goal": 22,
+            "fallSpeed": 118,
+            "spawnMs": 1240,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L26"
+        },
+        {
+          "id": "G01-L26",
+          "gameId": "G01",
+          "number": 26,
+          "chapter": "Joy",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 22,
+          "unit": "hearts",
+          "params": {
+            "goal": 22,
+            "fallSpeed": 120,
+            "spawnMs": 1225,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L27"
+        },
+        {
+          "id": "G01-L27",
+          "gameId": "G01",
+          "number": 27,
+          "chapter": "Joy",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 24,
+          "unit": "hearts",
+          "params": {
+            "goal": 24,
+            "fallSpeed": 122,
+            "spawnMs": 1210,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L28"
+        },
+        {
+          "id": "G01-L28",
+          "gameId": "G01",
+          "number": 28,
+          "chapter": "Joy",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 24,
+          "unit": "hearts",
+          "params": {
+            "goal": 24,
+            "fallSpeed": 124,
+            "spawnMs": 1195,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L29"
+        },
+        {
+          "id": "G01-L29",
+          "gameId": "G01",
+          "number": 29,
+          "chapter": "Joy",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 24,
+          "unit": "hearts",
+          "params": {
+            "goal": 24,
+            "fallSpeed": 126,
+            "spawnMs": 1180,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": "G01-L30"
+        },
+        {
+          "id": "G01-L30",
+          "gameId": "G01",
+          "number": 30,
+          "chapter": "Joy",
+          "scene": "g01_alegria",
+          "status": "playable",
+          "mechanic": "catch",
+          "goal": 25,
+          "unit": "hearts",
+          "params": {
+            "goal": 25,
+            "fallSpeed": 128,
+            "spawnMs": 1165,
+            "maxActive": 4,
+            "objectSize": 50,
+            "basketWidth": 96
+          },
+          "message": "Jesus loves me forever",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G01",
+          "n": 1,
+          "entry": [
+            "audio/es/catch.wav"
+          ],
+          "goal": 5,
+          "screen": "GamesLevelsPauseListen.0 of 5",
+          "images": [],
+          "svgCount": 2
+        },
+        {
+          "id": "G01",
+          "n": 5,
+          "entry": [
+            "audio/es/catch.wav"
+          ],
+          "goal": 10,
+          "screen": "GamesLevelsPauseListen.0 of 10",
+          "images": [],
+          "svgCount": 3
+        },
+        {
+          "id": "G01",
+          "n": 30,
+          "entry": [
+            "audio/es/catch.wav"
+          ],
+          "goal": 25,
+          "screen": "GamesLevelsPauseListen.0 of 25",
+          "images": [],
+          "svgCount": 9
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0001",
+        "VIS-0002",
+        "VIS-0003",
+        "VIS-0004",
+        "VIS-0005",
+        "VIS-0006",
+        "VIS-0008",
+        "VIS-0009"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/catch.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/catch_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    }
+  }
+}

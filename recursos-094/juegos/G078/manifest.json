@@ -1,0 +1,2469 @@
+{
+  "id": "G078",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G078",
+        "stage": 6,
+        "name": "Familia de la granja",
+        "icon": "🐣",
+        "mode": "match",
+        "theme": "farm",
+        "sound": "bird"
+      },
+      "niveles": [
+        {
+          "title": "Mamá y cría",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "qaOrder": 1
+        },
+        {
+          "title": "Más familias",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 2,
+          "qaOrder": 0
+        },
+        {
+          "title": "Mamá y cría · 3",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3,
+          "qaOrder": 1
+        },
+        {
+          "title": "Más familias · 4",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4,
+          "qaOrder": 0
+        },
+        {
+          "title": "Mamá y cría · 5",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5,
+          "qaOrder": 1
+        },
+        {
+          "title": "Más familias · 6",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6,
+          "qaOrder": 0
+        },
+        {
+          "title": "Mamá y cría · 7",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7,
+          "qaOrder": 1
+        },
+        {
+          "title": "Más familias · 8",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8,
+          "qaOrder": 0
+        },
+        {
+          "title": "Mamá y cría · 9",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9,
+          "qaOrder": 1
+        },
+        {
+          "title": "Más familias · 10",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10,
+          "qaOrder": 0
+        },
+        {
+          "title": "Mamá y cría · 11",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11,
+          "qaOrder": 2
+        },
+        {
+          "title": "Más familias · 12",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12,
+          "qaOrder": 0
+        },
+        {
+          "title": "Mamá y cría · 13",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13,
+          "qaOrder": 1
+        },
+        {
+          "title": "Más familias · 14",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14,
+          "qaOrder": 2
+        },
+        {
+          "title": "Mamá y cría · 15",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15,
+          "qaOrder": 0
+        },
+        {
+          "title": "Más familias · 16",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16,
+          "qaOrder": 1
+        },
+        {
+          "title": "Mamá y cría · 17",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17,
+          "qaOrder": 2
+        },
+        {
+          "title": "Más familias · 18",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18,
+          "qaOrder": 0
+        },
+        {
+          "title": "Mamá y cría · 19",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19,
+          "qaOrder": 1
+        },
+        {
+          "title": "Más familias · 20",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20,
+          "qaOrder": 2
+        },
+        {
+          "title": "Mamá y cría · 21",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21,
+          "qaOrder": 1
+        },
+        {
+          "title": "Más familias · 22",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22,
+          "qaOrder": 2
+        },
+        {
+          "title": "Mamá y cría · 23",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23,
+          "qaOrder": 3
+        },
+        {
+          "title": "Más familias · 24",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24,
+          "qaOrder": 0
+        },
+        {
+          "title": "Mamá y cría · 25",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25,
+          "qaOrder": 1
+        },
+        {
+          "title": "Más familias · 26",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26,
+          "qaOrder": 2
+        },
+        {
+          "title": "Mamá y cría · 27",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27,
+          "qaOrder": 3
+        },
+        {
+          "title": "Más familias · 28",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28,
+          "qaOrder": 0
+        },
+        {
+          "title": "Mamá y cría · 29",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29,
+          "qaOrder": 1
+        },
+        {
+          "title": "Más familias · 30",
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30,
+          "qaOrder": 2
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G078",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "goal": 2,
+          "icons": [
+            "🐈",
+            "🐏",
+            "🐑",
+            "🐱"
+          ],
+          "images": [],
+          "buttons": [
+            "gato",
+            "carnero",
+            "cordero",
+            "gatito"
+          ],
+          "svgCount": 5
+        },
+        {
+          "id": "G078",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "goal": 2,
+          "icons": [
+            "🐄",
+            "🐕",
+            "🐶",
+            "🐮"
+          ],
+          "images": [],
+          "buttons": [
+            "vaca",
+            "perro",
+            "cachorro",
+            "ternero"
+          ],
+          "svgCount": 5
+        },
+        {
+          "id": "G078",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "prompt": "Busca al animal adulto que se parece a cada cría.",
+          "goal": 4,
+          "icons": [
+            "🐈",
+            "🐄",
+            "🐏",
+            "🐕",
+            "🐑",
+            "🐶",
+            "🐱",
+            "🐮"
+          ],
+          "images": [],
+          "buttons": [
+            "gato",
+            "vaca",
+            "carnero",
+            "perro",
+            "cordero",
+            "cachorro",
+            "gatito",
+            "ternero"
+          ],
+          "svgCount": 9
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0252",
+        "VIS-0357",
+        "VIS-0358",
+        "VIS-0361",
+        "VIS-0362",
+        "VIS-0425",
+        "VIS-0431",
+        "VIS-0435",
+        "VIS-0441",
+        "VIS-0446",
+        "VIS-0827",
+        "VIS-0929",
+        "VIS-0930",
+        "VIS-0931",
+        "VIS-0932",
+        "VIS-0933",
+        "VIS-0934",
+        "VIS-0935",
+        "VIS-0936",
+        "VIS-0937",
+        "VIS-0938",
+        "VIS-0939"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🐣",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐾",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐄",
+          "niveles": [
+            5,
+            8,
+            10,
+            11,
+            12,
+            14,
+            15,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐈",
+          "niveles": [
+            1,
+            6,
+            12,
+            13,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐏",
+          "niveles": [
+            1,
+            2,
+            4,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐑",
+          "niveles": [
+            1,
+            2,
+            4,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐔",
+          "niveles": [
+            2,
+            3,
+            6,
+            7,
+            11,
+            13,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐕",
+          "niveles": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            14,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐣",
+          "niveles": [
+            2,
+            3,
+            6,
+            7,
+            11,
+            13,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐮",
+          "niveles": [
+            5,
+            8,
+            10,
+            11,
+            12,
+            14,
+            15,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐱",
+          "niveles": [
+            1,
+            6,
+            12,
+            13,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐶",
+          "niveles": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            14,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bird",
+        "parametros": [
+          660,
+          "sine",
+          0.1
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G078-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G078-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G078.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G078",
+        "stage": 6,
+        "name": "Farm Families",
+        "icon": "🐣",
+        "mode": "match",
+        "theme": "farm",
+        "sound": "bird"
+      },
+      "niveles": [
+        {
+          "title": "Animal parents and babies",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "qaOrder": 1
+        },
+        {
+          "title": "More families",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 2,
+          "qaOrder": 0
+        },
+        {
+          "title": "Animal parents and babies · 3",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3,
+          "qaOrder": 1
+        },
+        {
+          "title": "More families · 4",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4,
+          "qaOrder": 0
+        },
+        {
+          "title": "Animal parents and babies · 5",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5,
+          "qaOrder": 1
+        },
+        {
+          "title": "More families · 6",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6,
+          "qaOrder": 0
+        },
+        {
+          "title": "Animal parents and babies · 7",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7,
+          "qaOrder": 1
+        },
+        {
+          "title": "More families · 8",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8,
+          "qaOrder": 0
+        },
+        {
+          "title": "Animal parents and babies · 9",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9,
+          "qaOrder": 1
+        },
+        {
+          "title": "More families · 10",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10,
+          "qaOrder": 0
+        },
+        {
+          "title": "Animal parents and babies · 11",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11,
+          "qaOrder": 2
+        },
+        {
+          "title": "More families · 12",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12,
+          "qaOrder": 0
+        },
+        {
+          "title": "Animal parents and babies · 13",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13,
+          "qaOrder": 1
+        },
+        {
+          "title": "More families · 14",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14,
+          "qaOrder": 2
+        },
+        {
+          "title": "Animal parents and babies · 15",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15,
+          "qaOrder": 0
+        },
+        {
+          "title": "More families · 16",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16,
+          "qaOrder": 1
+        },
+        {
+          "title": "Animal parents and babies · 17",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17,
+          "qaOrder": 2
+        },
+        {
+          "title": "More families · 18",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18,
+          "qaOrder": 0
+        },
+        {
+          "title": "Animal parents and babies · 19",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19,
+          "qaOrder": 1
+        },
+        {
+          "title": "More families · 20",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20,
+          "qaOrder": 2
+        },
+        {
+          "title": "Animal parents and babies · 21",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21,
+          "qaOrder": 1
+        },
+        {
+          "title": "More families · 22",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22,
+          "qaOrder": 2
+        },
+        {
+          "title": "Animal parents and babies · 23",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23,
+          "qaOrder": 3
+        },
+        {
+          "title": "More families · 24",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24,
+          "qaOrder": 0
+        },
+        {
+          "title": "Animal parents and babies · 25",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25,
+          "qaOrder": 1
+        },
+        {
+          "title": "More families · 26",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐣",
+              "🐔"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26,
+          "qaOrder": 2
+        },
+        {
+          "title": "Animal parents and babies · 27",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐣",
+              "🐔"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27,
+          "qaOrder": 3
+        },
+        {
+          "title": "More families · 28",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28,
+          "qaOrder": 0
+        },
+        {
+          "title": "Animal parents and babies · 29",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐣"
+          ],
+          "pairs": [
+            [
+              "🐮",
+              "🐄"
+            ],
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29,
+          "qaOrder": 1
+        },
+        {
+          "title": "More families · 30",
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "items": [
+            "🐾"
+          ],
+          "pairs": [
+            [
+              "🐑",
+              "🐏"
+            ],
+            [
+              "🐶",
+              "🐕"
+            ],
+            [
+              "🐱",
+              "🐈"
+            ],
+            [
+              "🐮",
+              "🐄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30,
+          "qaOrder": 2
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G078",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "goal": 2,
+          "icons": [
+            "🐈",
+            "🐏",
+            "🐑",
+            "🐱"
+          ],
+          "images": [],
+          "buttons": [
+            "Cat",
+            "Ram",
+            "Lamb",
+            "Kitten"
+          ],
+          "svgCount": 5
+        },
+        {
+          "id": "G078",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "goal": 2,
+          "icons": [
+            "🐄",
+            "🐕",
+            "🐶",
+            "🐮"
+          ],
+          "images": [],
+          "buttons": [
+            "Cow",
+            "Dog",
+            "Puppy",
+            "Calf"
+          ],
+          "svgCount": 5
+        },
+        {
+          "id": "G078",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G078.wav"
+          ],
+          "prompt": "Find the parent animal that matches each baby animal.",
+          "goal": 4,
+          "icons": [
+            "🐈",
+            "🐄",
+            "🐏",
+            "🐕",
+            "🐑",
+            "🐶",
+            "🐱",
+            "🐮"
+          ],
+          "images": [],
+          "buttons": [
+            "Cat",
+            "Cow",
+            "Ram",
+            "Dog",
+            "Lamb",
+            "Puppy",
+            "Kitten",
+            "Calf"
+          ],
+          "svgCount": 9
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0252",
+        "VIS-0357",
+        "VIS-0358",
+        "VIS-0361",
+        "VIS-0362",
+        "VIS-0425",
+        "VIS-0431",
+        "VIS-0435",
+        "VIS-0441",
+        "VIS-0446",
+        "VIS-0827",
+        "VIS-0929",
+        "VIS-0930",
+        "VIS-0931",
+        "VIS-0932",
+        "VIS-0933",
+        "VIS-0934",
+        "VIS-0935",
+        "VIS-0936",
+        "VIS-0937",
+        "VIS-0938",
+        "VIS-0939"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🐣",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐾",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐄",
+          "niveles": [
+            5,
+            8,
+            10,
+            11,
+            12,
+            14,
+            15,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐈",
+          "niveles": [
+            1,
+            6,
+            12,
+            13,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐏",
+          "niveles": [
+            1,
+            2,
+            4,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐑",
+          "niveles": [
+            1,
+            2,
+            4,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐔",
+          "niveles": [
+            2,
+            3,
+            6,
+            7,
+            11,
+            13,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐕",
+          "niveles": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            14,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐣",
+          "niveles": [
+            2,
+            3,
+            6,
+            7,
+            11,
+            13,
+            16,
+            17,
+            18,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐮",
+          "niveles": [
+            5,
+            8,
+            10,
+            11,
+            12,
+            14,
+            15,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐱",
+          "niveles": [
+            1,
+            6,
+            12,
+            13,
+            15,
+            16,
+            17,
+            19,
+            20,
+            21,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🐶",
+          "niveles": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            14,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bird",
+        "parametros": [
+          660,
+          "sine",
+          0.1
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G078-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G078-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G078.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

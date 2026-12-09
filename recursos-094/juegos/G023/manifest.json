@@ -1,0 +1,1917 @@
+{
+  "id": "G023",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G023",
+        "stage": 1,
+        "name": "Mariposa y flores",
+        "icon": "🦋",
+        "mode": "steer",
+        "theme": "garden",
+        "sound": "bird"
+      },
+      "niveles": [
+        {
+          "title": "De flor en flor",
+          "prompt": "Lleva la mariposa hacia las flores que brillan.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Pradera larga",
+          "prompt": "Guía la mariposa por más flores, sin prisa.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "De flor en flor · 3",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Pradera larga · 4",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            3,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "De flor en flor · 5",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Pradera larga · 6",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "De flor en flor · 7",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Pradera larga · 8",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            2,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "De flor en flor · 9",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Pradera larga · 10",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "De flor en flor · 11",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Pradera larga · 12",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            2,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "De flor en flor · 13",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Pradera larga · 14",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "De flor en flor · 15",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            0,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Pradera larga · 16",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            3,
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "De flor en flor · 17",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            0,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Pradera larga · 18",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            3,
+            0,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "De flor en flor · 19",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Pradera larga · 20",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            3,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "De flor en flor · 21",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Pradera larga · 22",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            2,
+            1,
+            3,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "De flor en flor · 23",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Pradera larga · 24",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            3,
+            0,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "De flor en flor · 25",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Pradera larga · 26",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            2,
+            1,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "De flor en flor · 27",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Pradera larga · 28",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            0,
+            3,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "De flor en flor · 29",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Pradera larga · 30",
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            3,
+            0,
+            3,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G023",
+          "n": 1,
+          "entry": [
+            "audio/extra/G023-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G023-1.wav"
+          ],
+          "prompt": "Lleva la mariposa hacia las flores que brillan.",
+          "goal": 3,
+          "icons": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "images": [],
+          "buttons": [
+            "Destino 1",
+            "Destino 2",
+            "Destino 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G023",
+          "n": 5,
+          "entry": [
+            "audio/guide/steer.wav"
+          ],
+          "listen": [
+            "audio/guide/steer.wav"
+          ],
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "goal": 4,
+          "icons": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "images": [],
+          "buttons": [
+            "Destino 1",
+            "Destino 2",
+            "Destino 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G023",
+          "n": 30,
+          "entry": [
+            "audio/guide/steer.wav"
+          ],
+          "listen": [
+            "audio/guide/steer.wav"
+          ],
+          "prompt": "Lleva el personaje hacia el lugar que brilla.",
+          "goal": 6,
+          "icons": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "images": [],
+          "buttons": [
+            "Destino 1",
+            "Destino 2",
+            "Destino 3",
+            "Destino 4"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0126",
+        "VIS-0168",
+        "VIS-0188",
+        "VIS-0210",
+        "VIS-0314",
+        "VIS-0340",
+        "VIS-0419",
+        "VIS-0421",
+        "VIS-0422",
+        "VIS-0423",
+        "VIS-0424"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "avatar",
+          "valor": "🦋",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌻",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bird",
+        "parametros": [
+          660,
+          "sine",
+          0.1
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G023-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G023-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/steer.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G023",
+        "stage": 1,
+        "name": "Butterfly and Flowers",
+        "icon": "🦋",
+        "mode": "steer",
+        "theme": "garden",
+        "sound": "bird"
+      },
+      "niveles": [
+        {
+          "title": "Butterfly in the garden",
+          "prompt": "Bring the butterfly to the flowers that shine.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Long prairie",
+          "prompt": "Guide the butterfly for more flowers, no hurry.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Butterfly in the garden · 3",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Long prairie · 4",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            3,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Butterfly in the garden · 5",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Long prairie · 6",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Butterfly in the garden · 7",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Long prairie · 8",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            2,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Butterfly in the garden · 9",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Long prairie · 10",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Butterfly in the garden · 11",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Long prairie · 12",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            2,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Butterfly in the garden · 13",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Long prairie · 14",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            0,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Butterfly in the garden · 15",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            0,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Long prairie · 16",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            3,
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Butterfly in the garden · 17",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            0,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Long prairie · 18",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            3,
+            0,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Butterfly in the garden · 19",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Long prairie · 20",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            3,
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Butterfly in the garden · 21",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Long prairie · 22",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            2,
+            1,
+            3,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Butterfly in the garden · 23",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            0,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Long prairie · 24",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            3,
+            0,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Butterfly in the garden · 25",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Long prairie · 26",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            2,
+            1,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Butterfly in the garden · 27",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Long prairie · 28",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            0,
+            3,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Butterfly in the garden · 29",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "avatar": "🦋",
+          "path": [
+            1,
+            0,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Long prairie · 30",
+          "prompt": "Take the character to the shining place.",
+          "items": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "avatar": "🦋",
+          "path": [
+            2,
+            3,
+            0,
+            3,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G023",
+          "n": 1,
+          "entry": [
+            "audio/extra/G023-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G023-1.wav"
+          ],
+          "prompt": "Bring the butterfly to the flowers that shine.",
+          "goal": 3,
+          "icons": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "images": [],
+          "buttons": [
+            "Destination 1",
+            "Destination 2",
+            "Destination 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G023",
+          "n": 5,
+          "entry": [
+            "audio/guide/steer.wav"
+          ],
+          "listen": [
+            "audio/guide/steer.wav"
+          ],
+          "prompt": "Take the character to the shining place.",
+          "goal": 4,
+          "icons": [
+            "🌸",
+            "🌼",
+            "🌷"
+          ],
+          "images": [],
+          "buttons": [
+            "Destination 1",
+            "Destination 2",
+            "Destination 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G023",
+          "n": 30,
+          "entry": [
+            "audio/guide/steer.wav"
+          ],
+          "listen": [
+            "audio/guide/steer.wav"
+          ],
+          "prompt": "Take the character to the shining place.",
+          "goal": 6,
+          "icons": [
+            "🌻",
+            "🌷",
+            "🌸",
+            "🌼"
+          ],
+          "images": [],
+          "buttons": [
+            "Destination 1",
+            "Destination 2",
+            "Destination 3",
+            "Destination 4"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0126",
+        "VIS-0168",
+        "VIS-0188",
+        "VIS-0210",
+        "VIS-0314",
+        "VIS-0340",
+        "VIS-0419",
+        "VIS-0421",
+        "VIS-0422",
+        "VIS-0423",
+        "VIS-0424"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "avatar",
+          "valor": "🦋",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌸",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌻",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bird",
+        "parametros": [
+          660,
+          "sine",
+          0.1
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G023-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G023-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/steer.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

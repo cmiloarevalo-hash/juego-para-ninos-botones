@@ -1,0 +1,1717 @@
+{
+  "id": "G057",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G057",
+        "stage": 4,
+        "name": "Lupa de tesoros",
+        "icon": "🔍",
+        "mode": "rub",
+        "theme": "lab",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Mira muy cerca",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🦋",
+            "🍃",
+            "🐚",
+            "🌼"
+          ],
+          "patches": 4,
+          "voiceBase": 1
+        },
+        {
+          "title": "Detalles escondidos",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍎",
+            "🌻",
+            "🪶",
+            "🐌",
+            "🍄",
+            "🪨"
+          ],
+          "patches": 6,
+          "voiceBase": 2
+        },
+        {
+          "title": "Mira muy cerca · 3",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🌼",
+            "🍃",
+            "🦋",
+            "🐚"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Detalles escondidos · 4",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍄",
+            "🍎",
+            "🪶",
+            "🪨",
+            "🌻",
+            "🐌"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Mira muy cerca · 5",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🌼",
+            "🦋",
+            "🍃",
+            "🐚"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Detalles escondidos · 6",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🐌",
+            "🪶",
+            "🍎",
+            "🌻",
+            "🪨",
+            "🍄"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Mira muy cerca · 7",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍃",
+            "🐚",
+            "🦋",
+            "🌼"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Detalles escondidos · 8",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍎",
+            "🐌",
+            "🌻",
+            "🍄",
+            "🪶",
+            "🪨"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Mira muy cerca · 9",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🦋",
+            "🍃",
+            "🐚",
+            "🌼"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Detalles escondidos · 10",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🪶",
+            "🐌",
+            "🌻",
+            "🍄",
+            "🪨",
+            "🍎"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Mira muy cerca · 11",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🐚",
+            "🌼",
+            "🍃",
+            "🦋"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Detalles escondidos · 12",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍎",
+            "🪨",
+            "🍄",
+            "🪶",
+            "🐌",
+            "🌻"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Mira muy cerca · 13",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🌼",
+            "🍃",
+            "🐚",
+            "🦋"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Detalles escondidos · 14",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍄",
+            "🪶",
+            "🍎",
+            "🐌",
+            "🪨",
+            "🌻"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Mira muy cerca · 15",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🐚",
+            "🦋",
+            "🌼",
+            "🍃"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Detalles escondidos · 16",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍎",
+            "🪨",
+            "🍄",
+            "🌻",
+            "🐌",
+            "🪶"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Mira muy cerca · 17",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🌼",
+            "🍃",
+            "🦋",
+            "🐚"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Detalles escondidos · 18",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍄",
+            "🍎",
+            "🪨",
+            "🪶",
+            "🌻",
+            "🐌"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Mira muy cerca · 19",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🦋",
+            "🌼",
+            "🍃",
+            "🐚"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Detalles escondidos · 20",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🐌",
+            "🌻",
+            "🪶",
+            "🍎",
+            "🪨",
+            "🍄"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Mira muy cerca · 21",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍃",
+            "🐚",
+            "🦋",
+            "🌼"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Detalles escondidos · 22",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🌻",
+            "🐌",
+            "🍎",
+            "🍄",
+            "🪶",
+            "🪨"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Mira muy cerca · 23",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🦋",
+            "🍃",
+            "🐚",
+            "🌼"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Detalles escondidos · 24",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍄",
+            "🪶",
+            "🌻",
+            "🐌",
+            "🪨",
+            "🍎"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Mira muy cerca · 25",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍃",
+            "🐚",
+            "🌼",
+            "🦋"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Detalles escondidos · 26",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍄",
+            "🪨",
+            "🪶",
+            "🌻",
+            "🐌",
+            "🍎"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Mira muy cerca · 27",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🌼",
+            "🍃",
+            "🐚",
+            "🦋"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Detalles escondidos · 28",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🍄",
+            "🪨",
+            "🪶",
+            "🐌",
+            "🍎",
+            "🌻"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Mira muy cerca · 29",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🦋",
+            "🐚",
+            "🌼",
+            "🍃"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Detalles escondidos · 30",
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "items": [
+            "🌻",
+            "🪨",
+            "🍄",
+            "🍎",
+            "🐌",
+            "🪶"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G057",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "goal": 4,
+          "icons": [
+            "🦋",
+            "🍃",
+            "🐚",
+            "🌼"
+          ],
+          "images": [],
+          "buttons": [
+            "Explorar rincón 1",
+            "Explorar rincón 2",
+            "Explorar rincón 3",
+            "Explorar rincón 4"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G057",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "goal": 4,
+          "icons": [
+            "🌼",
+            "🦋",
+            "🍃",
+            "🐚"
+          ],
+          "images": [],
+          "buttons": [
+            "Explorar rincón 1",
+            "Explorar rincón 2",
+            "Explorar rincón 3",
+            "Explorar rincón 4"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G057",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "prompt": "Mueve la lupa por el jardín para ampliar los dibujos.",
+          "goal": 6,
+          "icons": [
+            "🌻",
+            "🪨",
+            "🍄",
+            "🍎",
+            "🐌",
+            "🪶"
+          ],
+          "images": [],
+          "buttons": [
+            "Explorar rincón 1",
+            "Explorar rincón 2",
+            "Explorar rincón 3",
+            "Explorar rincón 4",
+            "Explorar rincón 5",
+            "Explorar rincón 6"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0126",
+        "VIS-0128",
+        "VIS-0156",
+        "VIS-0184",
+        "VIS-0188",
+        "VIS-0210",
+        "VIS-0212",
+        "VIS-0217",
+        "VIS-0220",
+        "VIS-0388",
+        "VIS-0391",
+        "VIS-0422",
+        "VIS-0439",
+        "VIS-0467",
+        "VIS-0477",
+        "VIS-0478",
+        "VIS-0593",
+        "VIS-0601",
+        "VIS-0709",
+        "VIS-0725",
+        "VIS-0733",
+        "VIS-0754"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🌻",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍃",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍄",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐌",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐚",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦋",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪨",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪶",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G057-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G057-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G057.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G057",
+        "stage": 4,
+        "name": "Treasure Magnifier",
+        "icon": "🔍",
+        "mode": "rub",
+        "theme": "lab",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Look very close",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🦋",
+            "🍃",
+            "🐚",
+            "🌼"
+          ],
+          "patches": 4,
+          "voiceBase": 1
+        },
+        {
+          "title": "Hidden details",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍎",
+            "🌻",
+            "🪶",
+            "🐌",
+            "🍄",
+            "🪨"
+          ],
+          "patches": 6,
+          "voiceBase": 2
+        },
+        {
+          "title": "Look very close · 3",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🌼",
+            "🍃",
+            "🦋",
+            "🐚"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Hidden details · 4",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍄",
+            "🍎",
+            "🪶",
+            "🪨",
+            "🌻",
+            "🐌"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Look very close · 5",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🌼",
+            "🦋",
+            "🍃",
+            "🐚"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Hidden details · 6",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🐌",
+            "🪶",
+            "🍎",
+            "🌻",
+            "🪨",
+            "🍄"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Look very close · 7",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍃",
+            "🐚",
+            "🦋",
+            "🌼"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Hidden details · 8",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍎",
+            "🐌",
+            "🌻",
+            "🍄",
+            "🪶",
+            "🪨"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Look very close · 9",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🦋",
+            "🍃",
+            "🐚",
+            "🌼"
+          ],
+          "patches": 4,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Hidden details · 10",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🪶",
+            "🐌",
+            "🌻",
+            "🍄",
+            "🪨",
+            "🍎"
+          ],
+          "patches": 4,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Look very close · 11",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🐚",
+            "🌼",
+            "🍃",
+            "🦋"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Hidden details · 12",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍎",
+            "🪨",
+            "🍄",
+            "🪶",
+            "🐌",
+            "🌻"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Look very close · 13",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🌼",
+            "🍃",
+            "🐚",
+            "🦋"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Hidden details · 14",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍄",
+            "🪶",
+            "🍎",
+            "🐌",
+            "🪨",
+            "🌻"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Look very close · 15",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🐚",
+            "🦋",
+            "🌼",
+            "🍃"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Hidden details · 16",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍎",
+            "🪨",
+            "🍄",
+            "🌻",
+            "🐌",
+            "🪶"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Look very close · 17",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🌼",
+            "🍃",
+            "🦋",
+            "🐚"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Hidden details · 18",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍄",
+            "🍎",
+            "🪨",
+            "🪶",
+            "🌻",
+            "🐌"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Look very close · 19",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🦋",
+            "🌼",
+            "🍃",
+            "🐚"
+          ],
+          "patches": 5,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Hidden details · 20",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🐌",
+            "🌻",
+            "🪶",
+            "🍎",
+            "🪨",
+            "🍄"
+          ],
+          "patches": 5,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Look very close · 21",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍃",
+            "🐚",
+            "🦋",
+            "🌼"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Hidden details · 22",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🌻",
+            "🐌",
+            "🍎",
+            "🍄",
+            "🪶",
+            "🪨"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Look very close · 23",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🦋",
+            "🍃",
+            "🐚",
+            "🌼"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Hidden details · 24",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍄",
+            "🪶",
+            "🌻",
+            "🐌",
+            "🪨",
+            "🍎"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Look very close · 25",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍃",
+            "🐚",
+            "🌼",
+            "🦋"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Hidden details · 26",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍄",
+            "🪨",
+            "🪶",
+            "🌻",
+            "🐌",
+            "🍎"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Look very close · 27",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🌼",
+            "🍃",
+            "🐚",
+            "🦋"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Hidden details · 28",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🍄",
+            "🪨",
+            "🪶",
+            "🐌",
+            "🍎",
+            "🌻"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Look very close · 29",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🦋",
+            "🐚",
+            "🌼",
+            "🍃"
+          ],
+          "patches": 6,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Hidden details · 30",
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "items": [
+            "🌻",
+            "🪨",
+            "🍄",
+            "🍎",
+            "🐌",
+            "🪶"
+          ],
+          "patches": 6,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G057",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "goal": 4,
+          "icons": [
+            "🦋",
+            "🍃",
+            "🐚",
+            "🌼"
+          ],
+          "images": [],
+          "buttons": [
+            "Explore Corner 1",
+            "Explore Corner 2",
+            "Explore Corner 3",
+            "Explore Corner 4"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G057",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "goal": 4,
+          "icons": [
+            "🌼",
+            "🦋",
+            "🍃",
+            "🐚"
+          ],
+          "images": [],
+          "buttons": [
+            "Explore Corner 1",
+            "Explore Corner 2",
+            "Explore Corner 3",
+            "Explore Corner 4"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G057",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G057.wav"
+          ],
+          "prompt": "Move the magnifying glass through the garden to expand the drawings.",
+          "goal": 6,
+          "icons": [
+            "🌻",
+            "🪨",
+            "🍄",
+            "🍎",
+            "🐌",
+            "🪶"
+          ],
+          "images": [],
+          "buttons": [
+            "Explore Corner 1",
+            "Explore Corner 2",
+            "Explore Corner 3",
+            "Explore Corner 4",
+            "Explore Corner 5",
+            "Explore Corner 6"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0126",
+        "VIS-0128",
+        "VIS-0156",
+        "VIS-0184",
+        "VIS-0188",
+        "VIS-0210",
+        "VIS-0212",
+        "VIS-0217",
+        "VIS-0220",
+        "VIS-0388",
+        "VIS-0391",
+        "VIS-0422",
+        "VIS-0439",
+        "VIS-0467",
+        "VIS-0477",
+        "VIS-0478",
+        "VIS-0593",
+        "VIS-0601",
+        "VIS-0709",
+        "VIS-0725",
+        "VIS-0733",
+        "VIS-0754"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🌻",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍃",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍄",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐌",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐚",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦋",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪨",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪶",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G057-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G057-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G057.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

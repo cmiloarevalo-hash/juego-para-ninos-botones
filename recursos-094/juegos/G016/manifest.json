@@ -1,0 +1,3677 @@
+{
+  "id": "G016",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G016",
+        "stage": 0,
+        "name": "Sellos mágicos",
+        "icon": "🌟",
+        "mode": "compose",
+        "theme": "paper",
+        "sound": "pop"
+      },
+      "niveles": [
+        {
+          "title": "Postal de estrellas",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🌻",
+            "🐝",
+            "🦋",
+            "🌿"
+          ],
+          "slots": 2,
+          "voiceBase": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "🦋",
+            "🐝"
+          ],
+          "base": "🌷",
+          "qaBand": 1
+        },
+        {
+          "title": "Postal de amigos",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "☁️",
+            "⭐",
+            "🪐",
+            "✨"
+          ],
+          "slots": 2,
+          "voiceBase": 2,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "✨",
+            "🪐"
+          ],
+          "base": "🌙",
+          "qaBand": 1
+        },
+        {
+          "title": "Postal de estrellas · 3",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🐇",
+            "🐱",
+            "🐶",
+            "🐢"
+          ],
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 2,
+          "model": [
+            "🐢",
+            "🐱"
+          ],
+          "base": "🐑",
+          "qaBand": 1
+        },
+        {
+          "title": "Postal de amigos · 4",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🎁",
+            "🧁",
+            "⭐",
+            "🎈"
+          ],
+          "slots": 2,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 3,
+          "model": [
+            "🧁",
+            "⭐"
+          ],
+          "base": "🎁",
+          "qaBand": 1
+        },
+        {
+          "title": "Postal de estrellas · 5",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🐠",
+            "🌊",
+            "🐬",
+            "🐚"
+          ],
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 4,
+          "model": [
+            "🐬",
+            "🐚"
+          ],
+          "base": "🐚",
+          "qaBand": 1
+        },
+        {
+          "title": "Postal de amigos · 6",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🍊",
+            "🍓",
+            "🍇",
+            "🍐",
+            "🍉"
+          ],
+          "slots": 2,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 5,
+          "model": [
+            "🍇",
+            "🍐"
+          ],
+          "base": "🍎",
+          "qaBand": 2
+        },
+        {
+          "title": "Postal de estrellas · 7",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🌷",
+            "🐞",
+            "🌻",
+            "🐝",
+            "🌿"
+          ],
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 0,
+          "model": [
+            "🐝",
+            "🌷"
+          ],
+          "base": "🌷",
+          "qaBand": 2
+        },
+        {
+          "title": "Postal de amigos · 8",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "⭐",
+            "🚀",
+            "🌟",
+            "🪐",
+            "☁️"
+          ],
+          "slots": 2,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 1,
+          "model": [
+            "☁️",
+            "🌟"
+          ],
+          "base": "🌙",
+          "qaBand": 2
+        },
+        {
+          "title": "Postal de estrellas · 9",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🐑",
+            "🐦",
+            "🐢",
+            "🐱",
+            "🐶"
+          ],
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 2,
+          "model": [
+            "🐱",
+            "🐶"
+          ],
+          "base": "🐑",
+          "qaBand": 2
+        },
+        {
+          "title": "Postal de amigos · 10",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "💛",
+            "⭐",
+            "🎁",
+            "🎉",
+            "🧁"
+          ],
+          "slots": 2,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 3,
+          "model": [
+            "🎉",
+            "🧁"
+          ],
+          "base": "🎁",
+          "qaBand": 2
+        },
+        {
+          "title": "Postal de estrellas · 11",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🐚",
+            "🐙",
+            "🐬",
+            "🪸",
+            "🌊",
+            "⭐"
+          ],
+          "slots": 3,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 4,
+          "model": [
+            "⭐",
+            "🐬",
+            "🐚"
+          ],
+          "base": "🐚",
+          "qaBand": 3
+        },
+        {
+          "title": "Postal de amigos · 12",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🍌",
+            "🍎",
+            "🍓",
+            "🍉",
+            "🍐",
+            "🍊"
+          ],
+          "slots": 3,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 5,
+          "model": [
+            "🍉",
+            "🍓",
+            "🍌"
+          ],
+          "base": "🍎",
+          "qaBand": 3
+        },
+        {
+          "title": "Postal de estrellas · 13",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🐞",
+            "🌼",
+            "🌻",
+            "🦋",
+            "🐝",
+            "🌿"
+          ],
+          "slots": 3,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 0,
+          "model": [
+            "🐝",
+            "🌻",
+            "🐞"
+          ],
+          "base": "🌷",
+          "qaBand": 3
+        },
+        {
+          "title": "Postal de amigos · 14",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "⭐",
+            "🚀",
+            "🌟",
+            "☁️",
+            "✨",
+            "🌙"
+          ],
+          "slots": 3,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 1,
+          "model": [
+            "☁️",
+            "🌟",
+            "⭐"
+          ],
+          "base": "🌙",
+          "qaBand": 3
+        },
+        {
+          "title": "Postal de estrellas · 15",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🦆",
+            "🐇",
+            "🐑",
+            "🐦",
+            "🐢",
+            "🐶"
+          ],
+          "slots": 3,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 2,
+          "model": [
+            "🐶",
+            "🦆",
+            "🐢"
+          ],
+          "base": "🐑",
+          "qaBand": 3
+        },
+        {
+          "title": "Postal de amigos · 16",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🧁",
+            "🎁",
+            "🎂",
+            "🎉",
+            "🎈",
+            "💛",
+            "⭐"
+          ],
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 3,
+          "model": [
+            "💛",
+            "🧁",
+            "⭐",
+            "🎉"
+          ],
+          "base": "🎁",
+          "qaBand": 4
+        },
+        {
+          "title": "Postal de estrellas · 17",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "⭐",
+            "🐠",
+            "🪸",
+            "🐬",
+            "🐚",
+            "🌊",
+            "🐙"
+          ],
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 4,
+          "model": [
+            "🌊",
+            "🐙",
+            "🐠",
+            "🐬"
+          ],
+          "base": "🐚",
+          "qaBand": 4
+        },
+        {
+          "title": "Postal de amigos · 18",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🍐",
+            "🍊",
+            "🍇",
+            "🍎",
+            "🍉",
+            "🍓",
+            "🍌"
+          ],
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 5,
+          "model": [
+            "🍉",
+            "🍐",
+            "🍊",
+            "🍌"
+          ],
+          "base": "🍎",
+          "qaBand": 4
+        },
+        {
+          "title": "Postal de estrellas · 19",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🦋",
+            "🐝",
+            "🌿",
+            "🌼",
+            "🌷",
+            "🐞",
+            "🌻"
+          ],
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 0,
+          "model": [
+            "🌼",
+            "🦋",
+            "🐝",
+            "🌻"
+          ],
+          "base": "🌷",
+          "qaBand": 4
+        },
+        {
+          "title": "Postal de amigos · 20",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "✨",
+            "🚀",
+            "☁️",
+            "🌙",
+            "🪐",
+            "🌟",
+            "⭐"
+          ],
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 1,
+          "model": [
+            "🌙",
+            "✨",
+            "⭐",
+            "🪐"
+          ],
+          "base": "🌙",
+          "qaBand": 4
+        },
+        {
+          "title": "Postal de estrellas · 21",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🐦",
+            "🐱",
+            "🐶",
+            "🦆",
+            "🐢",
+            "🐇",
+            "🐑"
+          ],
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 2,
+          "model": [
+            "🦆",
+            "🐦",
+            "🐱",
+            "🐇"
+          ],
+          "base": "🐑",
+          "qaBand": 5
+        },
+        {
+          "title": "Postal de amigos · 22",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🧁",
+            "⭐",
+            "🎈",
+            "🎂",
+            "💛",
+            "🎉",
+            "🎁"
+          ],
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 3,
+          "model": [
+            "⭐",
+            "🧁",
+            "🎉",
+            "💛"
+          ],
+          "base": "🎁",
+          "qaBand": 5
+        },
+        {
+          "title": "Postal de estrellas · 23",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🐬",
+            "⭐",
+            "🌊",
+            "🐙",
+            "🐠",
+            "🪸",
+            "🐚"
+          ],
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 4,
+          "model": [
+            "🪸",
+            "🐬",
+            "🐚",
+            "⭐"
+          ],
+          "base": "🐚",
+          "qaBand": 5
+        },
+        {
+          "title": "Postal de amigos · 24",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🍉",
+            "🍐",
+            "🍌",
+            "🍊",
+            "🍇",
+            "🍎",
+            "🍓"
+          ],
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 5,
+          "model": [
+            "🍓",
+            "🍉",
+            "🍇",
+            "🍐"
+          ],
+          "base": "🍎",
+          "qaBand": 5
+        },
+        {
+          "title": "Postal de estrellas · 25",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🌼",
+            "🌿",
+            "🦋",
+            "🌷",
+            "🐞",
+            "🌻",
+            "🐝"
+          ],
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 0,
+          "model": [
+            "🐞",
+            "🌻",
+            "🦋",
+            "🌿"
+          ],
+          "base": "🌷",
+          "qaBand": 5
+        },
+        {
+          "title": "Postal de amigos · 26",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "☁️",
+            "🌙",
+            "🚀",
+            "🌟",
+            "⭐",
+            "🪐",
+            "✨"
+          ],
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 1,
+          "model": [
+            "☁️",
+            "🪐",
+            "⭐",
+            "🌙",
+            "🚀"
+          ],
+          "base": "🌙",
+          "qaBand": 6
+        },
+        {
+          "title": "Postal de estrellas · 27",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🐱",
+            "🐦",
+            "🐢",
+            "🐑",
+            "🐇",
+            "🦆",
+            "🐶"
+          ],
+          "slots": 5,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 2,
+          "model": [
+            "🦆",
+            "🐦",
+            "🐢",
+            "🐇",
+            "🐱"
+          ],
+          "base": "🐑",
+          "qaBand": 6
+        },
+        {
+          "title": "Postal de amigos · 28",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🎉",
+            "🎈",
+            "💛",
+            "⭐",
+            "🎂",
+            "🎁",
+            "🧁"
+          ],
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 3,
+          "model": [
+            "🎂",
+            "🧁",
+            "🎁",
+            "🎉",
+            "💛"
+          ],
+          "base": "🎁",
+          "qaBand": 6
+        },
+        {
+          "title": "Postal de estrellas · 29",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "⭐",
+            "🌊",
+            "🐚",
+            "🐠",
+            "🐙",
+            "🐬",
+            "🪸"
+          ],
+          "slots": 5,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 4,
+          "model": [
+            "🐚",
+            "🌊",
+            "🐬",
+            "🪸",
+            "⭐"
+          ],
+          "base": "🐚",
+          "qaBand": 6
+        },
+        {
+          "title": "Postal de amigos · 30",
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "items": [
+            "🍐",
+            "🍇",
+            "🍎",
+            "🍓",
+            "🍌",
+            "🍊",
+            "🍉"
+          ],
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 5,
+          "model": [
+            "🍌",
+            "🍇",
+            "🍉",
+            "🍊",
+            "🍎"
+          ],
+          "base": "🍎",
+          "qaBand": 6
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G016",
+          "n": 1,
+          "entry": [
+            "audio/qa/G016.wav"
+          ],
+          "listen": [
+            "audio/qa/G016.wav"
+          ],
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "goal": 2,
+          "icons": [
+            "🌻",
+            "🐝",
+            "🦋",
+            "🌿",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir 🌻",
+            "Añadir 🐝",
+            "Añadir 🦋",
+            "Añadir 🌿",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G016",
+          "n": 5,
+          "entry": [
+            "audio/qa/G016.wav"
+          ],
+          "listen": [
+            "audio/qa/G016.wav"
+          ],
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "goal": 2,
+          "icons": [
+            "🐠",
+            "🌊",
+            "🐬",
+            "🐚",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir 🐠",
+            "Añadir 🌊",
+            "Añadir 🐬",
+            "Añadir 🐚",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G016",
+          "n": 30,
+          "entry": [
+            "audio/qa/G016.wav"
+          ],
+          "listen": [
+            "audio/qa/G016.wav"
+          ],
+          "prompt": "Decora la postal con los sellos del modelo. También puedes crear libremente.",
+          "goal": 5,
+          "icons": [
+            "🍐",
+            "🍇",
+            "🍎",
+            "🍓",
+            "🍌",
+            "🍊",
+            "🍉",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Añadir 🍐",
+            "Añadir 🍇",
+            "Añadir 🍎",
+            "Añadir 🍓",
+            "Añadir 🍌",
+            "Añadir 🍊",
+            "Añadir 🍉",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0096",
+        "VIS-0110",
+        "VIS-0126",
+        "VIS-0127",
+        "VIS-0128",
+        "VIS-0129",
+        "VIS-0130",
+        "VIS-0131",
+        "VIS-0132",
+        "VIS-0133",
+        "VIS-0134",
+        "VIS-0135",
+        "VIS-0136",
+        "VIS-0137",
+        "VIS-0138",
+        "VIS-0139",
+        "VIS-0140",
+        "VIS-0141",
+        "VIS-0142",
+        "VIS-0143",
+        "VIS-0144",
+        "VIS-0145",
+        "VIS-0146",
+        "VIS-0147",
+        "VIS-0148",
+        "VIS-0149",
+        "VIS-0150",
+        "VIS-0151",
+        "VIS-0152",
+        "VIS-0153",
+        "VIS-0154",
+        "VIS-0155",
+        "VIS-0156",
+        "VIS-0157",
+        "VIS-0158",
+        "VIS-0159",
+        "VIS-0160",
+        "VIS-0161",
+        "VIS-0162",
+        "VIS-0163",
+        "VIS-0164",
+        "VIS-0165",
+        "VIS-0166",
+        "VIS-0167",
+        "VIS-0168",
+        "VIS-0169",
+        "VIS-0170",
+        "VIS-0171",
+        "VIS-0172",
+        "VIS-0173",
+        "VIS-0174",
+        "VIS-0175",
+        "VIS-0176",
+        "VIS-0177",
+        "VIS-0178",
+        "VIS-0179",
+        "VIS-0180",
+        "VIS-0181",
+        "VIS-0182",
+        "VIS-0183",
+        "VIS-0184",
+        "VIS-0185",
+        "VIS-0186",
+        "VIS-0187",
+        "VIS-0188",
+        "VIS-0189",
+        "VIS-0190",
+        "VIS-0191",
+        "VIS-0192",
+        "VIS-0193",
+        "VIS-0194",
+        "VIS-0195",
+        "VIS-0196",
+        "VIS-0197",
+        "VIS-0198",
+        "VIS-0199",
+        "VIS-0200",
+        "VIS-0201",
+        "VIS-0202",
+        "VIS-0203",
+        "VIS-0204",
+        "VIS-0205",
+        "VIS-0206",
+        "VIS-0207",
+        "VIS-0208",
+        "VIS-0209",
+        "VIS-0210",
+        "VIS-0211",
+        "VIS-0212",
+        "VIS-0213",
+        "VIS-0214",
+        "VIS-0215",
+        "VIS-0216",
+        "VIS-0217",
+        "VIS-0218",
+        "VIS-0219",
+        "VIS-0220",
+        "VIS-0221",
+        "VIS-0222",
+        "VIS-0223",
+        "VIS-0224",
+        "VIS-0225"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "base",
+          "valor": "🌙",
+          "niveles": [
+            2,
+            8,
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "base",
+          "valor": "🌷",
+          "niveles": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "base",
+          "valor": "🍎",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "base",
+          "valor": "🎁",
+          "niveles": [
+            4,
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "base",
+          "valor": "🐑",
+          "niveles": [
+            3,
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "base",
+          "valor": "🐚",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "☁️",
+          "niveles": [
+            2,
+            8,
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "✨",
+          "niveles": [
+            2,
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            2,
+            4,
+            8,
+            10,
+            11,
+            14,
+            16,
+            17,
+            20,
+            22,
+            23,
+            26,
+            28,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌊",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌟",
+          "niveles": [
+            8,
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            7,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌻",
+          "niveles": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌿",
+          "niveles": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍇",
+          "niveles": [
+            6,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍉",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍊",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍌",
+          "niveles": [
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍐",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍓",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎁",
+          "niveles": [
+            4,
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎂",
+          "niveles": [
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎈",
+          "niveles": [
+            4,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎉",
+          "niveles": [
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐇",
+          "niveles": [
+            3,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐙",
+          "niveles": [
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐚",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐝",
+          "niveles": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐞",
+          "niveles": [
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐠",
+          "niveles": [
+            5,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐢",
+          "niveles": [
+            3,
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐬",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            3,
+            9,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            3,
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💛",
+          "niveles": [
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚀",
+          "niveles": [
+            8,
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦆",
+          "niveles": [
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦋",
+          "niveles": [
+            1,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧁",
+          "niveles": [
+            4,
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪐",
+          "niveles": [
+            2,
+            8,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪸",
+          "niveles": [
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "☁️",
+          "niveles": [
+            8,
+            14,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "✨",
+          "niveles": [
+            2,
+            20
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "⭐",
+          "niveles": [
+            4,
+            11,
+            14,
+            16,
+            20,
+            22,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌊",
+          "niveles": [
+            17,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌙",
+          "niveles": [
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌟",
+          "niveles": [
+            8,
+            14
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌷",
+          "niveles": [
+            7
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌻",
+          "niveles": [
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌼",
+          "niveles": [
+            19
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌿",
+          "niveles": [
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍇",
+          "niveles": [
+            6,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍉",
+          "niveles": [
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍊",
+          "niveles": [
+            18,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍌",
+          "niveles": [
+            12,
+            18,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍎",
+          "niveles": [
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍐",
+          "niveles": [
+            6,
+            18,
+            24
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍓",
+          "niveles": [
+            12,
+            24
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎁",
+          "niveles": [
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎂",
+          "niveles": [
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎉",
+          "niveles": [
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐇",
+          "niveles": [
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐙",
+          "niveles": [
+            17
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐚",
+          "niveles": [
+            5,
+            11,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐝",
+          "niveles": [
+            1,
+            7,
+            13,
+            19
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐞",
+          "niveles": [
+            13,
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐠",
+          "niveles": [
+            17
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐢",
+          "niveles": [
+            3,
+            15,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐦",
+          "niveles": [
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐬",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐱",
+          "niveles": [
+            3,
+            9,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐶",
+          "niveles": [
+            9,
+            15
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "💛",
+          "niveles": [
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🚀",
+          "niveles": [
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🦆",
+          "niveles": [
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🦋",
+          "niveles": [
+            1,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧁",
+          "niveles": [
+            4,
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪐",
+          "niveles": [
+            2,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪸",
+          "niveles": [
+            23,
+            29
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "pop",
+        "parametros": [
+          500,
+          "sine",
+          0.09
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G016-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G016-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G016.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G016.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G016",
+        "stage": 0,
+        "name": "Magic Stamps",
+        "icon": "🌟",
+        "mode": "compose",
+        "theme": "paper",
+        "sound": "pop"
+      },
+      "niveles": [
+        {
+          "title": "Postcard of stars",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🌻",
+            "🐝",
+            "🦋",
+            "🌿"
+          ],
+          "slots": 2,
+          "voiceBase": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "🦋",
+            "🐝"
+          ],
+          "base": "🌷",
+          "qaBand": 1
+        },
+        {
+          "title": "Postal of friends",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "☁️",
+            "⭐",
+            "🪐",
+            "✨"
+          ],
+          "slots": 2,
+          "voiceBase": 2,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "✨",
+            "🪐"
+          ],
+          "base": "🌙",
+          "qaBand": 1
+        },
+        {
+          "title": "Postcard of stars · 3",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🐇",
+            "🐱",
+            "🐶",
+            "🐢"
+          ],
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 2,
+          "model": [
+            "🐢",
+            "🐱"
+          ],
+          "base": "🐑",
+          "qaBand": 1
+        },
+        {
+          "title": "Postal of friends · 4",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🎁",
+            "🧁",
+            "⭐",
+            "🎈"
+          ],
+          "slots": 2,
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 3,
+          "model": [
+            "🧁",
+            "⭐"
+          ],
+          "base": "🎁",
+          "qaBand": 1
+        },
+        {
+          "title": "Postcard of stars · 5",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🐠",
+            "🌊",
+            "🐬",
+            "🐚"
+          ],
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 4,
+          "model": [
+            "🐬",
+            "🐚"
+          ],
+          "base": "🐚",
+          "qaBand": 1
+        },
+        {
+          "title": "Postal of friends · 6",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🍊",
+            "🍓",
+            "🍇",
+            "🍐",
+            "🍉"
+          ],
+          "slots": 2,
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "theme": 5,
+          "model": [
+            "🍇",
+            "🍐"
+          ],
+          "base": "🍎",
+          "qaBand": 2
+        },
+        {
+          "title": "Postcard of stars · 7",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🌷",
+            "🐞",
+            "🌻",
+            "🐝",
+            "🌿"
+          ],
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 0,
+          "model": [
+            "🐝",
+            "🌷"
+          ],
+          "base": "🌷",
+          "qaBand": 2
+        },
+        {
+          "title": "Postal of friends · 8",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "⭐",
+            "🚀",
+            "🌟",
+            "🪐",
+            "☁️"
+          ],
+          "slots": 2,
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 1,
+          "model": [
+            "☁️",
+            "🌟"
+          ],
+          "base": "🌙",
+          "qaBand": 2
+        },
+        {
+          "title": "Postcard of stars · 9",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🐑",
+            "🐦",
+            "🐢",
+            "🐱",
+            "🐶"
+          ],
+          "slots": 2,
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 2,
+          "model": [
+            "🐱",
+            "🐶"
+          ],
+          "base": "🐑",
+          "qaBand": 2
+        },
+        {
+          "title": "Postal of friends · 10",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "💛",
+            "⭐",
+            "🎁",
+            "🎉",
+            "🧁"
+          ],
+          "slots": 2,
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "theme": 3,
+          "model": [
+            "🎉",
+            "🧁"
+          ],
+          "base": "🎁",
+          "qaBand": 2
+        },
+        {
+          "title": "Postcard of stars · 11",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🐚",
+            "🐙",
+            "🐬",
+            "🪸",
+            "🌊",
+            "⭐"
+          ],
+          "slots": 3,
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 4,
+          "model": [
+            "⭐",
+            "🐬",
+            "🐚"
+          ],
+          "base": "🐚",
+          "qaBand": 3
+        },
+        {
+          "title": "Postal of friends · 12",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🍌",
+            "🍎",
+            "🍓",
+            "🍉",
+            "🍐",
+            "🍊"
+          ],
+          "slots": 3,
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "theme": 5,
+          "model": [
+            "🍉",
+            "🍓",
+            "🍌"
+          ],
+          "base": "🍎",
+          "qaBand": 3
+        },
+        {
+          "title": "Postcard of stars · 13",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🐞",
+            "🌼",
+            "🌻",
+            "🦋",
+            "🐝",
+            "🌿"
+          ],
+          "slots": 3,
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 0,
+          "model": [
+            "🐝",
+            "🌻",
+            "🐞"
+          ],
+          "base": "🌷",
+          "qaBand": 3
+        },
+        {
+          "title": "Postal of friends · 14",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "⭐",
+            "🚀",
+            "🌟",
+            "☁️",
+            "✨",
+            "🌙"
+          ],
+          "slots": 3,
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 1,
+          "model": [
+            "☁️",
+            "🌟",
+            "⭐"
+          ],
+          "base": "🌙",
+          "qaBand": 3
+        },
+        {
+          "title": "Postcard of stars · 15",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🦆",
+            "🐇",
+            "🐑",
+            "🐦",
+            "🐢",
+            "🐶"
+          ],
+          "slots": 3,
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 2,
+          "model": [
+            "🐶",
+            "🦆",
+            "🐢"
+          ],
+          "base": "🐑",
+          "qaBand": 3
+        },
+        {
+          "title": "Postal of friends · 16",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🧁",
+            "🎁",
+            "🎂",
+            "🎉",
+            "🎈",
+            "💛",
+            "⭐"
+          ],
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 3,
+          "model": [
+            "💛",
+            "🧁",
+            "⭐",
+            "🎉"
+          ],
+          "base": "🎁",
+          "qaBand": 4
+        },
+        {
+          "title": "Postcard of stars · 17",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "⭐",
+            "🐠",
+            "🪸",
+            "🐬",
+            "🐚",
+            "🌊",
+            "🐙"
+          ],
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 4,
+          "model": [
+            "🌊",
+            "🐙",
+            "🐠",
+            "🐬"
+          ],
+          "base": "🐚",
+          "qaBand": 4
+        },
+        {
+          "title": "Postal of friends · 18",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🍐",
+            "🍊",
+            "🍇",
+            "🍎",
+            "🍉",
+            "🍓",
+            "🍌"
+          ],
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "theme": 5,
+          "model": [
+            "🍉",
+            "🍐",
+            "🍊",
+            "🍌"
+          ],
+          "base": "🍎",
+          "qaBand": 4
+        },
+        {
+          "title": "Postcard of stars · 19",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🦋",
+            "🐝",
+            "🌿",
+            "🌼",
+            "🌷",
+            "🐞",
+            "🌻"
+          ],
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 0,
+          "model": [
+            "🌼",
+            "🦋",
+            "🐝",
+            "🌻"
+          ],
+          "base": "🌷",
+          "qaBand": 4
+        },
+        {
+          "title": "Postal of friends · 20",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "✨",
+            "🚀",
+            "☁️",
+            "🌙",
+            "🪐",
+            "🌟",
+            "⭐"
+          ],
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "theme": 1,
+          "model": [
+            "🌙",
+            "✨",
+            "⭐",
+            "🪐"
+          ],
+          "base": "🌙",
+          "qaBand": 4
+        },
+        {
+          "title": "Postcard of stars · 21",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🐦",
+            "🐱",
+            "🐶",
+            "🦆",
+            "🐢",
+            "🐇",
+            "🐑"
+          ],
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 2,
+          "model": [
+            "🦆",
+            "🐦",
+            "🐱",
+            "🐇"
+          ],
+          "base": "🐑",
+          "qaBand": 5
+        },
+        {
+          "title": "Postal of friends · 22",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🧁",
+            "⭐",
+            "🎈",
+            "🎂",
+            "💛",
+            "🎉",
+            "🎁"
+          ],
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 3,
+          "model": [
+            "⭐",
+            "🧁",
+            "🎉",
+            "💛"
+          ],
+          "base": "🎁",
+          "qaBand": 5
+        },
+        {
+          "title": "Postcard of stars · 23",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🐬",
+            "⭐",
+            "🌊",
+            "🐙",
+            "🐠",
+            "🪸",
+            "🐚"
+          ],
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 4,
+          "model": [
+            "🪸",
+            "🐬",
+            "🐚",
+            "⭐"
+          ],
+          "base": "🐚",
+          "qaBand": 5
+        },
+        {
+          "title": "Postal of friends · 24",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🍉",
+            "🍐",
+            "🍌",
+            "🍊",
+            "🍇",
+            "🍎",
+            "🍓"
+          ],
+          "slots": 4,
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "theme": 5,
+          "model": [
+            "🍓",
+            "🍉",
+            "🍇",
+            "🍐"
+          ],
+          "base": "🍎",
+          "qaBand": 5
+        },
+        {
+          "title": "Postcard of stars · 25",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🌼",
+            "🌿",
+            "🦋",
+            "🌷",
+            "🐞",
+            "🌻",
+            "🐝"
+          ],
+          "slots": 4,
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 0,
+          "model": [
+            "🐞",
+            "🌻",
+            "🦋",
+            "🌿"
+          ],
+          "base": "🌷",
+          "qaBand": 5
+        },
+        {
+          "title": "Postal of friends · 26",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "☁️",
+            "🌙",
+            "🚀",
+            "🌟",
+            "⭐",
+            "🪐",
+            "✨"
+          ],
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 1,
+          "model": [
+            "☁️",
+            "🪐",
+            "⭐",
+            "🌙",
+            "🚀"
+          ],
+          "base": "🌙",
+          "qaBand": 6
+        },
+        {
+          "title": "Postcard of stars · 27",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🐱",
+            "🐦",
+            "🐢",
+            "🐑",
+            "🐇",
+            "🦆",
+            "🐶"
+          ],
+          "slots": 5,
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 2,
+          "model": [
+            "🦆",
+            "🐦",
+            "🐢",
+            "🐇",
+            "🐱"
+          ],
+          "base": "🐑",
+          "qaBand": 6
+        },
+        {
+          "title": "Postal of friends · 28",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🎉",
+            "🎈",
+            "💛",
+            "⭐",
+            "🎂",
+            "🎁",
+            "🧁"
+          ],
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 3,
+          "model": [
+            "🎂",
+            "🧁",
+            "🎁",
+            "🎉",
+            "💛"
+          ],
+          "base": "🎁",
+          "qaBand": 6
+        },
+        {
+          "title": "Postcard of stars · 29",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "⭐",
+            "🌊",
+            "🐚",
+            "🐠",
+            "🐙",
+            "🐬",
+            "🪸"
+          ],
+          "slots": 5,
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 4,
+          "model": [
+            "🐚",
+            "🌊",
+            "🐬",
+            "🪸",
+            "⭐"
+          ],
+          "base": "🐚",
+          "qaBand": 6
+        },
+        {
+          "title": "Postal of friends · 30",
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "items": [
+            "🍐",
+            "🍇",
+            "🍎",
+            "🍓",
+            "🍌",
+            "🍊",
+            "🍉"
+          ],
+          "slots": 5,
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "theme": 5,
+          "model": [
+            "🍌",
+            "🍇",
+            "🍉",
+            "🍊",
+            "🍎"
+          ],
+          "base": "🍎",
+          "qaBand": 6
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G016",
+          "n": 1,
+          "entry": [
+            "audio/qa/G016.wav"
+          ],
+          "listen": [
+            "audio/qa/G016.wav"
+          ],
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "goal": 2,
+          "icons": [
+            "🌻",
+            "🐝",
+            "🦋",
+            "🌿",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Add 🌻",
+            "Add 🐝",
+            "Add 🦋",
+            "Add 🌿",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G016",
+          "n": 5,
+          "entry": [
+            "audio/qa/G016.wav"
+          ],
+          "listen": [
+            "audio/qa/G016.wav"
+          ],
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "goal": 2,
+          "icons": [
+            "🐠",
+            "🌊",
+            "🐬",
+            "🐚",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Add 🐠",
+            "Add 🌊",
+            "Add 🐬",
+            "Add 🐚",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G016",
+          "n": 30,
+          "entry": [
+            "audio/qa/G016.wav"
+          ],
+          "listen": [
+            "audio/qa/G016.wav"
+          ],
+          "prompt": "Copy the stamps on the postcard. You can also make your own.",
+          "goal": 5,
+          "icons": [
+            "🍐",
+            "🍇",
+            "🍎",
+            "🍓",
+            "🍌",
+            "🍊",
+            "🍉",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Add 🍐",
+            "Add 🍇",
+            "Add 🍎",
+            "Add 🍓",
+            "Add 🍌",
+            "Add 🍊",
+            "Add 🍉",
+            "Free play"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0096",
+        "VIS-0110",
+        "VIS-0126",
+        "VIS-0127",
+        "VIS-0128",
+        "VIS-0129",
+        "VIS-0130",
+        "VIS-0131",
+        "VIS-0132",
+        "VIS-0133",
+        "VIS-0134",
+        "VIS-0135",
+        "VIS-0136",
+        "VIS-0137",
+        "VIS-0138",
+        "VIS-0139",
+        "VIS-0140",
+        "VIS-0141",
+        "VIS-0142",
+        "VIS-0143",
+        "VIS-0144",
+        "VIS-0145",
+        "VIS-0146",
+        "VIS-0147",
+        "VIS-0148",
+        "VIS-0149",
+        "VIS-0150",
+        "VIS-0151",
+        "VIS-0152",
+        "VIS-0153",
+        "VIS-0154",
+        "VIS-0155",
+        "VIS-0156",
+        "VIS-0157",
+        "VIS-0158",
+        "VIS-0159",
+        "VIS-0160",
+        "VIS-0161",
+        "VIS-0162",
+        "VIS-0163",
+        "VIS-0164",
+        "VIS-0165",
+        "VIS-0166",
+        "VIS-0167",
+        "VIS-0168",
+        "VIS-0169",
+        "VIS-0170",
+        "VIS-0171",
+        "VIS-0172",
+        "VIS-0173",
+        "VIS-0174",
+        "VIS-0175",
+        "VIS-0176",
+        "VIS-0177",
+        "VIS-0178",
+        "VIS-0179",
+        "VIS-0180",
+        "VIS-0181",
+        "VIS-0182",
+        "VIS-0183",
+        "VIS-0184",
+        "VIS-0185",
+        "VIS-0186",
+        "VIS-0187",
+        "VIS-0188",
+        "VIS-0189",
+        "VIS-0190",
+        "VIS-0191",
+        "VIS-0192",
+        "VIS-0193",
+        "VIS-0194",
+        "VIS-0195",
+        "VIS-0196",
+        "VIS-0197",
+        "VIS-0198",
+        "VIS-0199",
+        "VIS-0200",
+        "VIS-0201",
+        "VIS-0202",
+        "VIS-0203",
+        "VIS-0204",
+        "VIS-0205",
+        "VIS-0206",
+        "VIS-0207",
+        "VIS-0208",
+        "VIS-0209",
+        "VIS-0210",
+        "VIS-0211",
+        "VIS-0212",
+        "VIS-0213",
+        "VIS-0214",
+        "VIS-0215",
+        "VIS-0216",
+        "VIS-0217",
+        "VIS-0218",
+        "VIS-0219",
+        "VIS-0220",
+        "VIS-0221",
+        "VIS-0222",
+        "VIS-0223",
+        "VIS-0224",
+        "VIS-0225"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "base",
+          "valor": "🌙",
+          "niveles": [
+            2,
+            8,
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "base",
+          "valor": "🌷",
+          "niveles": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "base",
+          "valor": "🍎",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "base",
+          "valor": "🎁",
+          "niveles": [
+            4,
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "base",
+          "valor": "🐑",
+          "niveles": [
+            3,
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "base",
+          "valor": "🐚",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "☁️",
+          "niveles": [
+            2,
+            8,
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "✨",
+          "niveles": [
+            2,
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            2,
+            4,
+            8,
+            10,
+            11,
+            14,
+            16,
+            17,
+            20,
+            22,
+            23,
+            26,
+            28,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌊",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌟",
+          "niveles": [
+            8,
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            7,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌻",
+          "niveles": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌿",
+          "niveles": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍇",
+          "niveles": [
+            6,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍉",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍊",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍌",
+          "niveles": [
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍐",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🍓",
+          "niveles": [
+            6,
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎁",
+          "niveles": [
+            4,
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎂",
+          "niveles": [
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎈",
+          "niveles": [
+            4,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎉",
+          "niveles": [
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐇",
+          "niveles": [
+            3,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐙",
+          "niveles": [
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐚",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐝",
+          "niveles": [
+            1,
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐞",
+          "niveles": [
+            7,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐠",
+          "niveles": [
+            5,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐢",
+          "niveles": [
+            3,
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐬",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            3,
+            9,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            3,
+            9,
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💛",
+          "niveles": [
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚀",
+          "niveles": [
+            8,
+            14,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦆",
+          "niveles": [
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦋",
+          "niveles": [
+            1,
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧁",
+          "niveles": [
+            4,
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪐",
+          "niveles": [
+            2,
+            8,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪸",
+          "niveles": [
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "☁️",
+          "niveles": [
+            8,
+            14,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "✨",
+          "niveles": [
+            2,
+            20
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "⭐",
+          "niveles": [
+            4,
+            11,
+            14,
+            16,
+            20,
+            22,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌊",
+          "niveles": [
+            17,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌙",
+          "niveles": [
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌟",
+          "niveles": [
+            8,
+            14
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌷",
+          "niveles": [
+            7
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌻",
+          "niveles": [
+            13,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌼",
+          "niveles": [
+            19
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌿",
+          "niveles": [
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍇",
+          "niveles": [
+            6,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍉",
+          "niveles": [
+            12,
+            18,
+            24,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍊",
+          "niveles": [
+            18,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍌",
+          "niveles": [
+            12,
+            18,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍎",
+          "niveles": [
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍐",
+          "niveles": [
+            6,
+            18,
+            24
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍓",
+          "niveles": [
+            12,
+            24
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎁",
+          "niveles": [
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎂",
+          "niveles": [
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎉",
+          "niveles": [
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐇",
+          "niveles": [
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐙",
+          "niveles": [
+            17
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐚",
+          "niveles": [
+            5,
+            11,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐝",
+          "niveles": [
+            1,
+            7,
+            13,
+            19
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐞",
+          "niveles": [
+            13,
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐠",
+          "niveles": [
+            17
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐢",
+          "niveles": [
+            3,
+            15,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐦",
+          "niveles": [
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐬",
+          "niveles": [
+            5,
+            11,
+            17,
+            23,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐱",
+          "niveles": [
+            3,
+            9,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🐶",
+          "niveles": [
+            9,
+            15
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "💛",
+          "niveles": [
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🚀",
+          "niveles": [
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🦆",
+          "niveles": [
+            15,
+            21,
+            27
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🦋",
+          "niveles": [
+            1,
+            19,
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧁",
+          "niveles": [
+            4,
+            10,
+            16,
+            22,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪐",
+          "niveles": [
+            2,
+            20,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪸",
+          "niveles": [
+            23,
+            29
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "pop",
+        "parametros": [
+          500,
+          "sine",
+          0.09
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G016-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G016-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G016.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G016.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2501 @@
+{
+  "id": "G095",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G095",
+        "stage": 8,
+        "name": "Caja de herramientas",
+        "icon": "🧰",
+        "mode": "match",
+        "theme": "workshop",
+        "sound": "wood"
+      },
+      "niveles": [
+        {
+          "title": "Herramienta y tarea",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 1,
+          "qaOrder": 1
+        },
+        {
+          "title": "Taller de juguetes",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ]
+          ],
+          "voiceBase": 2,
+          "qaOrder": 0
+        },
+        {
+          "title": "Herramienta y tarea · 3",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3,
+          "qaOrder": 1
+        },
+        {
+          "title": "Taller de juguetes · 4",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4,
+          "qaOrder": 0
+        },
+        {
+          "title": "Herramienta y tarea · 5",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5,
+          "qaOrder": 1
+        },
+        {
+          "title": "Taller de juguetes · 6",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6,
+          "qaOrder": 0
+        },
+        {
+          "title": "Herramienta y tarea · 7",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7,
+          "qaOrder": 1
+        },
+        {
+          "title": "Taller de juguetes · 8",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8,
+          "qaOrder": 0
+        },
+        {
+          "title": "Herramienta y tarea · 9",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9,
+          "qaOrder": 1
+        },
+        {
+          "title": "Taller de juguetes · 10",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10,
+          "qaOrder": 0
+        },
+        {
+          "title": "Herramienta y tarea · 11",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11,
+          "qaOrder": 2
+        },
+        {
+          "title": "Taller de juguetes · 12",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12,
+          "qaOrder": 0
+        },
+        {
+          "title": "Herramienta y tarea · 13",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13,
+          "qaOrder": 1
+        },
+        {
+          "title": "Taller de juguetes · 14",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14,
+          "qaOrder": 2
+        },
+        {
+          "title": "Herramienta y tarea · 15",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15,
+          "qaOrder": 0
+        },
+        {
+          "title": "Taller de juguetes · 16",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16,
+          "qaOrder": 1
+        },
+        {
+          "title": "Herramienta y tarea · 17",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17,
+          "qaOrder": 2
+        },
+        {
+          "title": "Taller de juguetes · 18",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18,
+          "qaOrder": 0
+        },
+        {
+          "title": "Herramienta y tarea · 19",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19,
+          "qaOrder": 1
+        },
+        {
+          "title": "Taller de juguetes · 20",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20,
+          "qaOrder": 2
+        },
+        {
+          "title": "Herramienta y tarea · 21",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21,
+          "qaOrder": 1
+        },
+        {
+          "title": "Taller de juguetes · 22",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22,
+          "qaOrder": 2
+        },
+        {
+          "title": "Herramienta y tarea · 23",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23,
+          "qaOrder": 3
+        },
+        {
+          "title": "Taller de juguetes · 24",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24,
+          "qaOrder": 0
+        },
+        {
+          "title": "Herramienta y tarea · 25",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25,
+          "qaOrder": 1
+        },
+        {
+          "title": "Taller de juguetes · 26",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26,
+          "qaOrder": 2
+        },
+        {
+          "title": "Herramienta y tarea · 27",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27,
+          "qaOrder": 3
+        },
+        {
+          "title": "Taller de juguetes · 28",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28,
+          "qaOrder": 0
+        },
+        {
+          "title": "Herramienta y tarea · 29",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29,
+          "qaOrder": 1
+        },
+        {
+          "title": "Taller de juguetes · 30",
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30,
+          "qaOrder": 2
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G095",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "goal": 2,
+          "icons": [
+            "🎨",
+            "🧵",
+            "🪡",
+            "🖌️"
+          ],
+          "images": [],
+          "buttons": [
+            "Lugar 1",
+            "Lugar 2",
+            "Elegir 🪡",
+            "Elegir 🖌️"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G095",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "goal": 2,
+          "icons": [
+            "🧵",
+            "📄",
+            "✂️",
+            "🪡"
+          ],
+          "images": [],
+          "buttons": [
+            "Lugar 1",
+            "Lugar 2",
+            "Elegir ✂️",
+            "Elegir 🪡"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G095",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "prompt": "Une cada herramienta con el objeto que puede ayudar a trabajar.",
+          "goal": 4,
+          "icons": [
+            "🔩",
+            "⚙️",
+            "🧵",
+            "🎨",
+            "🪡",
+            "🖌️",
+            "🪛",
+            "🔧"
+          ],
+          "images": [],
+          "buttons": [
+            "Lugar 1",
+            "Lugar 2",
+            "Lugar 3",
+            "Lugar 4",
+            "Elegir 🪡",
+            "Elegir 🖌️",
+            "Elegir 🪛",
+            "Elegir 🔧"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0446",
+        "VIS-0736",
+        "VIS-0745",
+        "VIS-1011",
+        "VIS-1012",
+        "VIS-1013",
+        "VIS-1014",
+        "VIS-1015",
+        "VIS-1016",
+        "VIS-1017",
+        "VIS-1018",
+        "VIS-1019",
+        "VIS-1020",
+        "VIS-1021",
+        "VIS-1022",
+        "VIS-1023",
+        "VIS-1024",
+        "VIS-1025",
+        "VIS-1026",
+        "VIS-1027",
+        "VIS-1028",
+        "VIS-1029",
+        "VIS-1030",
+        "VIS-1031",
+        "VIS-1032"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🔧",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧰",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "⚙️",
+          "niveles": [
+            3,
+            4,
+            6,
+            7,
+            17,
+            20,
+            21,
+            22,
+            23,
+            25,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "✂️",
+          "niveles": [
+            3,
+            5,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            20,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🎨",
+          "niveles": [
+            1,
+            8,
+            9,
+            10,
+            13,
+            14,
+            15,
+            19,
+            20,
+            21,
+            23,
+            24,
+            26,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "📄",
+          "niveles": [
+            3,
+            5,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            20,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🔧",
+          "niveles": [
+            3,
+            4,
+            6,
+            7,
+            17,
+            20,
+            21,
+            22,
+            23,
+            25,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🔨",
+          "niveles": [
+            4,
+            6,
+            8,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🔩",
+          "niveles": [
+            2,
+            9,
+            10,
+            11,
+            14,
+            16,
+            21,
+            22,
+            23,
+            24,
+            25,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🖌️",
+          "niveles": [
+            1,
+            8,
+            9,
+            10,
+            13,
+            14,
+            15,
+            19,
+            20,
+            21,
+            23,
+            24,
+            26,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🧵",
+          "niveles": [
+            1,
+            2,
+            5,
+            7,
+            12,
+            14,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            26,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🪛",
+          "niveles": [
+            2,
+            9,
+            10,
+            11,
+            14,
+            16,
+            21,
+            22,
+            23,
+            24,
+            25,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🪡",
+          "niveles": [
+            1,
+            2,
+            5,
+            7,
+            12,
+            14,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            26,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🪵",
+          "niveles": [
+            4,
+            6,
+            8,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wood",
+        "parametros": [
+          240,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G095-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G095-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G095.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G095",
+        "stage": 8,
+        "name": "Toolbox",
+        "icon": "🧰",
+        "mode": "match",
+        "theme": "workshop",
+        "sound": "wood"
+      },
+      "niveles": [
+        {
+          "title": "Tool and Task",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 1,
+          "qaOrder": 1
+        },
+        {
+          "title": "Toy workshop",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ]
+          ],
+          "voiceBase": 2,
+          "qaOrder": 0
+        },
+        {
+          "title": "Tool and Task · 3",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3,
+          "qaOrder": 1
+        },
+        {
+          "title": "Toy workshop · 4",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4,
+          "qaOrder": 0
+        },
+        {
+          "title": "Tool and Task · 5",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5,
+          "qaOrder": 1
+        },
+        {
+          "title": "Toy workshop · 6",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6,
+          "qaOrder": 0
+        },
+        {
+          "title": "Tool and Task · 7",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7,
+          "qaOrder": 1
+        },
+        {
+          "title": "Toy workshop · 8",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8,
+          "qaOrder": 0
+        },
+        {
+          "title": "Tool and Task · 9",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9,
+          "qaOrder": 1
+        },
+        {
+          "title": "Toy workshop · 10",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10,
+          "qaOrder": 0
+        },
+        {
+          "title": "Tool and Task · 11",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11,
+          "qaOrder": 2
+        },
+        {
+          "title": "Toy workshop · 12",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12,
+          "qaOrder": 0
+        },
+        {
+          "title": "Tool and Task · 13",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13,
+          "qaOrder": 1
+        },
+        {
+          "title": "Toy workshop · 14",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14,
+          "qaOrder": 2
+        },
+        {
+          "title": "Tool and Task · 15",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15,
+          "qaOrder": 0
+        },
+        {
+          "title": "Toy workshop · 16",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16,
+          "qaOrder": 1
+        },
+        {
+          "title": "Tool and Task · 17",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17,
+          "qaOrder": 2
+        },
+        {
+          "title": "Toy workshop · 18",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18,
+          "qaOrder": 0
+        },
+        {
+          "title": "Tool and Task · 19",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19,
+          "qaOrder": 1
+        },
+        {
+          "title": "Toy workshop · 20",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20,
+          "qaOrder": 2
+        },
+        {
+          "title": "Tool and Task · 21",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21,
+          "qaOrder": 1
+        },
+        {
+          "title": "Toy workshop · 22",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22,
+          "qaOrder": 2
+        },
+        {
+          "title": "Tool and Task · 23",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23,
+          "qaOrder": 3
+        },
+        {
+          "title": "Toy workshop · 24",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24,
+          "qaOrder": 0
+        },
+        {
+          "title": "Tool and Task · 25",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25,
+          "qaOrder": 1
+        },
+        {
+          "title": "Toy workshop · 26",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26,
+          "qaOrder": 2
+        },
+        {
+          "title": "Tool and Task · 27",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "✂️",
+              "📄"
+            ],
+            [
+              "🔨",
+              "🪵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27,
+          "qaOrder": 3
+        },
+        {
+          "title": "Toy workshop · 28",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28,
+          "qaOrder": 0
+        },
+        {
+          "title": "Tool and Task · 29",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🔧"
+          ],
+          "pairs": [
+            [
+              "🔧",
+              "⚙️"
+            ],
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "✂️",
+              "📄"
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29,
+          "qaOrder": 1
+        },
+        {
+          "title": "Toy workshop · 30",
+          "prompt": "Match each tool to the object it is used with.",
+          "items": [
+            "🧰"
+          ],
+          "pairs": [
+            [
+              "🪡",
+              "🧵"
+            ],
+            [
+              "🖌️",
+              "🎨"
+            ],
+            [
+              "🪛",
+              "🔩"
+            ],
+            [
+              "🔧",
+              "⚙️"
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30,
+          "qaOrder": 2
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G095",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "prompt": "Match each tool to the object it is used with.",
+          "goal": 2,
+          "icons": [
+            "🎨",
+            "🧵",
+            "🪡",
+            "🖌️"
+          ],
+          "images": [],
+          "buttons": [
+            "Place 1",
+            "Place 2",
+            "Choose 🪡",
+            "Choose 🖌️"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G095",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "prompt": "Match each tool to the object it is used with.",
+          "goal": 2,
+          "icons": [
+            "🧵",
+            "📄",
+            "✂️",
+            "🪡"
+          ],
+          "images": [],
+          "buttons": [
+            "Place 1",
+            "Place 2",
+            "Choose ✂️",
+            "Choose 🪡"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G095",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G095.wav"
+          ],
+          "prompt": "Match each tool to the object it is used with.",
+          "goal": 4,
+          "icons": [
+            "🔩",
+            "⚙️",
+            "🧵",
+            "🎨",
+            "🪡",
+            "🖌️",
+            "🪛",
+            "🔧"
+          ],
+          "images": [],
+          "buttons": [
+            "Place 1",
+            "Place 2",
+            "Place 3",
+            "Place 4",
+            "Choose 🪡",
+            "Choose 🖌️",
+            "Choose 🪛",
+            "Choose 🔧"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0446",
+        "VIS-0736",
+        "VIS-0745",
+        "VIS-1011",
+        "VIS-1012",
+        "VIS-1013",
+        "VIS-1014",
+        "VIS-1015",
+        "VIS-1016",
+        "VIS-1017",
+        "VIS-1018",
+        "VIS-1019",
+        "VIS-1020",
+        "VIS-1021",
+        "VIS-1022",
+        "VIS-1023",
+        "VIS-1024",
+        "VIS-1025",
+        "VIS-1026",
+        "VIS-1027",
+        "VIS-1028",
+        "VIS-1029",
+        "VIS-1030",
+        "VIS-1031",
+        "VIS-1032"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🔧",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧰",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "⚙️",
+          "niveles": [
+            3,
+            4,
+            6,
+            7,
+            17,
+            20,
+            21,
+            22,
+            23,
+            25,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "✂️",
+          "niveles": [
+            3,
+            5,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            20,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🎨",
+          "niveles": [
+            1,
+            8,
+            9,
+            10,
+            13,
+            14,
+            15,
+            19,
+            20,
+            21,
+            23,
+            24,
+            26,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "📄",
+          "niveles": [
+            3,
+            5,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            20,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🔧",
+          "niveles": [
+            3,
+            4,
+            6,
+            7,
+            17,
+            20,
+            21,
+            22,
+            23,
+            25,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🔨",
+          "niveles": [
+            4,
+            6,
+            8,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🔩",
+          "niveles": [
+            2,
+            9,
+            10,
+            11,
+            14,
+            16,
+            21,
+            22,
+            23,
+            24,
+            25,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🖌️",
+          "niveles": [
+            1,
+            8,
+            9,
+            10,
+            13,
+            14,
+            15,
+            19,
+            20,
+            21,
+            23,
+            24,
+            26,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🧵",
+          "niveles": [
+            1,
+            2,
+            5,
+            7,
+            12,
+            14,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            26,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🪛",
+          "niveles": [
+            2,
+            9,
+            10,
+            11,
+            14,
+            16,
+            21,
+            22,
+            23,
+            24,
+            25,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🪡",
+          "niveles": [
+            1,
+            2,
+            5,
+            7,
+            12,
+            14,
+            15,
+            16,
+            18,
+            19,
+            21,
+            22,
+            26,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "pairs[][]",
+          "valor": "🪵",
+          "niveles": [
+            4,
+            6,
+            8,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wood",
+        "parametros": [
+          240,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G095-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G095-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G095.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

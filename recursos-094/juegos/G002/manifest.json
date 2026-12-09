@@ -1,0 +1,1373 @@
+{
+  "id": "G002",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G02",
+        "key": "pop",
+        "name": "Globos de alegría",
+        "visual": "Fiesta en las nubes, banderines, globos pastel brillantes y confeti breve",
+        "palette": [
+          "#C8D9FF",
+          "#F5A9B9",
+          "#FFD166"
+        ],
+        "gesture": "Tocar globos grandes que flotan lentamente",
+        "unit": "globos",
+        "message": "Jesús es bueno",
+        "goals": [
+          8,
+          10,
+          12
+        ],
+        "special": "Aumentar cantidad y movimiento; repartir en oleadas sin solapamiento.",
+        "assets": [
+          "bg_cloud_party",
+          "balloon_pink",
+          "balloon_blue",
+          "balloon_gold",
+          "balloon_lilac",
+          "bunting"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G02-L01",
+          "gameId": "G02",
+          "number": 1,
+          "chapter": "Amor",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 8,
+          "unit": "globos",
+          "params": {
+            "goal": 8,
+            "maxActive": 4,
+            "driftSpeed": 11,
+            "diameter": 68
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L02"
+        },
+        {
+          "id": "G02-L02",
+          "gameId": "G02",
+          "number": 2,
+          "chapter": "Amor",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 10,
+          "unit": "globos",
+          "params": {
+            "goal": 10,
+            "maxActive": 4,
+            "driftSpeed": 12,
+            "diameter": 68
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L03"
+        },
+        {
+          "id": "G02-L03",
+          "gameId": "G02",
+          "number": 3,
+          "chapter": "Amor",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 12,
+          "unit": "globos",
+          "params": {
+            "goal": 12,
+            "maxActive": 4,
+            "driftSpeed": 13,
+            "diameter": 68
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L04"
+        },
+        {
+          "id": "G02-L04",
+          "gameId": "G02",
+          "number": 4,
+          "chapter": "Amor",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 12,
+          "unit": "globos",
+          "params": {
+            "goal": 12,
+            "maxActive": 5,
+            "driftSpeed": 14,
+            "diameter": 68
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L05"
+        },
+        {
+          "id": "G02-L05",
+          "gameId": "G02",
+          "number": 5,
+          "chapter": "Amor",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 12,
+          "unit": "globos",
+          "params": {
+            "goal": 12,
+            "maxActive": 5,
+            "driftSpeed": 15,
+            "diameter": 68
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L06"
+        },
+        {
+          "id": "G02-L06",
+          "gameId": "G02",
+          "number": 6,
+          "chapter": "Amor",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 13,
+          "unit": "globos",
+          "params": {
+            "goal": 13,
+            "maxActive": 5,
+            "driftSpeed": 16,
+            "diameter": 68
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L07"
+        },
+        {
+          "id": "G02-L07",
+          "gameId": "G02",
+          "number": 7,
+          "chapter": "Amor",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 14,
+          "unit": "globos",
+          "params": {
+            "goal": 14,
+            "maxActive": 5,
+            "driftSpeed": 17,
+            "diameter": 68
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L08"
+        },
+        {
+          "id": "G02-L08",
+          "gameId": "G02",
+          "number": 8,
+          "chapter": "Amor",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 14,
+          "unit": "globos",
+          "params": {
+            "goal": 14,
+            "maxActive": 5,
+            "driftSpeed": 18,
+            "diameter": 68
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L09"
+        },
+        {
+          "id": "G02-L09",
+          "gameId": "G02",
+          "number": 9,
+          "chapter": "Amor",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 15,
+          "unit": "globos",
+          "params": {
+            "goal": 15,
+            "maxActive": 5,
+            "driftSpeed": 19,
+            "diameter": 68
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L10"
+        },
+        {
+          "id": "G02-L10",
+          "gameId": "G02",
+          "number": 10,
+          "chapter": "Amor",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 15,
+          "unit": "globos",
+          "params": {
+            "goal": 15,
+            "maxActive": 5,
+            "driftSpeed": 20,
+            "diameter": 68
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L11"
+        },
+        {
+          "id": "G02-L11",
+          "gameId": "G02",
+          "number": 11,
+          "chapter": "Bondad",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 16,
+          "unit": "globos",
+          "params": {
+            "goal": 16,
+            "maxActive": 5,
+            "driftSpeed": 21,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L12"
+        },
+        {
+          "id": "G02-L12",
+          "gameId": "G02",
+          "number": 12,
+          "chapter": "Bondad",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 17,
+          "unit": "globos",
+          "params": {
+            "goal": 17,
+            "maxActive": 5,
+            "driftSpeed": 22,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L13"
+        },
+        {
+          "id": "G02-L13",
+          "gameId": "G02",
+          "number": 13,
+          "chapter": "Bondad",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 17,
+          "unit": "globos",
+          "params": {
+            "goal": 17,
+            "maxActive": 5,
+            "driftSpeed": 23,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L14"
+        },
+        {
+          "id": "G02-L14",
+          "gameId": "G02",
+          "number": 14,
+          "chapter": "Bondad",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 17,
+          "unit": "globos",
+          "params": {
+            "goal": 17,
+            "maxActive": 5,
+            "driftSpeed": 24,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L15"
+        },
+        {
+          "id": "G02-L15",
+          "gameId": "G02",
+          "number": 15,
+          "chapter": "Bondad",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 19,
+          "unit": "globos",
+          "params": {
+            "goal": 19,
+            "maxActive": 5,
+            "driftSpeed": 25,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L16"
+        },
+        {
+          "id": "G02-L16",
+          "gameId": "G02",
+          "number": 16,
+          "chapter": "Bondad",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 19,
+          "unit": "globos",
+          "params": {
+            "goal": 19,
+            "maxActive": 6,
+            "driftSpeed": 26,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L17"
+        },
+        {
+          "id": "G02-L17",
+          "gameId": "G02",
+          "number": 17,
+          "chapter": "Bondad",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 19,
+          "unit": "globos",
+          "params": {
+            "goal": 19,
+            "maxActive": 6,
+            "driftSpeed": 27,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L18"
+        },
+        {
+          "id": "G02-L18",
+          "gameId": "G02",
+          "number": 18,
+          "chapter": "Bondad",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 20,
+          "unit": "globos",
+          "params": {
+            "goal": 20,
+            "maxActive": 6,
+            "driftSpeed": 28,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L19"
+        },
+        {
+          "id": "G02-L19",
+          "gameId": "G02",
+          "number": 19,
+          "chapter": "Bondad",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 21,
+          "unit": "globos",
+          "params": {
+            "goal": 21,
+            "maxActive": 6,
+            "driftSpeed": 29,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L20"
+        },
+        {
+          "id": "G02-L20",
+          "gameId": "G02",
+          "number": 20,
+          "chapter": "Bondad",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 21,
+          "unit": "globos",
+          "params": {
+            "goal": 21,
+            "maxActive": 6,
+            "driftSpeed": 30,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L21"
+        },
+        {
+          "id": "G02-L21",
+          "gameId": "G02",
+          "number": 21,
+          "chapter": "Alegría",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 22,
+          "unit": "globos",
+          "params": {
+            "goal": 22,
+            "maxActive": 6,
+            "driftSpeed": 31,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L22"
+        },
+        {
+          "id": "G02-L22",
+          "gameId": "G02",
+          "number": 22,
+          "chapter": "Alegría",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 22,
+          "unit": "globos",
+          "params": {
+            "goal": 22,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L23"
+        },
+        {
+          "id": "G02-L23",
+          "gameId": "G02",
+          "number": 23,
+          "chapter": "Alegría",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 23,
+          "unit": "globos",
+          "params": {
+            "goal": 23,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L24"
+        },
+        {
+          "id": "G02-L24",
+          "gameId": "G02",
+          "number": 24,
+          "chapter": "Alegría",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 24,
+          "unit": "globos",
+          "params": {
+            "goal": 24,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L25"
+        },
+        {
+          "id": "G02-L25",
+          "gameId": "G02",
+          "number": 25,
+          "chapter": "Alegría",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 24,
+          "unit": "globos",
+          "params": {
+            "goal": 24,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L26"
+        },
+        {
+          "id": "G02-L26",
+          "gameId": "G02",
+          "number": 26,
+          "chapter": "Alegría",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 24,
+          "unit": "globos",
+          "params": {
+            "goal": 24,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L27"
+        },
+        {
+          "id": "G02-L27",
+          "gameId": "G02",
+          "number": 27,
+          "chapter": "Alegría",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 26,
+          "unit": "globos",
+          "params": {
+            "goal": 26,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L28"
+        },
+        {
+          "id": "G02-L28",
+          "gameId": "G02",
+          "number": 28,
+          "chapter": "Alegría",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 26,
+          "unit": "globos",
+          "params": {
+            "goal": 26,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L29"
+        },
+        {
+          "id": "G02-L29",
+          "gameId": "G02",
+          "number": 29,
+          "chapter": "Alegría",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 26,
+          "unit": "globos",
+          "params": {
+            "goal": 26,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": "G02-L30"
+        },
+        {
+          "id": "G02-L30",
+          "gameId": "G02",
+          "number": 30,
+          "chapter": "Alegría",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 27,
+          "unit": "globos",
+          "params": {
+            "goal": 27,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesús es bueno",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G02",
+          "n": 1,
+          "entry": [
+            "audio/es/pop.wav"
+          ],
+          "goal": 8,
+          "screen": "JuegosNivelesPausaEscucha0 de 8",
+          "images": [],
+          "svgCount": 5
+        },
+        {
+          "id": "G02",
+          "n": 5,
+          "entry": [
+            "audio/es/pop.wav"
+          ],
+          "goal": 12,
+          "screen": "JuegosNivelesPausaEscucha0 de 12",
+          "images": [],
+          "svgCount": 6
+        },
+        {
+          "id": "G02",
+          "n": 30,
+          "entry": [
+            "audio/es/pop.wav"
+          ],
+          "goal": 27,
+          "screen": "JuegosNivelesPausaEscucha0 de 27",
+          "images": [],
+          "svgCount": 12
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0010",
+        "VIS-0011",
+        "VIS-0012",
+        "VIS-0013",
+        "VIS-0014",
+        "VIS-0015",
+        "VIS-0016",
+        "VIS-0017"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/pop.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/pop_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G02",
+        "key": "pop",
+        "name": "Joyful Balloons",
+        "visual": "Party in the clouds, banners, balloons, pastel and short confetti",
+        "palette": [
+          "#C8D9FF",
+          "#F5A9B9",
+          "#FFD166"
+        ],
+        "gesture": "Touch large balloons that float slowly",
+        "unit": "balloons",
+        "message": "Jesus is good.",
+        "goals": [
+          8,
+          10,
+          12
+        ],
+        "special": "Increase quantity and movement; distribute in waves without overlap.",
+        "assets": [
+          "bg_cloud_party",
+          "balloon_pink",
+          "balloon_blue",
+          "balloon_gold",
+          "balloon_lilac",
+          "bunting"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G02-L01",
+          "gameId": "G02",
+          "number": 1,
+          "chapter": "Love",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 8,
+          "unit": "balloons",
+          "params": {
+            "goal": 8,
+            "maxActive": 4,
+            "driftSpeed": 11,
+            "diameter": 68
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L02"
+        },
+        {
+          "id": "G02-L02",
+          "gameId": "G02",
+          "number": 2,
+          "chapter": "Love",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 10,
+          "unit": "balloons",
+          "params": {
+            "goal": 10,
+            "maxActive": 4,
+            "driftSpeed": 12,
+            "diameter": 68
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L03"
+        },
+        {
+          "id": "G02-L03",
+          "gameId": "G02",
+          "number": 3,
+          "chapter": "Love",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 12,
+          "unit": "balloons",
+          "params": {
+            "goal": 12,
+            "maxActive": 4,
+            "driftSpeed": 13,
+            "diameter": 68
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L04"
+        },
+        {
+          "id": "G02-L04",
+          "gameId": "G02",
+          "number": 4,
+          "chapter": "Love",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 12,
+          "unit": "balloons",
+          "params": {
+            "goal": 12,
+            "maxActive": 5,
+            "driftSpeed": 14,
+            "diameter": 68
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L05"
+        },
+        {
+          "id": "G02-L05",
+          "gameId": "G02",
+          "number": 5,
+          "chapter": "Love",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 12,
+          "unit": "balloons",
+          "params": {
+            "goal": 12,
+            "maxActive": 5,
+            "driftSpeed": 15,
+            "diameter": 68
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L06"
+        },
+        {
+          "id": "G02-L06",
+          "gameId": "G02",
+          "number": 6,
+          "chapter": "Love",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 13,
+          "unit": "balloons",
+          "params": {
+            "goal": 13,
+            "maxActive": 5,
+            "driftSpeed": 16,
+            "diameter": 68
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L07"
+        },
+        {
+          "id": "G02-L07",
+          "gameId": "G02",
+          "number": 7,
+          "chapter": "Love",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 14,
+          "unit": "balloons",
+          "params": {
+            "goal": 14,
+            "maxActive": 5,
+            "driftSpeed": 17,
+            "diameter": 68
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L08"
+        },
+        {
+          "id": "G02-L08",
+          "gameId": "G02",
+          "number": 8,
+          "chapter": "Love",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 14,
+          "unit": "balloons",
+          "params": {
+            "goal": 14,
+            "maxActive": 5,
+            "driftSpeed": 18,
+            "diameter": 68
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L09"
+        },
+        {
+          "id": "G02-L09",
+          "gameId": "G02",
+          "number": 9,
+          "chapter": "Love",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 15,
+          "unit": "balloons",
+          "params": {
+            "goal": 15,
+            "maxActive": 5,
+            "driftSpeed": 19,
+            "diameter": 68
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L10"
+        },
+        {
+          "id": "G02-L10",
+          "gameId": "G02",
+          "number": 10,
+          "chapter": "Love",
+          "scene": "g02_amor",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 15,
+          "unit": "balloons",
+          "params": {
+            "goal": 15,
+            "maxActive": 5,
+            "driftSpeed": 20,
+            "diameter": 68
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L11"
+        },
+        {
+          "id": "G02-L11",
+          "gameId": "G02",
+          "number": 11,
+          "chapter": "Kindness",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 16,
+          "unit": "balloons",
+          "params": {
+            "goal": 16,
+            "maxActive": 5,
+            "driftSpeed": 21,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L12"
+        },
+        {
+          "id": "G02-L12",
+          "gameId": "G02",
+          "number": 12,
+          "chapter": "Kindness",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 17,
+          "unit": "balloons",
+          "params": {
+            "goal": 17,
+            "maxActive": 5,
+            "driftSpeed": 22,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L13"
+        },
+        {
+          "id": "G02-L13",
+          "gameId": "G02",
+          "number": 13,
+          "chapter": "Kindness",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 17,
+          "unit": "balloons",
+          "params": {
+            "goal": 17,
+            "maxActive": 5,
+            "driftSpeed": 23,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L14"
+        },
+        {
+          "id": "G02-L14",
+          "gameId": "G02",
+          "number": 14,
+          "chapter": "Kindness",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 17,
+          "unit": "balloons",
+          "params": {
+            "goal": 17,
+            "maxActive": 5,
+            "driftSpeed": 24,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L15"
+        },
+        {
+          "id": "G02-L15",
+          "gameId": "G02",
+          "number": 15,
+          "chapter": "Kindness",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 19,
+          "unit": "balloons",
+          "params": {
+            "goal": 19,
+            "maxActive": 5,
+            "driftSpeed": 25,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L16"
+        },
+        {
+          "id": "G02-L16",
+          "gameId": "G02",
+          "number": 16,
+          "chapter": "Kindness",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 19,
+          "unit": "balloons",
+          "params": {
+            "goal": 19,
+            "maxActive": 6,
+            "driftSpeed": 26,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L17"
+        },
+        {
+          "id": "G02-L17",
+          "gameId": "G02",
+          "number": 17,
+          "chapter": "Kindness",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 19,
+          "unit": "balloons",
+          "params": {
+            "goal": 19,
+            "maxActive": 6,
+            "driftSpeed": 27,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L18"
+        },
+        {
+          "id": "G02-L18",
+          "gameId": "G02",
+          "number": 18,
+          "chapter": "Kindness",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 20,
+          "unit": "balloons",
+          "params": {
+            "goal": 20,
+            "maxActive": 6,
+            "driftSpeed": 28,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L19"
+        },
+        {
+          "id": "G02-L19",
+          "gameId": "G02",
+          "number": 19,
+          "chapter": "Kindness",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 21,
+          "unit": "balloons",
+          "params": {
+            "goal": 21,
+            "maxActive": 6,
+            "driftSpeed": 29,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L20"
+        },
+        {
+          "id": "G02-L20",
+          "gameId": "G02",
+          "number": 20,
+          "chapter": "Kindness",
+          "scene": "g02_bondad",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 21,
+          "unit": "balloons",
+          "params": {
+            "goal": 21,
+            "maxActive": 6,
+            "driftSpeed": 30,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L21"
+        },
+        {
+          "id": "G02-L21",
+          "gameId": "G02",
+          "number": 21,
+          "chapter": "Joy",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 22,
+          "unit": "balloons",
+          "params": {
+            "goal": 22,
+            "maxActive": 6,
+            "driftSpeed": 31,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L22"
+        },
+        {
+          "id": "G02-L22",
+          "gameId": "G02",
+          "number": 22,
+          "chapter": "Joy",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 22,
+          "unit": "balloons",
+          "params": {
+            "goal": 22,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L23"
+        },
+        {
+          "id": "G02-L23",
+          "gameId": "G02",
+          "number": 23,
+          "chapter": "Joy",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 23,
+          "unit": "balloons",
+          "params": {
+            "goal": 23,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L24"
+        },
+        {
+          "id": "G02-L24",
+          "gameId": "G02",
+          "number": 24,
+          "chapter": "Joy",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 24,
+          "unit": "balloons",
+          "params": {
+            "goal": 24,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L25"
+        },
+        {
+          "id": "G02-L25",
+          "gameId": "G02",
+          "number": 25,
+          "chapter": "Joy",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 24,
+          "unit": "balloons",
+          "params": {
+            "goal": 24,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L26"
+        },
+        {
+          "id": "G02-L26",
+          "gameId": "G02",
+          "number": 26,
+          "chapter": "Joy",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 24,
+          "unit": "balloons",
+          "params": {
+            "goal": 24,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L27"
+        },
+        {
+          "id": "G02-L27",
+          "gameId": "G02",
+          "number": 27,
+          "chapter": "Joy",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 26,
+          "unit": "balloons",
+          "params": {
+            "goal": 26,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L28"
+        },
+        {
+          "id": "G02-L28",
+          "gameId": "G02",
+          "number": 28,
+          "chapter": "Joy",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 26,
+          "unit": "balloons",
+          "params": {
+            "goal": 26,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L29"
+        },
+        {
+          "id": "G02-L29",
+          "gameId": "G02",
+          "number": 29,
+          "chapter": "Joy",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 26,
+          "unit": "balloons",
+          "params": {
+            "goal": 26,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": "G02-L30"
+        },
+        {
+          "id": "G02-L30",
+          "gameId": "G02",
+          "number": 30,
+          "chapter": "Joy",
+          "scene": "g02_alegria",
+          "status": "playable",
+          "mechanic": "pop",
+          "goal": 27,
+          "unit": "balloons",
+          "params": {
+            "goal": 27,
+            "maxActive": 6,
+            "driftSpeed": 32,
+            "diameter": 62
+          },
+          "message": "Jesus is good.",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G02",
+          "n": 1,
+          "entry": [
+            "audio/es/pop.wav"
+          ],
+          "goal": 8,
+          "screen": "GamesLevelsPauseListen.0 of 8",
+          "images": [],
+          "svgCount": 5
+        },
+        {
+          "id": "G02",
+          "n": 5,
+          "entry": [
+            "audio/es/pop.wav"
+          ],
+          "goal": 12,
+          "screen": "GamesLevelsPauseListen.0 of 12",
+          "images": [],
+          "svgCount": 6
+        },
+        {
+          "id": "G02",
+          "n": 30,
+          "entry": [
+            "audio/es/pop.wav"
+          ],
+          "goal": 27,
+          "screen": "GamesLevelsPauseListen.0 of 27",
+          "images": [],
+          "svgCount": 12
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0010",
+        "VIS-0011",
+        "VIS-0012",
+        "VIS-0013",
+        "VIS-0014",
+        "VIS-0015",
+        "VIS-0017",
+        "VIS-0018"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/pop.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/pop_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    }
+  }
+}

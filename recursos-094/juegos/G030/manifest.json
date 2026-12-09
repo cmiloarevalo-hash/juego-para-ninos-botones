@@ -1,0 +1,1853 @@
+{
+  "id": "G030",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G030",
+        "stage": 1,
+        "name": "Fotos de safari",
+        "icon": "📷",
+        "mode": "observe",
+        "theme": "savanna",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Safari tranquilo",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Safari de amigos",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Safari tranquilo · 3",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Safari de amigos · 4",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Safari tranquilo · 5",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Safari de amigos · 6",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Safari tranquilo · 7",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Safari de amigos · 8",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Safari tranquilo · 9",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Safari de amigos · 10",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Safari tranquilo · 11",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Safari de amigos · 12",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            3,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Safari tranquilo · 13",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Safari de amigos · 14",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Safari tranquilo · 15",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Safari de amigos · 16",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            1,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Safari tranquilo · 17",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Safari de amigos · 18",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            3,
+            1,
+            2,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Safari tranquilo · 19",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Safari de amigos · 20",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Safari tranquilo · 21",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Safari de amigos · 22",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            3,
+            2,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Safari tranquilo · 23",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Safari de amigos · 24",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            3,
+            0,
+            1,
+            2,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Safari tranquilo · 25",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Safari de amigos · 26",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            3,
+            1,
+            0,
+            2,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Safari tranquilo · 27",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Safari de amigos · 28",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Safari tranquilo · 29",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Safari de amigos · 30",
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            3,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G030",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "goal": 3,
+          "icons": [
+            "🦒",
+            "➡️",
+            "📷"
+          ],
+          "images": [
+            "art/visual-v2/giraffe.png",
+            "art/visual-v2/camera.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Mirar otro animal",
+            "Tomar foto"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G030",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "goal": 4,
+          "icons": [
+            "🐘",
+            "➡️",
+            "📷"
+          ],
+          "images": [
+            "art/visual-v2/elephant.png",
+            "art/visual-v2/giraffe.png",
+            "art/visual-v2/camera.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Mirar otro animal",
+            "Tomar foto"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G030",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "prompt": "Busca al animal del dibujo. Toca la cámara para guardar su foto en el álbum.",
+          "goal": 6,
+          "icons": [
+            "🦒",
+            "➡️",
+            "📷"
+          ],
+          "images": [
+            "art/visual-v2/giraffe.png",
+            "art/visual-v2/lion.png",
+            "art/visual-v2/camera.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Mirar otro animal",
+            "Tomar foto"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0480",
+        "VIS-0481",
+        "VIS-0482",
+        "VIS-0483",
+        "VIS-0484",
+        "VIS-0485",
+        "VIS-0486",
+        "VIS-0487",
+        "VIS-0488",
+        "VIS-0489"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🐘",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦁",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦒",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦓",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G030-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G030-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G030.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [
+        {
+          "ruta_runtime": "art/visual-v2/camera.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/objetos/comun/camera.png",
+          "sha256": "5c5bf26e93bf50dac10ffdc669979cb3b43312b1abf8504c85717ef56a718348"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/copito.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/personajes/comun/copito.png",
+          "sha256": "e721c4d323521c288563f2a3af4d78c2b4b736948ada501420c6da7e817370d7"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/elephant.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/animales/comun/elephant.png",
+          "sha256": "3c5401e8f21954bbb91e5f622e681c45367d55945eeb8794d10b9527052e2912"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/giraffe.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/animales/comun/giraffe.png",
+          "sha256": "7ad8e0203231c97db2d20feeb4ccda55bb973959f24590af77c77e56ad3c15f9"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/lion.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/animales/comun/lion.png",
+          "sha256": "d461e833dd8e6b8287c97a43f497c57cbf8bc8bf31051bf30f70d40793936efb"
+        }
+      ],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G030",
+        "stage": 1,
+        "name": "Safari Photos",
+        "icon": "📷",
+        "mode": "observe",
+        "theme": "savanna",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Safari quiet",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Safari of friends",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Safari quiet · 3",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Safari of friends · 4",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Safari quiet · 5",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Safari of friends · 6",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Safari quiet · 7",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Safari of friends · 8",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Safari quiet · 9",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Safari of friends · 10",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Safari quiet · 11",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Safari of friends · 12",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            3,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Safari quiet · 13",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Safari of friends · 14",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Safari quiet · 15",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Safari of friends · 16",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            1,
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Safari quiet · 17",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Safari of friends · 18",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            3,
+            1,
+            2,
+            0,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Safari quiet · 19",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Safari of friends · 20",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            3,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Safari quiet · 21",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Safari of friends · 22",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            3,
+            2,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Safari quiet · 23",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Safari of friends · 24",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            3,
+            0,
+            1,
+            2,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Safari quiet · 25",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Safari of friends · 26",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            3,
+            1,
+            0,
+            2,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Safari quiet · 27",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Safari of friends · 28",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            3,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Safari quiet · 29",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Safari of friends · 30",
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "items": [
+            "🦁",
+            "🦒",
+            "🐘",
+            "🦓"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            3,
+            2,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G030",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "goal": 3,
+          "icons": [
+            "🦒",
+            "➡️",
+            "📷"
+          ],
+          "images": [
+            "art/visual-v2/giraffe.png",
+            "art/visual-v2/camera.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Look at another animal",
+            "Take photo"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G030",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "goal": 4,
+          "icons": [
+            "🐘",
+            "➡️",
+            "📷"
+          ],
+          "images": [
+            "art/visual-v2/elephant.png",
+            "art/visual-v2/giraffe.png",
+            "art/visual-v2/camera.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Look at another animal",
+            "Take photo"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G030",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G030.wav"
+          ],
+          "prompt": "Look for the animal in the drawing. Tap the camera to save your photo on the album.",
+          "goal": 6,
+          "icons": [
+            "🦒",
+            "➡️",
+            "📷"
+          ],
+          "images": [
+            "art/visual-v2/giraffe.png",
+            "art/visual-v2/lion.png",
+            "art/visual-v2/camera.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Look at another animal",
+            "Take photo"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0480",
+        "VIS-0481",
+        "VIS-0482",
+        "VIS-0483",
+        "VIS-0484",
+        "VIS-0485",
+        "VIS-0486",
+        "VIS-0487",
+        "VIS-0488",
+        "VIS-0489"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🐘",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦁",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦒",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦓",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G030-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G030-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G030.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [
+        {
+          "ruta_runtime": "art/visual-v2/camera.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/objetos/comun/camera.png",
+          "sha256": "5c5bf26e93bf50dac10ffdc669979cb3b43312b1abf8504c85717ef56a718348"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/copito.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/personajes/comun/copito.png",
+          "sha256": "e721c4d323521c288563f2a3af4d78c2b4b736948ada501420c6da7e817370d7"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/elephant.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/animales/comun/elephant.png",
+          "sha256": "3c5401e8f21954bbb91e5f622e681c45367d55945eeb8794d10b9527052e2912"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/giraffe.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/animales/comun/giraffe.png",
+          "sha256": "7ad8e0203231c97db2d20feeb4ccda55bb973959f24590af77c77e56ad3c15f9"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/lion.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/animales/comun/lion.png",
+          "sha256": "d461e833dd8e6b8287c97a43f497c57cbf8bc8bf31051bf30f70d40793936efb"
+        }
+      ],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

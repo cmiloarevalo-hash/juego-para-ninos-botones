@@ -1,0 +1,1757 @@
+{
+  "id": "G083",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G083",
+        "stage": 7,
+        "name": "Buzo de tesoros",
+        "icon": "🤿",
+        "mode": "steer",
+        "theme": "ocean",
+        "sound": "water"
+      },
+      "niveles": [
+        {
+          "title": "Busca conchas",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Tesoro del mar",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Busca conchas · 3",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Tesoro del mar · 4",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Busca conchas · 5",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Tesoro del mar · 6",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Busca conchas · 7",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Tesoro del mar · 8",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Busca conchas · 9",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Tesoro del mar · 10",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Busca conchas · 11",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Tesoro del mar · 12",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Busca conchas · 13",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Tesoro del mar · 14",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            0,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Busca conchas · 15",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Tesoro del mar · 16",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Busca conchas · 17",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Tesoro del mar · 18",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Busca conchas · 19",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Tesoro del mar · 20",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Busca conchas · 21",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Tesoro del mar · 22",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Busca conchas · 23",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Tesoro del mar · 24",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Busca conchas · 25",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Tesoro del mar · 26",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Busca conchas · 27",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            1,
+            2,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Tesoro del mar · 28",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            0,
+            2,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Busca conchas · 29",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Tesoro del mar · 30",
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            0,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G083",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "goal": 3,
+          "icons": [
+            "🐚"
+          ],
+          "images": [],
+          "buttons": [
+            "Visitar tesoro"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G083",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "goal": 4,
+          "icons": [
+            "🐚"
+          ],
+          "images": [],
+          "buttons": [
+            "Visitar tesoro"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G083",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "prompt": "Guía al buzo hacia el tesoro que brilla.",
+          "goal": 6,
+          "icons": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "images": [],
+          "buttons": [
+            "Visitar tesoro"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0134",
+        "VIS-0156",
+        "VIS-0182",
+        "VIS-0217",
+        "VIS-0424",
+        "VIS-0464",
+        "VIS-0621",
+        "VIS-0890",
+        "VIS-0971"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "avatar",
+          "valor": "🤿",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐚",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪸",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "water",
+        "parametros": [
+          440,
+          "sine",
+          0.15
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G083-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G083-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G083.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G083",
+        "stage": 7,
+        "name": "Treasure Diver",
+        "icon": "🤿",
+        "mode": "steer",
+        "theme": "ocean",
+        "sound": "water"
+      },
+      "niveles": [
+        {
+          "title": "Look for shells",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Treasure of the sea",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Look for shells · 3",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Treasure of the sea · 4",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Look for shells · 5",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Treasure of the sea · 6",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Look for shells · 7",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Treasure of the sea · 8",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Look for shells · 9",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Treasure of the sea · 10",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Look for shells · 11",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Treasure of the sea · 12",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Look for shells · 13",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Treasure of the sea · 14",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            0,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Look for shells · 15",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Treasure of the sea · 16",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Look for shells · 17",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Treasure of the sea · 18",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Look for shells · 19",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Treasure of the sea · 20",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Look for shells · 21",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Treasure of the sea · 22",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            0,
+            1,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Look for shells · 23",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            1,
+            2,
+            1,
+            2,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Treasure of the sea · 24",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            1,
+            2,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Look for shells · 25",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Treasure of the sea · 26",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Look for shells · 27",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            1,
+            2,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Treasure of the sea · 28",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            2,
+            0,
+            2,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Look for shells · 29",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🐚",
+            "🐚"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Treasure of the sea · 30",
+          "prompt": "Lead the diver to the shining treasure.",
+          "items": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "avatar": "🤿",
+          "path": [
+            0,
+            2,
+            0,
+            2,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G083",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "prompt": "Lead the diver to the shining treasure.",
+          "goal": 3,
+          "icons": [
+            "🐚"
+          ],
+          "images": [],
+          "buttons": [
+            "Visit Treasure"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G083",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "prompt": "Lead the diver to the shining treasure.",
+          "goal": 4,
+          "icons": [
+            "🐚"
+          ],
+          "images": [],
+          "buttons": [
+            "Visit Treasure"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G083",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G083.wav"
+          ],
+          "prompt": "Lead the diver to the shining treasure.",
+          "goal": 6,
+          "icons": [
+            "🐚",
+            "🪸",
+            "⭐"
+          ],
+          "images": [],
+          "buttons": [
+            "Visit Treasure"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0134",
+        "VIS-0156",
+        "VIS-0182",
+        "VIS-0217",
+        "VIS-0424",
+        "VIS-0464",
+        "VIS-0621",
+        "VIS-0890",
+        "VIS-0971"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "avatar",
+          "valor": "🤿",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "⭐",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐚",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪸",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "water",
+        "parametros": [
+          440,
+          "sine",
+          0.15
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G083-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G083-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G083.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

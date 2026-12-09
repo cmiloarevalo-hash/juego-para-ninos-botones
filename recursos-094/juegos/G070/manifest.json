@@ -1,0 +1,2159 @@
+{
+  "id": "G070",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G070",
+        "stage": 5,
+        "name": "Busca en la habitación",
+        "icon": "🛏️",
+        "mode": "find",
+        "theme": "home",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "Mi habitación",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            0,
+            3,
+            4
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "La sala",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            2,
+            4,
+            3,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Mi habitación · 3",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            4,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "La sala · 4",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            5,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Mi habitación · 5",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            3,
+            4,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "La sala · 6",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            0,
+            4,
+            5,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Mi habitación · 7",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            0,
+            1,
+            4,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "La sala · 8",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Mi habitación · 9",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "La sala · 10",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            3,
+            1,
+            0,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Mi habitación · 11",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "La sala · 12",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            2,
+            4,
+            1,
+            3,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Mi habitación · 13",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            2,
+            3,
+            4,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "La sala · 14",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            5,
+            4,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Mi habitación · 15",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            0,
+            2,
+            4,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "La sala · 16",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            4,
+            2,
+            0,
+            3,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Mi habitación · 17",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            4,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "La sala · 18",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            4,
+            5,
+            1,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Mi habitación · 19",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            3,
+            4,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "La sala · 20",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            5,
+            0,
+            4,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Mi habitación · 21",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            0,
+            1,
+            4,
+            2,
+            3,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "La sala · 22",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            3,
+            1,
+            2,
+            0,
+            5,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Mi habitación · 23",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            1,
+            2,
+            4,
+            0,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "La sala · 24",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            3,
+            4,
+            0,
+            1,
+            2,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Mi habitación · 25",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            3,
+            4,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "La sala · 26",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            4,
+            2,
+            1,
+            3,
+            0,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Mi habitación · 27",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            2,
+            3,
+            4,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "La sala · 28",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            1,
+            4,
+            2,
+            5,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Mi habitación · 29",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            4,
+            2,
+            1,
+            3,
+            0,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "La sala · 30",
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            4,
+            5,
+            3,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G070",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "goal": 3,
+          "icons": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "images": [],
+          "buttons": [
+            "Buscar 🧸",
+            "Buscar 🛏️",
+            "Buscar 📚",
+            "Buscar 💡",
+            "Buscar 👟"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G070",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "goal": 4,
+          "icons": [
+            "💡",
+            "🧸",
+            "🛏️",
+            "📚",
+            "👟"
+          ],
+          "images": [],
+          "buttons": [
+            "Buscar 🧸",
+            "Buscar 🛏️",
+            "Buscar 📚",
+            "Buscar 💡",
+            "Buscar 👟"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G070",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "prompt": "Busca el objeto del modelo dentro de la habitación.",
+          "goal": 6,
+          "icons": [
+            "🕰️",
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🧺"
+          ],
+          "images": [],
+          "buttons": [
+            "Buscar 🪑",
+            "Buscar 🛋️",
+            "Buscar 📺",
+            "Buscar 🪴",
+            "Buscar 🕰️",
+            "Buscar 🧺"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0026",
+        "VIS-0228",
+        "VIS-0234",
+        "VIS-0236",
+        "VIS-0359",
+        "VIS-0472",
+        "VIS-0524",
+        "VIS-0532",
+        "VIS-0548",
+        "VIS-0619",
+        "VIS-0629",
+        "VIS-0638",
+        "VIS-0639",
+        "VIS-0640",
+        "VIS-0702",
+        "VIS-0791",
+        "VIS-0833",
+        "VIS-0834",
+        "VIS-0835",
+        "VIS-0836",
+        "VIS-0837",
+        "VIS-0838",
+        "VIS-0839",
+        "VIS-0840"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "👟",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💡",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📚",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📺",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🕰️",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🛋️",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🛏️",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧺",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪑",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪴",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G070-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G070-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G070.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G070",
+        "stage": 5,
+        "name": "Find It in the Room",
+        "icon": "🛏️",
+        "mode": "find",
+        "theme": "home",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "My room",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            0,
+            3,
+            4
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "The room",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            2,
+            4,
+            3,
+            1
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "My room · 3",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            4,
+            3,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "The room · 4",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            5,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "My room · 5",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            3,
+            4,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "The room · 6",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            0,
+            4,
+            5,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "My room · 7",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            0,
+            1,
+            4,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "The room · 8",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "My room · 9",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "The room · 10",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            3,
+            1,
+            0,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "My room · 11",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "The room · 12",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            2,
+            4,
+            1,
+            3,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "My room · 13",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            2,
+            3,
+            4,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "The room · 14",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            5,
+            4,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "My room · 15",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            0,
+            2,
+            4,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "The room · 16",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            4,
+            2,
+            0,
+            3,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "My room · 17",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            3,
+            0,
+            2,
+            4,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "The room · 18",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            4,
+            5,
+            1,
+            0,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "My room · 19",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            3,
+            4,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "The room · 20",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            5,
+            0,
+            4,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "My room · 21",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            0,
+            1,
+            4,
+            2,
+            3,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "The room · 22",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            3,
+            1,
+            2,
+            0,
+            5,
+            4
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "My room · 23",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            1,
+            2,
+            4,
+            0,
+            3,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "The room · 24",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            3,
+            4,
+            0,
+            1,
+            2,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "My room · 25",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            3,
+            4,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "The room · 26",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            4,
+            2,
+            1,
+            3,
+            0,
+            5
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "My room · 27",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            2,
+            3,
+            4,
+            1,
+            0,
+            2
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "The room · 28",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            1,
+            4,
+            2,
+            5,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "My room · 29",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "targets": [
+            4,
+            2,
+            1,
+            3,
+            0,
+            4
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "The room · 30",
+          "prompt": "Look for the model's object inside the room.",
+          "items": [
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🕰️",
+            "🧺"
+          ],
+          "targets": [
+            4,
+            5,
+            3,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G070",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "prompt": "Look for the model's object inside the room.",
+          "goal": 3,
+          "icons": [
+            "🧸",
+            "🛏️",
+            "📚",
+            "💡",
+            "👟"
+          ],
+          "images": [],
+          "buttons": [
+            "Search 🧸",
+            "Search 🛏️",
+            "Search 📚",
+            "Search 💡",
+            "Search 👟"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G070",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "prompt": "Look for the model's object inside the room.",
+          "goal": 4,
+          "icons": [
+            "💡",
+            "🧸",
+            "🛏️",
+            "📚",
+            "👟"
+          ],
+          "images": [],
+          "buttons": [
+            "Search 🧸",
+            "Search 🛏️",
+            "Search 📚",
+            "Search 💡",
+            "Search 👟"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G070",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G070.wav"
+          ],
+          "prompt": "Look for the model's object inside the room.",
+          "goal": 6,
+          "icons": [
+            "🕰️",
+            "🪑",
+            "🛋️",
+            "📺",
+            "🪴",
+            "🧺"
+          ],
+          "images": [],
+          "buttons": [
+            "Search 🪑",
+            "Search 🛋️",
+            "Search 📺",
+            "Search 🪴",
+            "Search 🕰️",
+            "Search 🧺"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0026",
+        "VIS-0228",
+        "VIS-0234",
+        "VIS-0236",
+        "VIS-0359",
+        "VIS-0472",
+        "VIS-0524",
+        "VIS-0532",
+        "VIS-0548",
+        "VIS-0619",
+        "VIS-0629",
+        "VIS-0638",
+        "VIS-0639",
+        "VIS-0640",
+        "VIS-0702",
+        "VIS-0791",
+        "VIS-0833",
+        "VIS-0834",
+        "VIS-0835",
+        "VIS-0836",
+        "VIS-0837",
+        "VIS-0838",
+        "VIS-0839",
+        "VIS-0840"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "👟",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💡",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📚",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📺",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🕰️",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🛋️",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🛏️",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧺",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪑",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪴",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G070-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G070-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G070.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

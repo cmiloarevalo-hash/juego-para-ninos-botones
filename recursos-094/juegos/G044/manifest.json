@@ -1,0 +1,1703 @@
+{
+  "id": "G044",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G044",
+        "stage": 3,
+        "name": "Avión de papel",
+        "icon": "✈️",
+        "mode": "swipe",
+        "theme": "sky",
+        "sound": "wind"
+      },
+      "niveles": [
+        {
+          "title": "Vuela alto",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1
+        },
+        {
+          "title": "Viaje por el cielo",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2
+        },
+        {
+          "title": "Vuela alto · 3",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Viaje por el cielo · 4",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "up",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Vuela alto · 5",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "up",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Viaje por el cielo · 6",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Vuela alto · 7",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "up",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Viaje por el cielo · 8",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Vuela alto · 9",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Viaje por el cielo · 10",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "left",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Vuela alto · 11",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "left",
+            "up",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Viaje por el cielo · 12",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Vuela alto · 13",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Viaje por el cielo · 14",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "right",
+            "up",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Vuela alto · 15",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Viaje por el cielo · 16",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "left",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Vuela alto · 17",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "up",
+            "right",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Viaje por el cielo · 18",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "up",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Vuela alto · 19",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "up",
+            "left",
+            "up",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Viaje por el cielo · 20",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "up",
+            "right",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Vuela alto · 21",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "right",
+            "up",
+            "right",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Viaje por el cielo · 22",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "up",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Vuela alto · 23",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "up",
+            "right",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Viaje por el cielo · 24",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "left",
+            "right",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Vuela alto · 25",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "left",
+            "right",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Viaje por el cielo · 26",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "right",
+            "up",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Vuela alto · 27",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "left",
+            "up",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Viaje por el cielo · 28",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "right",
+            "up",
+            "left",
+            "right",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Vuela alto · 29",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "up",
+            "right",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Viaje por el cielo · 30",
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G044",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "goal": 3,
+          "icons": [
+            "⬅️",
+            "⬆️",
+            "➡️"
+          ],
+          "images": [],
+          "buttons": [
+            "Mover hacia left",
+            "Mover hacia up",
+            "Mover hacia right"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G044",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "goal": 4,
+          "icons": [
+            "⬅️",
+            "⬆️",
+            "➡️"
+          ],
+          "images": [],
+          "buttons": [
+            "Mover hacia left",
+            "Mover hacia up",
+            "Mover hacia right"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G044",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "prompt": "Desliza el avión de papel hacia la nube, o toca una flecha.",
+          "goal": 6,
+          "icons": [
+            "⬅️",
+            "⬆️",
+            "➡️"
+          ],
+          "images": [],
+          "buttons": [
+            "Mover hacia left",
+            "Mover hacia up",
+            "Mover hacia right"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0133",
+        "VIS-0475",
+        "VIS-0485",
+        "VIS-0676",
+        "VIS-0677",
+        "VIS-0678",
+        "VIS-0679",
+        "VIS-0680"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "avatar",
+          "valor": "✈️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "☁️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "✈️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wind",
+        "parametros": [
+          294,
+          "sine",
+          0.2
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G044-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G044-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G044.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G044",
+        "stage": 3,
+        "name": "Paper Airplane",
+        "icon": "✈️",
+        "mode": "swipe",
+        "theme": "sky",
+        "sound": "wind"
+      },
+      "niveles": [
+        {
+          "title": "Fly high",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1
+        },
+        {
+          "title": "Travel through the sky",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2
+        },
+        {
+          "title": "Fly high · 3",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Travel through the sky · 4",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "up",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Fly high · 5",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "up",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Travel through the sky · 6",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Fly high · 7",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "up",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Travel through the sky · 8",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Fly high · 9",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Travel through the sky · 10",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "left",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Fly high · 11",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "left",
+            "up",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Travel through the sky · 12",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Fly high · 13",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Travel through the sky · 14",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "right",
+            "up",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Fly high · 15",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Travel through the sky · 16",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "left",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Fly high · 17",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "up",
+            "right",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Travel through the sky · 18",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "up",
+            "right",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Fly high · 19",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "up",
+            "left",
+            "up",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Travel through the sky · 20",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "up",
+            "right",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Fly high · 21",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "right",
+            "left",
+            "right",
+            "up",
+            "right",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Travel through the sky · 22",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "up",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Fly high · 23",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "up",
+            "right",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Travel through the sky · 24",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "left",
+            "right",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Fly high · 25",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "right",
+            "left",
+            "right",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Travel through the sky · 26",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "up",
+            "left",
+            "right",
+            "up",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Fly high · 27",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "left",
+            "up",
+            "left",
+            "up"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Travel through the sky · 28",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "right",
+            "up",
+            "left",
+            "right",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Fly high · 29",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "up",
+            "right",
+            "left"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Travel through the sky · 30",
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "items": [
+            "✈️",
+            "☁️"
+          ],
+          "directions": [
+            "left",
+            "up",
+            "right",
+            "left",
+            "up",
+            "right"
+          ],
+          "avatar": "✈️",
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G044",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "goal": 3,
+          "icons": [
+            "⬅️",
+            "⬆️",
+            "➡️"
+          ],
+          "images": [],
+          "buttons": [
+            "Move to left",
+            "Move to up",
+            "Move to right"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G044",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "goal": 4,
+          "icons": [
+            "⬅️",
+            "⬆️",
+            "➡️"
+          ],
+          "images": [],
+          "buttons": [
+            "Move to left",
+            "Move to up",
+            "Move to right"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G044",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G044.wav"
+          ],
+          "prompt": "Slide the paper plane into the cloud, or tap an arrow.",
+          "goal": 6,
+          "icons": [
+            "⬅️",
+            "⬆️",
+            "➡️"
+          ],
+          "images": [],
+          "buttons": [
+            "Move to left",
+            "Move to up",
+            "Move to right"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0133",
+        "VIS-0475",
+        "VIS-0485",
+        "VIS-0676",
+        "VIS-0677",
+        "VIS-0678",
+        "VIS-0679",
+        "VIS-0680"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "avatar",
+          "valor": "✈️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "☁️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "✈️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wind",
+        "parametros": [
+          294,
+          "sine",
+          0.2
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G044-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G044-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G044.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

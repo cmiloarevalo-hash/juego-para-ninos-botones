@@ -1,0 +1,1373 @@
+{
+  "id": "G003",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G03",
+        "key": "find",
+        "name": "Ovejitas escondidas",
+        "visual": "Bosque cálido con arbustos, troncos, flores y ovejitas con orejas visibles",
+        "palette": [
+          "#D4F0EA",
+          "#72AD83",
+          "#E9C8A7"
+        ],
+        "gesture": "Tocar escondites para descubrir ovejitas",
+        "unit": "ovejas",
+        "message": "Jesús me cuida",
+        "goals": [
+          3,
+          4,
+          5
+        ],
+        "special": "Agregar escondites vacíos y pistas; mostrar escenas por páginas de máximo 6 blancos.",
+        "assets": [
+          "bg_forest",
+          "bush",
+          "tree_trunk",
+          "rock",
+          "sheep",
+          "leaf_hint"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G03-L01",
+          "gameId": "G03",
+          "number": 1,
+          "chapter": "Amor",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 3,
+          "unit": "ovejas",
+          "params": {
+            "goal": 3,
+            "emptySpots": 0,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L02"
+        },
+        {
+          "id": "G03-L02",
+          "gameId": "G03",
+          "number": 2,
+          "chapter": "Amor",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 4,
+          "unit": "ovejas",
+          "params": {
+            "goal": 4,
+            "emptySpots": 1,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L03"
+        },
+        {
+          "id": "G03-L03",
+          "gameId": "G03",
+          "number": 3,
+          "chapter": "Amor",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 5,
+          "unit": "ovejas",
+          "params": {
+            "goal": 5,
+            "emptySpots": 2,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L04"
+        },
+        {
+          "id": "G03-L04",
+          "gameId": "G03",
+          "number": 4,
+          "chapter": "Amor",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 5,
+          "unit": "ovejas",
+          "params": {
+            "goal": 5,
+            "emptySpots": 2,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L05"
+        },
+        {
+          "id": "G03-L05",
+          "gameId": "G03",
+          "number": 5,
+          "chapter": "Amor",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 5,
+          "unit": "ovejas",
+          "params": {
+            "goal": 5,
+            "emptySpots": 2,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L06"
+        },
+        {
+          "id": "G03-L06",
+          "gameId": "G03",
+          "number": 6,
+          "chapter": "Amor",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 6,
+          "unit": "ovejas",
+          "params": {
+            "goal": 6,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L07"
+        },
+        {
+          "id": "G03-L07",
+          "gameId": "G03",
+          "number": 7,
+          "chapter": "Amor",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 6,
+          "unit": "ovejas",
+          "params": {
+            "goal": 6,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L08"
+        },
+        {
+          "id": "G03-L08",
+          "gameId": "G03",
+          "number": 8,
+          "chapter": "Amor",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 6,
+          "unit": "ovejas",
+          "params": {
+            "goal": 6,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L09"
+        },
+        {
+          "id": "G03-L09",
+          "gameId": "G03",
+          "number": 9,
+          "chapter": "Amor",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 7,
+          "unit": "ovejas",
+          "params": {
+            "goal": 7,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L10"
+        },
+        {
+          "id": "G03-L10",
+          "gameId": "G03",
+          "number": 10,
+          "chapter": "Amor",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 7,
+          "unit": "ovejas",
+          "params": {
+            "goal": 7,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L11"
+        },
+        {
+          "id": "G03-L11",
+          "gameId": "G03",
+          "number": 11,
+          "chapter": "Bondad",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 7,
+          "unit": "ovejas",
+          "params": {
+            "goal": 7,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L12"
+        },
+        {
+          "id": "G03-L12",
+          "gameId": "G03",
+          "number": 12,
+          "chapter": "Bondad",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 8,
+          "unit": "ovejas",
+          "params": {
+            "goal": 8,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L13"
+        },
+        {
+          "id": "G03-L13",
+          "gameId": "G03",
+          "number": 13,
+          "chapter": "Bondad",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 8,
+          "unit": "ovejas",
+          "params": {
+            "goal": 8,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L14"
+        },
+        {
+          "id": "G03-L14",
+          "gameId": "G03",
+          "number": 14,
+          "chapter": "Bondad",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 8,
+          "unit": "ovejas",
+          "params": {
+            "goal": 8,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L15"
+        },
+        {
+          "id": "G03-L15",
+          "gameId": "G03",
+          "number": 15,
+          "chapter": "Bondad",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 9,
+          "unit": "ovejas",
+          "params": {
+            "goal": 9,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L16"
+        },
+        {
+          "id": "G03-L16",
+          "gameId": "G03",
+          "number": 16,
+          "chapter": "Bondad",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 9,
+          "unit": "ovejas",
+          "params": {
+            "goal": 9,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L17"
+        },
+        {
+          "id": "G03-L17",
+          "gameId": "G03",
+          "number": 17,
+          "chapter": "Bondad",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 9,
+          "unit": "ovejas",
+          "params": {
+            "goal": 9,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L18"
+        },
+        {
+          "id": "G03-L18",
+          "gameId": "G03",
+          "number": 18,
+          "chapter": "Bondad",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 10,
+          "unit": "ovejas",
+          "params": {
+            "goal": 10,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L19"
+        },
+        {
+          "id": "G03-L19",
+          "gameId": "G03",
+          "number": 19,
+          "chapter": "Bondad",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 10,
+          "unit": "ovejas",
+          "params": {
+            "goal": 10,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L20"
+        },
+        {
+          "id": "G03-L20",
+          "gameId": "G03",
+          "number": 20,
+          "chapter": "Bondad",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 10,
+          "unit": "ovejas",
+          "params": {
+            "goal": 10,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L21"
+        },
+        {
+          "id": "G03-L21",
+          "gameId": "G03",
+          "number": 21,
+          "chapter": "Alegría",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 11,
+          "unit": "ovejas",
+          "params": {
+            "goal": 11,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L22"
+        },
+        {
+          "id": "G03-L22",
+          "gameId": "G03",
+          "number": 22,
+          "chapter": "Alegría",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 11,
+          "unit": "ovejas",
+          "params": {
+            "goal": 11,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L23"
+        },
+        {
+          "id": "G03-L23",
+          "gameId": "G03",
+          "number": 23,
+          "chapter": "Alegría",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 11,
+          "unit": "ovejas",
+          "params": {
+            "goal": 11,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L24"
+        },
+        {
+          "id": "G03-L24",
+          "gameId": "G03",
+          "number": 24,
+          "chapter": "Alegría",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 12,
+          "unit": "ovejas",
+          "params": {
+            "goal": 12,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L25"
+        },
+        {
+          "id": "G03-L25",
+          "gameId": "G03",
+          "number": 25,
+          "chapter": "Alegría",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 12,
+          "unit": "ovejas",
+          "params": {
+            "goal": 12,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L26"
+        },
+        {
+          "id": "G03-L26",
+          "gameId": "G03",
+          "number": 26,
+          "chapter": "Alegría",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 12,
+          "unit": "ovejas",
+          "params": {
+            "goal": 12,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L27"
+        },
+        {
+          "id": "G03-L27",
+          "gameId": "G03",
+          "number": 27,
+          "chapter": "Alegría",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 13,
+          "unit": "ovejas",
+          "params": {
+            "goal": 13,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L28"
+        },
+        {
+          "id": "G03-L28",
+          "gameId": "G03",
+          "number": 28,
+          "chapter": "Alegría",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 13,
+          "unit": "ovejas",
+          "params": {
+            "goal": 13,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L29"
+        },
+        {
+          "id": "G03-L29",
+          "gameId": "G03",
+          "number": 29,
+          "chapter": "Alegría",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 13,
+          "unit": "ovejas",
+          "params": {
+            "goal": 13,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": "G03-L30"
+        },
+        {
+          "id": "G03-L30",
+          "gameId": "G03",
+          "number": 30,
+          "chapter": "Alegría",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 14,
+          "unit": "ovejas",
+          "params": {
+            "goal": 14,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesús me cuida",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G03",
+          "n": 1,
+          "entry": [
+            "audio/es/find.wav"
+          ],
+          "goal": 3,
+          "screen": "JuegosNivelesPausaEscucha0 de 3",
+          "images": [],
+          "svgCount": 3
+        },
+        {
+          "id": "G03",
+          "n": 5,
+          "entry": [
+            "audio/es/find.wav"
+          ],
+          "goal": 5,
+          "screen": "JuegosNivelesPausaEscucha0 de 5",
+          "images": [],
+          "svgCount": 5
+        },
+        {
+          "id": "G03",
+          "n": 30,
+          "entry": [
+            "audio/es/find.wav"
+          ],
+          "goal": 14,
+          "screen": "JuegosNivelesPausaEscucha0 de 14",
+          "images": [],
+          "svgCount": 11
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0019",
+        "VIS-0020",
+        "VIS-0021",
+        "VIS-0022",
+        "VIS-0023",
+        "VIS-0024",
+        "VIS-0025",
+        "VIS-0026"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/find.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/find_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G03",
+        "key": "find",
+        "name": "Hidden Lambs",
+        "visual": "Warm forest with shrubs, trunks, flowers and sheep with visible ears",
+        "palette": [
+          "#D4F0EA",
+          "#72AD83",
+          "#E9C8A7"
+        ],
+        "gesture": "Touching hideouts to discover little sheep",
+        "unit": "sheep",
+        "message": "Jesus looks after me",
+        "goals": [
+          3,
+          4,
+          5
+        ],
+        "special": "Add empty hideouts and tracks; display scenes per page of maximum 6 whites.",
+        "assets": [
+          "bg_forest",
+          "bush",
+          "tree_trunk",
+          "rock",
+          "sheep",
+          "leaf_hint"
+        ]
+      },
+      "niveles": [
+        {
+          "id": "G03-L01",
+          "gameId": "G03",
+          "number": 1,
+          "chapter": "Love",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 3,
+          "unit": "sheep",
+          "params": {
+            "goal": 3,
+            "emptySpots": 0,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L02"
+        },
+        {
+          "id": "G03-L02",
+          "gameId": "G03",
+          "number": 2,
+          "chapter": "Love",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 4,
+          "unit": "sheep",
+          "params": {
+            "goal": 4,
+            "emptySpots": 1,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L03"
+        },
+        {
+          "id": "G03-L03",
+          "gameId": "G03",
+          "number": 3,
+          "chapter": "Love",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 5,
+          "unit": "sheep",
+          "params": {
+            "goal": 5,
+            "emptySpots": 2,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L04"
+        },
+        {
+          "id": "G03-L04",
+          "gameId": "G03",
+          "number": 4,
+          "chapter": "Love",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 5,
+          "unit": "sheep",
+          "params": {
+            "goal": 5,
+            "emptySpots": 2,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L05"
+        },
+        {
+          "id": "G03-L05",
+          "gameId": "G03",
+          "number": 5,
+          "chapter": "Love",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 5,
+          "unit": "sheep",
+          "params": {
+            "goal": 5,
+            "emptySpots": 2,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L06"
+        },
+        {
+          "id": "G03-L06",
+          "gameId": "G03",
+          "number": 6,
+          "chapter": "Love",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 6,
+          "unit": "sheep",
+          "params": {
+            "goal": 6,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L07"
+        },
+        {
+          "id": "G03-L07",
+          "gameId": "G03",
+          "number": 7,
+          "chapter": "Love",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 6,
+          "unit": "sheep",
+          "params": {
+            "goal": 6,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L08"
+        },
+        {
+          "id": "G03-L08",
+          "gameId": "G03",
+          "number": 8,
+          "chapter": "Love",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 6,
+          "unit": "sheep",
+          "params": {
+            "goal": 6,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L09"
+        },
+        {
+          "id": "G03-L09",
+          "gameId": "G03",
+          "number": 9,
+          "chapter": "Love",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 7,
+          "unit": "sheep",
+          "params": {
+            "goal": 7,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L10"
+        },
+        {
+          "id": "G03-L10",
+          "gameId": "G03",
+          "number": 10,
+          "chapter": "Love",
+          "scene": "g03_amor",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 7,
+          "unit": "sheep",
+          "params": {
+            "goal": 7,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 4000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L11"
+        },
+        {
+          "id": "G03-L11",
+          "gameId": "G03",
+          "number": 11,
+          "chapter": "Kindness",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 7,
+          "unit": "sheep",
+          "params": {
+            "goal": 7,
+            "emptySpots": 3,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L12"
+        },
+        {
+          "id": "G03-L12",
+          "gameId": "G03",
+          "number": 12,
+          "chapter": "Kindness",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 8,
+          "unit": "sheep",
+          "params": {
+            "goal": 8,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L13"
+        },
+        {
+          "id": "G03-L13",
+          "gameId": "G03",
+          "number": 13,
+          "chapter": "Kindness",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 8,
+          "unit": "sheep",
+          "params": {
+            "goal": 8,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L14"
+        },
+        {
+          "id": "G03-L14",
+          "gameId": "G03",
+          "number": 14,
+          "chapter": "Kindness",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 8,
+          "unit": "sheep",
+          "params": {
+            "goal": 8,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L15"
+        },
+        {
+          "id": "G03-L15",
+          "gameId": "G03",
+          "number": 15,
+          "chapter": "Kindness",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 9,
+          "unit": "sheep",
+          "params": {
+            "goal": 9,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L16"
+        },
+        {
+          "id": "G03-L16",
+          "gameId": "G03",
+          "number": 16,
+          "chapter": "Kindness",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 9,
+          "unit": "sheep",
+          "params": {
+            "goal": 9,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L17"
+        },
+        {
+          "id": "G03-L17",
+          "gameId": "G03",
+          "number": 17,
+          "chapter": "Kindness",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 9,
+          "unit": "sheep",
+          "params": {
+            "goal": 9,
+            "emptySpots": 4,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L18"
+        },
+        {
+          "id": "G03-L18",
+          "gameId": "G03",
+          "number": 18,
+          "chapter": "Kindness",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 10,
+          "unit": "sheep",
+          "params": {
+            "goal": 10,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L19"
+        },
+        {
+          "id": "G03-L19",
+          "gameId": "G03",
+          "number": 19,
+          "chapter": "Kindness",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 10,
+          "unit": "sheep",
+          "params": {
+            "goal": 10,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L20"
+        },
+        {
+          "id": "G03-L20",
+          "gameId": "G03",
+          "number": 20,
+          "chapter": "Kindness",
+          "scene": "g03_bondad",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 10,
+          "unit": "sheep",
+          "params": {
+            "goal": 10,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L21"
+        },
+        {
+          "id": "G03-L21",
+          "gameId": "G03",
+          "number": 21,
+          "chapter": "Joy",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 11,
+          "unit": "sheep",
+          "params": {
+            "goal": 11,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L22"
+        },
+        {
+          "id": "G03-L22",
+          "gameId": "G03",
+          "number": 22,
+          "chapter": "Joy",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 11,
+          "unit": "sheep",
+          "params": {
+            "goal": 11,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L23"
+        },
+        {
+          "id": "G03-L23",
+          "gameId": "G03",
+          "number": 23,
+          "chapter": "Joy",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 11,
+          "unit": "sheep",
+          "params": {
+            "goal": 11,
+            "emptySpots": 5,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L24"
+        },
+        {
+          "id": "G03-L24",
+          "gameId": "G03",
+          "number": 24,
+          "chapter": "Joy",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 12,
+          "unit": "sheep",
+          "params": {
+            "goal": 12,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L25"
+        },
+        {
+          "id": "G03-L25",
+          "gameId": "G03",
+          "number": 25,
+          "chapter": "Joy",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 12,
+          "unit": "sheep",
+          "params": {
+            "goal": 12,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L26"
+        },
+        {
+          "id": "G03-L26",
+          "gameId": "G03",
+          "number": 26,
+          "chapter": "Joy",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 12,
+          "unit": "sheep",
+          "params": {
+            "goal": 12,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L27"
+        },
+        {
+          "id": "G03-L27",
+          "gameId": "G03",
+          "number": 27,
+          "chapter": "Joy",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 13,
+          "unit": "sheep",
+          "params": {
+            "goal": 13,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L28"
+        },
+        {
+          "id": "G03-L28",
+          "gameId": "G03",
+          "number": 28,
+          "chapter": "Joy",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 13,
+          "unit": "sheep",
+          "params": {
+            "goal": 13,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L29"
+        },
+        {
+          "id": "G03-L29",
+          "gameId": "G03",
+          "number": 29,
+          "chapter": "Joy",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 13,
+          "unit": "sheep",
+          "params": {
+            "goal": 13,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": "G03-L30"
+        },
+        {
+          "id": "G03-L30",
+          "gameId": "G03",
+          "number": 30,
+          "chapter": "Joy",
+          "scene": "g03_alegria",
+          "status": "playable",
+          "mechanic": "find",
+          "goal": 14,
+          "unit": "sheep",
+          "params": {
+            "goal": 14,
+            "emptySpots": 6,
+            "maxSpotsPerScene": 6,
+            "hintAfterMs": 6000
+          },
+          "message": "Jesus looks after me",
+          "next": null
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G03",
+          "n": 1,
+          "entry": [
+            "audio/es/find.wav"
+          ],
+          "goal": 3,
+          "screen": "GamesLevelsPauseListen.0 of 3",
+          "images": [],
+          "svgCount": 3
+        },
+        {
+          "id": "G03",
+          "n": 5,
+          "entry": [
+            "audio/es/find.wav"
+          ],
+          "goal": 5,
+          "screen": "GamesLevelsPauseListen.0 of 5",
+          "images": [],
+          "svgCount": 5
+        },
+        {
+          "id": "G03",
+          "n": 30,
+          "entry": [
+            "audio/es/find.wav"
+          ],
+          "goal": 14,
+          "screen": "GamesLevelsPauseListen.0 of 14",
+          "images": [],
+          "svgCount": 11
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0019",
+        "VIS-0020",
+        "VIS-0021",
+        "VIS-0022",
+        "VIS-0023",
+        "VIS-0024",
+        "VIS-0026",
+        "VIS-0027"
+      ],
+      "simbolos_por_campo": [],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": null,
+        "parametros": null,
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/es/find.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/es/find_win.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/data/catalog.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/games/levels300.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "art/scenes.js",
+        "games/engines.js",
+        "games/levels300.js"
+      ]
+    }
+  }
+}

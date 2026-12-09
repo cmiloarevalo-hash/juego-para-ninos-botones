@@ -1,0 +1,2343 @@
+{
+  "id": "G082",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "Dinosaurios grandes, rocas y pistas contextualizadas.",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G082",
+        "stage": 7,
+        "name": "Dinosaurios escondidos",
+        "icon": "🦕",
+        "mode": "reveal",
+        "theme": "prehistoric",
+        "sound": "wood"
+      },
+      "niveles": [
+        {
+          "title": "Rocas antiguas",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🐾",
+            "🪨",
+            "🦕"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 0,
+          "variant": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Valle de dinosaurios",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦕",
+            "🦴",
+            "🦖"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 1,
+          "variant": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Rocas antiguas · 3",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🪨",
+            "🦖",
+            "🦕"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 2,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Valle de dinosaurios · 4",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦕",
+            "🥚",
+            "🦴"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 3,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Rocas antiguas · 5",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🐾",
+            "🦖",
+            "🥚"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 4,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Valle de dinosaurios · 6",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦕",
+            "🦴",
+            "🐾"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 5,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Rocas antiguas · 7",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🐾",
+            "🦖",
+            "🥚"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Valle de dinosaurios · 8",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦴",
+            "🌿",
+            "🥚"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 1,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Rocas antiguas · 9",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🐾",
+            "🦖",
+            "🪨"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 2,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Valle de dinosaurios · 10",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦖",
+            "🦴",
+            "🪨"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 3,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Rocas antiguas · 11",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🌿",
+            "🥚",
+            "🐾",
+            "🦴"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "patches": 4,
+          "qaDiscover": true,
+          "theme": 4,
+          "find": 1,
+          "targets": [
+            "🥚"
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Valle de dinosaurios · 12",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦴",
+            "🐾",
+            "🪨",
+            "🥚"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "patches": 4,
+          "qaDiscover": true,
+          "theme": 5,
+          "find": 1,
+          "targets": [
+            "🐾"
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Rocas antiguas · 13",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦖",
+            "🐾",
+            "🪨",
+            "🦕"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 4,
+          "qaDiscover": true,
+          "theme": 0,
+          "find": 1,
+          "targets": [
+            "🪨"
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Valle de dinosaurios · 14",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🥚",
+            "🌿",
+            "🐾",
+            "🦕"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 4,
+          "qaDiscover": true,
+          "theme": 1,
+          "find": 1,
+          "targets": [
+            "🦕"
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Rocas antiguas · 15",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦴",
+            "🐾",
+            "🥚",
+            "🪨"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 4,
+          "qaDiscover": true,
+          "theme": 2,
+          "find": 1,
+          "targets": [
+            "🥚"
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Valle de dinosaurios · 16",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🐾",
+            "🦖",
+            "🦕",
+            "🥚",
+            "🪨"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 3,
+          "find": 1,
+          "targets": [
+            "🦖"
+          ],
+          "goal": 6
+        },
+        {
+          "title": "Rocas antiguas · 17",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦕",
+            "🦴",
+            "🦖",
+            "🐾",
+            "🌿"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 4,
+          "find": 1,
+          "targets": [
+            "🦖"
+          ],
+          "goal": 6
+        },
+        {
+          "title": "Valle de dinosaurios · 18",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦖",
+            "🥚",
+            "🦕",
+            "🪨",
+            "🦴"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 5,
+          "find": 1,
+          "targets": [
+            "🥚"
+          ],
+          "goal": 6
+        },
+        {
+          "title": "Rocas antiguas · 19",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦕",
+            "🪨",
+            "🦴",
+            "🦖",
+            "🥚"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 0,
+          "find": 1,
+          "targets": [
+            "🦴"
+          ],
+          "goal": 6
+        },
+        {
+          "title": "Valle de dinosaurios · 20",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦖",
+            "🐾",
+            "🦕",
+            "🦴",
+            "🥚"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 1,
+          "find": 1,
+          "targets": [
+            "🦴"
+          ],
+          "goal": 6
+        },
+        {
+          "title": "Rocas antiguas · 21",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦕",
+            "🐾",
+            "🦖",
+            "🥚",
+            "🦴"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 2,
+          "find": 2,
+          "targets": [
+            "🥚",
+            "🐾"
+          ],
+          "goal": 7
+        },
+        {
+          "title": "Valle de dinosaurios · 22",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🐾",
+            "🦕",
+            "🥚",
+            "🦴",
+            "🦖"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 3,
+          "find": 2,
+          "targets": [
+            "🦖",
+            "🥚"
+          ],
+          "goal": 7
+        },
+        {
+          "title": "Rocas antiguas · 23",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🌿",
+            "🦕",
+            "🥚",
+            "🐾",
+            "🦴"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 4,
+          "find": 2,
+          "targets": [
+            "🥚",
+            "🐾"
+          ],
+          "goal": 7
+        },
+        {
+          "title": "Valle de dinosaurios · 24",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦖",
+            "🥚",
+            "🪨",
+            "🦕",
+            "🐾"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 5,
+          "find": 2,
+          "targets": [
+            "🐾",
+            "🥚"
+          ],
+          "goal": 7
+        },
+        {
+          "title": "Rocas antiguas · 25",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🪨",
+            "🦴",
+            "🐾",
+            "🥚",
+            "🦕"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 0,
+          "find": 2,
+          "targets": [
+            "🦴",
+            "🐾"
+          ],
+          "goal": 7
+        },
+        {
+          "title": "Valle de dinosaurios · 26",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🌿",
+            "🦖",
+            "🐾",
+            "🥚",
+            "🦴",
+            "🦕"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 6,
+          "qaDiscover": true,
+          "theme": 1,
+          "find": 2,
+          "targets": [
+            "🌿",
+            "🐾"
+          ],
+          "goal": 8
+        },
+        {
+          "title": "Rocas antiguas · 27",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦴",
+            "🦖",
+            "🪨",
+            "🐾",
+            "🥚",
+            "🦕"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 6,
+          "qaDiscover": true,
+          "theme": 2,
+          "find": 2,
+          "targets": [
+            "🪨",
+            "🐾"
+          ],
+          "goal": 8
+        },
+        {
+          "title": "Valle de dinosaurios · 28",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦴",
+            "🦖",
+            "🪨",
+            "🐾",
+            "🦕",
+            "🥚"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 6,
+          "qaDiscover": true,
+          "theme": 3,
+          "find": 2,
+          "targets": [
+            "🦴",
+            "🪨"
+          ],
+          "goal": 8
+        },
+        {
+          "title": "Rocas antiguas · 29",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🥚",
+            "🦖",
+            "🐾",
+            "🌿",
+            "🦕",
+            "🦴"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 6,
+          "qaDiscover": true,
+          "theme": 4,
+          "find": 2,
+          "targets": [
+            "🐾",
+            "🦕"
+          ],
+          "goal": 8
+        },
+        {
+          "title": "Valle de dinosaurios · 30",
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "items": [
+            "🦕",
+            "🦴",
+            "🪨",
+            "🐾",
+            "🦖",
+            "🥚"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 6,
+          "qaDiscover": true,
+          "theme": 5,
+          "find": 2,
+          "targets": [
+            "🦖",
+            "🪨"
+          ],
+          "goal": 8
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G082",
+          "n": 1,
+          "entry": [
+            "audio/qa/G082.wav"
+          ],
+          "listen": [
+            "audio/qa/G082.wav"
+          ],
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "goal": 3,
+          "icons": [
+            "🪨",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/rock.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Descubrir 1",
+            "Descubrir 2",
+            "Descubrir 3",
+            "Muéstrame una pista"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G082",
+          "n": 5,
+          "entry": [
+            "audio/qa/G082.wav"
+          ],
+          "listen": [
+            "audio/qa/G082.wav"
+          ],
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "goal": 3,
+          "icons": [
+            "🪨",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/rock.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Descubrir 1",
+            "Descubrir 2",
+            "Descubrir 3",
+            "Muéstrame una pista"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G082",
+          "n": 30,
+          "entry": [
+            "audio/qa/G082.wav"
+          ],
+          "listen": [
+            "audio/qa/G082.wav"
+          ],
+          "prompt": "Explora el mundo de los dinosaurios. Si aparece un modelo, busca su dibujo.",
+          "goal": 8,
+          "icons": [
+            "🪨",
+            "🦖",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/rock.png",
+            "art/visual-v2/trex.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Descubrir 1",
+            "Descubrir 2",
+            "Descubrir 3",
+            "Descubrir 4",
+            "Descubrir 5",
+            "Descubrir 6",
+            "Muéstrame una pista"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0129",
+        "VIS-0359",
+        "VIS-0368",
+        "VIS-0416",
+        "VIS-0425",
+        "VIS-0725",
+        "VIS-0733",
+        "VIS-0785",
+        "VIS-0958",
+        "VIS-0959",
+        "VIS-0960",
+        "VIS-0961",
+        "VIS-0962",
+        "VIS-0963",
+        "VIS-0964",
+        "VIS-0965",
+        "VIS-0966",
+        "VIS-0967",
+        "VIS-0968",
+        "VIS-0969",
+        "VIS-0970"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "cover",
+          "valor": "🌿",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "cover",
+          "valor": "🪨",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌿",
+          "niveles": [
+            8,
+            11,
+            14,
+            17,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐾",
+          "niveles": [
+            1,
+            5,
+            6,
+            7,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥚",
+          "niveles": [
+            4,
+            5,
+            7,
+            8,
+            11,
+            12,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦕",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦖",
+          "niveles": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            10,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            24,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦴",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪨",
+          "niveles": [
+            1,
+            3,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🌿",
+          "niveles": [
+            26
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐾",
+          "niveles": [
+            12,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🥚",
+          "niveles": [
+            11,
+            15,
+            18,
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🦕",
+          "niveles": [
+            14,
+            29
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🦖",
+          "niveles": [
+            16,
+            17,
+            22,
+            30
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🦴",
+          "niveles": [
+            19,
+            20,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🪨",
+          "niveles": [
+            13,
+            27,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wood",
+        "parametros": [
+          240,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G082-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G082-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G082.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G082.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [
+        {
+          "ruta_runtime": "art/visual-v2/copito.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/personajes/comun/copito.png",
+          "sha256": "e721c4d323521c288563f2a3af4d78c2b4b736948ada501420c6da7e817370d7"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/rock.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/naturaleza/comun/rock.png",
+          "sha256": "8ac2b52052b4b0f1d7b4ea41fad4faa52f6e6b9ef13fc89bde6c4441e799f86b"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/trex.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/animales/comun/trex.png",
+          "sha256": "8682530a7553b2fd2f4fe24a38e03e9f8a385b1066cb645d179e4eca2fecc307"
+        }
+      ],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G082",
+        "stage": 7,
+        "name": "Hidden Dinosaurs",
+        "icon": "🦕",
+        "mode": "reveal",
+        "theme": "prehistoric",
+        "sound": "wood"
+      },
+      "niveles": [
+        {
+          "title": "Ancient Rocks",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🐾",
+            "🪨",
+            "🦕"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 0,
+          "variant": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Dinosaurs Valley",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦕",
+            "🦴",
+            "🦖"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 1,
+          "variant": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Ancient Rocks · 3",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🪨",
+            "🦖",
+            "🦕"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 2,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Dinosaurs Valley · 4",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦕",
+            "🥚",
+            "🦴"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 3,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Ancient Rocks · 5",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🐾",
+            "🦖",
+            "🥚"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 4,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Dinosaurs Valley · 6",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦕",
+            "🦴",
+            "🐾"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 5,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Ancient Rocks · 7",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🐾",
+            "🦖",
+            "🥚"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 0,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Dinosaurs Valley · 8",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦴",
+            "🌿",
+            "🥚"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 1,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Ancient Rocks · 9",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🐾",
+            "🦖",
+            "🪨"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 2,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Dinosaurs Valley · 10",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦖",
+            "🦴",
+            "🪨"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "patches": 3,
+          "qaDiscover": true,
+          "theme": 3,
+          "find": 0,
+          "targets": [],
+          "goal": 3
+        },
+        {
+          "title": "Ancient Rocks · 11",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🌿",
+            "🥚",
+            "🐾",
+            "🦴"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "patches": 4,
+          "qaDiscover": true,
+          "theme": 4,
+          "find": 1,
+          "targets": [
+            "🥚"
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Dinosaurs Valley · 12",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦴",
+            "🐾",
+            "🪨",
+            "🥚"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "patches": 4,
+          "qaDiscover": true,
+          "theme": 5,
+          "find": 1,
+          "targets": [
+            "🐾"
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Ancient Rocks · 13",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦖",
+            "🐾",
+            "🪨",
+            "🦕"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 4,
+          "qaDiscover": true,
+          "theme": 0,
+          "find": 1,
+          "targets": [
+            "🪨"
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Dinosaurs Valley · 14",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🥚",
+            "🌿",
+            "🐾",
+            "🦕"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 4,
+          "qaDiscover": true,
+          "theme": 1,
+          "find": 1,
+          "targets": [
+            "🦕"
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Ancient Rocks · 15",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦴",
+            "🐾",
+            "🥚",
+            "🪨"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 4,
+          "qaDiscover": true,
+          "theme": 2,
+          "find": 1,
+          "targets": [
+            "🥚"
+          ],
+          "goal": 5
+        },
+        {
+          "title": "Dinosaurs Valley · 16",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🐾",
+            "🦖",
+            "🦕",
+            "🥚",
+            "🪨"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 3,
+          "find": 1,
+          "targets": [
+            "🦖"
+          ],
+          "goal": 6
+        },
+        {
+          "title": "Ancient Rocks · 17",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦕",
+            "🦴",
+            "🦖",
+            "🐾",
+            "🌿"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 4,
+          "find": 1,
+          "targets": [
+            "🦖"
+          ],
+          "goal": 6
+        },
+        {
+          "title": "Dinosaurs Valley · 18",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦖",
+            "🥚",
+            "🦕",
+            "🪨",
+            "🦴"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 5,
+          "find": 1,
+          "targets": [
+            "🥚"
+          ],
+          "goal": 6
+        },
+        {
+          "title": "Ancient Rocks · 19",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦕",
+            "🪨",
+            "🦴",
+            "🦖",
+            "🥚"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 0,
+          "find": 1,
+          "targets": [
+            "🦴"
+          ],
+          "goal": 6
+        },
+        {
+          "title": "Dinosaurs Valley · 20",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦖",
+            "🐾",
+            "🦕",
+            "🦴",
+            "🥚"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 1,
+          "find": 1,
+          "targets": [
+            "🦴"
+          ],
+          "goal": 6
+        },
+        {
+          "title": "Ancient Rocks · 21",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦕",
+            "🐾",
+            "🦖",
+            "🥚",
+            "🦴"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 2,
+          "find": 2,
+          "targets": [
+            "🥚",
+            "🐾"
+          ],
+          "goal": 7
+        },
+        {
+          "title": "Dinosaurs Valley · 22",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🐾",
+            "🦕",
+            "🥚",
+            "🦴",
+            "🦖"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 3,
+          "find": 2,
+          "targets": [
+            "🦖",
+            "🥚"
+          ],
+          "goal": 7
+        },
+        {
+          "title": "Ancient Rocks · 23",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🌿",
+            "🦕",
+            "🥚",
+            "🐾",
+            "🦴"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 4,
+          "find": 2,
+          "targets": [
+            "🥚",
+            "🐾"
+          ],
+          "goal": 7
+        },
+        {
+          "title": "Dinosaurs Valley · 24",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦖",
+            "🥚",
+            "🪨",
+            "🦕",
+            "🐾"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 5,
+          "find": 2,
+          "targets": [
+            "🐾",
+            "🥚"
+          ],
+          "goal": 7
+        },
+        {
+          "title": "Ancient Rocks · 25",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🪨",
+            "🦴",
+            "🐾",
+            "🥚",
+            "🦕"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 5,
+          "qaDiscover": true,
+          "theme": 0,
+          "find": 2,
+          "targets": [
+            "🦴",
+            "🐾"
+          ],
+          "goal": 7
+        },
+        {
+          "title": "Dinosaurs Valley · 26",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🌿",
+            "🦖",
+            "🐾",
+            "🥚",
+            "🦴",
+            "🦕"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 6,
+          "qaDiscover": true,
+          "theme": 1,
+          "find": 2,
+          "targets": [
+            "🌿",
+            "🐾"
+          ],
+          "goal": 8
+        },
+        {
+          "title": "Ancient Rocks · 27",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦴",
+            "🦖",
+            "🪨",
+            "🐾",
+            "🥚",
+            "🦕"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 6,
+          "qaDiscover": true,
+          "theme": 2,
+          "find": 2,
+          "targets": [
+            "🪨",
+            "🐾"
+          ],
+          "goal": 8
+        },
+        {
+          "title": "Dinosaurs Valley · 28",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦴",
+            "🦖",
+            "🪨",
+            "🐾",
+            "🦕",
+            "🥚"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 6,
+          "qaDiscover": true,
+          "theme": 3,
+          "find": 2,
+          "targets": [
+            "🦴",
+            "🪨"
+          ],
+          "goal": 8
+        },
+        {
+          "title": "Ancient Rocks · 29",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🥚",
+            "🦖",
+            "🐾",
+            "🌿",
+            "🦕",
+            "🦴"
+          ],
+          "cover": "🪨",
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 6,
+          "qaDiscover": true,
+          "theme": 4,
+          "find": 2,
+          "targets": [
+            "🐾",
+            "🦕"
+          ],
+          "goal": 8
+        },
+        {
+          "title": "Dinosaurs Valley · 30",
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "items": [
+            "🦕",
+            "🦴",
+            "🪨",
+            "🐾",
+            "🦖",
+            "🥚"
+          ],
+          "cover": "🌿",
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "patches": 6,
+          "qaDiscover": true,
+          "theme": 5,
+          "find": 2,
+          "targets": [
+            "🦖",
+            "🪨"
+          ],
+          "goal": 8
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G082",
+          "n": 1,
+          "entry": [
+            "audio/qa/G082.wav"
+          ],
+          "listen": [
+            "audio/qa/G082.wav"
+          ],
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "goal": 3,
+          "icons": [
+            "🪨",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/rock.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Reveal 1",
+            "Reveal 2",
+            "Reveal 3",
+            "Show a hint"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G082",
+          "n": 5,
+          "entry": [
+            "audio/qa/G082.wav"
+          ],
+          "listen": [
+            "audio/qa/G082.wav"
+          ],
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "goal": 3,
+          "icons": [
+            "🪨",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/rock.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Reveal 1",
+            "Reveal 2",
+            "Reveal 3",
+            "Show a hint"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G082",
+          "n": 30,
+          "entry": [
+            "audio/qa/G082.wav"
+          ],
+          "listen": [
+            "audio/qa/G082.wav"
+          ],
+          "prompt": "Explore the dinosaur world. If a model appears, find its matching picture.",
+          "goal": 8,
+          "icons": [
+            "🪨",
+            "🦖",
+            "💡"
+          ],
+          "images": [
+            "art/visual-v2/rock.png",
+            "art/visual-v2/trex.png",
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Reveal 1",
+            "Reveal 2",
+            "Reveal 3",
+            "Reveal 4",
+            "Reveal 5",
+            "Reveal 6",
+            "Show a hint"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0129",
+        "VIS-0359",
+        "VIS-0368",
+        "VIS-0416",
+        "VIS-0425",
+        "VIS-0725",
+        "VIS-0733",
+        "VIS-0785",
+        "VIS-0958",
+        "VIS-0959",
+        "VIS-0960",
+        "VIS-0961",
+        "VIS-0962",
+        "VIS-0963",
+        "VIS-0964",
+        "VIS-0965",
+        "VIS-0966",
+        "VIS-0967",
+        "VIS-0968",
+        "VIS-0969",
+        "VIS-0970"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "cover",
+          "valor": "🌿",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "cover",
+          "valor": "🪨",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌿",
+          "niveles": [
+            8,
+            11,
+            14,
+            17,
+            23,
+            26,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐾",
+          "niveles": [
+            1,
+            5,
+            6,
+            7,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🥚",
+          "niveles": [
+            4,
+            5,
+            7,
+            8,
+            11,
+            12,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦕",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦖",
+          "niveles": [
+            2,
+            3,
+            5,
+            7,
+            9,
+            10,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            24,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🦴",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪨",
+          "niveles": [
+            1,
+            3,
+            9,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            24,
+            25,
+            27,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🌿",
+          "niveles": [
+            26
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🐾",
+          "niveles": [
+            12,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🥚",
+          "niveles": [
+            11,
+            15,
+            18,
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🦕",
+          "niveles": [
+            14,
+            29
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🦖",
+          "niveles": [
+            16,
+            17,
+            22,
+            30
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🦴",
+          "niveles": [
+            19,
+            20,
+            25,
+            28
+          ]
+        },
+        {
+          "campo": "targets[]",
+          "valor": "🪨",
+          "niveles": [
+            13,
+            27,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wood",
+        "parametros": [
+          240,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G082-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G082-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G082.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G082.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [
+        {
+          "ruta_runtime": "art/visual-v2/copito.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/personajes/comun/copito.png",
+          "sha256": "e721c4d323521c288563f2a3af4d78c2b4b736948ada501420c6da7e817370d7"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/rock.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/naturaleza/comun/rock.png",
+          "sha256": "8ac2b52052b4b0f1d7b4ea41fad4faa52f6e6b9ef13fc89bde6c4441e799f86b"
+        },
+        {
+          "ruta_runtime": "art/visual-v2/trex.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/animales/comun/trex.png",
+          "sha256": "8682530a7553b2fd2f4fe24a38e03e9f8a385b1066cb645d179e4eca2fecc307"
+        }
+      ],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2575 @@
+{
+  "id": "G040",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "Caja y estante reconocibles, objetos de clasificación congruentes.",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G040",
+        "stage": 2,
+        "name": "Ordena los juguetes",
+        "icon": "🧸",
+        "mode": "bins",
+        "theme": "playroom",
+        "sound": "wood"
+      },
+      "niveles": [
+        {
+          "title": "Juguetes y libros",
+          "prompt": "Lleva los juguetes a la caja y los libros al estante.",
+          "items": [
+            "🧸",
+            "📚",
+            "🚗",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "El rincón de juego",
+          "prompt": "Guarda ropa, juguetes y libros en sus lugares.",
+          "items": [
+            "👕",
+            "🧸",
+            "📗",
+            "🧦",
+            "🚂",
+            "📘"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Juguetes y libros · 3",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "📕",
+            "📚",
+            "🧸",
+            "🚗"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "El rincón de juego · 4",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "📘",
+            "📗",
+            "👕",
+            "🧦",
+            "🧸",
+            "🚂"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            2,
+            2,
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Juguetes y libros · 5",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🚗",
+            "🧸",
+            "📚",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "El rincón de juego · 6",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "👕",
+            "📗",
+            "🧦",
+            "🧸",
+            "🚂",
+            "📘"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            2,
+            0,
+            1,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Juguetes y libros · 7",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🚗",
+            "📚",
+            "🧸",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "El rincón de juego · 8",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🧦",
+            "📘",
+            "🧸",
+            "🚂",
+            "📗",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Juguetes y libros · 9",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "📕",
+            "📚",
+            "🚗",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "El rincón de juego · 10",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🧦",
+            "📘",
+            "📗",
+            "🚂",
+            "👕",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            2,
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Juguetes y libros · 11",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🚗",
+            "🧸",
+            "📕",
+            "📚"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "El rincón de juego · 12",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "📘",
+            "🚂",
+            "👕",
+            "📗",
+            "🧦",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Juguetes y libros · 13",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🧸",
+            "📕",
+            "🚗",
+            "📚"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "El rincón de juego · 14",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🚂",
+            "📘",
+            "🧸",
+            "🧦",
+            "👕",
+            "📗"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            2,
+            1,
+            0,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Juguetes y libros · 15",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "📕",
+            "🧸",
+            "📚",
+            "🚗"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "El rincón de juego · 16",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🚂",
+            "👕",
+            "📗",
+            "🧸",
+            "📘",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Juguetes y libros · 17",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "📕",
+            "📚",
+            "🧸",
+            "🚗"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "El rincón de juego · 18",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "👕",
+            "📘",
+            "📗",
+            "🧦",
+            "🧸",
+            "🚂"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            2,
+            2,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Juguetes y libros · 19",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🧸",
+            "🚗",
+            "📚",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "El rincón de juego · 20",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🧸",
+            "📗",
+            "🧦",
+            "👕",
+            "🚂",
+            "📘"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Juguetes y libros · 21",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "📚",
+            "🚗",
+            "🧸",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "El rincón de juego · 22",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "📘",
+            "🧦",
+            "🧸",
+            "🚂",
+            "📗",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Juguetes y libros · 23",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "📕",
+            "📚",
+            "🚗",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "El rincón de juego · 24",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🧸",
+            "🚂",
+            "📗",
+            "🧦",
+            "📘",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            1,
+            2,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Juguetes y libros · 25",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "📚",
+            "🚗",
+            "📕",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "El rincón de juego · 26",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🚂",
+            "🧦",
+            "👕",
+            "📘",
+            "📗",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Juguetes y libros · 27",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🧸",
+            "📕",
+            "🚗",
+            "📚"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "El rincón de juego · 28",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🧸",
+            "📘",
+            "🚂",
+            "🧦",
+            "👕",
+            "📗"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            2,
+            1,
+            0,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Juguetes y libros · 29",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🚗",
+            "🧸",
+            "📕",
+            "📚"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "El rincón de juego · 30",
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "items": [
+            "🚂",
+            "📗",
+            "🧸",
+            "👕",
+            "📘",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            2,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G040",
+          "n": 1,
+          "entry": [
+            "audio/extra/G040-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G040-1.wav"
+          ],
+          "prompt": "Lleva los juguetes a la caja y los libros al estante.",
+          "goal": 4,
+          "icons": [
+            "🧺",
+            "📚",
+            "🧸",
+            "🚗",
+            "📕"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Caja de juguetes",
+            "Estante de libros",
+            "Guardar objeto 1",
+            "Guardar objeto 2",
+            "Guardar objeto 3",
+            "Guardar objeto 4"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G040",
+          "n": 5,
+          "entry": [
+            "audio/guide/bins.wav"
+          ],
+          "listen": [
+            "audio/guide/bins.wav"
+          ],
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "goal": 4,
+          "icons": [
+            "🧺",
+            "📚",
+            "🚗",
+            "🧸",
+            "📕"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Caja de juguetes",
+            "Estante de libros",
+            "Guardar objeto 1",
+            "Guardar objeto 2",
+            "Guardar objeto 3",
+            "Guardar objeto 4"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G040",
+          "n": 30,
+          "entry": [
+            "audio/guide/bins.wav"
+          ],
+          "listen": [
+            "audio/guide/bins.wav"
+          ],
+          "prompt": "Guarda cada objeto en su recipiente.",
+          "goal": 6,
+          "icons": [
+            "🧺",
+            "📦",
+            "📚",
+            "🚂",
+            "📗",
+            "🧸",
+            "👕",
+            "📘",
+            "🧦"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Cesta de ropa",
+            "Caja de juguetes",
+            "Estante de libros",
+            "Guardar objeto 1",
+            "Guardar objeto 2",
+            "Guardar objeto 3",
+            "Guardar objeto 4",
+            "Guardar objeto 5",
+            "Guardar objeto 6"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0236",
+        "VIS-0242",
+        "VIS-0530",
+        "VIS-0546",
+        "VIS-0629",
+        "VIS-0630",
+        "VIS-0631",
+        "VIS-0632",
+        "VIS-0633",
+        "VIS-0634",
+        "VIS-0635",
+        "VIS-0636",
+        "VIS-0637",
+        "VIS-0638",
+        "VIS-0639",
+        "VIS-0640",
+        "VIS-0641",
+        "VIS-0642",
+        "VIS-0643",
+        "VIS-0644",
+        "VIS-0645",
+        "VIS-0646",
+        "VIS-0647",
+        "VIS-0648",
+        "VIS-0649"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "bins[]",
+          "valor": "📚",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "bins[]",
+          "valor": "📦",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "bins[]",
+          "valor": "🧺",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👕",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📕",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📗",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📘",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📚",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚂",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚗",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧦",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wood",
+        "parametros": [
+          240,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G040-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G040-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/bins.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [
+        {
+          "ruta_runtime": "art/visual-v2/copito.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/personajes/comun/copito.png",
+          "sha256": "e721c4d323521c288563f2a3af4d78c2b4b736948ada501420c6da7e817370d7"
+        }
+      ],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G040",
+        "stage": 2,
+        "name": "Tidy Up the Toys",
+        "icon": "🧸",
+        "mode": "bins",
+        "theme": "playroom",
+        "sound": "wood"
+      },
+      "niveles": [
+        {
+          "title": "Toys and books",
+          "prompt": "Take the toys to the box and the books to the shelf.",
+          "items": [
+            "🧸",
+            "📚",
+            "🚗",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "The corner of game",
+          "prompt": "Keep clothes, toys and books in their places.",
+          "items": [
+            "👕",
+            "🧸",
+            "📗",
+            "🧦",
+            "🚂",
+            "📘"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Toys and books · 3",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "📕",
+            "📚",
+            "🧸",
+            "🚗"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "The corner of game · 4",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "📘",
+            "📗",
+            "👕",
+            "🧦",
+            "🧸",
+            "🚂"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            2,
+            2,
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Toys and books · 5",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🚗",
+            "🧸",
+            "📚",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "The corner of game · 6",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "👕",
+            "📗",
+            "🧦",
+            "🧸",
+            "🚂",
+            "📘"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            2,
+            0,
+            1,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Toys and books · 7",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🚗",
+            "📚",
+            "🧸",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "The corner of game · 8",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🧦",
+            "📘",
+            "🧸",
+            "🚂",
+            "📗",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Toys and books · 9",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "📕",
+            "📚",
+            "🚗",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "The corner of game · 10",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🧦",
+            "📘",
+            "📗",
+            "🚂",
+            "👕",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            2,
+            2,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Toys and books · 11",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🚗",
+            "🧸",
+            "📕",
+            "📚"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "The corner of game · 12",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "📘",
+            "🚂",
+            "👕",
+            "📗",
+            "🧦",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            2,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Toys and books · 13",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🧸",
+            "📕",
+            "🚗",
+            "📚"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "The corner of game · 14",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🚂",
+            "📘",
+            "🧸",
+            "🧦",
+            "👕",
+            "📗"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            2,
+            1,
+            0,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Toys and books · 15",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "📕",
+            "🧸",
+            "📚",
+            "🚗"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "The corner of game · 16",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🚂",
+            "👕",
+            "📗",
+            "🧸",
+            "📘",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Toys and books · 17",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "📕",
+            "📚",
+            "🧸",
+            "🚗"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "The corner of game · 18",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "👕",
+            "📘",
+            "📗",
+            "🧦",
+            "🧸",
+            "🚂"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            0,
+            2,
+            2,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Toys and books · 19",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🧸",
+            "🚗",
+            "📚",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "The corner of game · 20",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🧸",
+            "📗",
+            "🧦",
+            "👕",
+            "🚂",
+            "📘"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            2,
+            0,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Toys and books · 21",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "📚",
+            "🚗",
+            "🧸",
+            "📕"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "The corner of game · 22",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "📘",
+            "🧦",
+            "🧸",
+            "🚂",
+            "📗",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Toys and books · 23",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "📕",
+            "📚",
+            "🚗",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "The corner of game · 24",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🧸",
+            "🚂",
+            "📗",
+            "🧦",
+            "📘",
+            "👕"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            1,
+            2,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Toys and books · 25",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "📚",
+            "🚗",
+            "📕",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "The corner of game · 26",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🚂",
+            "🧦",
+            "👕",
+            "📘",
+            "📗",
+            "🧸"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Toys and books · 27",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🧸",
+            "📕",
+            "🚗",
+            "📚"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "The corner of game · 28",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🧸",
+            "📘",
+            "🚂",
+            "🧦",
+            "👕",
+            "📗"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            2,
+            1,
+            0,
+            0,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Toys and books · 29",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🚗",
+            "🧸",
+            "📕",
+            "📚"
+          ],
+          "bins": [
+            "🧺",
+            "📚"
+          ],
+          "targets": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "The corner of game · 30",
+          "prompt": "Put each object in its own container.",
+          "items": [
+            "🚂",
+            "📗",
+            "🧸",
+            "👕",
+            "📘",
+            "🧦"
+          ],
+          "bins": [
+            "🧺",
+            "📦",
+            "📚"
+          ],
+          "targets": [
+            1,
+            2,
+            1,
+            0,
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G040",
+          "n": 1,
+          "entry": [
+            "audio/extra/G040-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G040-1.wav"
+          ],
+          "prompt": "Take the toys to the box and the books to the shelf.",
+          "goal": 4,
+          "icons": [
+            "🧺",
+            "📚",
+            "🧸",
+            "🚗",
+            "📕"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Toy box",
+            "Bookshelf",
+            "Put away item 1",
+            "Put away item 2",
+            "Put away item 3",
+            "Put away item 4"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G040",
+          "n": 5,
+          "entry": [
+            "audio/guide/bins.wav"
+          ],
+          "listen": [
+            "audio/guide/bins.wav"
+          ],
+          "prompt": "Put each object in its own container.",
+          "goal": 4,
+          "icons": [
+            "🧺",
+            "📚",
+            "🚗",
+            "🧸",
+            "📕"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Toy box",
+            "Bookshelf",
+            "Put away item 1",
+            "Put away item 2",
+            "Put away item 3",
+            "Put away item 4"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G040",
+          "n": 30,
+          "entry": [
+            "audio/guide/bins.wav"
+          ],
+          "listen": [
+            "audio/guide/bins.wav"
+          ],
+          "prompt": "Put each object in its own container.",
+          "goal": 6,
+          "icons": [
+            "🧺",
+            "📦",
+            "📚",
+            "🚂",
+            "📗",
+            "🧸",
+            "👕",
+            "📘",
+            "🧦"
+          ],
+          "images": [
+            "art/visual-v2/copito.png"
+          ],
+          "buttons": [
+            "Laundry basket",
+            "Toy box",
+            "Bookshelf",
+            "Put away item 1",
+            "Put away item 2",
+            "Put away item 3",
+            "Put away item 4",
+            "Put away item 5",
+            "Put away item 6"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0236",
+        "VIS-0242",
+        "VIS-0530",
+        "VIS-0546",
+        "VIS-0629",
+        "VIS-0630",
+        "VIS-0631",
+        "VIS-0632",
+        "VIS-0633",
+        "VIS-0634",
+        "VIS-0635",
+        "VIS-0636",
+        "VIS-0637",
+        "VIS-0638",
+        "VIS-0639",
+        "VIS-0640",
+        "VIS-0641",
+        "VIS-0642",
+        "VIS-0643",
+        "VIS-0644",
+        "VIS-0645",
+        "VIS-0646",
+        "VIS-0647",
+        "VIS-0648",
+        "VIS-0649"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "bins[]",
+          "valor": "📚",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "bins[]",
+          "valor": "📦",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "bins[]",
+          "valor": "🧺",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👕",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📕",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📗",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📘",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📚",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚂",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🚗",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧦",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "wood",
+        "parametros": [
+          240,
+          "triangle",
+          0.12
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G040-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G040-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/bins.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [
+        {
+          "ruta_runtime": "art/visual-v2/copito.png",
+          "archivo_biblioteca": "biblioteca/visual/existentes/personajes/comun/copito.png",
+          "sha256": "e721c4d323521c288563f2a3af4d78c2b4b736948ada501420c6da7e817370d7"
+        }
+      ],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

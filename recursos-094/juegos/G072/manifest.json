@@ -1,0 +1,3135 @@
+{
+  "id": "G072",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G072",
+        "stage": 6,
+        "name": "Ayuda a un amigo",
+        "icon": "🤝",
+        "mode": "care",
+        "theme": "picnic",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "Amigo triste",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "🧸",
+            "💧",
+            "👂",
+            "❤️"
+          ],
+          "pet": "😢",
+          "steps": [
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "👂",
+            "🧸"
+          ]
+        },
+        {
+          "title": "Un amigo cansado",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "🛏️",
+            "❤️",
+            "💧",
+            "🌙"
+          ],
+          "pet": "🥱",
+          "steps": [
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "🛏️",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Amigo triste · 3",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "👂",
+            "💬",
+            "🧸",
+            "❤️"
+          ],
+          "pet": "😟",
+          "steps": [
+            0,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2,
+          "model": [
+            "👂",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 4",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "👂",
+            "💧",
+            "💬",
+            "❤️"
+          ],
+          "pet": "😮",
+          "steps": [
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3,
+          "model": [
+            "❤️",
+            "👂"
+          ]
+        },
+        {
+          "title": "Amigo triste · 5",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "❤️",
+            "👂",
+            "📖",
+            "🌷"
+          ],
+          "pet": "😔",
+          "steps": [
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4,
+          "model": [
+            "📖",
+            "👂"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 6",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "🪑",
+            "👂",
+            "💧",
+            "❤️"
+          ],
+          "pet": "😣",
+          "steps": [
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5,
+          "model": [
+            "💧",
+            "🪑"
+          ]
+        },
+        {
+          "title": "Amigo triste · 7",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "❤️",
+            "💬",
+            "🧸",
+            "👋"
+          ],
+          "pet": "😳",
+          "steps": [
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0,
+          "model": [
+            "🧸",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 8",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "👂",
+            "🖍️",
+            "❤️",
+            "🎨"
+          ],
+          "pet": "😞",
+          "steps": [
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1,
+          "model": [
+            "🖍️",
+            "👂"
+          ]
+        },
+        {
+          "title": "Amigo triste · 9",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "📖",
+            "❤️",
+            "🌙",
+            "🛏️"
+          ],
+          "pet": "😴",
+          "steps": [
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2,
+          "model": [
+            "🛏️",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 10",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "❤️",
+            "⚽",
+            "💧",
+            "👋"
+          ],
+          "pet": "😐",
+          "steps": [
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3,
+          "model": [
+            "⚽",
+            "💧"
+          ]
+        },
+        {
+          "title": "Amigo triste · 11",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "🧩",
+            "❤️",
+            "💬",
+            "👂"
+          ],
+          "pet": "😕",
+          "steps": [
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4,
+          "model": [
+            "💬",
+            "❤️",
+            "👂"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 12",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "💧",
+            "❤️",
+            "📖",
+            "🌼"
+          ],
+          "pet": "😌",
+          "steps": [
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5,
+          "model": [
+            "❤️",
+            "🌼",
+            "📖"
+          ]
+        },
+        {
+          "title": "Amigo triste · 13",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "🧸",
+            "💧",
+            "❤️",
+            "👂"
+          ],
+          "pet": "🥺",
+          "steps": [
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0,
+          "model": [
+            "👂",
+            "🧸",
+            "💧"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 14",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "🎁",
+            "👋",
+            "❤️",
+            "💌"
+          ],
+          "pet": "😊",
+          "steps": [
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1,
+          "model": [
+            "💌",
+            "👋",
+            "🎁"
+          ]
+        },
+        {
+          "title": "Amigo triste · 15",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "💧",
+            "🧸",
+            "👂",
+            "❤️"
+          ],
+          "pet": "😢",
+          "steps": [
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2,
+          "model": [
+            "❤️",
+            "🧸",
+            "💧"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 16",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "🛏️",
+            "❤️",
+            "💧",
+            "🌙"
+          ],
+          "pet": "🥱",
+          "steps": [
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3,
+          "model": [
+            "❤️",
+            "🌙",
+            "🛏️"
+          ]
+        },
+        {
+          "title": "Amigo triste · 17",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "👂",
+            "💬",
+            "❤️",
+            "🧸"
+          ],
+          "pet": "😟",
+          "steps": [
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4,
+          "model": [
+            "👂",
+            "❤️",
+            "🧸"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 18",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "👂",
+            "💧",
+            "💬",
+            "❤️"
+          ],
+          "pet": "😮",
+          "steps": [
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5,
+          "model": [
+            "💬",
+            "❤️",
+            "👂"
+          ]
+        },
+        {
+          "title": "Amigo triste · 19",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "📖",
+            "❤️",
+            "👂",
+            "🌷"
+          ],
+          "pet": "😔",
+          "steps": [
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0,
+          "model": [
+            "👂",
+            "🌷",
+            "📖"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 20",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "👂",
+            "🪑",
+            "💧",
+            "❤️"
+          ],
+          "pet": "😣",
+          "steps": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1,
+          "model": [
+            "👂",
+            "💧",
+            "🪑"
+          ]
+        },
+        {
+          "title": "Amigo triste · 21",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "❤️",
+            "💬",
+            "🧸",
+            "👋"
+          ],
+          "pet": "😳",
+          "steps": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2,
+          "model": [
+            "💬",
+            "👋",
+            "🧸",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 22",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "👂",
+            "🖍️",
+            "❤️",
+            "🎨"
+          ],
+          "pet": "😞",
+          "steps": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3,
+          "model": [
+            "👂",
+            "❤️",
+            "🖍️",
+            "🎨"
+          ]
+        },
+        {
+          "title": "Amigo triste · 23",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "📖",
+            "❤️",
+            "🌙",
+            "🛏️"
+          ],
+          "pet": "😴",
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4,
+          "model": [
+            "📖",
+            "❤️",
+            "🌙",
+            "🛏️"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 24",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "👋",
+            "❤️",
+            "💧",
+            "⚽"
+          ],
+          "pet": "😐",
+          "steps": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5,
+          "model": [
+            "❤️",
+            "💧",
+            "⚽",
+            "👋"
+          ]
+        },
+        {
+          "title": "Amigo triste · 25",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "❤️",
+            "🧩",
+            "💬",
+            "👂"
+          ],
+          "pet": "😕",
+          "steps": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0,
+          "model": [
+            "💬",
+            "❤️",
+            "🧩",
+            "👂"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 26",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "💧",
+            "❤️",
+            "📖",
+            "🌼"
+          ],
+          "pet": "😌",
+          "steps": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1,
+          "model": [
+            "📖",
+            "❤️",
+            "🌼",
+            "💧"
+          ]
+        },
+        {
+          "title": "Amigo triste · 27",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "🧸",
+            "💧",
+            "❤️",
+            "👂"
+          ],
+          "pet": "🥺",
+          "steps": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2,
+          "model": [
+            "🧸",
+            "❤️",
+            "👂",
+            "💧"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 28",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "🎁",
+            "👋",
+            "❤️",
+            "💌"
+          ],
+          "pet": "😊",
+          "steps": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3,
+          "model": [
+            "💌",
+            "🎁",
+            "👋",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Amigo triste · 29",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "💧",
+            "🧸",
+            "👂",
+            "❤️"
+          ],
+          "pet": "😢",
+          "steps": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4,
+          "model": [
+            "👂",
+            "💧",
+            "❤️",
+            "🧸"
+          ]
+        },
+        {
+          "title": "Un amigo cansado · 30",
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "items": [
+            "❤️",
+            "🛏️",
+            "💧",
+            "🌙"
+          ],
+          "pet": "🥱",
+          "steps": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5,
+          "model": [
+            "🌙",
+            "❤️",
+            "💧",
+            "🛏️"
+          ]
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G072",
+          "n": 1,
+          "entry": [
+            "audio/qa/G072.wav"
+          ],
+          "listen": [
+            "audio/qa/G072.wav"
+          ],
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "goal": 2,
+          "icons": [
+            "🧸",
+            "💧",
+            "👂",
+            "❤️",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir 🧸",
+            "Elegir 💧",
+            "Elegir 👂",
+            "Elegir ❤️",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G072",
+          "n": 5,
+          "entry": [
+            "audio/qa/G072.wav"
+          ],
+          "listen": [
+            "audio/qa/G072.wav"
+          ],
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "goal": 2,
+          "icons": [
+            "❤️",
+            "👂",
+            "📖",
+            "🌷",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir ❤️",
+            "Elegir 👂",
+            "Elegir 📖",
+            "Elegir 🌷",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G072",
+          "n": 30,
+          "entry": [
+            "audio/qa/G072.wav"
+          ],
+          "listen": [
+            "audio/qa/G072.wav"
+          ],
+          "prompt": "Sigue el modelo para acompañar a tu amigo. Pregunta antes de dar un abrazo. También puedes jugar libremente.",
+          "goal": 4,
+          "icons": [
+            "❤️",
+            "🛏️",
+            "💧",
+            "🌙",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir ❤️",
+            "Elegir 🛏️",
+            "Elegir 💧",
+            "Elegir 🌙",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0147",
+        "VIS-0168",
+        "VIS-0170",
+        "VIS-0188",
+        "VIS-0191",
+        "VIS-0200",
+        "VIS-0201",
+        "VIS-0208",
+        "VIS-0227",
+        "VIS-0231",
+        "VIS-0232",
+        "VIS-0234",
+        "VIS-0236",
+        "VIS-0246",
+        "VIS-0248",
+        "VIS-0249",
+        "VIS-0253",
+        "VIS-0311",
+        "VIS-0423",
+        "VIS-0493",
+        "VIS-0502",
+        "VIS-0521",
+        "VIS-0525",
+        "VIS-0622",
+        "VIS-0640",
+        "VIS-0738",
+        "VIS-0777",
+        "VIS-0791",
+        "VIS-0831",
+        "VIS-0836",
+        "VIS-0852",
+        "VIS-0854",
+        "VIS-0855",
+        "VIS-0856",
+        "VIS-0857",
+        "VIS-0858",
+        "VIS-0859",
+        "VIS-0860",
+        "VIS-0861",
+        "VIS-0862",
+        "VIS-0863",
+        "VIS-0864",
+        "VIS-0865",
+        "VIS-0866",
+        "VIS-0867",
+        "VIS-0868",
+        "VIS-0869",
+        "VIS-0870",
+        "VIS-0871",
+        "VIS-0872",
+        "VIS-0873",
+        "VIS-0874",
+        "VIS-0875",
+        "VIS-0876",
+        "VIS-0877",
+        "VIS-0878",
+        "VIS-0879",
+        "VIS-0880",
+        "VIS-0881",
+        "VIS-0882"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "❤️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            2,
+            9,
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎁",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎨",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👂",
+          "niveles": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            8,
+            11,
+            13,
+            15,
+            17,
+            18,
+            19,
+            20,
+            22,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👋",
+          "niveles": [
+            7,
+            10,
+            14,
+            21,
+            24,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💌",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            1,
+            2,
+            4,
+            6,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            20,
+            24,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💬",
+          "niveles": [
+            3,
+            4,
+            7,
+            11,
+            17,
+            18,
+            21,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📖",
+          "niveles": [
+            5,
+            9,
+            12,
+            19,
+            23,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🖍️",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🛏️",
+          "niveles": [
+            2,
+            9,
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧩",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            3,
+            7,
+            13,
+            15,
+            17,
+            21,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪑",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "⚽",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "❤️",
+          "niveles": [
+            2,
+            3,
+            4,
+            7,
+            9,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌙",
+          "niveles": [
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌷",
+          "niveles": [
+            19
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌼",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎁",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎨",
+          "niveles": [
+            22
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👂",
+          "niveles": [
+            1,
+            3,
+            4,
+            5,
+            8,
+            11,
+            13,
+            17,
+            18,
+            19,
+            20,
+            22,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👋",
+          "niveles": [
+            14,
+            21,
+            24,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "💌",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "💧",
+          "niveles": [
+            6,
+            10,
+            13,
+            15,
+            20,
+            24,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "💬",
+          "niveles": [
+            11,
+            18,
+            21,
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "📖",
+          "niveles": [
+            5,
+            12,
+            19,
+            23,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🖍️",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🛏️",
+          "niveles": [
+            2,
+            9,
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧩",
+          "niveles": [
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            7,
+            13,
+            15,
+            17,
+            21,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪑",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😊",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😌",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😐",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😔",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😕",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😞",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😟",
+          "niveles": [
+            3,
+            17
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😢",
+          "niveles": [
+            1,
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😣",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😮",
+          "niveles": [
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😳",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😴",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🥱",
+          "niveles": [
+            2,
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🥺",
+          "niveles": [
+            13,
+            27
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G072-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G072-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G072.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G072.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G072",
+        "stage": 6,
+        "name": "Help a Friend",
+        "icon": "🤝",
+        "mode": "care",
+        "theme": "picnic",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "Sad friend",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "🧸",
+            "💧",
+            "👂",
+            "❤️"
+          ],
+          "pet": "😢",
+          "steps": [
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "👂",
+            "🧸"
+          ]
+        },
+        {
+          "title": "A tired friend",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "🛏️",
+            "❤️",
+            "💧",
+            "🌙"
+          ],
+          "pet": "🥱",
+          "steps": [
+            0,
+            1
+          ],
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "🛏️",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Sad friend · 3",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "👂",
+            "💬",
+            "🧸",
+            "❤️"
+          ],
+          "pet": "😟",
+          "steps": [
+            0,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2,
+          "model": [
+            "👂",
+            "❤️"
+          ]
+        },
+        {
+          "title": "A tired friend · 4",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "👂",
+            "💧",
+            "💬",
+            "❤️"
+          ],
+          "pet": "😮",
+          "steps": [
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3,
+          "model": [
+            "❤️",
+            "👂"
+          ]
+        },
+        {
+          "title": "Sad friend · 5",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "❤️",
+            "👂",
+            "📖",
+            "🌷"
+          ],
+          "pet": "😔",
+          "steps": [
+            2,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4,
+          "model": [
+            "📖",
+            "👂"
+          ]
+        },
+        {
+          "title": "A tired friend · 6",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "🪑",
+            "👂",
+            "💧",
+            "❤️"
+          ],
+          "pet": "😣",
+          "steps": [
+            2,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5,
+          "model": [
+            "💧",
+            "🪑"
+          ]
+        },
+        {
+          "title": "Sad friend · 7",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "❤️",
+            "💬",
+            "🧸",
+            "👋"
+          ],
+          "pet": "😳",
+          "steps": [
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0,
+          "model": [
+            "🧸",
+            "❤️"
+          ]
+        },
+        {
+          "title": "A tired friend · 8",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "👂",
+            "🖍️",
+            "❤️",
+            "🎨"
+          ],
+          "pet": "😞",
+          "steps": [
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1,
+          "model": [
+            "🖍️",
+            "👂"
+          ]
+        },
+        {
+          "title": "Sad friend · 9",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "📖",
+            "❤️",
+            "🌙",
+            "🛏️"
+          ],
+          "pet": "😴",
+          "steps": [
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2,
+          "model": [
+            "🛏️",
+            "❤️"
+          ]
+        },
+        {
+          "title": "A tired friend · 10",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "❤️",
+            "⚽",
+            "💧",
+            "👋"
+          ],
+          "pet": "😐",
+          "steps": [
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3,
+          "model": [
+            "⚽",
+            "💧"
+          ]
+        },
+        {
+          "title": "Sad friend · 11",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "🧩",
+            "❤️",
+            "💬",
+            "👂"
+          ],
+          "pet": "😕",
+          "steps": [
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4,
+          "model": [
+            "💬",
+            "❤️",
+            "👂"
+          ]
+        },
+        {
+          "title": "A tired friend · 12",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "💧",
+            "❤️",
+            "📖",
+            "🌼"
+          ],
+          "pet": "😌",
+          "steps": [
+            1,
+            3,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5,
+          "model": [
+            "❤️",
+            "🌼",
+            "📖"
+          ]
+        },
+        {
+          "title": "Sad friend · 13",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "🧸",
+            "💧",
+            "❤️",
+            "👂"
+          ],
+          "pet": "🥺",
+          "steps": [
+            3,
+            0,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0,
+          "model": [
+            "👂",
+            "🧸",
+            "💧"
+          ]
+        },
+        {
+          "title": "A tired friend · 14",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "🎁",
+            "👋",
+            "❤️",
+            "💌"
+          ],
+          "pet": "😊",
+          "steps": [
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1,
+          "model": [
+            "💌",
+            "👋",
+            "🎁"
+          ]
+        },
+        {
+          "title": "Sad friend · 15",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "💧",
+            "🧸",
+            "👂",
+            "❤️"
+          ],
+          "pet": "😢",
+          "steps": [
+            3,
+            1,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2,
+          "model": [
+            "❤️",
+            "🧸",
+            "💧"
+          ]
+        },
+        {
+          "title": "A tired friend · 16",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "🛏️",
+            "❤️",
+            "💧",
+            "🌙"
+          ],
+          "pet": "🥱",
+          "steps": [
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3,
+          "model": [
+            "❤️",
+            "🌙",
+            "🛏️"
+          ]
+        },
+        {
+          "title": "Sad friend · 17",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "👂",
+            "💬",
+            "❤️",
+            "🧸"
+          ],
+          "pet": "😟",
+          "steps": [
+            0,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4,
+          "model": [
+            "👂",
+            "❤️",
+            "🧸"
+          ]
+        },
+        {
+          "title": "A tired friend · 18",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "👂",
+            "💧",
+            "💬",
+            "❤️"
+          ],
+          "pet": "😮",
+          "steps": [
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5,
+          "model": [
+            "💬",
+            "❤️",
+            "👂"
+          ]
+        },
+        {
+          "title": "Sad friend · 19",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "📖",
+            "❤️",
+            "👂",
+            "🌷"
+          ],
+          "pet": "😔",
+          "steps": [
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0,
+          "model": [
+            "👂",
+            "🌷",
+            "📖"
+          ]
+        },
+        {
+          "title": "A tired friend · 20",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "👂",
+            "🪑",
+            "💧",
+            "❤️"
+          ],
+          "pet": "😣",
+          "steps": [
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1,
+          "model": [
+            "👂",
+            "💧",
+            "🪑"
+          ]
+        },
+        {
+          "title": "Sad friend · 21",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "❤️",
+            "💬",
+            "🧸",
+            "👋"
+          ],
+          "pet": "😳",
+          "steps": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2,
+          "model": [
+            "💬",
+            "👋",
+            "🧸",
+            "❤️"
+          ]
+        },
+        {
+          "title": "A tired friend · 22",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "👂",
+            "🖍️",
+            "❤️",
+            "🎨"
+          ],
+          "pet": "😞",
+          "steps": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3,
+          "model": [
+            "👂",
+            "❤️",
+            "🖍️",
+            "🎨"
+          ]
+        },
+        {
+          "title": "Sad friend · 23",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "📖",
+            "❤️",
+            "🌙",
+            "🛏️"
+          ],
+          "pet": "😴",
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4,
+          "model": [
+            "📖",
+            "❤️",
+            "🌙",
+            "🛏️"
+          ]
+        },
+        {
+          "title": "A tired friend · 24",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "👋",
+            "❤️",
+            "💧",
+            "⚽"
+          ],
+          "pet": "😐",
+          "steps": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5,
+          "model": [
+            "❤️",
+            "💧",
+            "⚽",
+            "👋"
+          ]
+        },
+        {
+          "title": "Sad friend · 25",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "❤️",
+            "🧩",
+            "💬",
+            "👂"
+          ],
+          "pet": "😕",
+          "steps": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0,
+          "model": [
+            "💬",
+            "❤️",
+            "🧩",
+            "👂"
+          ]
+        },
+        {
+          "title": "A tired friend · 26",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "💧",
+            "❤️",
+            "📖",
+            "🌼"
+          ],
+          "pet": "😌",
+          "steps": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1,
+          "model": [
+            "📖",
+            "❤️",
+            "🌼",
+            "💧"
+          ]
+        },
+        {
+          "title": "Sad friend · 27",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "🧸",
+            "💧",
+            "❤️",
+            "👂"
+          ],
+          "pet": "🥺",
+          "steps": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2,
+          "model": [
+            "🧸",
+            "❤️",
+            "👂",
+            "💧"
+          ]
+        },
+        {
+          "title": "A tired friend · 28",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "🎁",
+            "👋",
+            "❤️",
+            "💌"
+          ],
+          "pet": "😊",
+          "steps": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3,
+          "model": [
+            "💌",
+            "🎁",
+            "👋",
+            "❤️"
+          ]
+        },
+        {
+          "title": "Sad friend · 29",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "💧",
+            "🧸",
+            "👂",
+            "❤️"
+          ],
+          "pet": "😢",
+          "steps": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4,
+          "model": [
+            "👂",
+            "💧",
+            "❤️",
+            "🧸"
+          ]
+        },
+        {
+          "title": "A tired friend · 30",
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "items": [
+            "❤️",
+            "🛏️",
+            "💧",
+            "🌙"
+          ],
+          "pet": "🥱",
+          "steps": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5,
+          "model": [
+            "🌙",
+            "❤️",
+            "💧",
+            "🛏️"
+          ]
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G072",
+          "n": 1,
+          "entry": [
+            "audio/qa/G072.wav"
+          ],
+          "listen": [
+            "audio/qa/G072.wav"
+          ],
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "goal": 2,
+          "icons": [
+            "🧸",
+            "💧",
+            "👂",
+            "❤️",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose 🧸",
+            "Choose 💧",
+            "Choose 👂",
+            "Choose ❤️",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G072",
+          "n": 5,
+          "entry": [
+            "audio/qa/G072.wav"
+          ],
+          "listen": [
+            "audio/qa/G072.wav"
+          ],
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "goal": 2,
+          "icons": [
+            "❤️",
+            "👂",
+            "📖",
+            "🌷",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose ❤️",
+            "Choose 👂",
+            "Choose 📖",
+            "Choose 🌷",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G072",
+          "n": 30,
+          "entry": [
+            "audio/qa/G072.wav"
+          ],
+          "listen": [
+            "audio/qa/G072.wav"
+          ],
+          "prompt": "Follow the pictures to help your friend. Ask before giving a hug. You can also play freely.",
+          "goal": 4,
+          "icons": [
+            "❤️",
+            "🛏️",
+            "💧",
+            "🌙",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose ❤️",
+            "Choose 🛏️",
+            "Choose 💧",
+            "Choose 🌙",
+            "Free play"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0147",
+        "VIS-0168",
+        "VIS-0170",
+        "VIS-0188",
+        "VIS-0191",
+        "VIS-0200",
+        "VIS-0201",
+        "VIS-0208",
+        "VIS-0227",
+        "VIS-0231",
+        "VIS-0232",
+        "VIS-0234",
+        "VIS-0236",
+        "VIS-0246",
+        "VIS-0248",
+        "VIS-0249",
+        "VIS-0253",
+        "VIS-0311",
+        "VIS-0423",
+        "VIS-0493",
+        "VIS-0502",
+        "VIS-0521",
+        "VIS-0525",
+        "VIS-0622",
+        "VIS-0640",
+        "VIS-0738",
+        "VIS-0777",
+        "VIS-0791",
+        "VIS-0831",
+        "VIS-0836",
+        "VIS-0852",
+        "VIS-0854",
+        "VIS-0855",
+        "VIS-0856",
+        "VIS-0857",
+        "VIS-0858",
+        "VIS-0859",
+        "VIS-0860",
+        "VIS-0861",
+        "VIS-0862",
+        "VIS-0863",
+        "VIS-0864",
+        "VIS-0865",
+        "VIS-0866",
+        "VIS-0867",
+        "VIS-0868",
+        "VIS-0869",
+        "VIS-0870",
+        "VIS-0871",
+        "VIS-0872",
+        "VIS-0873",
+        "VIS-0874",
+        "VIS-0875",
+        "VIS-0876",
+        "VIS-0877",
+        "VIS-0878",
+        "VIS-0879",
+        "VIS-0880",
+        "VIS-0881",
+        "VIS-0882"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "⚽",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "❤️",
+          "niveles": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌙",
+          "niveles": [
+            2,
+            9,
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌷",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🌼",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎁",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🎨",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👂",
+          "niveles": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            8,
+            11,
+            13,
+            15,
+            17,
+            18,
+            19,
+            20,
+            22,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "👋",
+          "niveles": [
+            7,
+            10,
+            14,
+            21,
+            24,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💌",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💧",
+          "niveles": [
+            1,
+            2,
+            4,
+            6,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            20,
+            24,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "💬",
+          "niveles": [
+            3,
+            4,
+            7,
+            11,
+            17,
+            18,
+            21,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📖",
+          "niveles": [
+            5,
+            9,
+            12,
+            19,
+            23,
+            26
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🖍️",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🛏️",
+          "niveles": [
+            2,
+            9,
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧩",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            3,
+            7,
+            13,
+            15,
+            17,
+            21,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪑",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "⚽",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "❤️",
+          "niveles": [
+            2,
+            3,
+            4,
+            7,
+            9,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌙",
+          "niveles": [
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌷",
+          "niveles": [
+            19
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🌼",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎁",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🎨",
+          "niveles": [
+            22
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👂",
+          "niveles": [
+            1,
+            3,
+            4,
+            5,
+            8,
+            11,
+            13,
+            17,
+            18,
+            19,
+            20,
+            22,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "👋",
+          "niveles": [
+            14,
+            21,
+            24,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "💌",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "💧",
+          "niveles": [
+            6,
+            10,
+            13,
+            15,
+            20,
+            24,
+            26,
+            27,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "💬",
+          "niveles": [
+            11,
+            18,
+            21,
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "📖",
+          "niveles": [
+            5,
+            12,
+            19,
+            23,
+            26
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🖍️",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🛏️",
+          "niveles": [
+            2,
+            9,
+            16,
+            23,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧩",
+          "niveles": [
+            25
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            7,
+            13,
+            15,
+            17,
+            21,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪑",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😊",
+          "niveles": [
+            14,
+            28
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😌",
+          "niveles": [
+            12,
+            26
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😐",
+          "niveles": [
+            10,
+            24
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😔",
+          "niveles": [
+            5,
+            19
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😕",
+          "niveles": [
+            11,
+            25
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😞",
+          "niveles": [
+            8,
+            22
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😟",
+          "niveles": [
+            3,
+            17
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😢",
+          "niveles": [
+            1,
+            15,
+            29
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😣",
+          "niveles": [
+            6,
+            20
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😮",
+          "niveles": [
+            4,
+            18
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😳",
+          "niveles": [
+            7,
+            21
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "😴",
+          "niveles": [
+            9,
+            23
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🥱",
+          "niveles": [
+            2,
+            16,
+            30
+          ]
+        },
+        {
+          "campo": "pet",
+          "valor": "🥺",
+          "niveles": [
+            13,
+            27
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G072-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G072-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G072.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G072.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

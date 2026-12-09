@@ -1,0 +1,2527 @@
+{
+  "id": "G051",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "Comparaciones con el mismo objeto, escala relativa inequívoca; no cambiar forma al variar tamaño.",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G051",
+        "stage": 4,
+        "name": "Grande y pequeño",
+        "icon": "🐘",
+        "mode": "compare",
+        "theme": "lab",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "El más grande",
+          "prompt": "Toca el animal que se ve más grande.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.75
+            ],
+            [
+              0.8,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.7,
+              0.5
+            ]
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "El más pequeño",
+          "prompt": "Toca el objeto que se ve más pequeño.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              1.1,
+              0.5,
+              0.8
+            ],
+            [
+              0.55,
+              0.9,
+              1.1
+            ],
+            [
+              0.9,
+              1.1,
+              0.5
+            ]
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "El más grande · 3",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "El más pequeño · 4",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "El más grande · 5",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "El más pequeño · 6",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "El más grande · 7",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "El más pequeño · 8",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "El más grande · 9",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "El más pequeño · 10",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "El más grande · 11",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "El más pequeño · 12",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "El más grande · 13",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "El más pequeño · 14",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "El más grande · 15",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "El más pequeño · 16",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "El más grande · 17",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "El más pequeño · 18",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "El más grande · 19",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "El más pequeño · 20",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "El más grande · 21",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "El más pequeño · 22",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "El más grande · 23",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "El más pequeño · 24",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "El más grande · 25",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "El más pequeño · 26",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "El más grande · 27",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "El más pequeño · 28",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "El más grande · 29",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "El más pequeño · 30",
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G051",
+          "n": 1,
+          "entry": [
+            "audio/extra/G051-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G051-1.wav"
+          ],
+          "prompt": "Toca el animal que se ve más grande.",
+          "goal": 3,
+          "icons": [
+            "⬆️",
+            "🐘"
+          ],
+          "images": [],
+          "buttons": [
+            "Opción 1",
+            "Opción 2",
+            "Opción 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G051",
+          "n": 5,
+          "entry": [
+            "audio/guide/compare.wav"
+          ],
+          "listen": [
+            "audio/guide/compare.wav"
+          ],
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "goal": 3,
+          "icons": [
+            "⬆️",
+            "🐘"
+          ],
+          "images": [],
+          "buttons": [
+            "Opción 1",
+            "Opción 2",
+            "Opción 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G051",
+          "n": 30,
+          "entry": [
+            "audio/guide/compare.wav"
+          ],
+          "listen": [
+            "audio/guide/compare.wav"
+          ],
+          "prompt": "Elige el tamaño que indica el dibujo.",
+          "goal": 5,
+          "icons": [
+            "⬇️",
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Opción 1",
+            "Opción 2",
+            "Opción 3"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0184",
+        "VIS-0220",
+        "VIS-0481",
+        "VIS-0487",
+        "VIS-0679",
+        "VIS-0708",
+        "VIS-0709",
+        "VIS-0710"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐘",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G051-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G051-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/compare.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G051",
+        "stage": 4,
+        "name": "Big and Small",
+        "icon": "🐘",
+        "mode": "compare",
+        "theme": "lab",
+        "sound": "soft"
+      },
+      "niveles": [
+        {
+          "title": "The Biggest",
+          "prompt": "Tap the animal that looks bigger.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.75
+            ],
+            [
+              0.8,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.7,
+              0.5
+            ]
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "The smallest",
+          "prompt": "Tap the object that looks smaller.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              1.1,
+              0.5,
+              0.8
+            ],
+            [
+              0.55,
+              0.9,
+              1.1
+            ],
+            [
+              0.9,
+              1.1,
+              0.5
+            ]
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "The Biggest · 3",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "The smallest · 4",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "The Biggest · 5",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "The smallest · 6",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "The Biggest · 7",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "The smallest · 8",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "The Biggest · 9",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "The smallest · 10",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "The Biggest · 11",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "The smallest · 12",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "The Biggest · 13",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "The smallest · 14",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "The Biggest · 15",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "The smallest · 16",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "The Biggest · 17",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "The smallest · 18",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "The Biggest · 19",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "The smallest · 20",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "The Biggest · 21",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "The smallest · 22",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "The Biggest · 23",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "The smallest · 24",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "The Biggest · 25",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "The smallest · 26",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "The Biggest · 27",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "The smallest · 28",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ],
+            [
+              1.1,
+              0.82,
+              0.55
+            ],
+            [
+              0.82,
+              0.55,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "The Biggest · 29",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🐘",
+            "🐘",
+            "🐘"
+          ],
+          "kind": "big",
+          "scales": [
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.82,
+              1.1,
+              0.55
+            ],
+            [
+              0.55,
+              1.1,
+              0.82
+            ]
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "The smallest · 30",
+          "prompt": "Choose the size indicated in the drawing.",
+          "items": [
+            "🍎",
+            "🍎",
+            "🍎"
+          ],
+          "kind": "small",
+          "scales": [
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              1.1,
+              0.55,
+              0.82
+            ],
+            [
+              0.55,
+              0.82,
+              1.1
+            ]
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G051",
+          "n": 1,
+          "entry": [
+            "audio/extra/G051-1.wav"
+          ],
+          "listen": [
+            "audio/extra/G051-1.wav"
+          ],
+          "prompt": "Tap the animal that looks bigger.",
+          "goal": 3,
+          "icons": [
+            "⬆️",
+            "🐘"
+          ],
+          "images": [],
+          "buttons": [
+            "Option 1",
+            "Option 2",
+            "Option 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G051",
+          "n": 5,
+          "entry": [
+            "audio/guide/compare.wav"
+          ],
+          "listen": [
+            "audio/guide/compare.wav"
+          ],
+          "prompt": "Choose the size indicated in the drawing.",
+          "goal": 3,
+          "icons": [
+            "⬆️",
+            "🐘"
+          ],
+          "images": [],
+          "buttons": [
+            "Option 1",
+            "Option 2",
+            "Option 3"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G051",
+          "n": 30,
+          "entry": [
+            "audio/guide/compare.wav"
+          ],
+          "listen": [
+            "audio/guide/compare.wav"
+          ],
+          "prompt": "Choose the size indicated in the drawing.",
+          "goal": 5,
+          "icons": [
+            "⬇️",
+            "🍎"
+          ],
+          "images": [],
+          "buttons": [
+            "Option 1",
+            "Option 2",
+            "Option 3"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0184",
+        "VIS-0220",
+        "VIS-0481",
+        "VIS-0487",
+        "VIS-0679",
+        "VIS-0708",
+        "VIS-0709",
+        "VIS-0710"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐘",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "soft",
+        "parametros": [
+          392,
+          "sine",
+          0.13
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G051-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G051-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/compare.wav",
+          "tipo": [
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

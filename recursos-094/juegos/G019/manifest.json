@@ -1,0 +1,2391 @@
+{
+  "id": "G019",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G019",
+        "stage": 0,
+        "name": "Orquesta de animales",
+        "icon": "🐦",
+        "mode": "listen",
+        "theme": "music",
+        "sound": "bird"
+      },
+      "niveles": [
+        {
+          "title": "¿Quién canta?",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Concierto del campo",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "¿Quién canta? · 3",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Concierto del campo · 4",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "¿Quién canta? · 5",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Concierto del campo · 6",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "¿Quién canta? · 7",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Concierto del campo · 8",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "¿Quién canta? · 9",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Concierto del campo · 10",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "¿Quién canta? · 11",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Concierto del campo · 12",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            3,
+            0,
+            2,
+            1,
+            3
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "¿Quién canta? · 13",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Concierto del campo · 14",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            3,
+            0,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "¿Quién canta? · 15",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Concierto del campo · 16",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            3,
+            1,
+            0,
+            2,
+            2
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "¿Quién canta? · 17",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1,
+            2
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Concierto del campo · 18",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            3,
+            3
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "¿Quién canta? · 19",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Concierto del campo · 20",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            3,
+            1
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "¿Quién canta? · 21",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Concierto del campo · 22",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            3,
+            2,
+            0,
+            0,
+            1
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "¿Quién canta? · 23",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            2,
+            1,
+            0
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Concierto del campo · 24",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "¿Quién canta? · 25",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Concierto del campo · 26",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            0,
+            3,
+            2,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "¿Quién canta? · 27",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Concierto del campo · 28",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            3,
+            0,
+            1,
+            2,
+            1,
+            3
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "¿Quién canta? · 29",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Pío pío",
+            "Muuu",
+            "Miau"
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Concierto del campo · 30",
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            3,
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "audio": [
+            "Guau guau",
+            "Bee bee",
+            "Cocorocó",
+            "Croac croac"
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G019",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🐦",
+            "🐄",
+            "🐱",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Ayuda",
+            "Escuchar 🐦",
+            "Escuchar 🐄",
+            "Escuchar 🐱",
+            "Conocer sonidos"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G019",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "goal": 4,
+          "icons": [
+            "🔊",
+            "🐦",
+            "🐄",
+            "🐱",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Ayuda",
+            "Escuchar 🐦",
+            "Escuchar 🐄",
+            "Escuchar 🐱",
+            "Conocer sonidos"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G019",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "prompt": "Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.",
+          "goal": 6,
+          "icons": [
+            "🔊",
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Escuchar",
+            "Opción 1",
+            "Opción 2",
+            "Opción 3",
+            "Opción 4",
+            "Ayuda",
+            "Escuchar 🐶",
+            "Escuchar 🐑",
+            "Escuchar 🐔",
+            "Escuchar 🐸",
+            "Conocer sonidos"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0115",
+        "VIS-0141",
+        "VIS-0142",
+        "VIS-0175",
+        "VIS-0176",
+        "VIS-0353",
+        "VIS-0354",
+        "VIS-0355",
+        "VIS-0356",
+        "VIS-0357",
+        "VIS-0358",
+        "VIS-0359",
+        "VIS-0360",
+        "VIS-0361",
+        "VIS-0362",
+        "VIS-0363",
+        "VIS-0364",
+        "VIS-0365"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🐄",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐔",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐸",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bird",
+        "parametros": [
+          660,
+          "sine",
+          0.1
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/effects/bird.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/cat.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/cow.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/dog.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/frog.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/hen.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/sheep.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-1-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-1-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-1-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-2-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-2-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-2-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-2-s3.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G019.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G019",
+        "stage": 0,
+        "name": "Animal Orchestra",
+        "icon": "🐦",
+        "mode": "listen",
+        "theme": "music",
+        "sound": "bird"
+      },
+      "niveles": [
+        {
+          "title": "Who's singing?",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1
+        },
+        {
+          "title": "Field concert",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2
+        },
+        {
+          "title": "Who's singing? · 3",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 3
+        },
+        {
+          "title": "Field concert · 4",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            3
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 4
+        },
+        {
+          "title": "Who's singing? · 5",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 5
+        },
+        {
+          "title": "Field concert · 6",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 6
+        },
+        {
+          "title": "Who's singing? · 7",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 7
+        },
+        {
+          "title": "Field concert · 8",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 8
+        },
+        {
+          "title": "Who's singing? · 9",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 9
+        },
+        {
+          "title": "Field concert · 10",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 10
+        },
+        {
+          "title": "Who's singing? · 11",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 11
+        },
+        {
+          "title": "Field concert · 12",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            3,
+            0,
+            2,
+            1,
+            3
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 12
+        },
+        {
+          "title": "Who's singing? · 13",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 13
+        },
+        {
+          "title": "Field concert · 14",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            3,
+            0,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 14
+        },
+        {
+          "title": "Who's singing? · 15",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 15
+        },
+        {
+          "title": "Field concert · 16",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            3,
+            1,
+            0,
+            2,
+            2
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 16
+        },
+        {
+          "title": "Who's singing? · 17",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            1,
+            2
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 17
+        },
+        {
+          "title": "Field concert · 18",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            0,
+            2,
+            3,
+            3
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 18
+        },
+        {
+          "title": "Who's singing? · 19",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 19
+        },
+        {
+          "title": "Field concert · 20",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            3,
+            1
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 20
+        },
+        {
+          "title": "Who's singing? · 21",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            2,
+            1,
+            0,
+            0,
+            1,
+            2
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 21
+        },
+        {
+          "title": "Field concert · 22",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            1,
+            3,
+            2,
+            0,
+            0,
+            1
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 22
+        },
+        {
+          "title": "Who's singing? · 23",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            1,
+            2,
+            0,
+            2,
+            1,
+            0
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 23
+        },
+        {
+          "title": "Field concert · 24",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            2,
+            0,
+            3,
+            1,
+            2,
+            1
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 24
+        },
+        {
+          "title": "Who's singing? · 25",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            1,
+            0,
+            2
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 25
+        },
+        {
+          "title": "Field concert · 26",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            0,
+            3,
+            2,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 26
+        },
+        {
+          "title": "Who's singing? · 27",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            2,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 27
+        },
+        {
+          "title": "Field concert · 28",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            3,
+            0,
+            1,
+            2,
+            1,
+            3
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 28
+        },
+        {
+          "title": "Who's singing? · 29",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐦",
+            "🐄",
+            "🐱"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "audio": [
+            "Chirp chirp",
+            "Moo",
+            "Meow"
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 29
+        },
+        {
+          "title": "Field concert · 30",
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "items": [
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸"
+          ],
+          "answer": [
+            3,
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "audio": [
+            "Woof woof",
+            "Baa baa",
+            "Cluck cluck",
+            "Ribbit ribbit"
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 30
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G019",
+          "n": 1,
+          "entry": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "goal": 3,
+          "icons": [
+            "🔊",
+            "🐦",
+            "🐄",
+            "🐱",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Help",
+            "Listen 🐦",
+            "Listen 🐄",
+            "Listen 🐱",
+            "Knowing Sounds"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G019",
+          "n": 5,
+          "entry": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "goal": 4,
+          "icons": [
+            "🔊",
+            "🐦",
+            "🐄",
+            "🐱",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Help",
+            "Listen 🐦",
+            "Listen 🐄",
+            "Listen 🐱",
+            "Knowing Sounds"
+          ],
+          "svgCount": 0
+        },
+        {
+          "id": "G019",
+          "n": 30,
+          "entry": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "listen": [
+            "audio/guide/r80-G019.wav"
+          ],
+          "prompt": "Tap the speaker, listen to the animal, and choose its picture. You can explore the sounds first.",
+          "goal": 6,
+          "icons": [
+            "🔊",
+            "🐶",
+            "🐑",
+            "🐔",
+            "🐸",
+            "💡",
+            "🎵"
+          ],
+          "images": [],
+          "buttons": [
+            "Listen",
+            "Option 1",
+            "Option 2",
+            "Option 3",
+            "Option 4",
+            "Help",
+            "Listen 🐶",
+            "Listen 🐑",
+            "Listen 🐔",
+            "Listen 🐸",
+            "Knowing Sounds"
+          ],
+          "svgCount": 0
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0109",
+        "VIS-0115",
+        "VIS-0141",
+        "VIS-0142",
+        "VIS-0175",
+        "VIS-0176",
+        "VIS-0353",
+        "VIS-0354",
+        "VIS-0355",
+        "VIS-0356",
+        "VIS-0357",
+        "VIS-0358",
+        "VIS-0359",
+        "VIS-0360",
+        "VIS-0361",
+        "VIS-0362",
+        "VIS-0363",
+        "VIS-0364",
+        "VIS-0365"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🐄",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐑",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐔",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐦",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐱",
+          "niveles": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19,
+            21,
+            23,
+            25,
+            27,
+            29
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐶",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🐸",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "bird",
+        "parametros": [
+          660,
+          "sine",
+          0.1
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/effects/bird.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/cat.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/cow.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/dog.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/frog.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/hen.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/effects/sheep.wav",
+          "tipo": [
+            "regla sound80"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-1-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-1-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-1-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-2-s0.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-2-s1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-2-s2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-2-s3.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G019-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G019.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}

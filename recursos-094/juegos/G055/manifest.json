@@ -1,0 +1,2959 @@
+{
+  "id": "G055",
+  "baseline": "0.9.4",
+  "estado": "LEVANTADO_NO_APROBADO",
+  "observacion_titular": "",
+  "requisitos_transversales": [
+    "Arte de alto detalle según ART-01/02/03",
+    "Modelo visual comprensible sin lectura",
+    "Controles esenciales sin scroll en juegos simples",
+    "Resultado final visible antes de celebración",
+    "Audio y texto congruentes; escucha humana pendiente"
+  ],
+  "idiomas": {
+    "es": {
+      "catalogo": {
+        "id": "G055",
+        "stage": 4,
+        "name": "Imanes curiosos",
+        "icon": "🧲",
+        "mode": "experiment",
+        "theme": "workshop",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "El imán atrae",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧸",
+            "🔩",
+            "🪵"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "🧸",
+            "🪵",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Mesa de imanes",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧸",
+            "🪵",
+            "📎"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "📎",
+            "🧸",
+            "🪵"
+          ]
+        },
+        {
+          "title": "El imán atrae · 3",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧲",
+            "🪵",
+            "🧸"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2,
+          "model": [
+            "🧲",
+            "🧸",
+            "🪵"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 4",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🍎",
+            "🔩",
+            "📎"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3,
+          "model": [
+            "🔩",
+            "🍎",
+            "📎"
+          ]
+        },
+        {
+          "title": "El imán atrae · 5",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🪵",
+            "🧲",
+            "🔩"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4,
+          "model": [
+            "🪵",
+            "🧲",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 6",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧲",
+            "🍎",
+            "🔩",
+            "📎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "near",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5,
+          "model": [
+            "🧲",
+            "🍎",
+            "🔩",
+            "📎"
+          ]
+        },
+        {
+          "title": "El imán atrae · 7",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧸",
+            "🍎",
+            "🪵",
+            "🧲"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0,
+          "model": [
+            "🪵",
+            "🍎",
+            "🧲",
+            "🧸"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 8",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "📎",
+            "🧲",
+            "🪵",
+            "🧸"
+          ],
+          "results": [
+            "near",
+            "near",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1,
+          "model": [
+            "🧸",
+            "🪵",
+            "🧲",
+            "📎"
+          ]
+        },
+        {
+          "title": "El imán atrae · 9",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "📎",
+            "🍎",
+            "🧲",
+            "🧸"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2,
+          "model": [
+            "🧲",
+            "🧸",
+            "📎",
+            "🍎"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 10",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🔩",
+            "🧸",
+            "🧲",
+            "🍎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3,
+          "model": [
+            "🔩",
+            "🧲",
+            "🍎",
+            "🧸"
+          ]
+        },
+        {
+          "title": "El imán atrae · 11",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🔩",
+            "🪵",
+            "🧸",
+            "🍎",
+            "🧲"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4,
+          "model": [
+            "🔩",
+            "🪵",
+            "🧲",
+            "🍎",
+            "🧸"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 12",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🪵",
+            "🧸",
+            "🔩",
+            "🧲",
+            "🍎"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5,
+          "model": [
+            "🧸",
+            "🍎",
+            "🔩",
+            "🪵",
+            "🧲"
+          ]
+        },
+        {
+          "title": "El imán atrae · 13",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🍎",
+            "🧸",
+            "🧲",
+            "🔩",
+            "🪵"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0,
+          "model": [
+            "🍎",
+            "🧸",
+            "🔩",
+            "🧲",
+            "🪵"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 14",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🍎",
+            "🧸",
+            "🔩",
+            "🪵",
+            "📎"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1,
+          "model": [
+            "🧸",
+            "🍎",
+            "🔩",
+            "🪵",
+            "📎"
+          ]
+        },
+        {
+          "title": "El imán atrae · 15",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🔩",
+            "🧸",
+            "🪵",
+            "📎",
+            "🍎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "stay",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2,
+          "model": [
+            "🍎",
+            "📎",
+            "🪵",
+            "🧸",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 16",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "📎",
+            "🧸",
+            "🪵",
+            "🧲",
+            "🔩",
+            "🍎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3,
+          "model": [
+            "🍎",
+            "🪵",
+            "📎",
+            "🔩",
+            "🧲",
+            "🧸"
+          ]
+        },
+        {
+          "title": "El imán atrae · 17",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧸",
+            "🔩",
+            "📎",
+            "🧲",
+            "🪵",
+            "🍎"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "near",
+            "near",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4,
+          "model": [
+            "🍎",
+            "🪵",
+            "📎",
+            "🧲",
+            "🧸",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 18",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧸",
+            "🪵",
+            "📎",
+            "🔩",
+            "🧲",
+            "🍎"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5,
+          "model": [
+            "🪵",
+            "🧲",
+            "🔩",
+            "🧸",
+            "🍎",
+            "📎"
+          ]
+        },
+        {
+          "title": "El imán atrae · 19",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🔩",
+            "🧲",
+            "📎",
+            "🪵",
+            "🍎",
+            "🧸"
+          ],
+          "results": [
+            "near",
+            "near",
+            "near",
+            "stay",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0,
+          "model": [
+            "🧲",
+            "🧸",
+            "📎",
+            "🔩",
+            "🍎",
+            "🪵"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 20",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🍎",
+            "🧲",
+            "🔩",
+            "📎",
+            "🪵",
+            "🧸"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "near",
+            "near",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1,
+          "model": [
+            "🧸",
+            "🔩",
+            "📎",
+            "🍎",
+            "🧲",
+            "🪵"
+          ]
+        },
+        {
+          "title": "El imán atrae · 21",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🪵",
+            "🍎",
+            "🧸",
+            "🧲",
+            "📎",
+            "🔩"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2,
+          "model": [
+            "🔩",
+            "🍎",
+            "🧸",
+            "🪵",
+            "🧲",
+            "📎"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 22",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧲",
+            "📎",
+            "🪵",
+            "🧸",
+            "🍎",
+            "🔩"
+          ],
+          "results": [
+            "near",
+            "near",
+            "stay",
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3,
+          "model": [
+            "🧸",
+            "🪵",
+            "📎",
+            "🍎",
+            "🧲",
+            "🔩"
+          ]
+        },
+        {
+          "title": "El imán atrae · 23",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧲",
+            "📎",
+            "🪵",
+            "🍎",
+            "🧸",
+            "🔩"
+          ],
+          "results": [
+            "near",
+            "near",
+            "stay",
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4,
+          "model": [
+            "🍎",
+            "🧸",
+            "🪵",
+            "🔩",
+            "📎",
+            "🧲"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 24",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "📎",
+            "🔩",
+            "🧲",
+            "🍎",
+            "🧸",
+            "🪵"
+          ],
+          "results": [
+            "near",
+            "near",
+            "near",
+            "stay",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5,
+          "model": [
+            "🧸",
+            "🧲",
+            "🪵",
+            "📎",
+            "🍎",
+            "🔩"
+          ]
+        },
+        {
+          "title": "El imán atrae · 25",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧸",
+            "🔩",
+            "🍎",
+            "📎",
+            "🧲",
+            "🪵"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "stay",
+            "near",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0,
+          "model": [
+            "📎",
+            "🪵",
+            "🍎",
+            "🧲",
+            "🧸",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 26",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🔩",
+            "🪵",
+            "🧸",
+            "🧲",
+            "🍎",
+            "📎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "stay",
+            "near",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1,
+          "model": [
+            "🧲",
+            "🍎",
+            "🪵",
+            "🔩",
+            "📎",
+            "🧸"
+          ]
+        },
+        {
+          "title": "El imán atrae · 27",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🍎",
+            "🧸",
+            "🧲",
+            "🔩",
+            "🪵",
+            "📎"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2,
+          "model": [
+            "📎",
+            "🧸",
+            "🧲",
+            "🍎",
+            "🪵",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 28",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🧸",
+            "🍎",
+            "🔩",
+            "🪵",
+            "📎",
+            "🧲"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "stay",
+            "near",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3,
+          "model": [
+            "🪵",
+            "🔩",
+            "🧲",
+            "🧸",
+            "🍎",
+            "📎"
+          ]
+        },
+        {
+          "title": "El imán atrae · 29",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "📎",
+            "🍎",
+            "🔩",
+            "🪵",
+            "🧸",
+            "🧲"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "near",
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4,
+          "model": [
+            "🍎",
+            "🧲",
+            "🔩",
+            "📎",
+            "🪵",
+            "🧸"
+          ]
+        },
+        {
+          "title": "Mesa de imanes · 30",
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "items": [
+            "🍎",
+            "🧸",
+            "🪵",
+            "📎",
+            "🔩",
+            "🧲"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5,
+          "model": [
+            "🪵",
+            "📎",
+            "🧸",
+            "🔩",
+            "🍎",
+            "🧲"
+          ]
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G055",
+          "n": 1,
+          "entry": [
+            "audio/qa/G055.wav"
+          ],
+          "listen": [
+            "audio/qa/G055.wav"
+          ],
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "goal": 3,
+          "icons": [
+            "🧸",
+            "🔩",
+            "🪵",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir 🧸",
+            "Elegir 🔩",
+            "Elegir 🪵",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G055",
+          "n": 5,
+          "entry": [
+            "audio/qa/G055.wav"
+          ],
+          "listen": [
+            "audio/qa/G055.wav"
+          ],
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "goal": 3,
+          "icons": [
+            "🪵",
+            "🧲",
+            "🔩",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir 🪵",
+            "Elegir 🧲",
+            "Elegir 🔩",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G055",
+          "n": 30,
+          "entry": [
+            "audio/qa/G055.wav"
+          ],
+          "listen": [
+            "audio/qa/G055.wav"
+          ],
+          "prompt": "Prueba los objetos del modelo junto al imán, uno a la vez. Observa el resultado.",
+          "goal": 6,
+          "icons": [
+            "🍎",
+            "🧸",
+            "🪵",
+            "📎",
+            "🔩",
+            "🧲",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Elegir 🍎",
+            "Elegir 🧸",
+            "Elegir 🪵",
+            "Elegir 📎",
+            "Elegir 🔩",
+            "Elegir 🧲",
+            "Juego libre"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0184",
+        "VIS-0209",
+        "VIS-0220",
+        "VIS-0236",
+        "VIS-0513",
+        "VIS-0519",
+        "VIS-0640",
+        "VIS-0730",
+        "VIS-0731",
+        "VIS-0735",
+        "VIS-0736",
+        "VIS-0737",
+        "VIS-0738",
+        "VIS-0739",
+        "VIS-0740",
+        "VIS-0741",
+        "VIS-0742",
+        "VIS-0743",
+        "VIS-0744",
+        "VIS-0745"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📎",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            9,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🔩",
+          "niveles": [
+            1,
+            4,
+            5,
+            6,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧲",
+          "niveles": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪵",
+          "niveles": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍎",
+          "niveles": [
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "📎",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            9,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🔩",
+          "niveles": [
+            1,
+            4,
+            5,
+            6,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧲",
+          "niveles": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪵",
+          "niveles": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G055-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G055-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G055.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G055.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/8a3ebf8f51daa2369ebd5a52e6723a1cc0dd471d/v080/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    },
+    "en": {
+      "catalogo": {
+        "id": "G055",
+        "stage": 4,
+        "name": "Curious Magnets",
+        "icon": "🧲",
+        "mode": "experiment",
+        "theme": "workshop",
+        "sound": "click"
+      },
+      "niveles": [
+        {
+          "title": "The magnet attracts",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧸",
+            "🔩",
+            "🪵"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "qaBand": 1,
+          "theme": 0,
+          "variant": 0,
+          "model": [
+            "🧸",
+            "🪵",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Magnet table",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧸",
+            "🪵",
+            "📎"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 2,
+          "qaBand": 1,
+          "theme": 1,
+          "variant": 0,
+          "model": [
+            "📎",
+            "🧸",
+            "🪵"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 3",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧲",
+            "🪵",
+            "🧸"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 3,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 2,
+          "model": [
+            "🧲",
+            "🧸",
+            "🪵"
+          ]
+        },
+        {
+          "title": "Magnet table · 4",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🍎",
+            "🔩",
+            "📎"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 4,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 3,
+          "model": [
+            "🔩",
+            "🍎",
+            "📎"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 5",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🪵",
+            "🧲",
+            "🔩"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 5,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 1,
+          "theme": 4,
+          "model": [
+            "🪵",
+            "🧲",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Magnet table · 6",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧲",
+            "🍎",
+            "🔩",
+            "📎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "near",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 6,
+          "chapter": 1,
+          "variant": 0,
+          "qaBand": 2,
+          "theme": 5,
+          "model": [
+            "🧲",
+            "🍎",
+            "🔩",
+            "📎"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 7",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧸",
+            "🍎",
+            "🪵",
+            "🧲"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 7,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 0,
+          "model": [
+            "🪵",
+            "🍎",
+            "🧲",
+            "🧸"
+          ]
+        },
+        {
+          "title": "Magnet table · 8",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "📎",
+            "🧲",
+            "🪵",
+            "🧸"
+          ],
+          "results": [
+            "near",
+            "near",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 8,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 1,
+          "model": [
+            "🧸",
+            "🪵",
+            "🧲",
+            "📎"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 9",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "📎",
+            "🍎",
+            "🧲",
+            "🧸"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 9,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 2,
+          "model": [
+            "🧲",
+            "🧸",
+            "📎",
+            "🍎"
+          ]
+        },
+        {
+          "title": "Magnet table · 10",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🔩",
+            "🧸",
+            "🧲",
+            "🍎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 10,
+          "chapter": 1,
+          "variant": 1,
+          "qaBand": 2,
+          "theme": 3,
+          "model": [
+            "🔩",
+            "🧲",
+            "🍎",
+            "🧸"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 11",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🔩",
+            "🪵",
+            "🧸",
+            "🍎",
+            "🧲"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 11,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 4,
+          "model": [
+            "🔩",
+            "🪵",
+            "🧲",
+            "🍎",
+            "🧸"
+          ]
+        },
+        {
+          "title": "Magnet table · 12",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🪵",
+            "🧸",
+            "🔩",
+            "🧲",
+            "🍎"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 12,
+          "chapter": 2,
+          "variant": 1,
+          "qaBand": 3,
+          "theme": 5,
+          "model": [
+            "🧸",
+            "🍎",
+            "🔩",
+            "🪵",
+            "🧲"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 13",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🍎",
+            "🧸",
+            "🧲",
+            "🔩",
+            "🪵"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 13,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 0,
+          "model": [
+            "🍎",
+            "🧸",
+            "🔩",
+            "🧲",
+            "🪵"
+          ]
+        },
+        {
+          "title": "Magnet table · 14",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🍎",
+            "🧸",
+            "🔩",
+            "🪵",
+            "📎"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 14,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 1,
+          "model": [
+            "🧸",
+            "🍎",
+            "🔩",
+            "🪵",
+            "📎"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 15",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🔩",
+            "🧸",
+            "🪵",
+            "📎",
+            "🍎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "stay",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 15,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 3,
+          "theme": 2,
+          "model": [
+            "🍎",
+            "📎",
+            "🪵",
+            "🧸",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Magnet table · 16",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "📎",
+            "🧸",
+            "🪵",
+            "🧲",
+            "🔩",
+            "🍎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 16,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 3,
+          "model": [
+            "🍎",
+            "🪵",
+            "📎",
+            "🔩",
+            "🧲",
+            "🧸"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 17",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧸",
+            "🔩",
+            "📎",
+            "🧲",
+            "🪵",
+            "🍎"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "near",
+            "near",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 17,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 4,
+          "model": [
+            "🍎",
+            "🪵",
+            "📎",
+            "🧲",
+            "🧸",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Magnet table · 18",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧸",
+            "🪵",
+            "📎",
+            "🔩",
+            "🧲",
+            "🍎"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 18,
+          "chapter": 2,
+          "variant": 2,
+          "qaBand": 4,
+          "theme": 5,
+          "model": [
+            "🪵",
+            "🧲",
+            "🔩",
+            "🧸",
+            "🍎",
+            "📎"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 19",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🔩",
+            "🧲",
+            "📎",
+            "🪵",
+            "🍎",
+            "🧸"
+          ],
+          "results": [
+            "near",
+            "near",
+            "near",
+            "stay",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 19,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 0,
+          "model": [
+            "🧲",
+            "🧸",
+            "📎",
+            "🔩",
+            "🍎",
+            "🪵"
+          ]
+        },
+        {
+          "title": "Magnet table · 20",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🍎",
+            "🧲",
+            "🔩",
+            "📎",
+            "🪵",
+            "🧸"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "near",
+            "near",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 20,
+          "chapter": 2,
+          "variant": 3,
+          "qaBand": 4,
+          "theme": 1,
+          "model": [
+            "🧸",
+            "🔩",
+            "📎",
+            "🍎",
+            "🧲",
+            "🪵"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 21",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🪵",
+            "🍎",
+            "🧸",
+            "🧲",
+            "📎",
+            "🔩"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 21,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 2,
+          "model": [
+            "🔩",
+            "🍎",
+            "🧸",
+            "🪵",
+            "🧲",
+            "📎"
+          ]
+        },
+        {
+          "title": "Magnet table · 22",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧲",
+            "📎",
+            "🪵",
+            "🧸",
+            "🍎",
+            "🔩"
+          ],
+          "results": [
+            "near",
+            "near",
+            "stay",
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 22,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 3,
+          "model": [
+            "🧸",
+            "🪵",
+            "📎",
+            "🍎",
+            "🧲",
+            "🔩"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 23",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧲",
+            "📎",
+            "🪵",
+            "🍎",
+            "🧸",
+            "🔩"
+          ],
+          "results": [
+            "near",
+            "near",
+            "stay",
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 23,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 4,
+          "model": [
+            "🍎",
+            "🧸",
+            "🪵",
+            "🔩",
+            "📎",
+            "🧲"
+          ]
+        },
+        {
+          "title": "Magnet table · 24",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "📎",
+            "🔩",
+            "🧲",
+            "🍎",
+            "🧸",
+            "🪵"
+          ],
+          "results": [
+            "near",
+            "near",
+            "near",
+            "stay",
+            "stay",
+            "stay"
+          ],
+          "voiceBase": 2,
+          "number": 24,
+          "chapter": 3,
+          "variant": 3,
+          "qaBand": 5,
+          "theme": 5,
+          "model": [
+            "🧸",
+            "🧲",
+            "🪵",
+            "📎",
+            "🍎",
+            "🔩"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 25",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧸",
+            "🔩",
+            "🍎",
+            "📎",
+            "🧲",
+            "🪵"
+          ],
+          "results": [
+            "stay",
+            "near",
+            "stay",
+            "near",
+            "near",
+            "stay"
+          ],
+          "voiceBase": 1,
+          "number": 25,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 5,
+          "theme": 0,
+          "model": [
+            "📎",
+            "🪵",
+            "🍎",
+            "🧲",
+            "🧸",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Magnet table · 26",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🔩",
+            "🪵",
+            "🧸",
+            "🧲",
+            "🍎",
+            "📎"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "stay",
+            "near",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 26,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 1,
+          "model": [
+            "🧲",
+            "🍎",
+            "🪵",
+            "🔩",
+            "📎",
+            "🧸"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 27",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🍎",
+            "🧸",
+            "🧲",
+            "🔩",
+            "🪵",
+            "📎"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 27,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 2,
+          "model": [
+            "📎",
+            "🧸",
+            "🧲",
+            "🍎",
+            "🪵",
+            "🔩"
+          ]
+        },
+        {
+          "title": "Magnet table · 28",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🧸",
+            "🍎",
+            "🔩",
+            "🪵",
+            "📎",
+            "🧲"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "near",
+            "stay",
+            "near",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 28,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 3,
+          "model": [
+            "🪵",
+            "🔩",
+            "🧲",
+            "🧸",
+            "🍎",
+            "📎"
+          ]
+        },
+        {
+          "title": "The magnet attracts · 29",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "📎",
+            "🍎",
+            "🔩",
+            "🪵",
+            "🧸",
+            "🧲"
+          ],
+          "results": [
+            "near",
+            "stay",
+            "near",
+            "stay",
+            "stay",
+            "near"
+          ],
+          "voiceBase": 1,
+          "number": 29,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 4,
+          "model": [
+            "🍎",
+            "🧲",
+            "🔩",
+            "📎",
+            "🪵",
+            "🧸"
+          ]
+        },
+        {
+          "title": "Magnet table · 30",
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "items": [
+            "🍎",
+            "🧸",
+            "🪵",
+            "📎",
+            "🔩",
+            "🧲"
+          ],
+          "results": [
+            "stay",
+            "stay",
+            "stay",
+            "near",
+            "near",
+            "near"
+          ],
+          "voiceBase": 2,
+          "number": 30,
+          "chapter": 3,
+          "variant": 4,
+          "qaBand": 6,
+          "theme": 5,
+          "model": [
+            "🪵",
+            "📎",
+            "🧸",
+            "🔩",
+            "🍎",
+            "🧲"
+          ]
+        }
+      ],
+      "muestras_renderizadas": [
+        {
+          "id": "G055",
+          "n": 1,
+          "entry": [
+            "audio/qa/G055.wav"
+          ],
+          "listen": [
+            "audio/qa/G055.wav"
+          ],
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "goal": 3,
+          "icons": [
+            "🧸",
+            "🔩",
+            "🪵",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose 🧸",
+            "Choose 🔩",
+            "Choose 🪵",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G055",
+          "n": 5,
+          "entry": [
+            "audio/qa/G055.wav"
+          ],
+          "listen": [
+            "audio/qa/G055.wav"
+          ],
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "goal": 3,
+          "icons": [
+            "🪵",
+            "🧲",
+            "🔩",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose 🪵",
+            "Choose 🧲",
+            "Choose 🔩",
+            "Free play"
+          ],
+          "svgCount": 1
+        },
+        {
+          "id": "G055",
+          "n": 30,
+          "entry": [
+            "audio/qa/G055.wav"
+          ],
+          "listen": [
+            "audio/qa/G055.wav"
+          ],
+          "prompt": "Try the objects in the model, one at a time, near the magnet. See what happens.",
+          "goal": 6,
+          "icons": [
+            "🍎",
+            "🧸",
+            "🪵",
+            "📎",
+            "🔩",
+            "🧲",
+            "🎨"
+          ],
+          "images": [],
+          "buttons": [
+            "Choose 🍎",
+            "Choose 🧸",
+            "Choose 🪵",
+            "Choose 📎",
+            "Choose 🔩",
+            "Choose 🧲",
+            "Free play"
+          ],
+          "svgCount": 1
+        }
+      ],
+      "recursos_visuales_ids": [
+        "VIS-0110",
+        "VIS-0184",
+        "VIS-0209",
+        "VIS-0220",
+        "VIS-0236",
+        "VIS-0513",
+        "VIS-0519",
+        "VIS-0640",
+        "VIS-0730",
+        "VIS-0731",
+        "VIS-0735",
+        "VIS-0736",
+        "VIS-0737",
+        "VIS-0738",
+        "VIS-0739",
+        "VIS-0740",
+        "VIS-0741",
+        "VIS-0742",
+        "VIS-0743",
+        "VIS-0744",
+        "VIS-0745"
+      ],
+      "simbolos_por_campo": [
+        {
+          "campo": "items[]",
+          "valor": "🍎",
+          "niveles": [
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "📎",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            9,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🔩",
+          "niveles": [
+            1,
+            4,
+            5,
+            6,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧲",
+          "niveles": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "items[]",
+          "valor": "🪵",
+          "niveles": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🍎",
+          "niveles": [
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "📎",
+          "niveles": [
+            2,
+            4,
+            6,
+            8,
+            9,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🔩",
+          "niveles": [
+            1,
+            4,
+            5,
+            6,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧲",
+          "niveles": [
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🧸",
+          "niveles": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        {
+          "campo": "model[]",
+          "valor": "🪵",
+          "niveles": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "relatos": [],
+      "sonido_motor": {
+        "categoria": "click",
+        "parametros": [
+          330,
+          "triangle",
+          0.07
+        ],
+        "nota": "Sintesis/efectos del motor; no inferir que todo evento usa esta categoria."
+      },
+      "audio_asociado": [
+        {
+          "ruta": "audio/extra/G055-1.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/extra/G055-2.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/guide/r80-G055.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso"
+          ]
+        },
+        {
+          "ruta": "audio/qa/G055.wav",
+          "tipo": [
+            "nombre de archivo; confirmar uso",
+            "solicitud observada"
+          ]
+        }
+      ],
+      "fuentes": [
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/catalog90.js",
+        "https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/blob/37fee23ecc496837bbf9becb267a0eb6706eeda9/idiomas/en/overlay/expansion/scenes080.js"
+      ],
+      "archivos_visuales_observados": [],
+      "fuentes_renderizado_adicionales": [
+        "expansion/core.js",
+        "expansion/modes-a.js",
+        "expansion/modes-b.js",
+        "expansion/scenes080.js",
+        "expansion/paint.js",
+        "expansion/art28.js"
+      ]
+    }
+  }
+}
