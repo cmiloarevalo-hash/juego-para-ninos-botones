@@ -21,3 +21,5 @@ Textos del proyecto Copito, sintetizados localmente con Piper 1.9.0 y el modelo 
 - [Modelo y ficha](https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/sharvard/medium), [Piper: guía de voces con datos de entrenamiento compatibles con uso comercial](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md). No se distribuyen el motor ni el modelo con el juego, solo los WAV producidos. La narración no representa a una persona real ni implica respaldo de los autores.
 
 Los pictogramas Unicode se renderizan con las fuentes disponibles del dispositivo; no se distribuyen archivos de fuentes de Apple, Microsoft o Google. El código, los textos y el arte vectorial propios del proyecto se distinguen de los recursos de terceros. 
+
+QA progression additions: rain.wav and shaker.wav are original procedural synthesis; English guided QA narration uses the same public-domain LJ Speech voice model as the existing English narration.

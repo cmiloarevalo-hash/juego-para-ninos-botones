@@ -259,3 +259,10 @@ body[data-view="settings"] .settings{max-height:85%;overflow:auto;touch-action:p
 .r80-build:has(.r80-empty-slot) .r80-build-targets{inset:0}.r80-build-slot.r80-empty-slot{min-height:54px;width:54px;min-width:48px}
 /* Press feedback must not displace the hit target from its anchored coordinates. */
 .r80-session button.r80-pipe-end:active,.r80-session button.r80-spot:active,.r80-session button.r80-discover-spot:active,.r80-session button.r80-room-item:active,.r80-session button.r80-reveal:active{transform:translate(-50%,-50%) scale(.97)!important}
+/* QA guided progression */
+.qa-model{width:100%;padding:7px 4px;background:#fffdf5;border:2px solid #ffffff;border-radius:14px;text-align:center;color:#334b64}.qa-model[hidden]{display:none}.qa-model-label{font-size:13px;font-weight:800;margin-bottom:4px}.qa-model-row{display:flex;justify-content:center;flex-wrap:wrap;gap:4px}.qa-model-item{min-width:31px;min-height:35px;display:grid;place-items:center;border:2px solid #e6dccd;border-radius:9px;background:#fff;box-sizing:border-box}.qa-model-item .ex-icon{font-size:23px;line-height:1}.qa-model-item.qa-current{border-color:#27754d;outline:2px solid #27754d;outline-offset:1px}.qa-model-item.qa-done{background:#c9ebd3;border-color:#70b488}.qa-model-item.qa-preview{background:#fff0ac;transform:scale(1.1)}.qa-music-keys{flex-wrap:wrap;justify-content:center}.qa-music-keys .r80-key{flex:1 1 42px;min-width:42px;min-height:70px}.qa-free{min-height:48px}.r80-session .qa-model{flex-shrink:0}
+
+.qa-reveal-wrong{animation:qaRevealFeedback .3s ease-out}@keyframes qaRevealFeedback{0%,100%{background:transparent}50%{background:#ffe6a4}}
+
+/* Stable hitboxes during feedback on positioned controls. */
+.ex-steer-spot.ex-wiggle,.ex-planet.ex-wiggle,.r80-room-item.ex-wiggle,.r80-pipe-end.ex-wiggle,.r80-build-slot.ex-wiggle,.r80-discover-spot.ex-wiggle,.r80-reveal.ex-wiggle{animation:qaStableFeedback .3s ease-out}@keyframes qaStableFeedback{50%{filter:brightness(1.12);outline:3px solid #e9b968}}

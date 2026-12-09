@@ -17,7 +17,7 @@ for(const kind of ['free','full']){
   const data=JSON.parse(vm.runInContext('JSON.stringify({stages:EX_STAGES,games:EX_GAMES})',box));const games=data.games.filter(g=>freeIds.includes(g.id));if(games.length!==10)throw Error('Free catalogue mismatch');
   fs.writeFileSync(cat,"'use strict';\nconst EX_STAGES="+JSON.stringify(data.stages)+";\nconst EX_GAMES="+JSON.stringify(games)+";\n");
   fs.writeFileSync(path.join(dest,'expansion/commercial-edition.js'),'const COMMERCIAL_FULL=false;\n');
-  for(const dir of ['extra','guide'])for(const f of fs.readdirSync(path.join(dest,'audio',dir))){const id=f.match(/G\d{3}/)?.[0];if(id&&!freeIds.includes(id))fs.unlinkSync(path.join(dest,'audio',dir,f));}
+  for(const dir of ['extra','guide','qa'])for(const f of fs.readdirSync(path.join(dest,'audio',dir))){const id=f.match(/G\d{3}/)?.[0];if(id&&!freeIds.includes(id))fs.unlinkSync(path.join(dest,'audio',dir,f));}
   const vi=path.join(dest,'expansion/voice-index.json');if(fs.existsSync(vi))fs.unlinkSync(vi);
  }
 }

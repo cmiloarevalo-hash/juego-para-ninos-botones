@@ -13,3 +13,4 @@ Grabaciones de animales obtenidas de Wikimedia Commons. Los WAV son adaptaciones
 | frog.wav | Captainstork — [Oophaga pumilio call](https://commons.wikimedia.org/wiki/File:Oophaga_pumilio_call.ogg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 
 Los archivos bell, door, phone, clock, car, train y drum son efectos acústicos originales sintetizados para este proyecto, no grabaciones de objetos ni palabras pronunciadas. Los nuevos relatos y las instrucciones se generan con voz de síntesis Microsoft Helena Desktop. No se modifican las opciones de voz del proyecto anterior.
+rain.wav y shaker.wav: efectos originales sintetizados mediante ruido filtrado y transitorios (qa/synthesize-effects.py); no contienen muestras externas.

@@ -52,7 +52,7 @@ EX_MODES.maze=s=>{
 EX_MODES.steer=s=>{
  let l=s.l,p=s.body,r=0;exGoal(l.path.length);let board=exEl('ex-steer-stage',p),avatar=exIcon(board,l.avatar,'ex-steer-avatar'),spots=exEl('ex-steer-spots',board),bs=[];
  const coords=[[17,25],[78,23],[28,72],[75,72]];
- l.items.forEach((x,i)=>{let b=exBtn(spots,x,"Destination "+(i+1),()=>{if(i!==l.path[r]){exShake(b);return}avatar.style.left=coords[i][0]+'%';avatar.style.top=coords[i][1]+'%';exNudge(b);if(!exStep()){r++;refresh()}},'ex-steer-spot',{label:false});b.style.left=coords[i][0]+'%';b.style.top=coords[i][1]+'%';bs.push(b)});
+ l.items.forEach((x,i)=>{let b=exBtn(spots,x,"Destination "+(i+1),()=>{if(i!==l.path[r]){exShake(b);return}avatar.style.left=coords[i][0]+'%';avatar.style.top=(coords[i][1]+(coords[i][1]<50?18:-18))+'%';exNudge(b);if(!exStep()){r++;refresh()}},'ex-steer-spot',{label:false});b.style.left=coords[i][0]+'%';b.style.top=coords[i][1]+'%';bs.push(b)});
  function refresh(){bs.forEach((b,i)=>exTarget(b,i===l.path[r]))}refresh();
  let move=null;
  avatar.addEventListener('pointerdown',e=>{if(!exActive())return;move={x:e.clientX,y:e.clientY};try{avatar.setPointerCapture(e.pointerId)}catch(_){}});
