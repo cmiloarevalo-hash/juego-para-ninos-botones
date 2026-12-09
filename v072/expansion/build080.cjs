@@ -1,0 +1,1 @@
+const fs=require('fs'),p=process.argv[2],s=fs.readFileSync(p,'utf8');const vm=require('vm');let box={EX_MODES:{},exInstruction(){},EX_GAMES:[],hud(){},cue(){},Object,JSON};vm.createContext(box);vm.runInContext(s,box);let out=vm.runInContext('({P80,STORY80,ids:Object.keys(R80)})',box);fs.writeFileSync(process.argv[3],JSON.stringify(out,null,2));console.log(out.ids.length)
