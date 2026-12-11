@@ -19,7 +19,7 @@ function guideSay(text,fallback,after){
  }catch(_){fallback()}
 }
 const recordedBaseSpeak=speak;
-speak=function(key,after){if(!prefs.voice)return;let text=baseVoiceText[key]||(key.endsWith('_win')?'¡Muy bien!':null);stopVoice();guideSay(text,()=>recordedBaseSpeak(key,after),after?()=>speak(after):null)};
+speak=function(key,after){if(!prefs.voice)return;if(key==="welcome"){recordedBaseSpeak(key,after);return}let text=baseVoiceText[key]||(key.endsWith('_win')?'¡Muy bien!':null);stopVoice();guideSay(text,()=>recordedBaseSpeak(key,after),after?()=>speak(after):null)};
 const recordedExInstruction=exInstruction;
 exInstruction=function(force=false){if(!exState||(!prefs.voice&&!force))return;exStopAudio();let s=exState;guideSay(s.l.prompt,()=>{if(exState===s)recordedExInstruction(force)})};
 const oldSettings070=settings;

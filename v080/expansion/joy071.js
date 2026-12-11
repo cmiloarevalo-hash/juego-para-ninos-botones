@@ -48,7 +48,7 @@ const kidCatalogue=catalog;
 catalog=function(page=0){
  let out=kidCatalogue(page),banner=ui.querySelector('.ex-catalog-banner');if(banner){
  const panel=exEl('kid-welcome',banner);kidCopito(panel,'accompany');exEl('kid-motto',panel,KID_MOTTO);
- let b=exBtn(panel,'🔊','Escucha',()=>kidGuide(KID_MOTTO,'motto071',true),'kid-reward-listen',{nav:true,sound:false});}
+ let b=exBtn(panel,'🔊','Prueba de voz IA',()=>{exStopAudio();recordedBaseSpeak('welcome')},'kid-reward-listen',{nav:true,sound:false});}
  return out
 };
 const kidMap=exMap;

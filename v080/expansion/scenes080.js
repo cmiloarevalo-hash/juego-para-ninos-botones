@@ -21,7 +21,7 @@ function listen80(s){let r=0;exGoal(s.l.answer.length);
  if(s.g.id==='G069'){let names=exBtn(s.body,'👂','Escuchar opciones',()=>exSpeak('audio/guide/r80-rhyme-options-'+s.l.voiceBase+'.wav',true),'r80-help',{sound:false});exGood(names,false)}if(['G019','G061'].includes(s.g.id)){let bank=exEl('r80-row',s.body);bank.hidden=true;let toggle=exBtn(s.body,'🎵','Conocer sonidos',()=>{bank.hidden=!bank.hidden},'r80-help',{sound:false});exGood(toggle,false);s.l.items.forEach((x,i)=>{let b=b80(bank,x,'Escuchar '+x,()=>sound80(s,i));exGood(b,false)})}
  }round()}
 ['G019','G061','G064','G069'].forEach(id=>R80[id]=listen80);
-Object.assign(P80,{G019:'Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.',G061:'Escucha el sonido y toca el objeto que lo produce.',G064:'Escucha la palabra y toca el dibujo que corresponde.',G069:'Escucha la palabra y busca un dibujo cuyo nombre rime. Puedes pedir ayuda.'});
+Object.assign(P80,{G019:'Toca el parlante, escucha al animal y elige su dibujo. Puedes conocer los sonidos primero.',G061:'Escucha el sonido y toca el objeto que lo produce.',G064:'Escucha la palabra y toca el dibujo que corresponde.',G069:'Escucha la palabra. Busca un dibujo con un nombre que rime. Puedes pedir ayuda.'});
 function art80(s){let id=s.g.id,l=s.l,st=sc80(s,''),items=[],coords=[],persistent=["G016","G073","G084"].includes(id),ready=!persistent;exGoal(Math.max(1,l.slots||3));s.progress.hidden=true;
  function render(){let m='<rect width="320" height="210" rx="15" fill="#fff4dd"/>';
  if(id==='G035'){m+='<path d="M117 111L160 201L203 111Z" fill="#dca16c" stroke="#9a693d" stroke-width="3"/><path d="M129 124L179 167M140 150L190 124" stroke="#bc8652" stroke-width="3"/>';let cl={'🍓':'#e98eaa','🍫':'#9f6c4d','🍌':'#f4d984','🫐':'#9294dc','🍦':'#f6e8b1','🍋':'#f7df63','🍊':'#f2a05e','🍇':'#a588cf','🥝':'#93c56d','🍒':'#dc7793'};items.slice(-4).forEach((x,i)=>m+='<circle cx="160" cy="'+(107-i*26)+'" r="35" fill="'+(cl[x]||'#f2b6bd')+'" stroke="#b98972" stroke-width="2"/>'+t80(160,107-i*26,x,20))}
@@ -277,7 +277,7 @@ P80.G083='Guía al buzo hacia el tesoro que brilla.';
 // Apply overrides only to specifically reviewed games, retain the remaining engines.
 for(const mode of Object.keys(EX_MODES)){let old=EX_MODES[mode];EX_MODES[mode]=s=>{let custom=R80[s.g.id];if(custom){s.root.classList.add('r80-session');custom(s)}else old(s)}}
 const instruction080=exInstruction;
-exInstruction=function(force=false){if(exState?.r80StoryRead){exState.r80StoryRead(force);return}if(exState&&P80[exState.g.id])kidGuide(P80[exState.g.id],'r80-'+exState.g.id,force);else instruction080(force)};
+exInstruction=function(force=false){if(exState?.r80StoryRead){exState.r80StoryRead(force);return}if(exState?.g.id==='G069'){stopVoice();exSpeak('audio/guide/r80-G069.wav',force);return}if(exState&&P80[exState.g.id])kidGuide(P80[exState.g.id],'r80-'+exState.g.id,force);else instruction080(force)};
 for(let g of EX_GAMES){if(P80[g.id])for(let l of g.levels)l.prompt=P80[g.id]}
 // Preserve the guided original construction and offer a separate creative activity.
 const hud080=hud;

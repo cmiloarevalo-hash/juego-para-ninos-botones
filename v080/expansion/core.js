@@ -61,7 +61,7 @@ function exHeader(parent,screen){
  exBtn(bar,'🔊','Escucha',()=>exInstruction(true),'ex-navbtn ex-listen',{nav:true});
  }else{
  exEl('ex-headname',bar,exGame?.name||'Juego para niños');
- exBtn(bar,'🔊','Escucha',()=>exSpeak('audio/extra/'+exGame.id+'-1.wav',true),'ex-navbtn ex-listen',{nav:true});
+ exBtn(bar,'🔊','Escucha',()=>exSpeak(exGame.id==='G069'?'audio/guide/r80-G069.wav':'audio/extra/'+exGame.id+'-1.wav',true),'ex-navbtn ex-listen',{nav:true});
  }
  return bar;
 }
