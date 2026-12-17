@@ -1,15 +1,15 @@
 # Colección Copito para colorear
 
-> **Prioridad de la actividad #3.** El titular indicó respetar ocho figuras, incluido Copito. Consultar [las referencias visuales seleccionadas](rework-jardin/referencias-elenco-8/README.md) y la [biblia de Copito](rework-jardin/BIBLIA-DE-COPITO.md) antes de generar nuevas láminas. El primer libro presenta un personaje por lámina, dentro del mismo colegio. Las ilustraciones existentes de la colección se conservan como edición preliminar.
+> **Prioridad de la actividad #3.** El primer libro es [Copito de vacaciones](copito-de-vacaciones/README.md), con 40 láminas interiores y seis microcuentos bilingües. Respetar [las ocho figuras del elenco](rework-jardin/referencias-elenco-8/README.md).
 
 
 Actividad [#3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3). Investigación de mercado y juego en [INVESTIGACION.md](INVESTIGACION.md).
 
-La colección prevista comprende cinco libros para edades de 3 a 5 años, en español e inglés. Los archivos enumerados abajo corresponden a la edición preliminar y siguen pendientes de la revisión visual del elenco. Cada idioma contiene 40 páginas interiores por libro. Las ilustraciones son compartidas entre idiomas, con títulos e indicaciones localizados.
+La colección prevista comprende cinco libros para edades de 3 a 5 años, en español e inglés. Los archivos de `arte/` y `pdf/` enumerados abajo corresponden a la edición preliminar. El primer libro actualizado está en `copito-de-vacaciones/`. Cada idioma contiene 40 páginas interiores por libro. Las ilustraciones son compartidas entre idiomas, con títulos e indicaciones localizados.
 
 | Libro | Título en inglés | Tema |
 |---|---|---|
-| Copito y sus amigos | Copito and Friends | Amistad y objetos cotidianos |
+| Copito de vacaciones | Copito on Vacation | Vacaciones con sus amigos |
 | El jardín de Copito | Copito’s Garden | Plantas y flores |
 | Aventuras con Copito | Adventures with Copito | Naturaleza |
 | Jugamos con Copito | Play with Copito | Juegos y música |
@@ -32,7 +32,7 @@ El personaje toma como referencia la silueta, orejas, cara y pañuelo de `v080/i
 
 `historias.py` y `momentos.py` contienen los escenarios, acciones y textos. Los personajes y elementos de escenario se reutilizan como piezas vectoriales editables. Revisar la variedad y expresiones con las familias antes de una tirada comercial.
 
-## Regeneración
+## Regeneración de la edición preliminar
 
 Se requiere Python 3, Inkscape, reportlab, pypdf, PyMuPDF y fuentes DejaVu Sans en las rutas indicadas en `exportar.py`.
 

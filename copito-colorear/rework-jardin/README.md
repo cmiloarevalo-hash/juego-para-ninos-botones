@@ -1,6 +1,6 @@
 # El jardín de Copito · paquete de ejecución REWORK-01
 
-> **Prioridad vigente · 17-12-2026.** El titular indicó respetar las ocho figuras de [referencias-elenco-8](referencias-elenco-8/README.md). La [biblia de Copito](BIBLIA-DE-COPITO.md) describe el libro de presentación, con un personaje por lámina. El piloto de Jardín permanece como exploración.
+> **Prioridad vigente.** El primer libro es [Copito de vacaciones](../copito-de-vacaciones/README.md), con escenas compartidas y 40 páginas interiores. Se mantienen las [ocho referencias visuales](referencias-elenco-8/README.md). Jardín y la presentación individual quedan como exploraciones.
 
 **Work Item:** [#3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3) · rama `coleccion-colorear-copito-v01` · [mandato y alcance](../REWORK-01-JARDIN.md). **Base editorial revisada:** `586f59d12065b69e7966a6328256177e52fb38d7`. Paquete preparado para revisión del Supervisor; **no** es aprobación, publicación ni un libro final de 40 láminas.
 

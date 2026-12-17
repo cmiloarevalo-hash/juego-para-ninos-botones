@@ -1,6 +1,6 @@
 # Libro base de Copito · personajes, mundo y dirección editorial
 
-**Versión 0.3 · elenco visual de ocho personajes indicado por el titular.** [Trabajo #3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3) · instrucción del titular, 17-12-2026. **Este documento es la referencia para crear cuentos, ilustraciones y juegos. El primer libro para niños será la presentación del elenco: un personaje por lámina.** Las [ocho láminas de referencia](referencias-elenco-8/README.md) fijan la dirección visual del elenco. El piloto de Jardín se conserva como exploración, sin aprobación final. No producir las otras 32 láminas ni rehacer las 8 hasta validar los modelos de personaje, el marco visual y el mundo. Usar [inventario y fuentes del juego](elenco/DIAGNOSTICO-E-INVENTARIO.md) para verificar procedencia; las [fichas SVG previas](elenco/FICHAS-DE-CONSTRUCCION.svg) son bocetos que se corrigen en esta etapa, no el original maestro.
+**Versión 0.4 · primer libro Copito de vacaciones.** [Trabajo #3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3) · instrucción del titular, 17-12-2026. **Este documento es la referencia para crear cuentos, ilustraciones y juegos.** El titular indicó que el primer libro será [Copito de vacaciones](../copito-de-vacaciones/README.md), con 40 páginas interiores y seis microcuentos. Los amigos pueden compartir escena. Las [ocho láminas de referencia](referencias-elenco-8/README.md) fijan la dirección visual del elenco. El piloto de Jardín se conserva como exploración, sin aprobación final. El piloto anterior de Jardín se conserva sin expansión. Usar [inventario y fuentes del juego](elenco/DIAGNOSTICO-E-INVENTARIO.md) para verificar procedencia; las [fichas SVG previas](elenco/FICHAS-DE-CONSTRUCCION.svg) son bocetos que se corrigen en esta etapa, no el original maestro.
 
 ## 1. Qué debe reconocer una familia
 
@@ -24,7 +24,7 @@ El mapa es referencia de relaciones, no plantilla de fondo. El Supervisor puede 
 
 El titular indicó respetar las figuras de **Copito, Conejo, Pájaro, Elefante, Jirafa, Gallina, Pato y Pez**. Copito está incluido en el total de ocho. Las láminas exactas y sus rasgos están en [Referencias del elenco](referencias-elenco-8/README.md).
 
-Todos asisten al mismo colegio. Cada lámina infantil de presentación muestra un solo personaje. Las figuras sirven de referencia visual para nuevas poses y escenas. Conservar la identidad y la anatomía de cada una. Las personalidades y juegos de la [guía de ocho personajes](https://drive.google.com/file/d/1cD0Hsl-47k0sxQjn84h8QKbTQfwy12wb/view?usp=drivesdk) son propuestas editoriales y pueden ajustarse. La elección visual no confirma que todos aparezcan publicados en el juego.
+Todos asisten al mismo colegio. En las escenas de vacaciones pueden participar varios personajes cuando la acción lo requiere. Las figuras sirven de referencia visual para nuevas poses y escenas. Conservar la identidad y la anatomía de cada una. Las personalidades y juegos de la [guía de ocho personajes](https://drive.google.com/file/d/1cD0Hsl-47k0sxQjn84h8QKbTQfwy12wb/view?usp=drivesdk) son propuestas editoriales y pueden ajustarse. La elección visual no confirma que todos aparezcan publicados en el juego.
 
 No sumar ni sustituir personajes por la sola existencia de otro sprite. Las fichas a color y los diseños anteriores se conservan como referencias de procedencia. Las láminas seleccionadas definen la apariencia para este libro.
 
@@ -46,23 +46,11 @@ Una ficha de construcción editable por personaje, conservando también la lámi
 - **Accesibilidad del dibujo:** silueta legible a tamaño carta, contornos limpios, áreas grandes, detalle al servicio del relato. Una escena se reconoce en miniatura sin texto y se puede colorear en papel con crayón grueso. No confundir versión digital con prueba física. Guía para casa: preguntar poco, dejar elegir colores y respetar si el niño solo quiere mirar.
 - **Para la otra IA:** antes de generar, leer este libro, el molde aprobado y la ficha del escenario. Entregar como entrada personaje(s), plano, acción, fondo, qué sostiene la escena y qué no se puede cambiar. Crear una propuesta documentada si falta una decisión. No inventar compañeros, cambiar parentescos ni fijar colegio, origen o personalidad por inferencia. Conservar versiones de los originales y enlazar de qué molde nació cada página.
 
-## 6. Orden de producción y revisión
+## 6. Producción vigente
 
-1. **Primero:** usar las ocho referencias visuales indicadas por el titular. Revisar personalidad, vínculos y plano del colegio y del jardín sin reabrir la selección de figuras. La pertenencia al mismo colegio está confirmada y no se reabre. Las personalidades y los detalles del mundo que no haya confirmado el titular permanecen propuestos.
-2. **Después:** entregar fichas maestras editables individuales del elenco confirmado, hoja común de proporciones y guía de fondos. Probar las primeras láminas del libro de presentación, con un personaje por hoja. Aceptar esta etapa por calidad y consistencia, no por número de dibujos.
-3. **Solo con esa base aprobada:** volver al minicuento de Jardín, revisar guion, storyboard y los ocho pilotos con nuevos fondos; comprobar la cinta y la lógica de los personajes. Probar impresión a tamaño real. Después decidir si se completan las 40 láminas; los otros libros permanecen intactos.
-4. El Supervisor registra decisión y evidencia en #3. Gerencia administra el seguimiento. No se fusiona ni publica nada por cerrar una etapa.
+1. Respetar las ocho referencias visuales del elenco. Conservar la identidad en poses nuevas.
+2. El primer libro es [Copito de vacaciones](../copito-de-vacaciones/README.md). Sus 40 páginas interiores se reparten en seis microcuentos de 6 o 7 páginas. Cada página tiene un párrafo breve en español e inglés.
+3. Los personajes pueden interactuar. Alternar planos, fondos y acciones. Incluir playa, cerro, pelota, pintura, canto, baile y conversación. Excluir las salidas de compras.
+4. Revisar correspondencia de texto e imagen, anatomía, legibilidad y áreas coloreables a tamaño carta. La prueba física y la aprobación de publicación siguen pendientes.
 
-## 7. Encargo de REWORK: primer libro «Conoce a los amigos de Copito»
-
-**Entrega A, interna:** una hoja maestra por personaje con todas sus vistas. **Entrega B, infantil:** una lámina por personaje, con **una sola figura** en una pose expresiva. No poner duplicados, figurantes, Copito al lado del retratado ni varias vistas en la misma lámina infantil. Presentar a Copito en su propia página. El texto breve puede decir su rasgo y juego favorito; no necesita nombrar a otro animal ni aprender un color obligatorio. Los elementos del colegio deben dar contexto sin robarle protagonismo. El objetivo del libro es 40 dibujos relacionados. Distribuirlos entre los ocho personajes sin rellenar con escenas repetidas.
-
-### Rediseño de figuras, no adorno
-
-La prueba es reconocer a cada amigo sin color, nombre ni accesorios. Cada diseño debe tener **una silueta propia, una construcción anatómica y una forma propia de moverse**. Las caras no se calcan: variar forma de ojos, mejillas, hocico, cejas y apertura de la boca según especie y personalidad, sin perder la familia gráfica. Usar formas grandes ligadas al cuerpo; si un detalle solo se entiende en zoom, eliminarlo. Pocas zonas pequeñas, no pocas características.
-
-- **Pez (primera corrección obligatoria):** descartar el óvalo con triángulo pegado. Usar cabeza y frente que fluyen hacia un lomo curvo, un vientre lleno que se estrecha a un pedúnculo caudal, y una cola de abanico reclamando espacio con dos lóbulos grandes. Mostrar aleta dorsal, pectoral y branquia con pocos trazos; ojo y boca expresivos mirando hacia donde nada. Su gesto propio es frenar, girar y soplar burbujas. Probar un perfil y un tres cuartos: se reconoce por silueta, no por puntos o escamas. Dejar cuerpo, aletas y cola como superficies coloreables independientes; nunca agregar dedos, piernas o docenas de escamas pequeñas.
-- **Conejo:** cadera trasera, diferentes giros de orejas y patas de impulso; no basta con orejas en una pelota. **Pájaro:** volumen de pecho, ala plegada y cola, patas agarradas y pico inequívoco de ave cantora; contrastar con gallina y pato.
-- **Elefante:** frente, arranque natural de trompa, orejas en volumen y apoyos que comunican peso; debe poder bailar sin parecer suspendido. **Jirafa:** cabeza reconocible y cuello anclado al torso, patas largas proporcionadas y patrón de manchas grandes pocas, no manchas como sustituto de la silueta. **Copito:** lana y mejillas modeladas, orejas laterales y pañuelo inequívoco; pezuñas y centro de gravedad visibles según pose.
-
-Las fichas de múltiples vistas ya existentes son exploraciones. Para continuar, derivar los estudios de cada personaje de las ocho láminas seleccionadas y conservar sus rasgos. La selección visual no equivale a aprobación de impresión, prueba con lectores o publicación.
+La presentación individual del elenco y el piloto de Jardín quedan como exploraciones anteriores. La elección visual de los ocho personajes se mantiene. No se modifica el juego ni se publican los libros por este cambio.

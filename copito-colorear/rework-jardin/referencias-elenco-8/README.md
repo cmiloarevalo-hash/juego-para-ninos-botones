@@ -21,7 +21,7 @@ Los PNG son las láminas generadas que el titular señaló como referencia. Se c
 
 - Mantener silueta, anatomía, proporciones características y rasgos distintivos. Usar las referencias a color para contrastar identidad cuando haga falta.
 - Dibujar poses nuevas con volumen natural, peso y articulaciones. No calcar una pose cambiando solo el objeto o el fondo.
-- En el primer libro, una sola figura por lámina. Las vistas múltiples se reservan para fichas internas. Las 40 escenas deben estar relacionadas, con acciones, planos y fondos variados.
+- En el primer libro, [Copito de vacaciones](../../copito-de-vacaciones/README.md), los amigos pueden compartir escenas. Las vistas múltiples se reservan para fichas internas. Las 40 escenas se relacionan en seis microcuentos, con acciones, planos y fondos variados.
 - Mantener distinguibles Pájaro, Gallina y Pato. No mezclar sus picos, patas o crestas. Pez permanece en el agua y participa del colegio desde el estanque.
 - Conservar contornos claros y áreas amplias para colorear. Revisar errores de anatomía y contacto a tamaño carta antes de producir la colección.
 - Las personalidades y juegos de la guía son propuestas editoriales. La apariencia seleccionada no confirma automáticamente biografías, nombres propios adicionales ni aprobación de publicación.
