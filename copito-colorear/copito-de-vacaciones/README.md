@@ -1,4 +1,7 @@
-\n> **Terminado y aprobado por el titular el 17-12-2026.** Forma parte de los tres libros con los que se cierra la [actividad #3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3). La aprobación editorial no acredita una prueba física de impresión ni publicación comercial.\n\n# Copito de vacaciones
+# Copito de vacaciones
+
+> **Terminado y aprobado por el titular el 17-12-2026.** Forma parte de los tres libros con los que se cierra la [actividad #3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3). La aprobación editorial no acredita una prueba física de impresión ni publicación comercial.
+
 
 Primer libro de la colección, según la indicación del titular del 17-12-2026. Para niños de 3 a 5 años. Contiene 40 láminas interiores con un párrafo breve por página y seis microcuentos relacionados por las vacaciones. La portada se cuenta aparte.
 
