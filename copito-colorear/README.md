@@ -1,0 +1,38 @@
+# Colección Copito para colorear
+
+Actividad [#3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3). Investigación de mercado y juego en [INVESTIGACION.md](INVESTIGACION.md).
+
+Cinco libros para edades propuestas de 3 a 5 años, en español e inglés. Cada idioma contiene 40 páginas interiores por libro. Las ilustraciones son compartidas entre idiomas, con títulos e indicaciones localizados.
+
+| Libro | Título en inglés | Tema |
+|---|---|---|
+| Copito y sus amigos | Copito and Friends | Amistad y objetos cotidianos |
+| El jardín de Copito | Copito’s Garden | Plantas y flores |
+| Aventuras con Copito | Adventures with Copito | Naturaleza |
+| Jugamos con Copito | Play with Copito | Juegos y música |
+| Copito y sus emociones | Copito’s Feelings | Emociones y calma |
+
+## Archivos
+
+- `arte/` contiene 200 dibujos SVG editables y cinco diseños de portada en dos idiomas. Las cubiertas completas KDP incluyen contraportada, lomo y sangrado.
+- `pdf/` contiene diez interiores vectoriales de 40 páginas y diez cubiertas completas. Cada cubierta corresponde a su interior del mismo idioma.
+- `catalogo.json` identifica dibujos, objetos, amigos e instrucciones.
+- `generar.py` regenera SVG y catálogo. `exportar.py` genera los PDF desde los SVG. `verificar.py` comprueba los conteos y tamaños.
+
+El personaje toma como referencia la silueta, orejas, cara y pañuelo de `v080/index.html`. Los amigos se basan en los animales de `v080/art/scenes.js`. Los dibujos usan composiciones vectoriales y motivos repetidos en distintas combinaciones. Revisar la variedad y expresiones con las familias antes de una tirada comercial.
+
+## Regeneración
+
+Se requiere Python 3, Inkscape, reportlab, pypdf, PyMuPDF y fuentes DejaVu Sans en las rutas indicadas en `exportar.py`.
+
+```bash
+python3 copito-colorear/generar.py
+python3 copito-colorear/exportar.py
+python3 copito-colorear/verificar.py
+```
+
+## Impresión
+
+Interior carta de 8,5 × 11 pulgadas, tinta negra, papel blanco, sin sangrado. Las cubiertas PDF incluyen sangrado de 0,125 pulgadas y lomo para 40 páginas. No colocar texto en el lomo. La zona blanca de contraportada reserva espacio para el código de barras. Comprobar las dimensiones con la calculadora KDP y revisar la prueba impresa antes de publicar. Los PDF tienen dibujo en ambas caras al imprimirse a doble cara. Para rotuladores se recomienda hoja protectora. Una edición con páginas en blanco requiere recalcular el lomo.
+
+No se han publicado libros ni modificado versiones del juego. La revisión pedagógica y la prueba física siguen pendientes.
