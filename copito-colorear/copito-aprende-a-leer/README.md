@@ -1,4 +1,4 @@
-# Copito aprende a leer
+\n> **Terminado y aprobado por el titular el 17-12-2026.** Forma parte de los tres libros con los que se cierra la [actividad #3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3). La aprobación editorial no acredita una prueba física de impresión ni publicación comercial.\n\n# Copito aprende a leer
 
 Volumen 3 de la colección. Una exposición escolar enlaza 40 láminas para compartir con niños de 3 a 5 años. Copito y sus amigos escuchan nombres, encuentran vocales y ordenan los carteles. El adulto acompaña el juego. El libro no promete lectura autónoma.
 

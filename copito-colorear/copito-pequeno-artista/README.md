@@ -1,4 +1,4 @@
-# Copito, pequeño artista
+\n> **Terminado y aprobado por el titular el 17-12-2026.** Forma parte de los tres libros con los que se cierra la [actividad #3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3). La aprobación editorial no acredita una prueba física de impresión ni publicación comercial.\n\n# Copito, pequeño artista
 
 Segundo libro de la colección para niños de 3 a 5 años. Contiene 40 láminas interiores y seis microcuentos de 6 a 7 páginas. La portada se cuenta aparte. Los textos en español e inglés siguen la misma secuencia de ilustraciones.
 

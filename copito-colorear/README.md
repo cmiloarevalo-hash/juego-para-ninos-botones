@@ -1,4 +1,4 @@
-# Colección Copito para colorear
+\n> **Actividad #3 cerrada por decisión del titular el 17-12-2026.** Tres libros terminados y aprobados en español e inglés. La colección se cierra con estos tres volúmenes. Los otros dos títulos de la propuesta inicial quedan fuera del alcance de cierre. No se autorizó publicación comercial ni cambios al juego.\n\n# Colección Copito para colorear
 
 > **Prioridad de la actividad #3.** Los libros preparados son [Copito de vacaciones](copito-de-vacaciones/README.md), [Copito, pequeño artista](copito-pequeno-artista/README.md) y [Copito aprende a leer](copito-aprende-a-leer/README.md), cada uno con 40 láminas por idioma. Respetar [las ocho figuras del elenco](rework-jardin/referencias-elenco-8/README.md).
 
