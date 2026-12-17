@@ -24,7 +24,7 @@ Diga primero el nombre del dibujo de forma natural y luego destaque el sonido in
 
 ## Vocales y colores
 
-Cada lámina ofrece un modelo de color y una letra en contorno para practicar. A es roja, E azul, I amarilla, O verde y U morada. En las páginas de presentación, los modelos aparecen en los carteles de la escena. En el repaso se muestran las cinco parejas. Solo las letras modelo llevan color en el interior. El resto del dibujo y las letras de práctica quedan listos para colorear. La portada conserva su ilustración a color.
+Cada lámina ofrece un modelo de color y una letra en contorno para practicar. A es roja, E azul, I amarilla, O verde y U morada. En las páginas de presentación, los modelos aparecen en los carteles de la escena. En el repaso se muestran las cinco parejas. Solo las letras modelo llevan color en el interior. El resto del dibujo y las letras de práctica quedan listos para colorear. La portada conserva su ilustración a color y muestra A, E, I, O, U coloreadas sobre los cinco carteles. Las letras se incorporan al montar la cubierta.
 
 El adulto puede nombrar la vocal y el color antes de invitar al niño a colorear la letra del recuadro. Esta asociación de colores es una ayuda visual y se puede variar al practicar.
 

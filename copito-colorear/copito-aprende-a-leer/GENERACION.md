@@ -15,3 +15,5 @@ Se revisaron digitalmente las 80 escenas en miniatura y páginas PDF representat
 ## Revisión de modelos de color
 
 Se añadieron modelos vectoriales de las vocales en rojo, azul, amarillo, verde y morado. Las letras de práctica se trazan en negro sobre blanco. En las escenas de presentación se colocan los modelos sobre los carteles. Las demás páginas incluyen una pareja de modelo y práctica o las cinco parejas de repaso.
+
+En la cubierta se colocaron las cinco vocales de color sobre los carteles mediante tipografía vectorial. La ilustración base se conserva sin cambios.

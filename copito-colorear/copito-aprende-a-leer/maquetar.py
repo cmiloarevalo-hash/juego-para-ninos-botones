@@ -160,6 +160,13 @@ def cover(c,lang):
         w,h=im.size;sc=max(612/w,792/h)
         c.drawImage(ImageReader(buf),(612-w*sc)/2,(792-h*sc)/2,w*sc,h*sc)
         c.setFillColorRGB(.08,.19,.29)
+    # Letras de color sobre los cinco carteles de la cubierta.
+    for ch,(x,top,angle) in zip(VOWELS,[(115,347,-7),(187,354,-4),(259,355,0),(330,349,4),(395,341,10)]):
+        c.saveState()
+        c.translate(x,792-top)
+        c.rotate(angle)
+        glyph(c,ch,-28,-33,56,66,COLORS[ch])
+        c.restoreState()
     c.setFont("DVB",29)
     c.drawCentredString(306,739,"Copito aprende a leer" if es else "Copito Learns to Read")
     c.setFont("DV",16)
