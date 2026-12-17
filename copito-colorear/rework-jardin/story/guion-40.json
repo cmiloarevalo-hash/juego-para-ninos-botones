@@ -10,7 +10,7 @@
     "F": "Pez / Fish",
     "G": "Jirafa / Giraffe"
   },
-  "nota": "El elenco de cinco amigos sigue siendo candidato hasta aprobar la procedencia; pájaro no es gallina ni pato. Lectura opcional por un adulto. Referencia gráfica: cinta ancha, dos puntas (una en V), motivo de dos bandas opcional, mismo diseño cada vez; lazo simple durante llegada, viento la desprende p. 28; se engancha p. 29, la recuperan p. 30, doble nudo p. 31 hasta final. En p. 32 la maceta cambia al borde, donde permanece. No se requieren nombres propios.",
+  "nota": "El elenco de cinco amigos sigue siendo candidato hasta aprobar la procedencia; pájaro no es gallina ni pato. Lectura opcional por un adulto. Referencia gráfica: cinta ancha, dos puntas (una en V), motivo de dos bandas opcional, mismo diseño cada vez; lazo simple durante llegada, viento la desprende p. 28; se engancha p. 29, la recuperan p. 30, doble nudo en el poste del claro desde p. 31 hasta final. En p. 32 la maceta cambia al borde, donde permanece. No se requieren nombres propios.",
   "paginas": [
     {
       "num": 1,
@@ -484,11 +484,11 @@
       ],
       "accion": "Pájaro muestra punta y jirafa baja la cinta con cuidado",
       "espacio": "Rama a izquierda alta, hocico toca la punta, Copito recibe abajo",
-      "fondo": "Árbol del claro, camino al portón",
+      "fondo": "Árbol del claro, poste de madera al pie del sendero",
       "zonas": "Cinta, cuello, ala, corteza",
       "es": "El pájaro mostró la punta. La jirafa bajó la cinta.",
       "en": "Bird showed the tip. Giraffe brought the ribbon down.",
-      "siguiente": "La fijarán de nuevo a la entrada.",
+      "siguiente": "La fijarán con doble nudo al poste del claro.",
       "layout": "58,142,90,149,115,129,88,51,77;tree;rf@118,63"
     },
     {
@@ -498,14 +498,14 @@
         "C",
         "G"
       ],
-      "accion": "Copito hace doble nudo; jirafa sostiene otra punta",
-      "espacio": "Dos patas y hocico convergen en nudo grande",
-      "fondo": "Rama original, postigo detrás",
-      "zonas": "Dos colas, corteza, oreja",
+      "accion": "Copito hace el doble nudo en el poste del claro; jirafa sostiene la otra punta",
+      "espacio": "Dos patas y hocico convergen sobre el lazo grande alrededor del poste",
+      "fondo": "Poste de la pérgola del claro, cantero detrás, hoja caída",
+      "zonas": "Dos colas de cinta, poste, oreja",
       "es": "Copito hizo dos nudos. ¡Ahora quedó firme!",
       "en": "Copito tied it twice. Now it was snug!",
       "siguiente": "Preparan el claro para bailar.",
-      "layout": "70,117,130,164,116,117;g;rd@115,68"
+      "layout": "70,117,130,164,116,117;field;rd@115,68"
     },
     {
       "num": 32,
@@ -515,8 +515,8 @@
         "E"
       ],
       "accion": "Copito empuja maceta, elefante la sostiene con trompa",
-      "espacio": "Maceta diagonales abajo y figuras por lados; cinta atada atrás",
-      "fondo": "Claro y rama de la entrada",
+      "espacio": "Maceta en diagonal abajo; figuras la sujetan por los lados, cinta fija al poste detrás",
+      "fondo": "Claro de baile, pérgola y poste del claro con la cinta ya atada con doble nudo",
       "zonas": "Maceta, hojas, trompa y pañuelo",
       "es": "Entre todos preparamos el jardín.",
       "en": "We got the garden ready together.",
@@ -532,7 +532,7 @@
       ],
       "accion": "Conejo abraza pelota y Copito le abre camino",
       "espacio": "Conejo se acerca izquierda, Copito derecha aparta hojas",
-      "fondo": "Sendero hacia claro, lazo fijo atrás",
+      "fondo": "Sendero hacia el claro, lazo fijo al poste de la pérgola al fondo",
       "zonas": "Pelota, conejo, seto",
       "es": "El conejo llevó la pelota al claro.",
       "en": "Rabbit carried the ball to the clearing.",
@@ -565,7 +565,7 @@
       ],
       "accion": "Elefante y Copito muestran área de baile; jirafa deja libre el paso",
       "espacio": "Claro central libre; figuras en arco, no tapan salida",
-      "fondo": "Maceta ya al margen y cinta fija",
+      "fondo": "Maceta al margen y cinta fija al poste de la pérgola",
       "zonas": "Prado, hoja, elefante, cinta",
       "es": "Dejaron espacio para que todos pudieran bailar.",
       "en": "They made room so everyone could dance.",
@@ -584,8 +584,8 @@
         "F"
       ],
       "accion": "Todos se reúnen, pez llega a orilla y mira",
-      "espacio": "Rama arriba, grupo escalonado y pez abajo derecha dentro del agua",
-      "fondo": "Claro unido al estanque; cinta con doble nudo",
+      "espacio": "El grupo escala en profundidad desde el portón; pez abajo derecha; poste visible al fondo",
+      "fondo": "Claro unido al estanque, poste con cinta asegurada con doble nudo",
       "zonas": "Puerta, animales, agua, camino",
       "es": "Ya estaban todos en el jardín.",
       "en": "Everyone was in the garden now.",
@@ -619,7 +619,7 @@
       ],
       "accion": "Elefante baila, Copito gira y jirafa se mece",
       "espacio": "Tres diagonales con espacio y pies en suelo real",
-      "fondo": "Claro, maceta al borde, lazo sigue atado al fondo",
+      "fondo": "Claro con maceta al borde y lazo todavía fijo al poste de la pérgola",
       "zonas": "Elefante, oreja, lana, césped",
       "es": "El elefante bailó. Copito dio una vuelta.",
       "en": "Elephant danced. Copito spun around.",
@@ -638,8 +638,8 @@
         "F"
       ],
       "accion": "En grupos se canta, baila y juega; pez burbujea desde agua",
-      "espacio": "Tres focos conectados por miradas, cinta fija al fondo",
-      "fondo": "Claro, árbol y estanque juntos",
+      "espacio": "Tres focos conectados por miradas, cinta con doble nudo en el poste al fondo",
+      "fondo": "Claro, árbol, pérgola con poste y estanque juntos",
       "zonas": "Pelota, animales, hojas, agua, cinta",
       "es": "¡Aquí cada amigo juega a su manera!",
       "en": "Here, every friend plays in their own way!",
@@ -659,12 +659,12 @@
       ],
       "accion": "Copito despide con la pata; cada amigo responde desde su lugar",
       "espacio": "Copito cerca del portón, resto más lejos; tierra delimitada para una flor",
-      "fondo": "Portón, lazo firme, fondo de fiesta y estanque lejos",
-      "zonas": "Portón, cinta, espacio para flor libre",
+      "fondo": "Portón delante con rama inicial vacía; se ve el poste del claro con la cinta atada, y el estanque lejos",
+      "zonas": "Portón, cinta en el poste lejano, espacio para flor libre",
       "es": "«¡Hasta mañana!», dijo Copito. ¿Qué flor dibujarías aquí?",
       "en": "“See you tomorrow!” said Copito. What flower would you draw here?",
       "siguiente": "Cierre: la flor inventada invita a volver.",
-      "layout": "84,117,99,145,120,64,154,54,54,175,107,75,194,78,69,165,145,52;g;rd@66,45;fl@141,167"
+      "layout": "84,117,99,145,120,64,154,54,54,175,107,75,194,78,69,165,145,52;g;rd@105,45;fl@141,167"
     }
   ]
 }
