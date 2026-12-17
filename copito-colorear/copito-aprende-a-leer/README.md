@@ -22,6 +22,12 @@ Volumen 3 de la colección. Una exposición escolar enlaza 40 láminas para comp
 
 Diga primero el nombre del dibujo de forma natural y luego destaque el sonido inicial. Invite a señalar o colorear si el niño quiere. Para los más pequeños basta mirar y escuchar. En inglés se usan ejemplos propios de sonidos vocálicos cortos en la pronunciación estadounidense habitual. Las palabras secundarias son ant, alligator, elephant, envelope, ink, igloo, otter, ostrich, up y under. En español se usan anillo, abeja, elefante, escoba, imán, iglú, ojo, oso, uno y uña. La uña se muestra en una mano humana dibujada.
 
+## Vocales y colores
+
+Cada lámina ofrece un modelo de color y una letra en contorno para practicar. A es roja, E azul, I amarilla, O verde y U morada. En las páginas de presentación, los modelos aparecen en los carteles de la escena. En el repaso se muestran las cinco parejas. Solo las letras modelo llevan color en el interior. El resto del dibujo y las letras de práctica quedan listos para colorear. La portada conserva su ilustración a color.
+
+El adulto puede nombrar la vocal y el color antes de invitar al niño a colorear la letra del recuadro. Esta asociación de colores es una ayuda visual y se puede variar al practicar.
+
 ## Producción
 
 Se siguió el [plan editorial](PLAN-EDITORIAL-Y-GUION.md). Primero se prepararon los folios piloto 4, 10, 17, 24, 32 y 38 de cada idioma. Se revisaron y ajustaron estímulos y personajes. Luego se generaron las demás láminas en el chat a partir de las [referencias del elenco](../rework-jardin/referencias-elenco-8/README.md). Los ejemplos ingleses tienen arte propio para conservar la relación entre palabra y sonido.
@@ -33,7 +39,7 @@ Se siguió el [plan editorial](PLAN-EDITORIAL-Y-GUION.md). Primero se prepararon
 - `maquetar.py` reúne arte, texto y letras en PDF. Las letras se trazan como contornos para colorear.
 - `pdf/piloto-es.pdf` y `pdf/piloto-en.pdf` contienen los seis folios piloto.
 
-La generación de imágenes se hizo individualmente en el chat, con referencias de los personajes y descripciones de acción, objetos y fondo. Después se guardaron los PNG y se revisaron en hojas de contacto. Se corrigieron escenas de isla, elección de objetos, estanque, uvas, paraguas y uña. La maqueta convierte la línea a blanco y negro y añade las letras sin depender de texto generado dentro del dibujo.
+La generación de imágenes se hizo individualmente en el chat, con referencias de los personajes y descripciones de acción, objetos y fondo. Después se guardaron los PNG y se revisaron en hojas de contacto. Se corrigieron escenas de isla, elección de objetos, estanque, uvas, paraguas y uña. La maqueta convierte la línea a blanco y negro y añade las letras editoriales, sus modelos de color y los recuadros de práctica.
 
 ## Reconstrucción y revisión
 

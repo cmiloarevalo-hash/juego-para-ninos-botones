@@ -11,3 +11,7 @@ La indicación de cada escena se encuentra en las dos primeras columnas de `esce
 ## Límites de la revisión
 
 Se revisaron digitalmente las 80 escenas en miniatura y páginas PDF representativas a tamaño carta. Los detalles del fondo y la utilería varían entre láminas. La revisión con familias y la prueba con crayones siguen pendientes.
+
+## Revisión de modelos de color
+
+Se añadieron modelos vectoriales de las vocales en rojo, azul, amarillo, verde y morado. Las letras de práctica se trazan en negro sobre blanco. En las escenas de presentación se colocan los modelos sobre los carteles. Las demás páginas incluyen una pareja de modelo y práctica o las cinco parejas de repaso.

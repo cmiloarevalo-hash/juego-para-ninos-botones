@@ -5,6 +5,7 @@ import sys
 from PIL import Image
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import letter
+from reportlab.lib.colors import HexColor
 from reportlab.lib.utils import ImageReader, simpleSplit
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
@@ -51,18 +52,75 @@ def draw_cards(c, chars):
         else:
             outline(c,ch,x+8,82,54,60)
 
-def outline(c,ch,x,y,w,h):
-    size=min(h*0.88,w*0.86/pdfmetrics.stringWidth(ch,"Plex",1))
+# Los colores se reservan para los modelos de vocales. El resto se imprime en negro.
+COLORS = {"A":"#D92727","E":"#1765C1","I":"#F2C526","O":"#238544","U":"#8044A8"}
+COLOR_NAMES = {"es":["rojo","azul","amarillo","verde","morado"],
+               "en":["red","blue","yellow","green","purple"]}
+VOWELS = "AEIOU"
+FOCAL = {4:"A",11:"E",18:"I",25:"O",32:"U"}
+# Coordenadas en puntos de página carta, medidas desde la esquina superior izquierda.
+INTRO = {
+    ("es",1):[(188,337,241,379),(246,337,298,379),(302,337,353,379),(358,337,408,379),(412,337,459,379)],
+    ("en",1):[(188,353,237,405),(244,353,293,405),(301,353,350,405),(357,353,405,405),(413,353,460,405)],
+    ("es",2):[(157,435,242,473),(263,435,322,473),(375,435,454,473),(194,490,289,531),(324,490,418,531)],
+    ("en",2):[(245,402,299,438),(317,402,373,438),(392,402,450,438),(270,456,335,498),(360,456,424,498)]
+}
+
+def glyph(c,ch,x,y,w,h,color=None):
+    size=min(h*0.92,w*0.86/pdfmetrics.stringWidth(ch,"Plex",1))
     ascent,descent=pdfmetrics.getAscentDescent("Plex",size)
     c.saveState()
+    c.setStrokeColorRGB(0,0,0)
+    c.setLineWidth(max(0.9,size/34))
+    if color:
+        c.setFillColor(HexColor(color))
     t=c.beginText()
     t.setFont("Plex",size)
-    t.setTextRenderMode(1)
-    c.setLineWidth(max(0.8,size/32))
+    t.setTextRenderMode(2 if color else 1)
     t.setTextOrigin(x+(w-pdfmetrics.stringWidth(ch,"Plex",size))/2,y+(h-ascent-descent)/2)
     t.textOut(ch)
     c.drawText(t)
     c.restoreState()
+
+def outline(c,ch,x,y,w,h):
+    glyph(c,ch,x,y,w,h)
+
+def color_strip(c,n,lang):
+    es=lang=="es"
+    c.saveState()
+    c.setStrokeColorRGB(0,0,0);c.setFillColorRGB(0,0,0)
+    if n<=2 or n>=37:
+        c.setFont("DVB",12)
+        c.drawCentredString(306,104,"Colorea cada letra como su modelo." if es else "Color each letter to match its model.")
+        for i,ch in enumerate(VOWELS):
+            x=54+i*101
+            c.setLineWidth(1.1);c.roundRect(x,43,94,50,5,stroke=1,fill=0)
+            if n<=2:
+                glyph(c,ch,x+15,47,64,42)
+            else:
+                glyph(c,ch,x+4,47,40,42,COLORS[ch])
+                glyph(c,ch,x+49,47,40,42)
+    else:
+        ch=VOWEL_FOR_PAGE[n]
+        name=COLOR_NAMES[lang][VOWELS.index(ch)]
+        c.setFont("DVB",13)
+        c.drawCentredString(306,105,(f"Colorea la {ch} de {name}." if es else f"Color the {ch} {name}."))
+        if n in FOCAL:
+            c.setLineWidth(1.2);c.roundRect(258,42,96,55,6,stroke=1,fill=0)
+            glyph(c,ch,271,46,70,46)
+        else:
+            c.setFont("DV",10)
+            c.drawRightString(239,72,"Modelo" if es else "Model")
+            c.drawString(371,72,"Colorea" if es else "Color")
+            c.setLineWidth(1.2)
+            c.roundRect(248,42,52,55,6,stroke=1,fill=0)
+            c.roundRect(312,42,52,55,6,stroke=1,fill=0)
+            glyph(c,ch,252,46,44,46,COLORS[ch])
+            glyph(c,ch,316,46,44,46)
+    c.restoreState()
+
+VOWEL_FOR_PAGE = {n:("A" if n<=8 else "E" if n<=15 else "I" if n<=22 else "O" if n<=29 else "U")
+                  for n in range(3,37)}
 
 def page(c,n,lang):
     r=rows[n-1]; es=lang=="es"; idx=0 if es else 1
@@ -75,22 +133,22 @@ def page(c,n,lang):
         ix=(612-nw)/2; iy=200+(540-nh)/2
         c.drawImage(ImageReader(bw),ix,iy,nw,nh)
         for ch,(a,b,d,e) in locations(lang,n):
-            outline(c,ch,ix+a*nw,iy+(1-e)*nh,(d-a)*nw,(e-b)*nh)
+            glyph(c,ch,ix+a*nw,iy+(1-e)*nh,(d-a)*nw,(e-b)*nh,
+                  COLORS[ch] if FOCAL.get(n)==ch else None)
+        for ch,(a,b,d,e) in zip(VOWELS,INTRO.get((lang,n),[])):
+            glyph(c,ch,a,792-e,d-a,e-b,COLORS[ch])
     c.setLineWidth(.7);c.line(54,190,558,190)
-    cards="" if locations(lang,n) else letters.get(n,"")
-    # Las páginas con varias tarjetas reservan espacio para el juego visual.
-    right=558-len(cards)*78-12 if cards else 558
-    if cards:draw_cards(c,cards)
-    width=right-54
     text=r[2+idx]; task=r[4+idx]
+    c.setFillColorRGB(0,0,0)
     c.setFont("DV",16)
     y=169
-    for line in simpleSplit(text,"DV",16,width):
+    for line in simpleSplit(text,"DV",16,504):
         c.drawString(54,y,line);y-=20
     c.setFont("DVB",13)
-    for line in simpleSplit(task,"DVB",13,width):
+    for line in simpleSplit(task,"DVB",13,504):
         c.drawString(54,y-2,line);y-=17
-    assert y>=37,(n,lang,y)
+    assert y>=107,(n,lang,y)
+    color_strip(c,n,lang)
     c.setFont("DV",9);c.drawRightString(558,30,f"{n} / 40")
     c.showPage()
 
