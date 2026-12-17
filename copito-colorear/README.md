@@ -3,12 +3,12 @@
 > **Actividad #3 cerrada por decisión del titular el 17-12-2026.** Tres libros terminados y aprobados en español e inglés. La colección se cierra con estos tres volúmenes. Los otros dos títulos de la propuesta inicial quedan fuera del alcance de cierre. No se autorizó publicación comercial ni cambios al juego.
 
 
-> **Prioridad de la actividad #3.** Los libros preparados son [Copito de vacaciones](copito-de-vacaciones/README.md), [Copito, pequeño artista](copito-pequeno-artista/README.md) y [Copito aprende a leer](copito-aprende-a-leer/README.md), cada uno con 40 láminas por idioma. Respetar [las ocho figuras del elenco](rework-jardin/referencias-elenco-8/README.md).
+> **Volúmenes aprobados de la actividad #3.** Los libros preparados son [Copito de vacaciones](copito-de-vacaciones/README.md), [Copito, pequeño artista](copito-pequeno-artista/README.md) y [Copito aprende a leer](copito-aprende-a-leer/README.md), cada uno con 40 láminas por idioma. Respetar [las ocho figuras del elenco](rework-jardin/referencias-elenco-8/README.md).
 
 
 Actividad [#3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3). Investigación de mercado y juego en [INVESTIGACION.md](INVESTIGACION.md).
 
-La colección prevista comprende cinco libros para edades de 3 a 5 años, en español e inglés. Los archivos de `arte/` y `pdf/` enumerados abajo corresponden a la edición preliminar. Los tres libros actualizados están en `copito-de-vacaciones/`, `copito-pequeno-artista/` y `copito-aprende-a-leer/`. Cada idioma contiene 40 páginas interiores por libro. Las ilustraciones son compartidas entre idiomas, con títulos e indicaciones localizados.
+La propuesta inicial comprendía cinco libros para edades de 3 a 5 años. El cierre aprobado comprende tres, en español e inglés. Los archivos de `arte/` y `pdf/` enumerados abajo corresponden a la edición preliminar. Los tres libros actualizados están en `copito-de-vacaciones/`, `copito-pequeno-artista/` y `copito-aprende-a-leer/`. Cada idioma contiene 40 páginas interiores por libro. Las ilustraciones son compartidas entre idiomas, con títulos e indicaciones localizados.
 
 | Libro | Título en inglés | Tema |
 |---|---|---|
