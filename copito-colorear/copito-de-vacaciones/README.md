@@ -38,3 +38,8 @@ Se revisaron las ilustraciones digitalmente y se corrigieron escenas con figuras
 ## Códigos del guion
 
 C = Copito, R = Conejo, B = Pájaro, E = Elefante, G = Jirafa, H = Gallina, D = Pato, F = Pez.
+
+## Cómo se dibujó el libro
+
+Se diseñó cada escena mediante generación de imágenes en el chat. Las referencias del elenco guiaron la forma de los personajes y las indicaciones de cada página definieron acción, lugar y fondo. Se revisaron las láminas en conjunto y se regeneraron escenas con figuras adicionales. Los PNG resultantes y la cubierta se guardaron en el repositorio. `maquetar.py` reunió las imágenes con los textos del guion en los PDF de ambos idiomas.
+

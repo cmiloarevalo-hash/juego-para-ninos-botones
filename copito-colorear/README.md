@@ -1,11 +1,11 @@
 # Colección Copito para colorear
 
-> **Prioridad de la actividad #3.** El primer libro es [Copito de vacaciones](copito-de-vacaciones/README.md), con 40 láminas interiores y seis microcuentos bilingües. Respetar [las ocho figuras del elenco](rework-jardin/referencias-elenco-8/README.md).
+> **Prioridad de la actividad #3.** Los libros preparados son [Copito de vacaciones](copito-de-vacaciones/README.md) y [Copito, pequeño artista](copito-pequeno-artista/README.md), cada uno con 40 láminas y seis microcuentos bilingües. Respetar [las ocho figuras del elenco](rework-jardin/referencias-elenco-8/README.md).
 
 
 Actividad [#3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3). Investigación de mercado y juego en [INVESTIGACION.md](INVESTIGACION.md).
 
-La colección prevista comprende cinco libros para edades de 3 a 5 años, en español e inglés. Los archivos de `arte/` y `pdf/` enumerados abajo corresponden a la edición preliminar. El primer libro actualizado está en `copito-de-vacaciones/`. Cada idioma contiene 40 páginas interiores por libro. Las ilustraciones son compartidas entre idiomas, con títulos e indicaciones localizados.
+La colección prevista comprende cinco libros para edades de 3 a 5 años, en español e inglés. Los archivos de `arte/` y `pdf/` enumerados abajo corresponden a la edición preliminar. Los dos libros actualizados están en `copito-de-vacaciones/` y `copito-pequeno-artista/`. Cada idioma contiene 40 páginas interiores por libro. Las ilustraciones son compartidas entre idiomas, con títulos e indicaciones localizados.
 
 | Libro | Título en inglés | Tema |
 |---|---|---|
@@ -15,7 +15,16 @@ La colección prevista comprende cinco libros para edades de 3 a 5 años, en esp
 | Jugamos con Copito | Play with Copito | Juegos y música |
 | Copito y sus emociones | Copito’s Feelings | Emociones y calma |
 
-## Archivos
+## Libros actualizados
+
+| Libro | Páginas interiores | Historias |
+|---|---|---|
+| [Copito de vacaciones](copito-de-vacaciones/README.md) | 40 | Seis aventuras de vacaciones |
+| [Copito, pequeño artista](copito-pequeno-artista/README.md) | 40 | Dos de arte, dos de baile y dos de música y canto |
+
+Cada libro conserva sus ilustraciones PNG, cubierta, guion bilingüe y PDF. Las escenas se diseñaron individualmente mediante generación de imágenes en el chat, usando las referencias del elenco. Después se guardaron los originales en el repositorio, se revisaron y se reunieron con los textos en PDF. Los detalles de cada proceso están en el README de cada libro.
+
+## Archivos de la edición preliminar
 
 - `arte/` contiene 200 dibujos SVG editables y cinco diseños de portada en dos idiomas. Las cubiertas completas KDP incluyen contraportada, lomo y sangrado.
 - `pdf/` contiene diez interiores vectoriales de 40 páginas y diez cubiertas completas. Cada cubierta corresponde a su interior del mismo idioma.
@@ -47,3 +56,4 @@ python3 copito-colorear/verificar.py
 Interior carta de 8,5 × 11 pulgadas, tinta negra, papel blanco, sin sangrado. Las cubiertas PDF incluyen sangrado de 0,125 pulgadas y lomo para 40 páginas. No colocar texto en el lomo. La zona blanca de contraportada reserva espacio para el código de barras. Comprobar las dimensiones con la calculadora KDP y revisar la prueba impresa antes de publicar. Los PDF tienen dibujo en ambas caras al imprimirse a doble cara. Para rotuladores se recomienda hoja protectora. Una edición con páginas en blanco requiere recalcular el lomo.
 
 No se han publicado libros ni modificado versiones del juego. La revisión pedagógica y la prueba física siguen pendientes.
+
