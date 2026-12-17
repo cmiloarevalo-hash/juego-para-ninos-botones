@@ -1,6 +1,6 @@
 # Libro base de Copito · personajes, mundo y dirección editorial
 
-**Versión 0.1 — propuesta para revisar.** [Trabajo #3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3) · instrucción del titular, 17-12-2026. **Este es el libro de referencia para quien crea cuentos, ilustraciones y juegos; no es un sexto libro infantil ni un cambio al juego publicado.** El piloto de Jardín se conserva como muestra de exploración, no como molde ni aprobación. No producir las otras 32 láminas ni rehacer las 8 hasta validar los modelos de personaje, el marco visual y el mundo. Usar [inventario y fuentes del juego](elenco/DIAGNOSTICO-E-INVENTARIO.md) para verificar procedencia; las [fichas SVG previas](elenco/FICHAS-DE-CONSTRUCCION.svg) son bocetos que se corrigen en esta etapa, no el original maestro.
+**Versión 0.2 — incorpora las decisiones confirmadas del titular; arte y personalidad propuestos para revisar.** [Trabajo #3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3) · instrucción del titular, 17-12-2026. **Este documento es la referencia para crear cuentos, ilustraciones y juegos. El primer libro para niños será la presentación del elenco: un personaje por lámina.** El piloto de Jardín se conserva como muestra de exploración, no como molde ni aprobación. No producir las otras 32 láminas ni rehacer las 8 hasta validar los modelos de personaje, el marco visual y el mundo. Usar [inventario y fuentes del juego](elenco/DIAGNOSTICO-E-INVENTARIO.md) para verificar procedencia; las [fichas SVG previas](elenco/FICHAS-DE-CONSTRUCCION.svg) son bocetos que se corrigen en esta etapa, no el original maestro.
 
 ## 1. Qué debe reconocer una familia
 
@@ -8,7 +8,7 @@ Copito es una ovejita curiosa que invita a jugar. No dirige una clase ni hace se
 
 ## 2. Mundo y relaciones
 
-**Propuesta inicial: no fijar que todos van al mismo colegio.** Su lugar común es el jardín del barrio, donde se reúnen a jugar. Los amigos entran por el portón, se encuentran junto al árbol, pasan al huerto o al estanque y se juntan en el claro. Un colegio puede aparecer después si se aprueba como lugar de otro cuento. No inventar edades exactas, familias, domicilios ni nombres propios. El pez está cerca de todos y participa desde el agua: se adapta el juego, no se saca al pez del estanque. Hay amigos muy cercanos y vecinos con quienes se va construyendo confianza; no todos necesitan aparecer en cada cuento.
+**Canon confirmado por Camilo: todos los personajes van al mismo colegio.** Allí se conocen y construyen amistad; Todos comparten pertenencia, lo que no exige que tengan el mismo curso, edad u hogar. El jardín puede ser el lugar donde juegan o un espacio del colegio si se valida el mapa; no fijar todavía ese detalle. Pez participa en el colegio y en los juegos con un espacio de agua accesible a su escala; no se le dibuja caminando ni se excluye de la vida escolar. No inventar nombres de colegio, cursos, familias ni nombres propios sin revisión. Los amigos conservan distintos vínculos y aficiones.
 
 | Lugar | Función visual/narrativa | Elementos fijos para reconocerlo |
 |---|---|---|
@@ -55,7 +55,21 @@ Un solo SVG de construcción editable por personaje confirmado. No hacer un mold
 
 ## 6. Orden de producción y revisión
 
-1. **Primero:** confirmar inventario y fuentes; revisar este libro con Camilo/Supervisor: elenco principal y secundarios, personalidad, vínculos, jardín como punto común, si existe colegio en el canon. Mientras no se apruebe, todo salvo datos acreditados del juego permanece propuesto.
-2. **Después:** entregar fichas editables individuales del elenco confirmado, hoja común de proporciones y mapa/guía de fondos; registrar verificación ciega de siluetas y poses. Aceptar esta etapa por calidad de modelos, no por número de dibujos.
+1. **Primero:** confirmar inventario y fuentes; revisar este libro con Camilo/Supervisor: elenco principal y secundarios, personalidad, vínculos y plano del colegio y del jardín. La pertenencia al mismo colegio está confirmada y no se reabre. Mientras no se apruebe, todo salvo datos acreditados del juego permanece propuesto.
+2. **Después:** entregar fichas maestras editables individuales del elenco confirmado, hoja común de proporciones y guía de fondos. Probar las primeras láminas del libro de presentación, con un personaje por hoja. Aceptar esta etapa por calidad y consistencia, no por número de dibujos.
 3. **Solo con esa base aprobada:** volver al minicuento de Jardín, revisar guion, storyboard y los ocho pilotos con nuevos fondos; comprobar la cinta y la lógica de los personajes. Probar impresión a tamaño real. Después decidir si se completan las 40 láminas; los otros libros permanecen intactos.
 4. El Supervisor registra decisión y evidencia en #3. Gerencia administra el seguimiento. No se fusiona ni publica nada por cerrar una etapa.
+
+## 7. Encargo de REWORK: primer libro «Conoce a los amigos de Copito»
+
+**Entrega A, interna:** una hoja maestra por personaje con todas sus vistas. **Entrega B, infantil:** una lámina por personaje, con **una sola figura** en una pose expresiva. No poner duplicados, figurantes, Copito al lado del retratado ni varias vistas en la misma lámina infantil. Presentar a Copito en su propia página. El texto breve puede decir su rasgo y juego favorito; no necesita nombrar a otro animal ni aprender un color obligatorio. Los elementos del colegio deben dar contexto sin robarle protagonismo. No decidir cantidad final de láminas hasta confirmar el elenco; no rellenar por alcanzar un número.
+
+### Rediseño de figuras, no adorno
+
+La prueba es reconocer a cada amigo sin color, nombre ni accesorios. Cada diseño debe tener **una silueta propia, una construcción anatómica y una forma propia de moverse**. Las caras no se calcan: variar forma de ojos, mejillas, hocico, cejas y apertura de la boca según especie y personalidad, sin perder la familia gráfica. Usar formas grandes ligadas al cuerpo; si un detalle solo se entiende en zoom, eliminarlo. Pocas zonas pequeñas, no pocas características.
+
+- **Pez (primera corrección obligatoria):** descartar el óvalo con triángulo pegado. Usar cabeza y frente que fluyen hacia un lomo curvo, un vientre lleno que se estrecha a un pedúnculo caudal, y una cola de abanico reclamando espacio con dos lóbulos grandes. Mostrar aleta dorsal, pectoral y branquia con pocos trazos; ojo y boca expresivos mirando hacia donde nada. Su gesto propio es frenar, girar y soplar burbujas. Probar un perfil y un tres cuartos: se reconoce por silueta, no por puntos o escamas. Dejar cuerpo, aletas y cola como superficies coloreables independientes; nunca agregar dedos, piernas o docenas de escamas pequeñas.
+- **Conejo:** cadera trasera, diferentes giros de orejas y patas de impulso; no basta con orejas en una pelota. **Pájaro:** volumen de pecho, ala plegada y cola, patas agarradas y pico inequívoco de ave cantora; contrastar con gallina y pato.
+- **Elefante:** frente, arranque natural de trompa, orejas en volumen y apoyos que comunican peso; debe poder bailar sin parecer suspendido. **Jirafa:** cabeza reconocible y cuello anclado al torso, patas largas proporcionadas y patrón de manchas grandes pocas, no manchas como sustituto de la silueta. **Copito:** lana y mejillas modeladas, orejas laterales y pañuelo inequívoco; pezuñas y centro de gravedad visibles según pose.
+
+**Primer punto de revisión del Supervisor:** traer ficha de Copito y dos alternativas originales de Pez (frontal, perfil y tres cuartos; expresión y movimiento), más una propuesta de página individual a tamaño carta para cada uno. Escoger un solo molde de Pez y fijar nivel de detalle. Luego aplicar la pauta a cada personaje y preparar la presentación. Comparar contra el SVG preliminar, hacer prueba de silueta y revisar áreas coloreables en papel. El dibujo que se ve hoy sigue siendo boceto; ninguna lámina se declara definitiva por esta entrega documental.
