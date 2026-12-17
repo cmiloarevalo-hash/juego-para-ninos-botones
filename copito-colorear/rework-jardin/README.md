@@ -1,5 +1,7 @@
 # El jardín de Copito · paquete de ejecución REWORK-01
 
+> **Prioridad vigente (17-12-2026, 13:46 Chile):** [Libro base de personajes y REWORK de presentación](BIBLIA-DE-COPITO.md). El piloto de Jardín de esta carpeta es una muestra de exploración, no arte definitivo. No completar ni rehacer las láminas de Jardín antes de aprobar los modelos y la presentación individual del elenco. Los personajes asisten al mismo colegio.
+
 **Work Item:** [#3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3) · rama `coleccion-colorear-copito-v01` · [mandato y alcance](../REWORK-01-JARDIN.md). **Base editorial revisada:** `586f59d12065b69e7966a6328256177e52fb38d7`. Paquete preparado para revisión del Supervisor; **no** es aprobación, publicación ni un libro final de 40 láminas.
 
 | Entregable | Dónde está |
