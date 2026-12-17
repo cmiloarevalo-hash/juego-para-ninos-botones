@@ -11,7 +11,10 @@ for book in books:
     assert len(book['pages'])==40
     for page in book['pages']:
         p=folder/page['file']
-        ET.parse(p)
+        root_svg=ET.parse(p).getroot()
+        ns={'s':'http://www.w3.org/2000/svg'}
+        assert root_svg.find('.//s:clipPath[@id="marco"]',ns) is not None, f'Sin fondo: {p}'
+        assert len(root_svg.findall('.//s:path',ns)) >= 15, f'Pocos contornos: {p}'
         digest=hashlib.sha256(p.read_bytes()).hexdigest()
         assert digest not in hashes, f'Duplicado {p}'
         hashes.add(digest)

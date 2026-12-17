@@ -206,36 +206,73 @@ def secondary(book,i):
     j=i%5
     if SECONDARY[book][j][0]==primary: j=(j+1)%5
     return SECONDARY[book][j]
-def setting(book,layout):
-    # Elementos de fondo dibujados antes de los personajes.
+def tree_outline():
+    return (path('M-11 4 L-18 72 H19 L11 4Z')
+            +path('M-2 24 L-18 8 M3 18 L19 1','none',2.5)
+            +path('M-40 12 C-62 2 -59 -26 -38 -31 C-34 -58 0 -67 16 -45 C43 -52 64 -27 51 -5 Q38 22 12 14 Q-9 31 -40 12Z'))
+def setting(book,layout,i,friend_kind):
+    # El marco contiene el fondo completo. Las regiones se cierran en sus bordes
+    # y se recortan al marco para que el niño pueda colorearlas por separado.
+    left,right,top,bottom=-38,558,-70,580
+    clip='<defs><clipPath id="marco"><rect x="-38" y="-70" width="596" height="650" rx="25"/></clipPath></defs>'
+    s=rect(left,top,596,650,0,'white',0)
+    v=i%4
+    horizon=218+v*7
+    if book in (0,1,2,3):
+        # Cielo, colina lejana y terreno forman áreas grandes y delimitadas.
+        s+=path(f'M-45 {horizon+18} Q70 {horizon-49} 190 {horizon+3} T390 {horizon-8} Q475 {horizon-49} 565 {horizon+8} V590 H-45Z')
+        s+=path(f'M-45 {horizon+67} Q92 {horizon+9} 235 {horizon+55} T430 {horizon+39} Q510 {horizon+17} 565 {horizon+50} V590 H-45Z')
+        s+=group(sun(),475,1+v*7,.77)
+        s+=group(cloud(),55,4+v*8,.75)
+        s+=group(cloud(),410,94-v*7,.50)
     if book==0:
-        s=path('M12 242 Q95 170 182 228 Q260 262 344 209 Q421 168 508 228','none',3)
-        s+=path('M34 471 L113 439 H414 L491 471 L452 520 H67Z')
-        s+=path('M81 487 H469 M122 445 L114 514 M210 441 L207 519 M303 441 L309 519 M391 441 L409 519','none',2.5)
+        # Mantel y cesta en una pradera.
+        s+=group(tree_outline(),18,184,.90)
+        s+=path('M-43 485 Q75 449 184 479 T389 475 Q488 451 565 483 V590 H-43Z')
+        s+=path('M51 508 L127 466 H397 L477 508 L450 565 H76Z')
+        s+=path('M66 525 H468 M74 546 H456 M131 470 L122 564 M205 467 L201 564 M284 467 L289 564 M365 467 L378 564 M419 480 L434 563','none',2.5)
     elif book==1:
-        s=path('M12 242 Q104 184 192 232 Q283 266 368 211 Q441 182 508 229','none',3)
-        s+=group(flower(),39,356,.75)+group(flower(),479,351,.75)
-        s+=path('M22 495 Q89 463 162 488 Q244 513 328 485 Q422 454 498 489','none',3)
-        s+=path('M34 516 Q105 486 168 510 M351 509 Q421 486 490 511','none',2.5)
+        s+=group(tree_outline(),13,193,1.05)+group(tree_outline(),519,206,.90)
+        s+=path('M-45 489 Q84 451 180 492 T369 488 Q463 454 565 483 V590 H-45Z')
+        s+=path('M-40 536 Q50 483 142 535 L129 590 H-40Z')
+        s+=path('M379 539 Q477 484 563 531 V590 H392Z')
+        for x,y,scale in [(14,534,.55),(74,535,.48),(440,537,.5),(514,531,.56)]:
+            s+=group(flower(),x,y,scale)
     elif book==2:
-        s=path('M15 218 L72 142 L129 218 M373 216 L439 137 L505 219','none',3)
-        s+=path('M49 174 L72 142 L93 172 L79 167 L71 177 L61 167 M414 167 L439 137 L463 166 L447 160 L438 174 L426 162','none',2.5)
-        s+=path('M13 250 Q107 201 199 242 Q293 268 380 227 Q445 198 507 237','none',3)
-        s+=path('M18 488 Q130 465 253 487 T502 486 M40 512 Q120 496 190 513 M329 512 Q408 493 482 507','none',3)
+        # Montañas nevadas y sendero que llega al primer plano.
+        s=rect(left,top,596,650,0,'white',0)
+        s+=group(sun(),472,-2+v*4,.72)+group(cloud(),46,-2+v*6,.69)
+        s+=path('M-45 207 L55 93 L133 172 L225 62 L357 198 L426 99 L565 217 V590 H-45Z')
+        s+=path('M24 129 L55 93 L88 130 L70 123 L54 139 L41 124Z M181 115 L225 62 L280 122 L252 110 L234 132 L211 111 L197 126Z M394 143 L426 99 L461 142 L439 134 L426 149 L414 136Z')
+        s+=path('M-45 240 Q75 195 188 235 T381 228 Q487 191 565 237 V590 H-45Z')
+        s+=path('M-45 294 Q83 255 208 283 T427 278 Q512 253 565 280 V590 H-45Z')
+        s+=path('M254 268 Q210 307 268 345 Q320 381 262 420 Q183 481 168 590 H359 Q305 517 342 466 Q407 390 309 339 Q265 310 280 268Z')
+        s+=path('M-42 514 Q44 484 120 504 M390 506 Q476 475 562 503','none',3)
     elif book==3:
-        s=path('M15 54 Q260 104 505 54','none',3)
-        for x in (47,117,391,461):
-            y=54+24*(1-abs(x-260)/260)
-            s+=path(f'M{x} {y:.1f} l31 3 -14 32Z')
-        s+=path('M14 247 Q105 202 192 237 Q281 263 375 219 Q448 194 507 233','none',3)
-        s+=path('M18 489 Q101 471 186 490 T350 490 T502 490','none',3)
+        s+=path('M-40 37 Q255 104 560 33','none',3)
+        for x in [0,71,142,213,284,355,426,497]:
+            y=37+29*(1-abs(x-260)/300)
+            s+=path(f'M{x} {y:.1f} l37 2 -19 40Z')
+        s+=path('M-45 486 Q78 453 176 488 T378 484 Q480 454 565 479 V590 H-45Z')
+        s+=path('M-45 538 Q93 510 205 541 T423 533 Q494 516 565 533 V590 H-45Z')
+        s+=path('M-18 557 Q30 537 75 553 L58 587 H-30Z M463 557 Q505 535 551 554 L566 587 H478Z')
     else:
-        s=path('M20 217 V52 Q20 32 40 32 H102 Q122 32 122 52 V217Z')
-        s+=path('M71 33 V216 M21 123 H121','none',3)
-        s+=path('M16 218 H126 V230 H16Z')
-        s+=path('M13 271 Q180 254 507 270','none',3)
-        s+=ell(260,487,234,39)+path('M62 489 Q260 539 458 489','none',2.5)
-    return s
+        # Habitación con ventana, pared, suelo y alfombra.
+        s=path('M-45 337 H565 V590 H-45Z')
+        s+=path('M-45 353 H565 M-45 410 H565 M-45 492 H565 M32 354 L-2 590 M185 354 L163 590 M353 354 L382 590 M490 354 L555 590','none',2.5)
+        s+=rect(-15,-33,155,202,15)+rect(-4,-21,133,177,9)
+        s+=path('M62 -20 V155 M-4 67 H129','none',3)
+        s+=group(sun() if v%2==0 else extra('luna'),29,20,.34)
+        s+=group(cloud(),94,114,.30)
+        s+=rect(-23,167,173,13,4)
+        s+=ell(260,504,255,69)+ell(260,504,226,51,'white',2.5)
+        s+=path('M454 146 H536 V215 H454Z M448 140 H542 V150 H448Z M448 214 H542 V225 H448Z')
+        s+=group(heart() if v%2==0 else star(),495,183,.46)
+    # El pez permanece en un pequeño estanque delimitado.
+    if friend_kind=='pez':
+        loc={0:(375,428),1:(145,428),2:(420,410),3:(373,340),4:(145,340)}[layout]
+        s+=ell(loc[0],loc[1],69,19)+path(f'M{loc[0]-42} {loc[1]+4} q15 -7 30 0 m20 3 q15 -7 30 0','none',2.5)
+    return clip+'<g clip-path="url(#marco)">'+s+'</g>'+rect(-38,-70,596,650,25,'none',3)
 def scene(book,i):
     prop=BOOKS[book][5][i//5][0]
     f=FRIENDS[i%5][0]
@@ -243,7 +280,7 @@ def scene(book,i):
     hero=lamb(i%4) if book==4 else lamb()
     obj=draw_motif(prop)
     small=draw_motif(secondary(book,i)[0])
-    bg=setting(book,layout)
+    bg=setting(book,layout,i,f)
     if layout in (0,1):
         # El objeto principal queda en la zona alta de la escena.
         art=group(obj,260,137,1.35)
