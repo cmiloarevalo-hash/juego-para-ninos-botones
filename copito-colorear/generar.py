@@ -274,30 +274,8 @@ def setting(book,layout,i,friend_kind):
         s+=ell(loc[0],loc[1],69,19)+path(f'M{loc[0]-42} {loc[1]+4} q15 -7 30 0 m20 3 q15 -7 30 0','none',2.5)
     return clip+'<g clip-path="url(#marco)">'+s+'</g>'+rect(-38,-70,596,650,25,'none',3)
 def scene(book,i):
-    prop=BOOKS[book][5][i//5][0]
-    f=FRIENDS[i%5][0]
-    layout=(i//5+i%5)%5
-    hero=lamb(i%4) if book==4 else lamb()
-    obj=draw_motif(prop)
-    small=draw_motif(secondary(book,i)[0])
-    bg=setting(book,layout,i,f)
-    if layout in (0,1):
-        # El objeto principal queda en la zona alta de la escena.
-        art=group(obj,260,137,1.35)
-        left,right=(hero,friend(f)) if layout==0 else (friend(f),hero)
-        ls,rs=(1.62,1.25) if layout==0 else (1.25,1.62)
-        art+=group(left,145,361,ls)+group(right,375,365,rs)
-        art+=group(small,260,468,.58)
-    elif layout==2:
-        art=group(obj,260,358,1.1)+group(hero,99,352,1.25)+group(friend(f),420,356,1.08)
-        art+=group(small,260,125,.85)
-    elif layout==3:
-        art=group(hero,143,278,1.52)+group(friend(f),373,283,1.18)
-        art+=group(obj,260,428,1.05)+group(small,260,115,.70)
-    else:
-        art=group(friend(f),145,279,1.18)+group(hero,371,278,1.52)
-        art+=group(obj,260,428,1.05)+group(small,260,115,.70)
-    return group(bg+art,80,175,1)
+    from historias import render
+    return render(book,i)
 def cover(book,lang):
     key,es,en,subes,suben,items=BOOKS[book]
     title=es if lang=='es' else en
@@ -345,14 +323,15 @@ def main():
         folder.mkdir(exist_ok=True)
         pages=[]
         for i in range(40):
-            prop=book[5][i//5]
-            friendinfo=FRIENDS[i%5]
+            from historias import STORIES, FR, caption
+            event=STORIES[b][i//5]
+            from momentos import steps
+            obj=steps(b,i//5)[i%5-1][2] if i%5 else event[3]
             filename=f'{i+1:02d}.svg'
             (folder/filename).write_text(svg(scene(b,i)),encoding='utf-8')
-            sec=secondary(b,i)
-            pages.append({'file':filename,'friend':friendinfo[0],'object':prop[0],'secondary':sec[0],
-              'es':f'Colorea {prop[1]} y {sec[1]} con Copito y {friendinfo[1]}.',
-              'en':f'Color {prop[2]} and {sec[2]} with Copito and {friendinfo[2]}.'})
+            pages.append({'file':filename,'friend':FR[i%5][0],'setting':event[2],
+              'object':obj,'episode':i//5+1,'moment':i%5+1,
+              'es':caption(b,i,'es'),'en':caption(b,i,'en')})
         for lang in ('es','en'):
             front=cover(b,lang)
             (folder/f'portada-{lang}.svg').write_text(svg(front),encoding='utf-8')

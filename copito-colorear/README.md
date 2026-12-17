@@ -19,7 +19,15 @@ Cinco libros para edades propuestas de 3 a 5 años, en español e inglés. Cada 
 - `catalogo.json` identifica dibujos, objetos, amigos e instrucciones.
 - `generar.py` regenera SVG y catálogo. `exportar.py` genera los PDF desde los SVG. `verificar.py` comprueba los conteos y tamaños.
 
-El personaje toma como referencia la silueta, orejas, cara y pañuelo de `v080/index.html`. Los amigos se basan en los animales de `v080/art/scenes.js`. Los dibujos incluyen fondos coloreables delimitados. Los cinco ambientes son pradera con mantel, jardín, montañas con sendero, fiesta de juegos y habitación con ventana y alfombra. El marco cierra las áreas del cielo, suelo y elementos del entorno. Los motivos se combinan en distintas composiciones. Revisar la variedad y expresiones con las familias antes de una tirada comercial.
+El personaje toma como referencia la silueta, orejas, cara y pañuelo de `v080/index.html`. Los amigos se basan en los animales de `v080/art/scenes.js`. Los dibujos incluyen fondos coloreables delimitados. Los cinco ambientes son pradera con mantel, jardín, montañas con sendero, fiesta de juegos y habitación con ventana y alfombra. El marco cierra las áreas del cielo, suelo y elementos del entorno. Cada libro sigue un relato de ocho episodios con cinco momentos ilustrados por episodio. Los textos de página narran acciones relacionadas. Los personajes tienen tamaños comparables y aparecen grupos en las escenas de reunión.
+
+- Amigos sigue los preparativos, la merienda y el regreso del picnic.
+- Jardín sigue la siembra, el riego, el crecimiento y la cosecha.
+- Aventuras sigue la caminata, el puente, el río y el regreso.
+- Juegos sigue los juegos del patio, la construcción, la pintura y la música.
+- Emociones sigue una tarde de lluvia, lectura, dibujo y una carta.
+
+`historias.py` y `momentos.py` contienen los escenarios, acciones y textos. Los personajes y elementos de escenario se reutilizan como piezas vectoriales editables. Revisar la variedad y expresiones con las familias antes de una tirada comercial.
 
 ## Regeneración
 

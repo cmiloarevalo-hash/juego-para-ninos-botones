@@ -6,6 +6,7 @@ root=Path(__file__).resolve().parent
 books=json.loads((root/'catalogo.json').read_text(encoding='utf-8'))
 assert len(books)==5
 hashes=set()
+captions={'es':set(),'en':set()}
 for book in books:
     folder=root/'arte'/book['folder']
     assert len(book['pages'])==40
@@ -15,6 +16,9 @@ for book in books:
         ns={'s':'http://www.w3.org/2000/svg'}
         assert root_svg.find('.//s:clipPath[@id="marco"]',ns) is not None, f'Sin fondo: {p}'
         assert len(root_svg.findall('.//s:path',ns)) >= 15, f'Pocos contornos: {p}'
+        for lang in ('es','en'):
+            assert page[lang] not in captions[lang], f'Texto repetido: {page[lang]}'
+            captions[lang].add(page[lang])
         digest=hashlib.sha256(p.read_bytes()).hexdigest()
         assert digest not in hashes, f'Duplicado {p}'
         hashes.add(digest)

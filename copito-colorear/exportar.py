@@ -27,11 +27,20 @@ def overlay(book,page,lang,n):
     c.drawCentredString(306,739,book['title_'+lang])
     caption=page[lang]
     size=14
-    while pdfmetrics.stringWidth(caption,'DV',size)>510: size-=.5
+    lines=['']
+    for word in caption.split():
+        candidate=(lines[-1]+' '+word).strip()
+        if pdfmetrics.stringWidth(candidate,'DV',size)>500 and lines[-1]:
+            lines.append(word)
+        else:
+            lines[-1]=candidate
     c.setFont('DV',size)
-    c.drawCentredString(306,63,caption)
+    y=66 if len(lines)>1 else 59
+    for line in lines:
+        c.drawCentredString(306,y,line)
+        y-=16
     c.setFont('DV',9)
-    c.drawCentredString(306,39,f'{n:02d} / 40')
+    c.drawCentredString(306,30,f'{n:02d} / 40')
     c.showPage(); c.save();buf.seek(0)
     return PdfReader(buf).pages[0]
 def main():
