@@ -1,8 +1,11 @@
 # Colección Copito para colorear
 
+> **Prioridad de la actividad #3.** El titular indicó respetar ocho figuras, incluido Copito. Consultar [las referencias visuales seleccionadas](rework-jardin/referencias-elenco-8/README.md) y la [biblia de Copito](rework-jardin/BIBLIA-DE-COPITO.md) antes de generar nuevas láminas. El primer libro presenta un personaje por lámina, dentro del mismo colegio. Las ilustraciones existentes de la colección se conservan como edición preliminar.
+
+
 Actividad [#3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3). Investigación de mercado y juego en [INVESTIGACION.md](INVESTIGACION.md).
 
-Cinco libros para edades propuestas de 3 a 5 años, en español e inglés. Cada idioma contiene 40 páginas interiores por libro. Las ilustraciones son compartidas entre idiomas, con títulos e indicaciones localizados.
+La colección prevista comprende cinco libros para edades de 3 a 5 años, en español e inglés. Los archivos enumerados abajo corresponden a la edición preliminar y siguen pendientes de la revisión visual del elenco. Cada idioma contiene 40 páginas interiores por libro. Las ilustraciones son compartidas entre idiomas, con títulos e indicaciones localizados.
 
 | Libro | Título en inglés | Tema |
 |---|---|---|

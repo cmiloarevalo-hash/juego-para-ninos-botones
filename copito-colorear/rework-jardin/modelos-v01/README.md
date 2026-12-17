@@ -1,5 +1,8 @@
 # Modelos iniciales · Conoce a los amigos de Copito
 
+> Exploración histórica. Las ocho figuras seleccionadas por el titular están en [Referencias del elenco](../referencias-elenco-8/README.md). Para nuevas láminas, usar ese índice.
+
+
 Propuesta visual para revisión de la primera etapa de BIBLIA-DE-COPITO. Contiene una ficha de Copito, dos alternativas de Pez y tres láminas individuales. Son muestras de dirección artística, no el libro terminado ni modelos definitivos aprobados.
 
 ## Archivos

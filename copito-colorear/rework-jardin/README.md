@@ -1,6 +1,6 @@
 # El jardín de Copito · paquete de ejecución REWORK-01
 
-> **Prioridad vigente (17-12-2026, 13:46 Chile):** [Libro base de personajes y REWORK de presentación](BIBLIA-DE-COPITO.md). El piloto de Jardín de esta carpeta es una muestra de exploración, no arte definitivo. No completar ni rehacer las láminas de Jardín antes de aprobar los modelos y la presentación individual del elenco. Los personajes asisten al mismo colegio.
+> **Prioridad vigente · 17-12-2026.** El titular indicó respetar las ocho figuras de [referencias-elenco-8](referencias-elenco-8/README.md). La [biblia de Copito](BIBLIA-DE-COPITO.md) describe el libro de presentación, con un personaje por lámina. El piloto de Jardín permanece como exploración.
 
 **Work Item:** [#3](https://github.com/cmiloarevalo-hash/juego-para-ninos-botones/issues/3) · rama `coleccion-colorear-copito-v01` · [mandato y alcance](../REWORK-01-JARDIN.md). **Base editorial revisada:** `586f59d12065b69e7966a6328256177e52fb38d7`. Paquete preparado para revisión del Supervisor; **no** es aprobación, publicación ni un libro final de 40 láminas.
 
@@ -16,10 +16,10 @@
 
 ## Decisiones para el Supervisor
 
-1. Confirmar la identidad y el tamaño relativo de Copito, conejo, pájaro, elefante, pez y jirafa; no incorporar gallina o pato por parecido o disponibilidad de sprite. Resolver si el elenco oficial contiene otro amigo necesario y, en ese caso, dónde introducirlo antes de la reunión final. El pajarito y la gallina no son variantes del mismo personaje.
-2. Revisar sin texto que se lean el portón (03) y la colaboración (32), que se entienda la pérdida/recuperación de la cinta y que no queden apretados los detalles del grupo (39). En el piloto: cinta atada junto al portón (03), suelta cerca de la rama (28) y atada al poste del claro (32/39). La cinta cambia de soporte **tras** recuperarla, no por error de continuidad.
-3. Hacer el ensayo físico y la revisión sin frases, siguiendo el protocolo. No hay prueba con lectores, impresión ni crayones todavía. La portada, los reversos y la maquetación comercial se deciden después.
-4. Si el piloto supera la revisión, aplicar las correcciones acordadas primero en los capítulos de encuentro (pp. 1–25), después en la secuencia causal de la cinta (26–32) y finalmente en el cierre (33–40). Revisar las 40 páginas como conjunto y volver a verificar papel, bilingüismo y correspondencia imagen/texto. No regenerar otros cuatro libros ni modificar el juego.
+1. Usar las ocho referencias indicadas por el titular, incluidas Gallina y Pato. Mantener distinguibles Pájaro, Gallina y Pato. Consultar el índice del elenco para las figuras exactas.
+2. Preparar fichas de construcción y proporciones de los ocho personajes, tomando las láminas seleccionadas como referencia. Mantener los estudios de varias vistas fuera de las páginas infantiles.
+3. Planificar 40 dibujos relacionados para el libro de presentación. Un personaje por lámina, con variedad de poses, acciones, planos y fondos del mismo colegio. Verificar silueta y áreas coloreables a tamaño real.
+4. Conservar el piloto de Jardín como exploración. Sus revisiones de cinta, composición y colaboración quedan pendientes hasta completar la base del elenco. No regenerar los demás libros ni modificar el juego por esta actualización documental.
 
 ## Reproducir o comparar
 
